@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Retrato de Thiago Guimarães">
+  <g>
+    <path d="M 22 260 Q 26 204 66 182 L 134 182 Q 174 204 178 260 Z" fill="#14532d"/>
+    
+    <rect x="66" y="188" width="68" height="16" rx="6" fill="#f8fafc"/>
+    <rect x="84" y="118" width="32" height="34" fill="#c47f4e"/>
+    <ellipse cx="64" cy="98" rx="8" ry="11" fill="#c47f4e"/>
+    <ellipse cx="136" cy="98" rx="8" ry="11" fill="#c47f4e"/>
+    <rect x="60" y="52" width="80" height="80" rx="16.8" fill="#c47f4e"/>
+    
+    <ellipse cx="85" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <ellipse cx="115" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <circle cx="85" cy="89" r="3" fill="#2b2b2b"/>
+    <circle cx="115" cy="89" r="3" fill="#2b2b2b"/>
+    <path d="M 76 76 Q 85 71 93 75" fill="none" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 107 75 Q 115 71 124 76" fill="none" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 94 L 96 108 L 104 108" fill="none" stroke="#b26d3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 90 116 L 110 116" stroke="#8d4a44" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 63.199999999999996 84 Q 64 42 100 40 Q 136 42 136.8 84 Q 122 64 100 67.2 Q 78 64 63.199999999999996 84 Z" fill="#7a4a20"/>
+    
+  </g>
+</svg>

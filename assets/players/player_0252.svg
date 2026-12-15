@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Retrato de Mateus Siqueira">
+  <g>
+    <path d="M 22 260 Q 26 204 66 182 L 134 182 Q 174 204 178 260 Z" fill="#7c2d12"/>
+    
+    <path d="M 76 192 Q 100 226 124 192" fill="none" stroke="#fed7aa" stroke-width="9" stroke-linecap="round"/>
+    <rect x="84" y="120" width="32" height="34" fill="#8a4e2c"/>
+    <ellipse cx="62" cy="98" rx="8" ry="11" fill="#8a4e2c"/>
+    <ellipse cx="138" cy="98" rx="8" ry="11" fill="#8a4e2c"/>
+    <circle cx="100" cy="92" r="42" fill="#8a4e2c"/>
+    
+    <ellipse cx="85" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <ellipse cx="115" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <circle cx="85" cy="89" r="3" fill="#2f4a6b"/>
+    <circle cx="115" cy="89" r="3" fill="#2f4a6b"/>
+    <path d="M 76 76 Q 85 71 93 75" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 107 75 Q 115 71 124 76" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 94 L 96 108 L 104 108" fill="none" stroke="#783c1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 88 114 Q 100 124 112 114" fill="none" stroke="#8d4a44" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 58 88 Q 58 46 100 44 Q 142 46 142 88 Q 133.6 65.96000000000001 100 63.44 Q 66.4 65.96000000000001 58 88 Z" fill="#1b1b1b"/>
+    
+  </g>
+</svg>

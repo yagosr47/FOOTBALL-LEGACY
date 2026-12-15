@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Retrato de Gustavo Lobato">
+  <g>
+    <path d="M 22 260 Q 26 204 66 182 L 134 182 Q 174 204 178 260 Z" fill="#14532d"/>
+    
+    <path d="M 70 196 L 100 222 L 130 196 L 118 190 L 100 204 L 82 190 Z" fill="#f8fafc" opacity="0.95"/>
+    <rect x="84" y="123" width="32" height="34" fill="#c47f4e"/>
+    <ellipse cx="59" cy="98" rx="8" ry="11" fill="#c47f4e"/>
+    <ellipse cx="141" cy="98" rx="8" ry="11" fill="#c47f4e"/>
+    <rect x="55" y="47" width="90" height="90" rx="18.9" fill="#c47f4e"/>
+    
+    <ellipse cx="85" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <ellipse cx="115" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <circle cx="85" cy="89" r="3" fill="#5a4632"/>
+    <circle cx="115" cy="89" r="3" fill="#5a4632"/>
+    <path d="M 76 76 Q 85 71 93 75" fill="none" stroke="#2c1e14" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 107 75 Q 115 71 124 76" fill="none" stroke="#2c1e14" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 94 L 96 108 L 104 108" fill="none" stroke="#b26d3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 90 116 L 110 116" stroke="#8d4a44" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 64 82 Q 73 23 100 21 Q 127 23 136 82 L 124.75 78 Q 118 35 100 34 Q 82 35 75.25 78 Z" fill="#2c1e14"/>
+    
+  </g>
+</svg>

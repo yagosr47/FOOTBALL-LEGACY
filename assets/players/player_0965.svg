@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Retrato de Nuno Herzog">
+  <g>
+    <path d="M 22 260 Q 26 204 66 182 L 134 182 Q 174 204 178 260 Z" fill="#4c1d95"/>
+    <g opacity="0.55" fill="#a5f3fc">
+        <rect x="46" y="196" width="14" height="70"/>
+        <rect x="86" y="204" width="14" height="70"/>
+        <rect x="126" y="196" width="14" height="70"/>
+        <rect x="166" y="204" width="14" height="70"/>
+      </g>
+    <path d="M 70 196 L 100 222 L 130 196 L 118 190 L 100 204 L 82 190 Z" fill="#a5f3fc" opacity="0.95"/>
+    <rect x="84" y="123" width="32" height="34" fill="#8a4e2c"/>
+    <ellipse cx="59" cy="98" rx="8" ry="11" fill="#8a4e2c"/>
+    <ellipse cx="141" cy="98" rx="8" ry="11" fill="#8a4e2c"/>
+    <circle cx="100" cy="92" r="45" fill="#8a4e2c"/>
+    
+    <ellipse cx="85" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <ellipse cx="115" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <circle cx="85" cy="89" r="3" fill="#2b2b2b"/>
+    <circle cx="115" cy="89" r="3" fill="#2b2b2b"/>
+    <path d="M 76 76 Q 85 71 93 75" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 107 75 Q 115 71 124 76" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 94 L 96 108 L 104 108" fill="none" stroke="#783c1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 90 116 L 110 116" stroke="#8d4a44" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#1b1b1b"><circle cx="68.5" cy="51" r="13"/><circle cx="86.5" cy="43" r="14"/><circle cx="106.75" cy="41" r="14"/><circle cx="124.75" cy="45" r="13"/><circle cx="136.9" cy="55" r="12"/><circle cx="60.4" cy="61" r="12"/></g>
+    
+  </g>
+</svg>

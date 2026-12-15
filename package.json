@@ -1,0 +1,15 @@
+{
+  "name": "football-legacy",
+  "version": "1.0.0",
+  "description": "FOOTBALL LEGACY - Ultimate Club Simulator",
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "test": "node tools/check.mjs && node tools/test.mjs && node tools/test-ui.mjs && node tools/test-ui2.mjs && node tools/test-p2p.mjs && node tools/test-long.mjs",
+    "test:logic": "node tools/test.mjs",
+    "test:ui": "node tools/test-ui.mjs && node tools/test-ui2.mjs",
+    "test:long": "node tools/test-long.mjs",
+    "gen:players": "node tools/genPlayers.mjs",
+    "start": "python3 -m http.server 8000 --bind 0.0.0.0"
+  }
+}
