@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260" role="img" aria-label="Retrato de Thiago Furtado">
+  <g>
+    <path d="M 22 260 Q 26 204 66 182 L 134 182 Q 174 204 178 260 Z" fill="#0f172a"/>
+    
+    <rect x="66" y="188" width="68" height="16" rx="6" fill="#f59e0b"/>
+    <rect x="84" y="121" width="32" height="34" fill="#f5c9a5"/>
+    <ellipse cx="61" cy="98" rx="8" ry="11" fill="#f5c9a5"/>
+    <ellipse cx="139" cy="98" rx="8" ry="11" fill="#f5c9a5"/>
+    <rect x="57" y="49" width="86" height="86" rx="18.06" fill="#f5c9a5"/>
+    
+    <ellipse cx="85" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <ellipse cx="115" cy="88" rx="5.5" ry="6.5" fill="#fff"/>
+    <circle cx="85" cy="89" r="3" fill="#3b2f23"/>
+    <circle cx="115" cy="89" r="3" fill="#3b2f23"/>
+    <path d="M 76 76 Q 85 71 93 75" fill="none" stroke="#3b2a1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 107 75 Q 115 71 124 76" fill="none" stroke="#3b2a1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 94 L 96 108 L 104 108" fill="none" stroke="#e3b793" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 88 114 Q 100 124 112 114" fill="none" stroke="#8d4a44" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 65.6 82 Q 74.2 25 100 23 Q 125.8 25 134.4 82 L 123.65 78 Q 117.2 37 100 36 Q 82.8 37 76.35 78 Z" fill="#3b2a1a"/>
+    
+  </g>
+</svg>
