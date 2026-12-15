@@ -91,9 +91,13 @@ export function createCareer(opts) {
 
 /** Cria um clube novo substitindo o menos reputado da divisão escolhida (mantém elenco e tabela). */
 function createCustomClub(state, custom, difficulty) {
-  const country = COUNTRIES.find((c) => c.id === custom.country)?.id || 'val';
-  const division = custom.division === 2 ? 2 : 1;
-  const candidates = Object.values(state.clubs).filter((c) => c.country === country && c.division === division);
+  const country = COUNTRIES.find((c) => c.id === custom.country)?.id || COUNTRIES[0].id;
+  let division = custom.division === 2 ? 2 : 1;
+  let candidates = Object.values(state.clubs).filter((c) => c.country === country && c.division === division && c.playable !== false);
+  if (!candidates.length && division === 2) {
+    division = 1; // países sem 2ª divisão modelada usam a 1ª
+    candidates = Object.values(state.clubs).filter((c) => c.country === country && c.division === division && c.playable !== false);
+  }
   if (!candidates.length) throw new Error('Divisão indisponível.');
   candidates.sort((a, b) => a.reputation - b.reputation);
   const target = candidates[0];

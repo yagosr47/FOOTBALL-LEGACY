@@ -244,7 +244,6 @@ export function registerUIActions() {
 
     // --- jogador ---
     'open-player': (el) => openPlayerModal(el.dataset.player),
-    'edit-photo': (el) => openPhotoEditor(el.dataset.player),
     'renew-player': (el) => { renewContract(App.state, el.dataset.player); toast('Contrato renovado!', 'success'); refreshAll(); },
     'toggle-shortlist': (el) => {
       const added = toggleShortlist(App.state, el.dataset.player);
@@ -646,7 +645,6 @@ function openPlayerModal(playerId) {
       <div class="player-modal__card">
         ${renderCard(p, club, { size: 'lg' })}
         <div class="row" style="margin-top:10px;justify-content:center">
-          <button class="btn btn--sm" data-act="edit-photo" data-player="${attr(p.id)}">🖼 Editar retrato</button>
           ${!isMine && !isYouth ? `<button class="btn btn--sm btn--ghost" data-act="toggle-shortlist" data-player="${attr(p.id)}">👁 Observar</button>` : ''}
         </div>
       </div>
@@ -701,135 +699,6 @@ function openPlayerModal(playerId) {
   `, { wide: true });
 }
 
-// ---------------------------------------------------------------------------
-// Modal: editor de retrato (upload, zoom, fundo, posicionamento)
-// ---------------------------------------------------------------------------
-function openPhotoEditor(playerId) {
-  const state = App.state;
-  const p = state.players[playerId];
-  if (!p) return;
-  const club = p.clubId ? state.clubs[p.clubId] : null;
-  const current = portraitSrc(p, club);
-  const zoom = portraitZoom(p);
-  const px = p.portrait?.x || 0;
-  const py = p.portrait?.y || 0;
-
-  openModal(`
-    <div class="modal-title">🖼 Editor de retrato — ${escapeHTML(p.name)}</div>
-    <div class="modal-sub">Envie uma foto individual (rosto visível), remova o fundo, ajuste zoom e posição. Formato PNG com transparência.</div>
-    <div class="grid grid--2">
-      <div>
-        <div class="editor-preview"><img id="edPreview" src="${attr(current)}" alt="Prévia" style="object-position:${50 + px * 10}% ${35 + py * 10}%;transform:scale(${zoom})" /></div>
-        <div class="row" style="justify-content:center;margin-top:10px">
-          <span class="tiny muted" id="edFileName">Imagem atual</span>
-        </div>
-      </div>
-      <div>
-        <div class="editor-drop" id="edDrop">
-          <div style="font-size:26px">📤</div>
-          <b>Clique ou arraste uma foto</b>
-          <div class="tiny">JPG/PNG até 5MB · processada localmente</div>
-          <input type="file" id="edFile" accept="image/*" hidden />
-        </div>
-        <div class="form-control" style="margin-top:12px">
-          <label>Zoom: <span id="edZoomVal">${zoom.toFixed(2)}×</span></label>
-          <input type="range" id="edZoom" min="0.6" max="2.5" step="0.05" value="${zoom}" />
-        </div>
-        <div class="form-control">
-          <label>Posição horizontal: <span id="edXVal">${px.toFixed(2)}</span></label>
-          <input type="range" id="edX" min="-1" max="1" step="0.05" value="${px}" />
-        </div>
-        <div class="form-control">
-          <label>Posição vertical: <span id="edYVal">${py.toFixed(2)}</span></label>
-          <input type="range" id="edY" min="-1" max="1" step="0.05" value="${py}" />
-        </div>
-        <div class="row">
-          <button class="btn" id="edRemoveBg">🧹 Remover fundo</button>
-          <button class="btn btn--ghost" id="edReset">↺ Restaurar gerada</button>
-        </div>
-      </div>
-    </div>
-    <div class="row" style="margin-top:16px">
-      <button class="btn btn--gold" id="edSave" data-player="${attr(p.id)}">💾 Salvar retrato</button>
-      <button class="btn btn--ghost" data-act="close-modal">Cancelar</button>
-      <span class="tiny muted">Dica: fotos de cintura para cima, fundo liso, sem repetir fotos de outros atletas.</span>
-    </div>
-  `, { wide: true });
-
-  let working = { src: current, isCustom: !!p.portrait?.src };
-  const preview = document.getElementById('edPreview');
-  const fileInput = document.getElementById('edFile');
-  const drop = document.getElementById('edDrop');
-
-  const applyTransform = () => {
-    const z = Number(document.getElementById('edZoom').value);
-    const x = Number(document.getElementById('edX').value);
-    const y = Number(document.getElementById('edY').value);
-    document.getElementById('edZoomVal').textContent = z.toFixed(2) + '×';
-    document.getElementById('edXVal').textContent = x.toFixed(2);
-    document.getElementById('edYVal').textContent = y.toFixed(2);
-    preview.style.objectPosition = `${50 + x * 10}% ${35 + y * 10}%`;
-    preview.style.transform = `scale(${z})`;
-  };
-  for (const id of ['edZoom', 'edX', 'edY']) {
-    document.getElementById(id)?.addEventListener('input', applyTransform);
-  }
-
-  const loadFile = async (file) => {
-    try {
-      const { dataURL } = await loadImageFile(file, 640);
-      working.src = dataURL;
-      working.isCustom = true;
-      preview.src = dataURL;
-      document.getElementById('edFileName').textContent = `${file.name} · pronta para edição`;
-      toast('Foto carregada. Ajuste e salve.', 'success');
-    } catch (e) { toast(e.message, 'error'); }
-  };
-  fileInput?.addEventListener('change', () => fileInput.files[0] && loadFile(fileInput.files[0]));
-  drop?.addEventListener('click', () => fileInput.click());
-  drop?.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
-  drop?.addEventListener('dragleave', () => drop.classList.remove('over'));
-  drop?.addEventListener('drop', (e) => {
-    e.preventDefault(); drop.classList.remove('over');
-    if (e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]);
-  });
-
-  document.getElementById('edRemoveBg')?.addEventListener('click', async () => {
-    try {
-      toast('Removendo fundo…', 'info', 1500);
-      working.src = await removeBackground(working.src, 36);
-      working.isCustom = true;
-      preview.src = working.src;
-      toast('Fundo removido (transparência PNG).', 'success');
-    } catch (e) { toast(e.message, 'error'); }
-  });
-
-  document.getElementById('edReset')?.addEventListener('click', () => {
-    working = { src: portraitSVG(p, club), isCustom: false };
-    preview.src = svgToDataURI(working.src);
-    toast('Retrato gerado restaurado.', 'info');
-  });
-
-  document.getElementById('edSave')?.addEventListener('click', () => {
-    const z = Number(document.getElementById('edZoom').value);
-    const x = Number(document.getElementById('edX').value);
-    const y = Number(document.getElementById('edY').value);
-    if (working.isCustom) {
-      p.portrait = { src: working.src, zoom: z, x, y };
-      p.portraitOverride = true;
-    } else {
-      p.portrait = { zoom: z, x, y };
-      p.portraitOverride = false;
-    }
-    closeModal();
-    toast('Retrato salvo! Ele aparecerá no mercado, escalação e cartas.', 'success', 4000);
-    refreshAll();
-  });
-}
-
-// ---------------------------------------------------------------------------
-// Modal: comprar / vender / emprestar
-// ---------------------------------------------------------------------------
 function openBuyModal(playerId) {
   const state = App.state;
   const p = state.players[playerId];
@@ -1002,4 +871,4 @@ function showPackReveal(result) {
   `);
 }
 
-export { openPlayerModal, openPhotoEditor, openNewsModal, openSaveMenu };
+export { openPlayerModal, openNewsModal, openSaveMenu };

@@ -1,31 +1,45 @@
-// js/playerCards.js — cartas colecionáveis: raridades, visual, rendering HTML
+// js/playerCards.js — cartas colecionáveis: categoria automática por overall, visual, HTML
+// As categorias (ids internos) são determinadas APENAS pelo overall — nunca por escolha
+// manual — e nunca aparecem como texto na carta.
 import { escapeHTML, attr } from './utils.js';
 import { portraitSrc, portraitObjectStyle, portraitZoom } from './portraits.js';
+import { crestSVG } from './clubManager.js';
 
 const esc = escapeHTML;
 
+// Faixas de overall (id interno: usado em classes CSS, filtro de listas e pacotes)
 export const RARITIES = [
-  { id: 'ultimate', name: 'Ultimate', min: 93 },
-  { id: 'icone', name: 'Ícone', min: 999 },      // especiais (históricos)
-  { id: 'lendaria', name: 'Lendária', min: 90 },
-  { id: 'epica', name: 'Épica', min: 86 },
-  { id: 'especial', name: 'Especial', min: 80 },
-  { id: 'ouro', name: 'Ouro', min: 74 },
-  { id: 'prata', name: 'Prata', min: 66 },
-  { id: 'bronze', name: 'Bronze', min: 0 },
+  { id: 'madeira', name: 'Madeira', min: 0, max: 60 },
+  { id: 'bronze', name: 'Bronze', min: 61, max: 65 },
+  { id: 'prata', name: 'Prata', min: 66, max: 69 },
+  { id: 'ouro', name: 'Ouro', min: 70, max: 75 },
+  { id: 'fogo', name: 'Fogo', min: 76, max: 80 },
+  { id: 'magia', name: 'Magia', min: 81, max: 85 },
+  { id: 'cristal', name: 'Cristal', min: 86, max: 90 },
+  { id: 'elite', name: 'Elite', min: 91, max: 94 },
+  { id: 'lendario', name: 'Lendário', min: 95, max: 97 },
+  { id: 'supremo', name: 'Supremo', min: 98, max: 100 },
 ];
 
+/** Categoria da carta: função central, sempre reavaliada pelo overall atual. */
 export function rarityFor(player) {
-  if (player.cardRarity) return player.cardRarity;
-  const o = player.overall;
+  const o = Number(player.overall) || 0;
   for (const r of RARITIES) {
-    if (r.id !== 'icone' && o >= r.min) return r.id;
+    if (o >= r.min && o <= r.max) return r.id;
   }
-  return 'bronze';
+  return o >= 100 ? 'supremo' : 'madeira';
 }
 
 export function rarityName(id) {
-  return (RARITIES.find((r) => r.id === id) || RARITIES[RARITIES.length - 1]).name;
+  return (RARITIES.find((r) => r.id === id) || RARITIES[0]).name;
+}
+
+/** Emoji de bandeira a partir de código FIFA de 2 letras (ex.: BRA 🇧🇷). */
+export function flagEmoji(code) {
+  const c = String(code || '').trim().toUpperCase();
+  if (!/^[A-Z]{2}$/.test(c) || c === 'OUT') return '';
+  const A = 127397;
+  return String.fromCodePoint(...[...c].map((ch) => ch.charCodeAt(0) + A));
 }
 
 function keyStats(player) {
@@ -44,11 +58,13 @@ function keyStats(player) {
 
 /**
  * Renderiza uma carta completa em HTML.
+ * Estrutura: overall no canto superior (bem visível), posição, bandeira do país,
+ * foto recortada central, nome, escudo do clube e atributos principais embaixo.
  * opts: { size: 'sm'|'md'|'lg', showStats, clickable }
  */
 export function renderCard(player, club, opts = {}) {
   const size = opts.size || 'md';
-  const rar = rarityFor(player);
+  const rar = rarityFor(player);           // automático — reavaliado a cada overall
   const img = portraitSrc(player, club);
   const objStyle = portraitObjectStyle(player);
   const zoom = portraitZoom(player);
@@ -56,27 +72,33 @@ export function renderCard(player, club, opts = {}) {
   const rating = player.overall;
   const pos = player.position;
   const name = player.lastName || player.name;
+  const flag = flagEmoji(player.nationality);
+  let crest = '';
+  try { crest = club ? crestSVG(club) : ''; } catch { crest = ''; }
 
   return `
 <div class="card card--${esc(rar)} card--${esc(size)}${opts.clickable ? ' card--clickable' : ''}" data-player="${attr(player.id)}" ${opts.clickable ? 'tabindex="0" role="button"' : ''}>
   <div class="card__glow"></div>
   <div class="card__head">
     <span class="card__rating">${rating}</span>
-    <span class="card__pos">${escapeHTML(pos)}</span>
+    <span class="card__pos">${escapeHTML(pos)}${flag ? ` <i class="card__flag" title="${attr(player.nationality || '')}">${flag}</i>` : ''}</span>
   </div>
   <div class="card__portrait">
     <img src="${attr(img)}" alt="${attr(player.name)}" loading="lazy"
          style="${objStyle}transform:scale(${zoom});"
-         onerror="this.onerror=null;this.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 260%22><rect width=%22200%22 height=%22260%22 fill=%22%23111827%22/><text x=%22100%22 y=%22135%22 text-anchor=%22middle%22 fill=%22%236b7280%22 font-size=%2214%22>SEM RETRATO</text></svg>')" />
+         onerror="this.onerror=null;this.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 260%22><rect width=%22200%22 height=%22260%22 fill=%22%23111827%22/><text x=%22100%22 y=%22135%22 text-anchor=%22middle%22 fill=%22%236b7280%22 font-size=%2214%22>SEM RETRATO</text></svg>')"
+         />
   </div>
   <div class="card__body">
     <div class="card__name">${escapeHTML(name)}</div>
-    <div class="card__meta"><span>${escapeHTML(club?.short || '—')}</span><span>${player.age}a</span></div>
+    <div class="card__meta">
+      ${crest ? `<span class="card__crest">${crest}</span>` : ''}
+      <span>${escapeHTML(club?.short || '—')}</span><span>${player.age}a</span>
+    </div>
     <div class="card__stats">
       ${stats.map(([k, v]) => `<div class="card__stat"><b>${v}</b><span>${k}</span></div>`).join('')}
     </div>
   </div>
-  <div class="card__rarity-label">${escapeHTML(rarityName(rar))}</div>
 </div>`;
 }
 
@@ -99,17 +121,19 @@ export function renderMiniCard(player, club, opts = {}) {
 </div>`;
 }
 
-/** Probabilidade de sortear cada raridade num pacote (ponderada). */
+/** Probabilidade de sortear cada categoria num pacote (ponderada). */
 export function packWeights(luck = 1) {
   return {
-    bronze: 34,
-    prata: 27,
-    ouro: 18,
-    especial: 11,
-    epica: 6.5 * luck,
-    lendaria: 3 * luck,
-    icone: 1 * luck,
-    ultimate: 0.5 * luck,
+    madeira: 34,
+    bronze: 27,
+    prata: 18,
+    ouro: 11,
+    fogo: 6.5 * luck,
+    magia: 4 * luck,
+    cristal: 2.5 * luck,
+    elite: 1.5 * luck,
+    lendario: 1 * luck,
+    supremo: 0.5 * luck,
   };
 }
 
@@ -121,5 +145,5 @@ export function rollRarity(rng, luck = 1) {
     r -= v;
     if (r <= 0) return k;
   }
-  return 'bronze';
+  return 'madeira';
 }

@@ -27,7 +27,7 @@ while (s.season.year < startYear + targetSeasons && guard++ < 5000) {
     matches++;
   }
   if (guard % 100 === 0) {
-    const sizes = Object.values(s.clubs).map((c) => squadOf(s, c.id).length);
+    const sizes = Object.values(s.clubs).filter((c) => c.playable !== false).map((c) => squadOf(s, c.id).length);
     squadSizes.push(Math.min(...sizes));
   }
 }
@@ -37,7 +37,8 @@ ok(matches >= 60, `partidas do usuário: ${matches}`);
 ok(s.history.length >= targetSeasons, `histórico: ${s.history.length} temporadas`);
 
 // elencos íntegros
-const sizes = Object.values(s.clubs).map((c) => ({ name: c.name, n: squadOf(s, c.id).length }));
+// integridade medida nos clubes JOGÁVEIS (contêineres fora das ligas decaem naturalmente com aposentadorias)
+const sizes = Object.values(s.clubs).filter((c) => c.playable !== false).map((c) => ({ name: c.name, n: squadOf(s, c.id).length }));
 const minSize = Math.min(...sizes.map((x) => x.n));
 const avgSize = sizes.reduce((a, x) => a + x.n, 0) / sizes.length;
 ok(minSize >= 11, `menor elenco do mundo: ${minSize} (média ${avgSize.toFixed(1)})`);

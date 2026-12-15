@@ -115,7 +115,7 @@ export function startWizard() {
     managerName: '',
     difficulty: 'medio',
     mode: 'existing',
-    country: 'val',
+    country: COUNTRIES[0].id,
     division: 1,
     clubId: null,
     custom: {
@@ -194,7 +194,7 @@ function stepMode() {
     <div class="grid grid--2">
       <button class="choice ${d.mode === 'existing' ? 'selected' : ''}" data-pick="mode" data-val="existing">
         <div class="choice__title">🏆 Assumir clube existente</div>
-        <div class="choice__desc">88 clubes em 4 países, 2 divisões cada. Elenco já formado.</div>
+        <div class="choice__desc">159 clubes reais em 9 países. Elencos reais já formados.</div>
       </button>
       <button class="choice ${d.mode === 'custom' ? 'selected' : ''}" data-pick="mode" data-val="custom">
         <div class="choice__title">✨ Fundar meu clube</div>
@@ -213,18 +213,26 @@ function stepMode() {
       <button class="choice ${d.division === 1 ? 'selected' : ''}" data-pick="division" data-val="1" style="flex:1">
         <div class="choice__title">1ª Divisão</div><div class="choice__desc">Maior prestígio e pressão</div>
       </button>
+      ${Object.values(wizard.world.clubs).some((c) => c.country === d.country && c.division === 2) ? `
       <button class="choice ${d.division === 2 ? 'selected' : ''}" data-pick="division" data-val="2" style="flex:1">
         <div class="choice__title">2ª Divisão</div><div class="choice__desc">Construa o acesso e suba de categoria</div>
-      </button>
+      </button>` : ''}
     </div>`;
 }
 
 function stepDetail() {
   const d = wizard.data;
   if (d.mode === 'existing') {
-    const clubs = Object.values(wizard.world.clubs)
-      .filter((c) => c.country === d.country && c.division === d.division)
+    let division = d.division;
+    let clubs = Object.values(wizard.world.clubs)
+      .filter((c) => c.country === d.country && c.division === division)
       .sort((a, b) => b.reputation - a.reputation);
+    if (!clubs.length && division === 2) {
+      division = 1; // país sem 2ª divisão modelada
+      clubs = Object.values(wizard.world.clubs)
+        .filter((c) => c.country === d.country && c.division === 1)
+        .sort((a, b) => b.reputation - a.reputation);
+    }
     return `
       <div class="step-title">Escolha seu clube</div>
       <div class="step-desc">Prestígio, estádio e orçamento inicial variam conforme o clube.</div>

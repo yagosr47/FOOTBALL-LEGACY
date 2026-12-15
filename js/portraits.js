@@ -171,6 +171,10 @@ export function svgToDataURI(svg) {
  */
 export function portraitSrc(player, club) {
   if (player.portrait?.src) return player.portrait.src;
+  // Jogador real (fontes documentadas): foto em assets/players/<id>.png.
+  // Se a foto ainda não existe, o <img> cai no fallback (silhueta provisória) via onerror.
+  const isReal = !!(player.sofifa || player.dob);
+  if (isReal && player.portraitOverride !== true) return `assets/players/${player.id}.png`;
   const path = portraitPath(player.id);
   if (path && player.portraitOverride !== true) return path;
   return svgToDataURI(portraitSVG(player, club));

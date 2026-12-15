@@ -75,13 +75,16 @@ ok(st2.season.year === 2027, `nova temporada iniciada: ${st2.season.year}`);
 const fix1 = st2.competitions.fixtures[leagueId1];
 if (fix1) {
   const played = Object.values(fix1).filter((f) => f.played).length;
-  ok(played === 132, `fixtures da temporada 1: ${played}/132`);
   const table = standingsFor(st2, leagueId1);
-  ok(table.length === 12, 'tabela com 12 clubes');
+  const n = table.length;
+  // returno duplo com bye automático quando o número de clubes é ímpar
+  const expected = n % 2 === 0 ? n * (n - 1) : (n - 1) * (n - 1);
+  ok(n >= 12 && n <= 20, `tabela com ${n} clubes`);
+  ok(played === expected, `fixtures da temporada 1: ${played}/${expected} (${n} clubes)`);
   const totalPts = table.reduce((s, r) => s + r.pts, 0);
   ok(totalPts > 100, `pontuação total: ${totalPts}`);
   const gf = table.reduce((s, r) => s + r.gf, 0);
-  ok(gf > 200, `gols marcados na liga: ${gf} (~${(gf / 132).toFixed(2)} por jogo)`);
+  ok(gf > played, `gols marcados na liga: ${gf} (~${(gf / Math.max(1, played)).toFixed(2)} por jogo)`);
   const scorers = topScorers(st2, leagueId1, 5);
   ok(scorers.length > 0 && scorers[0].goals >= 5, `artilheiro: ${scorers[0]?.player.name} (${scorers[0]?.goals})`);
 } else {
@@ -126,8 +129,8 @@ console.log('== 8. Determinismo da engine ==');
 const { createMatch } = await import('../js/matchEngine.js');
 const fixtureSeed = 12345;
 function runOnce() {
-  const s = createCareer({ managerName: 'Det', mode: 'custom', difficulty: 'medio', custom: { name: 'FC Det', country: 'nor', division: 1 } });
-  const [h, a] = Object.values(s.clubs).filter((c) => c.country === 'nor' && c.division === 1).map((c) => c.id);
+  const s = createCareer({ managerName: 'Det', mode: 'custom', difficulty: 'medio', custom: { name: 'FC Det', country: 'ENG', division: 1 } });
+  const [h, a] = Object.values(s.clubs).filter((c) => c.country === 'ENG' && c.division === 1).map((c) => c.id);
   const m = createMatch(s, { homeClubId: h, awayClubId: a, seed: fixtureSeed });
   playFullMatch(s, m);
   return `${m.score[0]}-${m.score[1]}|${m.scorers.map((x) => x.playerId + '@' + x.minute).join(',')}`;

@@ -86,10 +86,10 @@ ok(document.getElementById('modalBox').innerHTML.includes(somePlayer.name), 'mod
 closeModal();
 ok(modalRoot.classList.contains('hidden'), 'modal fecha');
 
-// editor de retrato
-App.actions['edit-photo']({ dataset: { player: somePlayer.id } });
-ok(document.getElementById('modalBox').innerHTML.includes('Editor de retrato'), 'editor de retrato abre');
-closeModal();
+// editor individual REMOVIDO por requisito: sem edição de imagem/fundo por carta
+// na UI normal (administração de imagens vive só na ferramenta separada)
+ok(!App.actions['edit-photo'], 'ação do editor individual ausente da UI');
+ok(!document.querySelector('[data-act="edit-photo"]'), 'nenhum botão de edição por carta');
 
 // notícias
 App.actions['open-news']();
