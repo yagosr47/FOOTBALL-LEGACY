@@ -2,6 +2,10 @@
 import { App, navigate, toast } from './app.js';
 import { renderMenu, hideMenu, enterGame } from './setup.js';
 import { bindGlobalEvents, registerUIActions, refreshAll, renderTopbar } from './ui.js';
+// registra todas as telas (renderers)
+import './screens.js';
+import './screens2.js';
+import './matchView.js';
 import { saveGame, loadGame, getPrefs, listSlots } from './storage.js';
 import { timers } from './security.js';
 import { stateFingerprint, touchState } from './gameState.js';
