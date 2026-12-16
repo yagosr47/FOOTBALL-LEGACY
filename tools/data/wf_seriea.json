@@ -1,0 +1,3760 @@
+{
+ "_meta": {
+  "source": "worldfootball.net",
+  "competition": "co111",
+  "season": "2026/27",
+  "fetched": "2026-12-15",
+  "format": "[sec,nome,dob,país EN]",
+  "note": "clubes = te-id; sec: GK/DF/MF/FW; staff (Manager/Coach) excluído"
+ },
+ "inter": [
+  [
+   "GK",
+   "Raffaele Di Gennaro",
+   "1993-10-03",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Josep Martínez",
+   "1998-05-27",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Ivan Provedel",
+   "1994-03-17",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alain Taho",
+   "2007-04-30",
+   "Albania"
+  ],
+  [
+   "DF",
+   "Mike Aidoo",
+   "2005-05-30",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Manuel Akanji",
+   "1995-07-19",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Alessandro Bastoni",
+   "1999-04-13",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Yann Bisseck",
+   "2000-11-29",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Leonardo Bovio",
+   "2008-02-04",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Carlos Augusto",
+   "1999-01-07",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Federico Dimarco",
+   "1997-11-10",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Leon Jakirović",
+   "2008-01-16",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Benjamin Pavard",
+   "1996-03-28",
+   "France"
+  ],
+  [
+   "DF",
+   "Gabriele Re Cecconi",
+   "2006-04-25",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Djed Spence",
+   "2000-08-09",
+   "England"
+  ],
+  [
+   "DF",
+   "Francesco Stante",
+   "2005-01-19",
+   "Italy"
+  ],
+  [
+   "DF",
+   "John Stones",
+   "1994-05-28",
+   "England"
+  ],
+  [
+   "MF",
+   "Nicolò Barella",
+   "1997-02-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Leonardo Bovo",
+   "2005-05-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Hakan Çalhanoğlu",
+   "1994-02-08",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Andy Diouf",
+   "2003-05-17",
+   "France"
+  ],
+  [
+   "MF",
+   "Curtis Jones",
+   "2001-01-30",
+   "England"
+  ],
+  [
+   "MF",
+   "Luis Henrique",
+   "2001-12-14",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Henrikh Mkhitaryan",
+   "1989-01-21",
+   "Armenia"
+  ],
+  [
+   "MF",
+   "Aleksandar Stanković",
+   "2005-08-03",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Petar Sučić",
+   "2003-10-25",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Piotr Zieliński",
+   "1994-05-20",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Ange-Yoan Bonny",
+   "2003-10-25",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Francesco Esposito",
+   "2005-06-28",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Jamal Iddrissou",
+   "2007-09-22",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Matteo Lavelli",
+   "2006-12-08",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Lautaro Martínez",
+   "1997-08-22",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Mattia Mosconi",
+   "2007-03-26",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Marcus Thuram",
+   "1997-08-06",
+   "France"
+  ]
+ ],
+ "juventus": [
+  [
+   "GK",
+   "Kamil Grabara",
+   "1999-01-08",
+   "Poland"
+  ],
+  [
+   "GK",
+   "Neto",
+   "1989-07-19",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Carlo Pinsoglio",
+   "1990-03-16",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Riccardo Radu",
+   "2007-08-07",
+   "Romania"
+  ],
+  [
+   "GK",
+   "Guglielmo Vicario",
+   "1996-10-07",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Bremer",
+   "1997-03-18",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Juan Cabal",
+   "2001-01-08",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Andrea Cambiaso",
+   "2000-02-20",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Zeki Çelik",
+   "1997-02-17",
+   "Turkey"
+  ],
+  [
+   "DF",
+   "Federico Gatti",
+   "1998-06-24",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Pierre Kalulu",
+   "2000-06-05",
+   "France"
+  ],
+  [
+   "DF",
+   "Lloyd Kelly",
+   "1998-10-06",
+   "England"
+  ],
+  [
+   "DF",
+   "Jhon Lucumí",
+   "1998-06-26",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Daniele Rugani",
+   "1994-07-29",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Douglas Luiz",
+   "1998-05-09",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Teun Koopmeiners",
+   "1998-02-28",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Manuel Locatelli",
+   "1998-01-09",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Grady Makiobo",
+   "2007-05-11",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Weston McKennie",
+   "1998-08-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Augusto Owusu",
+   "2005-01-28",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Filippo Pagnucco",
+   "2006-02-09",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Pape Sarr",
+   "2002-09-14",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Khéphren Thuram",
+   "2001-03-26",
+   "France"
+  ],
+  [
+   "MF",
+   "Stefano Turco",
+   "2005-01-24",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Kerim Alajbegović",
+   "2007-09-21",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "FW",
+   "Jérémie Boga",
+   "1997-01-03",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Arman Durmiši",
+   "2008-06-25",
+   "Slovenia"
+  ],
+  [
+   "FW",
+   "Jeff Ekhator",
+   "2006-11-11",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Destiny Elimoghale",
+   "2009-04-23",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Francisco Conceição",
+   "2002-12-14",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Nicolás González",
+   "1998-04-06",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Randal Kolo Muani",
+   "1998-12-05",
+   "France"
+  ],
+  [
+   "FW",
+   "Antonio Merola",
+   "2007-01-05",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Arkadiusz Milik",
+   "1994-02-28",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Justin Oboavwoduo",
+   "2006-08-23",
+   "England"
+  ],
+  [
+   "FW",
+   "Nick Woltemade",
+   "2002-02-14",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Kenan Yıldız",
+   "2005-05-04",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Edon Zhegrova",
+   "1999-03-31",
+   "Kosovo"
+  ]
+ ],
+ "ac-milan": [
+  [
+   "GK",
+   "Léo Paul Bouyer",
+   "2008-08-14",
+   "France"
+  ],
+  [
+   "GK",
+   "Mike Maignan",
+   "1995-07-03",
+   "France"
+  ],
+  [
+   "GK",
+   "Matteo Pittarella",
+   "2008-05-26",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Pietro Terracciano",
+   "1990-03-08",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Lorenzo Torriani",
+   "2005-01-31",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Davide Bartesaghi",
+   "2005-12-29",
+   "Italy"
+  ],
+  [
+   "DF",
+   "El Hadji Cissé",
+   "2008-01-05",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Koni De Winter",
+   "2002-06-12",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Sankhoun Diawara",
+   "2006-01-13",
+   "France"
+  ],
+  [
+   "DF",
+   "Pervis Estupiñán",
+   "1998-01-21",
+   "Ecuador"
+  ],
+  [
+   "DF",
+   "Matteo Gabbia",
+   "1999-10-21",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Gila",
+   "2000-08-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Strahinja Pavlović",
+   "2001-05-24",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Nirash Perera",
+   "2007-01-02",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Filippo Terracciano",
+   "2003-02-08",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Fikayo Tomori",
+   "1997-12-19",
+   "England"
+  ],
+  [
+   "DF",
+   "Valeri Vladimirov",
+   "2008-06-04",
+   "Bulgaria"
+  ],
+  [
+   "MF",
+   "Alphadjo Cissè",
+   "2006-10-22",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Christian Comotto",
+   "2008-04-25",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Omari Hutchinson",
+   "2003-10-30",
+   "England"
+  ],
+  [
+   "MF",
+   "Ardon Jashari",
+   "2002-07-30",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Ruben Loftus-Cheek",
+   "1996-01-23",
+   "England"
+  ],
+  [
+   "MF",
+   "Luka Modrić",
+   "1985-09-09",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Diego Moreira",
+   "2004-08-06",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Yunus Musah",
+   "2002-11-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "Lorenzo Ossola",
+   "2007-02-13",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Fabio Pandolfi",
+   "2008-05-24",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Adrien Rabiot",
+   "1995-04-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Alexis Saelemaekers",
+   "1999-06-27",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Silvano Vos",
+   "2005-03-16",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Emanuele Borsani",
+   "2008-01-08",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Francesco Camarda",
+   "2008-03-10",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Samuel Chukwueze",
+   "1999-05-22",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Gonçalo Ramos",
+   "2001-06-20",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Luca Menon",
+   "2009-03-07",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Christian Pulišić",
+   "1998-09-18",
+   "USA"
+  ]
+ ],
+ "ssc-napoli": [
+  [
+   "GK",
+   "Nikita Contini",
+   "1996-05-21",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alex Meret",
+   "1997-03-22",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Vanja Milinković-Savić",
+   "1997-02-20",
+   "Serbia"
+  ],
+  [
+   "GK",
+   "Claudio Pugliese",
+   "2008-04-15",
+   "Italy"
+  ],
+  [
+   "GK",
+   "David Spinelli",
+   "2008-04-28",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Benoît Badiashile",
+   "2001-03-26",
+   "France"
+  ],
+  [
+   "DF",
+   "Sam Beukema",
+   "1998-11-17",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Alessandro Buongiorno",
+   "1999-06-06",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Giovanni Di Lorenzo",
+   "1993-08-04",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Claudio Lieto",
+   "2008-01-22",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Luca Marianucci",
+   "2004-07-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Mykyta Melnyk",
+   "2008-01-08",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Mathías Olivera",
+   "1997-10-31",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Rafa Marín",
+   "2002-05-19",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Amir Rrahmani",
+   "1994-02-24",
+   "Kosovo"
+  ],
+  [
+   "DF",
+   "Leonardo Spinazzola",
+   "1993-03-25",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Frank Anguissa",
+   "1995-11-16",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Francisco Baridó",
+   "2008-01-01",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Andrea Chiummariello",
+   "2008-01-04",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Kevin De Bruyne",
+   "1991-06-28",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Costantino Favasuli",
+   "2004-04-26",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Billy Gilmour",
+   "2001-06-11",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Stanislav Lobotka",
+   "1994-11-25",
+   "Slovakia"
+  ],
+  [
+   "MF",
+   "Scott McTominay",
+   "1996-12-08",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Antonio Vergara",
+   "2003-01-16",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Alisson Santos",
+   "2002-09-27",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "David Neres",
+   "1997-03-03",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Giovane",
+   "2003-11-24",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Rasmus Højlund",
+   "2003-02-04",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Noa Lang",
+   "1999-06-17",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Lorenzo Lucca",
+   "2000-09-10",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Milton Pereyra",
+   "2008-05-13",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Matteo Politano",
+   "1993-08-03",
+   "Italy"
+  ]
+ ],
+ "as-roma": [
+  [
+   "GK",
+   "Giorgio De Marzi",
+   "2007-04-18",
+   "USA"
+  ],
+  [
+   "GK",
+   "Pierluigi Gollini",
+   "1995-03-18",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Levente Kilvinger",
+   "2009-03-20",
+   "Hungary"
+  ],
+  [
+   "GK",
+   "Mile Svilar",
+   "1999-08-27",
+   "Serbia"
+  ],
+  [
+   "GK",
+   "Devis Vásquez",
+   "1998-05-12",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Leonardo Balerdi",
+   "1999-01-26",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Daniele Ghilardi",
+   "2003-01-06",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Konstantinos Koulierakis",
+   "2003-11-28",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Emanuele Lulli",
+   "2007-08-17",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Gianluca Mancini",
+   "1996-04-17",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Mario Hermoso",
+   "1995-06-18",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Nahuel Molina",
+   "1998-04-06",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Evan Ndicka",
+   "1999-08-20",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Devyne Rensch",
+   "2003-01-18",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Wesley",
+   "2003-09-06",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Muhammed Bah",
+   "2007-02-24",
+   "Gambia"
+  ],
+  [
+   "MF",
+   "Bryan Cristante",
+   "1995-03-03",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Marten de Roon",
+   "1991-03-29",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Alessandro Di Nunzio",
+   "2007-04-21",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Francesco Ferrara",
+   "2007-03-10",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Manu Koné",
+   "2001-05-17",
+   "France"
+  ],
+  [
+   "MF",
+   "Lorenzo Pellegrini",
+   "1996-06-19",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Niccolò Pisilli",
+   "2004-09-23",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Rodrigo Mora",
+   "2007-05-05",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Antonio Arena",
+   "2009-02-10",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Mandjou Camara",
+   "2009-02-27",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Santiago Castro",
+   "2004-09-18",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Valerio Cinti",
+   "2007-06-10",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Paulo Dybala",
+   "1993-11-15",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Valerio Maccaroni",
+   "2008-06-03",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Donyell Malen",
+   "1999-01-19",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Edoardo Morucci",
+   "2007-01-12",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Lorenzo Paratici",
+   "2008-10-21",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Matías Soulé",
+   "2003-04-15",
+   "Argentina"
+  ]
+ ],
+ "atalanta": [
+  [
+   "GK",
+   "Marco Carnesecchi",
+   "2000-07-01",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Piotr Pardel",
+   "2005-01-31",
+   "Poland"
+  ],
+  [
+   "GK",
+   "Thomas Pompei",
+   "2006-04-07",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Mattia Sonzogni",
+   "2009-07-30",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Marco Sportiello",
+   "1992-05-10",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Albert Navarro",
+   "2007-05-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Isak Hien",
+   "1999-01-13",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Isaac Isoa",
+   "2008-03-02",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Sead Kolašinac",
+   "1993-06-20",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Odilon Kossounou",
+   "2001-01-04",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Thomas Kristensen",
+   "2002-01-17",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Jacopo Mirra",
+   "2006-07-10",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Relja Obrić",
+   "2006-04-11",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Matteo Plaia",
+   "2006-03-29",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Giorgio Scalvini",
+   "2003-12-11",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Raoul Bellanova",
+   "2000-05-17",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Lorenzo Bernasconi",
+   "2003-11-16",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Andrea Bonanomi",
+   "2006-01-31",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Charles De Ketelaere",
+   "2001-03-10",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Éderson",
+   "1999-07-07",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Eljif Elmas",
+   "1999-09-24",
+   "North Macedonia"
+  ],
+  [
+   "MF",
+   "Gianluca Gaetano",
+   "2000-05-05",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Javison Idele",
+   "2007-01-23",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Franck Kessié",
+   "1996-12-19",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Sergej Levak",
+   "2006-05-03",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Alberto Manzoni",
+   "2005-06-25",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Mario Pašalić",
+   "1995-02-09",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Digne Pounga",
+   "2006-05-15",
+   "Congo"
+  ],
+  [
+   "MF",
+   "Lazar Samardžić",
+   "2002-02-24",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Federico Steffanoni",
+   "2008-09-04",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Nicola Zalewski",
+   "2002-01-23",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Davide Zappacosta",
+   "1992-06-11",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Tommaso De Nipoti",
+   "2003-07-23",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Nikola Krstović",
+   "2000-04-05",
+   "Montenegro"
+  ],
+  [
+   "FW",
+   "Giacomo Raspadori",
+   "2000-02-18",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Jonathan Rowe",
+   "2003-04-30",
+   "England"
+  ],
+  [
+   "FW",
+   "Gianluca Scamacca",
+   "1999-01-01",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Kamaldeen Sulemana",
+   "2002-02-15",
+   "Ghana"
+  ]
+ ],
+ "bologna-fc": [
+  [
+   "GK",
+   "Matteo Franceschelli",
+   "2008-08-08",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Davide Franzini",
+   "2005-02-08",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Giacomo Giacomone",
+   "2008-06-17",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Ukko Happonen",
+   "2007-03-13",
+   "Finland"
+  ],
+  [
+   "GK",
+   "Massimo Pessina",
+   "2007-12-25",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Łukasz Skorupski",
+   "1991-05-05",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Rahim Alhassane",
+   "2002-01-01",
+   "Niger"
+  ],
+  [
+   "DF",
+   "Nicolò Casale",
+   "1998-02-14",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Matteo Darmian",
+   "1989-12-02",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Lorenzo De Silvestri",
+   "1988-05-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Torbjørn Heggem",
+   "1999-01-12",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Eivind Helland",
+   "2005-04-25",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Emil Holm",
+   "2000-05-13",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Juan Miranda",
+   "2000-01-19",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Arthur Theate",
+   "2000-05-25",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Martin Vitík",
+   "2003-01-21",
+   "Czech Republic"
+  ],
+  [
+   "DF",
+   "Nadir Zortea",
+   "1999-06-19",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Mikel Amondarain",
+   "2005-01-06",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Kwesi Badori",
+   "2008-01-01",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Oussama El Azzouzi",
+   "2001-05-29",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Lewis Ferguson",
+   "1999-08-24",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Marco Libra",
+   "2008-03-21",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Luca Lo Monaco",
+   "2008-07-26",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Nikola Moro",
+   "1998-03-12",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Jens Odgaard",
+   "1999-03-31",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Tommaso Pobega",
+   "1999-07-15",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Federico Bernardeschi",
+   "1994-02-16",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Nicolò Cambiaghi",
+   "2000-12-28",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Artem Dovbyk",
+   "1997-06-21",
+   "Ukraine"
+  ],
+  [
+   "FW",
+   "Jay Enem",
+   "2003-03-11",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Samuel Mbangula",
+   "2004-01-16",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Orji Okwonkwo",
+   "1998-01-19",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Riccardo Orsolini",
+   "1997-01-24",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Roberto Piccoli",
+   "2001-01-27",
+   "Italy"
+  ]
+ ],
+ "cagliari-calcio": [
+  [
+   "GK",
+   "Elia Caprile",
+   "2001-08-25",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Boris Radunović",
+   "1996-05-26",
+   "Serbia"
+  ],
+  [
+   "GK",
+   "Alen Sherri",
+   "1997-12-15",
+   "Albania"
+  ],
+  [
+   "DF",
+   "Giuseppe Aurelio",
+   "2000-03-22",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Riyad Idrissi",
+   "2005-06-13",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Raphael Kofler",
+   "2005-04-26",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Yerry Mina",
+   "1994-09-23",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Adam Obert",
+   "2002-08-23",
+   "Slovakia"
+  ],
+  [
+   "DF",
+   "Márton Prettenhoffer",
+   "2008-03-10",
+   "Hungary"
+  ],
+  [
+   "DF",
+   "Juan Rodriguez",
+   "2005-05-30",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Yukinari Sugawara",
+   "2000-06-28",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Zé Pedro",
+   "1997-06-06",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Michel Adopo",
+   "2000-07-19",
+   "France"
+  ],
+  [
+   "MF",
+   "Ademide Akarakiri",
+   "2008-09-16",
+   "England"
+  ],
+  [
+   "MF",
+   "Riccardo Ciervo",
+   "2002-04-01",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Alessandro Deiola",
+   "1995-08-01",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Jacopo Fazzini",
+   "2003-03-16",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Roberto Gagliardini",
+   "1994-04-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Joseph Liteta",
+   "2006-02-22",
+   "Zambia"
+  ],
+  [
+   "MF",
+   "Daniel Maldini",
+   "2001-10-11",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Yanis Massolin",
+   "2002-09-20",
+   "France"
+  ],
+  [
+   "MF",
+   "Alessandro Romano",
+   "2006-06-17",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Ivan Sulev",
+   "2006-09-11",
+   "Bulgaria"
+  ],
+  [
+   "MF",
+   "Harry Winks",
+   "1996-02-02",
+   "England"
+  ],
+  [
+   "FW",
+   "Alieu Fadera",
+   "2001-11-03",
+   "Gambia"
+  ],
+  [
+   "FW",
+   "Mattia Felici",
+   "2001-04-17",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Nicola Grandu",
+   "2006-07-15",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Kevin Carlos",
+   "2001-04-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Paul Mendy",
+   "2007-01-13",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "M'Bala Nzola",
+   "1996-08-18",
+   "Angola"
+  ],
+  [
+   "FW",
+   "Alessandro Sugamele",
+   "2007-02-22",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Yael Trepy",
+   "2006-05-20",
+   "France"
+  ]
+ ],
+ "genoa-cfc": [
+  [
+   "GK",
+   "Justin Bijlow",
+   "1998-01-22",
+   "Netherlands"
+  ],
+  [
+   "GK",
+   "Simone Calvani",
+   "2005-05-16",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Rendijs Mihelsons",
+   "2008-04-23",
+   "Latvia"
+  ],
+  [
+   "GK",
+   "Daniele Sommariva",
+   "1997-07-18",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Franz Stolz",
+   "2001-02-14",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Mamedi Doucouré",
+   "2007-01-19",
+   "France"
+  ],
+  [
+   "DF",
+   "Cody Drameh",
+   "2001-12-08",
+   "England"
+  ],
+  [
+   "DF",
+   "Kingsley Ehizibue",
+   "1995-05-25",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Lukas Klisys",
+   "2007-01-04",
+   "Lithuania"
+  ],
+  [
+   "DF",
+   "Alessandro Marcandalli",
+   "2002-10-25",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Mario Mitaj",
+   "2003-08-06",
+   "Albania"
+  ],
+  [
+   "DF",
+   "Sebastian Otoa",
+   "2004-05-13",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Leo Østigård",
+   "1999-11-28",
+   "Norway"
+  ],
+  [
+   "DF",
+   "David Puczka",
+   "2005-01-26",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Stefano Sabelli",
+   "1993-01-13",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Johan Vásquez",
+   "1998-10-22",
+   "Mexico"
+  ],
+  [
+   "DF",
+   "Marcelo Vaz",
+   "2007-07-31",
+   "Guinea-Bissau"
+  ],
+  [
+   "MF",
+   "Alexsandro Amorim",
+   "2005-05-18",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Tommaso Baldanzi",
+   "2003-03-23",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Mikael Ellertsson",
+   "2002-03-11",
+   "Iceland"
+  ],
+  [
+   "MF",
+   "Morten Frendrup",
+   "2001-04-07",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Gaël Lafont",
+   "2006-06-07",
+   "France"
+  ],
+  [
+   "MF",
+   "Ethan Meichtry",
+   "2005-07-08",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Djibril Sow",
+   "1997-02-06",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Samuel Wiafe",
+   "2008-06-22",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Lorenzo Colombo",
+   "2002-03-08",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Stephan El Shaarawy",
+   "1992-10-27",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Daniel Fossati",
+   "2003-07-22",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Elias Havel",
+   "2003-04-16",
+   "Austria"
+  ],
+  [
+   "FW",
+   "Junior Messias",
+   "1991-05-13",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Joi Nuredini",
+   "2007-08-05",
+   "Albania"
+  ],
+  [
+   "FW",
+   "Milutin Osmajić",
+   "1999-07-25",
+   "Montenegro"
+  ],
+  [
+   "FW",
+   "Robinho Junior",
+   "2007-12-17",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Elia Spicuglia",
+   "2007-06-19",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Hamed Traorè",
+   "2000-02-16",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Lorenzo Venturino",
+   "2006-06-22",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Vitinha",
+   "2000-03-15",
+   "Portugal"
+  ]
+ ],
+ "lazio-roma": [
+  [
+   "GK",
+   "Alessio Furlanetto",
+   "2002-02-07",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Christos Mandas",
+   "2001-09-17",
+   "Greece"
+  ],
+  [
+   "GK",
+   "Edoardo Motta",
+   "2005-01-13",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Davide Renzetti",
+   "2006-06-09",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Diogo Leite",
+   "1999-01-23",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Danilho Doekhi",
+   "1998-06-30",
+   "Suriname"
+  ],
+  [
+   "DF",
+   "Filipe",
+   "2005-06-24",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Romano Floriani",
+   "2003-01-27",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Manuel Lazzari",
+   "1993-11-29",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Adam Marušić",
+   "1992-10-17",
+   "Montenegro"
+  ],
+  [
+   "DF",
+   "Nuno Tavares",
+   "2000-01-26",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Pedraza",
+   "1996-04-09",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Luca Pellegrini",
+   "1999-03-07",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Oliver Provstgaard",
+   "2003-06-04",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Ricardo Bordon",
+   "2006-11-02",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Josip Šutalo",
+   "2000-02-28",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Reda Belahyane",
+   "2004-06-01",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Bruno Galassi",
+   "2007-02-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Danilo Cataldi",
+   "1994-08-06",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Fisayo Dele-Bashiru",
+   "2001-02-06",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Leonardo Di Tommaso",
+   "2005-02-13",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Valerio Farcomeni",
+   "2006-01-18",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Mohamed Fares",
+   "1996-02-15",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Davide Frattesi",
+   "1999-09-22",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Adrian Przyborek",
+   "2007-01-01",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Nicolò Rovella",
+   "2001-12-04",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Kenneth Taylor",
+   "2002-05-16",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Matteo Cancellieri",
+   "2002-02-12",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Albert Guðmundsson",
+   "1997-06-15",
+   "Iceland"
+  ],
+  [
+   "FW",
+   "Gustav Isaksen",
+   "2001-04-19",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Tijjani Noslin",
+   "1999-07-07",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Andrea Pinamonti",
+   "1999-05-19",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Federico Serra",
+   "2006-01-03",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Mattia Zaccagni",
+   "1995-06-16",
+   "Italy"
+  ]
+ ],
+ "parma-calcio-1913": [
+  [
+   "GK",
+   "Edoardo Corvi",
+   "2001-03-23",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Giovanni Daffara",
+   "2004-12-05",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Simone Ghidotti",
+   "2000-03-19",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alessandro Mazzocchi",
+   "2008-04-08",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Sascha Britschgi",
+   "2006-08-27",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Franco Carboni",
+   "2003-04-04",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Enrico Del Prato",
+   "1999-11-10",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Djibril Diallo",
+   "2009-03-09",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Diego Carlos",
+   "1993-03-15",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Dominik Drobnič",
+   "2007-04-05",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "Abdoulaye N'Diaye",
+   "2002-04-10",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Karlo Pajsar",
+   "2008-03-07",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Mariano Troilo",
+   "2003-06-28",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Lautaro Valenti",
+   "1999-01-14",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Emanuele Valeri",
+   "1998-12-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Adrián Bernabé",
+   "2001-05-26",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Benja Cremaschi",
+   "2005-03-02",
+   "USA"
+  ],
+  [
+   "MF",
+   "Giovanni Fabbian",
+   "2003-01-14",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Mandela Keita",
+   "2002-05-10",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Abdou-Salam Konate",
+   "2006-11-25",
+   "France"
+  ],
+  [
+   "MF",
+   "Simone Lontani",
+   "2008-01-18",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Thomas Musella",
+   "2012-04-23",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Hans Nicolussi Caviglia",
+   "2000-06-18",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Christian Ordóñez",
+   "2004-07-24",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Vincent Sierro",
+   "1995-10-08",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Pontus Almqvist",
+   "1999-07-10",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Thomas de Martis",
+   "2008-06-26",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Ousmane Diallo",
+   "2007-06-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Nesta Elphege",
+   "2001-01-09",
+   "France"
+  ],
+  [
+   "FW",
+   "Matija Frigan",
+   "2003-02-11",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "David Romero",
+   "2003-03-25",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "El Bilal Touré",
+   "2001-10-03",
+   "Mali"
+  ]
+ ],
+ "torino-fc": [
+  [
+   "GK",
+   "Franco Israel",
+   "2000-04-22",
+   "Uruguay"
+  ],
+  [
+   "GK",
+   "Lucas Perri",
+   "1997-12-10",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Diego Mascardi",
+   "2006-09-26",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Lapo Siviero",
+   "2006-11-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Rafik Belghali",
+   "2002-06-07",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Côme Bianay",
+   "2005-05-13",
+   "France"
+  ],
+  [
+   "DF",
+   "Cristiano Biraghi",
+   "1992-09-01",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Manuel Carrascosa",
+   "2008-08-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Eray Cömert",
+   "1998-02-04",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Pietro Comuzzo",
+   "2005-02-20",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Niccolò Fortini",
+   "2006-02-13",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Ardian Ismajli",
+   "1996-09-30",
+   "Albania"
+  ],
+  [
+   "DF",
+   "Nathan Patterson",
+   "2001-10-16",
+   "Scotland"
+  ],
+  [
+   "DF",
+   "Ricardo Rodríguez",
+   "1992-08-25",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Saúl Coco",
+   "1999-02-09",
+   "Equatorial Guinea"
+  ],
+  [
+   "MF",
+   "Cesare Casadei",
+   "2003-01-10",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Daniel Bragança",
+   "1999-05-27",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Kian Fitz-Jim",
+   "2003-07-05",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Gvidas Gineitis",
+   "2004-04-15",
+   "Lithuania"
+  ],
+  [
+   "MF",
+   "Emirhan İlkhan",
+   "2004-06-01",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Rolando Mandragora",
+   "1997-06-29",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Gaetano Oristanio",
+   "2002-09-28",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Nikola Vlašić",
+   "1997-10-04",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Zakaria Aboukhlal",
+   "2000-02-18",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Ché Adams",
+   "1996-07-13",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Alessio Cacciamani",
+   "2007-06-29",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Zalán Kugyela",
+   "2007-07-20",
+   "Hungary"
+  ],
+  [
+   "FW",
+   "Sandro Kulenović",
+   "1999-12-04",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Andrea Luongo",
+   "2008-02-16",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Pietro Pellegri",
+   "2001-03-17",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Giovanni Simeone",
+   "1995-07-05",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Duván Zapata",
+   "1991-04-01",
+   "Colombia"
+  ]
+ ],
+ "udinese-calcio": [
+  [
+   "GK",
+   "Bartosz Mrozek",
+   "2000-02-23",
+   "Poland"
+  ],
+  [
+   "GK",
+   "Maduka Okoye",
+   "1999-08-28",
+   "Nigeria"
+  ],
+  [
+   "GK",
+   "Daniele Padelli",
+   "1985-10-25",
+   "Italy"
+  ],
+  [
+   "DF",
+   "James Abankwah",
+   "2004-01-16",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "David Alaba",
+   "1992-06-24",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Nicoló Bertola",
+   "2003-03-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Enzo Ebosse",
+   "1999-03-11",
+   "Cameroon"
+  ],
+  [
+   "DF",
+   "Christian Kabasele",
+   "1991-02-24",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Hassane Kamara",
+   "1994-03-05",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Matteo Palma",
+   "2008-03-13",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Oumar Solet",
+   "2000-02-07",
+   "France"
+  ],
+  [
+   "DF",
+   "Mërgim Vojvoda",
+   "1995-02-01",
+   "Kosovo"
+  ],
+  [
+   "DF",
+   "Alessandro Zanoli",
+   "2000-10-03",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Juan Arizala",
+   "2005-10-10",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Giorgi Chakvetadze",
+   "1999-08-29",
+   "Georgia"
+  ],
+  [
+   "MF",
+   "Jurgen Ekkelenkamp",
+   "2000-04-05",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Jesper Karlström",
+   "1995-06-21",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Sandi Lovrič",
+   "1998-03-28",
+   "Slovenia"
+  ],
+  [
+   "MF",
+   "Lennon Miller",
+   "2006-08-25",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Jakub Piotrowski",
+   "1997-10-04",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Unai Gómez",
+   "2003-05-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Zarraga",
+   "1999-01-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Vakoun Bayo",
+   "1997-01-10",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Keinan Davis",
+   "1998-02-13",
+   "England"
+  ],
+  [
+   "FW",
+   "Idrissa Guèye",
+   "2006-09-16",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Lazar Jovanović",
+   "2006-11-30",
+   "Serbia"
+  ],
+  [
+   "FW",
+   "Giulio Vinciati",
+   "2007-08-29",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Nicolò Zaniolo",
+   "1999-07-02",
+   "Italy"
+  ]
+ ],
+ "us-lecce": [
+  [
+   "GK",
+   "Marco Bleve",
+   "1995-10-18",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alexandru Borbei",
+   "2003-06-27",
+   "Romania"
+  ],
+  [
+   "GK",
+   "Wladimiro Falcone",
+   "1995-04-12",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Christian Früchtl",
+   "2000-01-28",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Christian Lupo",
+   "2009-05-29",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Plamen Penev",
+   "2008-04-22",
+   "Bulgaria"
+  ],
+  [
+   "DF",
+   "Vernon Addo",
+   "2005-05-24",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Danilo Veiga",
+   "2002-09-25",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Ali Dembélé",
+   "2004-01-05",
+   "France"
+  ],
+  [
+   "DF",
+   "Sebastian Esposito",
+   "2005-04-21",
+   "Australia"
+  ],
+  [
+   "DF",
+   "Antonino Gallo",
+   "2000-01-05",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Kialonda Gaspar",
+   "1997-09-27",
+   "Angola"
+  ],
+  [
+   "DF",
+   "Gaby Jean",
+   "2000-02-19",
+   "France"
+  ],
+  [
+   "DF",
+   "Corrie Ndaba",
+   "1999-12-25",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "Elijah Scott",
+   "2006-02-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jamil Siebert",
+   "2002-04-02",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Tiago Gabriel",
+   "2004-12-26",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Marlon Ubani",
+   "2005-03-26",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Medon Berisha",
+   "2003-10-21",
+   "Albania"
+  ],
+  [
+   "MF",
+   "Lassana Coulibaly",
+   "1996-04-10",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Sadik Fofana",
+   "2003-05-16",
+   "Togo"
+  ],
+  [
+   "MF",
+   "Omri Gandelman",
+   "2000-05-16",
+   "Israel"
+  ],
+  [
+   "MF",
+   "Olaf Gorter",
+   "2005-01-31",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Ivan Ilić",
+   "2001-03-17",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Mohamed Kaba",
+   "2001-10-27",
+   "France"
+  ],
+  [
+   "MF",
+   "Niko Kovač",
+   "2005-04-08",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "MF",
+   "Youssef Maleh",
+   "1998-08-22",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Joël Monteiro",
+   "1999-08-05",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Oumar Ngom",
+   "2004-03-09",
+   "Mauritania"
+  ],
+  [
+   "FW",
+   "Amar Fatah",
+   "2004-02-19",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Willem Geubbels",
+   "2001-08-16",
+   "France"
+  ],
+  [
+   "FW",
+   "Hjalte Lærke",
+   "2007-04-23",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Konan N'Dri",
+   "2000-10-27",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Paco Esteban",
+   "2006-05-02",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Santiago Pierotti",
+   "2001-04-03",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Nikola Štulić",
+   "2001-09-08",
+   "Serbia"
+  ]
+ ],
+ "us-sassuolo": [
+  [
+   "GK",
+   "Aro Murić",
+   "1998-11-07",
+   "Kosovo"
+  ],
+  [
+   "GK",
+   "Lorenzo Nyarko",
+   "2007-10-20",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alessandro Russo",
+   "2001-03-31",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Giacomo Satalino",
+   "1999-05-20",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Stefano Turati",
+   "2001-09-05",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Duje Ćaleta-Car",
+   "1996-09-17",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Fali Candé",
+   "1998-01-24",
+   "Guinea-Bissau"
+  ],
+  [
+   "DF",
+   "Josh Doig",
+   "2002-05-18",
+   "Scotland"
+  ],
+  [
+   "DF",
+   "Jay Idzes",
+   "2000-06-02",
+   "Indonesia"
+  ],
+  [
+   "DF",
+   "Fedde Leysen",
+   "2003-07-09",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Cas Odenthal",
+   "2000-09-26",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Yeferson Paz",
+   "2002-06-13",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Edoardo Pieragnolo",
+   "2003-01-03",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Rafa Obrador",
+   "2004-02-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ignace Van Der Brempt",
+   "2002-04-01",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Giorgio Vezzosi",
+   "2007-01-14",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Sebastian Walukiewicz",
+   "2000-04-05",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Vasilije Adžić",
+   "2006-05-12",
+   "Montenegro"
+  ],
+  [
+   "MF",
+   "Jeffrey Baffoh",
+   "2009-04-02",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Darryl Bakola",
+   "2007-11-30",
+   "France"
+  ],
+  [
+   "MF",
+   "Daniel Boloca",
+   "1998-12-22",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Simone Cinquegrano",
+   "2004-06-25",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Christian Frangella",
+   "2006-11-25",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Andrea Ghion",
+   "2000-02-23",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Ismaël Koné",
+   "2002-06-16",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Luca Lipani",
+   "2005-05-18",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Nemanja Matić",
+   "1988-08-01",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Ibrahim Sulemana",
+   "2003-05-22",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Kristian Thorstvedt",
+   "1999-03-13",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Cristian Volpato",
+   "2003-11-15",
+   "Australia"
+  ],
+  [
+   "FW",
+   "Domenico Berardi",
+   "1994-08-01",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Kieron Bowie",
+   "2002-09-21",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Benjamín Domínguez",
+   "2003-09-19",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Sebastiano Esposito",
+   "2002-07-02",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Gabriel Kulla",
+   "2008-02-20",
+   "Albania"
+  ],
+  [
+   "FW",
+   "Armand Laurienté",
+   "1998-12-04",
+   "France"
+  ],
+  [
+   "FW",
+   "Nicholas Pierini",
+   "1998-08-06",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Laurs Skjellerup",
+   "2002-08-12",
+   "Denmark"
+  ]
+ ],
+ "venezia-fc": [
+  [
+   "GK",
+   "Matteo Grandi",
+   "1992-10-12",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Lorenzo Montipò",
+   "1996-02-20",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Filippo Neri",
+   "2002-12-04",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Alessio Pozzi",
+   "2000-12-14",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Filip Stanković",
+   "2002-02-25",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Ale Gomes",
+   "2008-02-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Armel Bella-Kotchap",
+   "2001-12-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Bartol Franjić",
+   "2000-01-14",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Antoine Hainaut",
+   "2002-02-18",
+   "France"
+  ],
+  [
+   "DF",
+   "Redouane Halhal",
+   "2003-03-05",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Ridgeciano Haps",
+   "1993-06-12",
+   "Suriname"
+  ],
+  [
+   "DF",
+   "Juan Jesus",
+   "1991-06-10",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Pasquale Mazzocchi",
+   "1995-07-27",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Rufai Mohammed",
+   "2006-03-15",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Matías Moreno",
+   "2003-09-24",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Richie Sagrado",
+   "2004-01-30",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Joël Schingtienne",
+   "2002-08-14",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Marin Šverko",
+   "1998-02-04",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Thierry Correia",
+   "1999-03-09",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Toma Bašić",
+   "1996-11-25",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Lorenzo Berardi",
+   "2006-04-05",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Gianluca Busio",
+   "2002-05-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Matteo Dagasso",
+   "2004-04-01",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Alfred Duncan",
+   "1993-03-10",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Þórir Jóhann Helgason",
+   "2000-09-28",
+   "Iceland"
+  ],
+  [
+   "MF",
+   "Kike Pérez",
+   "1997-02-14",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Lamine Fanne",
+   "2004-01-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Simone Panada",
+   "2002-06-02",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Simon Sohm",
+   "2001-04-11",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Akor Adams",
+   "2000-01-29",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Andrea Adorante",
+   "2000-02-05",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Lion Lauberbach",
+   "1998-02-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Kornel Lisman",
+   "2006-02-20",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Albion Rrahmani",
+   "2000-08-31",
+   "Kosovo"
+  ],
+  [
+   "FW",
+   "Toni Fernández",
+   "2008-07-15",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Mohamed Touré",
+   "2006-12-31",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "John Yeboah",
+   "2000-06-23",
+   "Ecuador"
+  ]
+ ],
+ "ac-monza": [
+  [
+   "GK",
+   "Aljaž Strajnar",
+   "2007-08-16",
+   "Slovenia"
+  ],
+  [
+   "GK",
+   "Demba Thiam",
+   "1998-03-05",
+   "Senegal"
+  ],
+  [
+   "GK",
+   "Noel Törnqvist",
+   "2002-02-01",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Valentin Antov",
+   "2000-11-09",
+   "Bulgaria"
+  ],
+  [
+   "DF",
+   "Adam Bakoune",
+   "2006-02-06",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Samuele Birindelli",
+   "1999-07-19",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Andrea Carboni",
+   "2001-02-04",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Saba Goglichidze",
+   "2004-06-25",
+   "Georgia"
+  ],
+  [
+   "DF",
+   "Eddy Kouadio",
+   "2006-05-07",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Lorenzo Lucchesi",
+   "2003-05-09",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Yvan Maye",
+   "2006-03-21",
+   "France"
+  ],
+  [
+   "DF",
+   "Ricardo Mangas",
+   "1998-03-19",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Jan Ziółkowski",
+   "2005-06-05",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Ebenezer Akinsanmiro",
+   "2004-11-25",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Nicolò Ballabio",
+   "2008-03-01",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Patrick Ciurria",
+   "1995-02-09",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Leonardo Colombo",
+   "2005-06-04",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Andrea Colpani",
+   "1999-05-11",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Manga Foe-Ondoa",
+   "2005-12-12",
+   "France"
+  ],
+  [
+   "MF",
+   "Michael Folorunsho",
+   "1998-02-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Matteo Pessina",
+   "1997-04-21",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Idrissa Touré",
+   "1998-04-29",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Keita Baldé",
+   "1995-03-08",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Patrick Cutrone",
+   "1998-01-03",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Dany Mota",
+   "1998-05-02",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Omari Forson",
+   "2004-07-20",
+   "England"
+  ],
+  [
+   "FW",
+   "Gustavo Varela",
+   "2005-01-30",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Kevin Martins",
+   "2005-01-31",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Mathis Mout",
+   "2007-08-06",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Cyril Ngonge",
+   "2000-05-26",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Jay Robinson",
+   "2007-03-15",
+   "England"
+  ],
+  [
+   "FW",
+   "Exequiel Zeballos",
+   "2002-04-24",
+   "Argentina"
+  ]
+ ],
+ "acf-fiorentina": [
+  [
+   "GK",
+   "Oliver Christensen",
+   "1999-03-22",
+   "Denmark"
+  ],
+  [
+   "GK",
+   "De Gea",
+   "1990-11-07",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Luca Lezzerini",
+   "1995-03-24",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Arnis Ademi",
+   "2007-01-02",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Álex Jiménez",
+   "2005-05-08",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Dennis Beldenti",
+   "2010-05-18",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Robert-Daniel Corduneanu",
+   "2009-02-27",
+   "Romania"
+  ],
+  [
+   "DF",
+   "Dodô",
+   "1998-11-17",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Radu Drăgușin",
+   "2002-02-03",
+   "Romania"
+  ],
+  [
+   "DF",
+   "Fabiano Parisi",
+   "2000-11-09",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Marin Pongračić",
+   "1997-09-11",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Luca Ranieri",
+   "1999-04-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Niccolo Turnone",
+   "2007-10-29",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Víctor Valdepeñas",
+   "2006-10-20",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Viery",
+   "2005-01-02",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Arthur Atta",
+   "2003-01-14",
+   "France"
+  ],
+  [
+   "MF",
+   "Marco Brescianini",
+   "2000-01-20",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Salvatore Cianciulli",
+   "2008-08-31",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Nicolò Fagioli",
+   "2001-02-12",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Christ Inao Oulaï",
+   "2006-04-06",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "João Mário",
+   "2000-01-03",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Franco Mastantuono",
+   "2007-08-14",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Cher Ndour",
+   "2004-07-27",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Antonio Pirrò",
+   "2008-01-28",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Beto",
+   "1998-01-31",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Federico Croci",
+   "2010-07-01",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Wilfried Gnonto",
+   "2003-11-05",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Sulayman Jallow",
+   "2007-05-04",
+   "Gambia"
+  ],
+  [
+   "FW",
+   "Brando Mazzeo",
+   "2007-10-04",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Alieu Njie",
+   "2005-05-14",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Pedro Gonçalves",
+   "1998-06-28",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Mateo Pellegrino",
+   "2001-10-22",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Riccardo Sottil",
+   "1999-06-03",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Riccardo Spaggiari",
+   "2005-01-09",
+   "Italy"
+  ]
+ ]
+}

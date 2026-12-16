@@ -1,0 +1,142 @@
+// Gerador de correções anti-alucinação por liga: mundo × fonte worldfootball atual.
+// Uso: node tools/audit/gen_league_fixes.mjs <liga>   (ex.: ita)
+// Saída: tools/data/<liga>_fixes.json  {_meta{league}, removals[], moves[{id,club}],
+//        keep[{id,club}], adds[{club,sec,name,dob,nation,nat}]}
+// Regras: id/pos/OVR de existentes preservados; ids novos só p/ ausentes; nomes longos da
+// FIFA22 casam com nomes curtos da fonte via tokens+dob; dob divergente no mesmo clube = keep.
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const LEAGUE = process.argv[2];
+if (!LEAGUE) { console.error('uso: node gen_league_fixes.mjs <liga>'); process.exit(1); }
+
+const CONFIG = {
+  por: { src: 'tools/data/wf_pt.json', out: 'tools/data/pt_fixes.json', key2id: {
+    porto:'cl_fc-porto', benfica:'cl_sport-lisboa-e-benfica', sporting:'cl_sporting-clube-de-portugal',
+    'santa-clara':'cl_cd-santa-clara', arouca:'cl_fc-arouca', braga:'cl_sporting-clube-de-braga',
+    'gil-vicente':'cl_gil-vicente-fc', famalicao:'cl_fc-famalicao', moreirense:'cl_moreirense-fc',
+    vitoria:'cl_vitoria-guimaraes', maritimo:'cl_cs-maritimo', estoril:'cl_gd-estoril-praia',
+  }},
+  ita: { src: 'tools/data/wf_seriea.json', out: 'tools/data/ita_fixes.json', key2id: {
+    inter:'cl_fc-internazionale-milano', juventus:'cl_juventus-fc', 'ac-milan':'cl_ac-milan',
+    'ssc-napoli':'cl_ssc-napoli', 'as-roma':'cl_as-roma', atalanta:'cl_atalanta-bc',
+    'bologna-fc':'cl_bologna-fc-1909', 'cagliari-calcio':'cl_cagliari-calcio', 'genoa-cfc':'cl_genoa-cfc',
+    'lazio-roma':'cl_ss-lazio', 'parma-calcio-1913':'cl_parma-calcio-1913', 'torino-fc':'cl_torino-fc',
+    'udinese-calcio':'cl_udinese-calcio', 'us-lecce':'cl_us-lecce', 'us-sassuolo':'cl_us-sassuolo-calcio',
+    'venezia-fc':'cl_venezia-fc', 'ac-monza':'cl_ac-monza', 'acf-fiorentina':'cl_acf-fiorentina',
+  }},
+};
+const cfg = CONFIG[LEAGUE];
+if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }
+
+const W = JSON.parse(readFileSync('js/data/world.json', 'utf8'));
+const SRC = JSON.parse(readFileSync(cfg.src, 'utf8'));
+const norm = (s) => String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z\s]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+const nameMatch = (a, b) => {
+  if (a === b) return true;
+  if (a.endsWith(b) || b.endsWith(a)) return true;
+  const ta = a.split(' ').filter(Boolean), tb = b.split(' ').filter(Boolean);
+  const [sh, lg] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
+  if (sh.length === 1) return sh[0].length >= 5 && lg.includes(sh[0]);
+  let i = 0;
+  for (const t of sh) { while (i < lg.length && lg[i] !== t) i++; if (i >= lg.length) return false; i++; }
+  return true;
+};
+
+// nat: código F4 derivado do EN→código do próprio build (EN_PT) — mesma resolução da saída
+const buildSrc = readFileSync('tools/build_real_data.py', 'utf8');
+const enPtBlock = buildSrc.match(/EN_PT = \{([\s\S]*?)\n    \}/);
+const EN_PT = enPtBlock ? eval('({' + enPtBlock[1] + '})') : {};
+const EN_PT_N = {}; for (const [k,v] of Object.entries(EN_PT)) EN_PT_N[norm(k)] = v;
+const natOf = (enName) => EN_PT_N[norm(enName)] || EN_PT[enName] || null;
+
+const byId = new Map(W.clubs.map(c=>[c.id,c]));
+const key2club = {};
+for (const key of Object.keys(SRC)) {
+  if (key.startsWith('_')) continue;
+  const _id = cfg.key2id[key];
+  if (!_id) { console.error('!! key2id sem id p/ fonte key:', key); process.exit(1); }
+  // fallback: se o clube foi derrubado do mundo (elenco <14 numa build anterior),
+  // o id estático do key2id basta p/ classificar (gen só precisa do id).
+  key2club[key] = byId.get(_id) || { id: _id, key, name: key, league: LEAGUE };
+}
+
+// índice fonte
+const srcByKey = {}; const srcName = {}; const srcRows = [];
+for (const [key, rows] of Object.entries(SRC)) {
+  if (key.startsWith('_')) continue;
+  for (const r of rows) {
+    const [sec,name,dob,nat] = r;
+    srcByKey[`${norm(name)}|${dob}`] = {key, row:r};
+    (srcName[norm(name)] ??= []).push({key, row:r});
+    srcRows.push({key, row:r, nn: norm(name), dob});
+  }
+}
+const suffixHitSrc = (worldName, dob) => {
+  const wn = norm(worldName);
+  for (const s of srcRows) { if (s.dob === dob && nameMatch(wn, s.nn)) return s; }
+  return null;
+};
+
+const leagueIds = new Set(Object.values(key2club).map(c=>c.id));
+const removals = []; const moves = []; const keep = []; const keepSet = new Set();
+const movesIds = new Set();
+
+// Loop A: jogadores do mundo em clubes da liga
+for (const p of W.players) {
+  if (!leagueIds.has(p.club)) continue;
+  const ownClub = p.club;
+  const hit = srcByKey[`${norm(p.name)}|${p.dob}`] || (() => { const s = suffixHitSrc(p.name, p.dob); return s ? {key:s.key, row:s.row} : null; })();
+  if (hit && key2club[hit.key].id === ownClub) { keep.push({id:p.id, club:key2club[hit.key].id}); keepSet.add(p.id); continue; }
+  if (hit) { if (!movesIds.has(p.id)) { moves.push({id:p.id, club:key2club[hit.key].id, dob:hit.row[2], nation:hit.row[3], nat:natOf(hit.row[3])}); movesIds.add(p.id); } continue; }
+  // dob divergente, mesmo clube (nome bate) = keep
+  const nm = srcName[norm(p.name)] || [];
+  const same = nm.find(x => key2club[x.key].id === ownClub);
+  if (same) { keep.push({id:p.id, club:key2club[same.key].id}); keepSet.add(p.id); continue; }
+  removals.push(p.id);
+}
+
+// Loop B: linhas da fonte
+const worldIdx = {};
+for (const p of W.players) (worldIdx[norm(p.name)] ??= []).push(p);
+const adds = [];
+for (const r of srcRows) {
+  const [sec, name, dob, nation] = r.row;
+  const clubKey = r.key;
+  // correspondência no mundo (exato → sufixo → nome só)
+  let exact = (worldIdx[norm(name)] || []).find(p => p.dob === dob);
+  if (!exact) {
+    outer: for (const p of W.players) {
+      if (p.dob !== dob) continue;
+      if (nameMatch(norm(name), norm(p.name))) { exact = p; break outer; }
+    }
+  }
+  // sem fallback por nome: dobs divergentes = pessoas diferentes (ex.: dois Mohamed Kaba)
+  if (exact) {
+    if (exact.club === key2club[clubKey].id) {
+      if (!keepSet.has(exact.id)) { keep.push({id:exact.id, club:key2club[clubKey].id}); keepSet.add(exact.id); }
+    } else if (!movesIds.has(exact.id)) {
+      moves.push({id:exact.id, club:key2club[clubKey].id, dob:r.row[2], nation:r.row[3], nat:natOf(r.row[3])}); movesIds.add(exact.id);
+    }
+    continue;
+  }
+  const nat = natOf(nation);
+  adds.push({club: key2club[clubKey].id, sec, name, dob, nation, nat});
+  if (!nat) console.log('  !! nat não resolvido:', nation, '→', name);
+}
+
+const out = {
+  _meta: {
+    league: LEAGUE,
+    src: `worldfootball.net (${cfg.src})`,
+    consulta: '2026-12-15',
+    fonte_dados: cfg.src,
+    gerado_por: 'tools/audit/gen_league_fixes.mjs',
+    nota: 'removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.',
+    counts: {removals: removals.length, moves: moves.length, keep: keep.length, adds: adds.length},
+  },
+  removals, moves, keep, adds,
+};
+writeFileSync(cfg.out, JSON.stringify(out, null, 1));
+console.log(`[${LEAGUE}] removals=${removals.length} moves=${moves.length} keep=${keep.length} adds=${adds.length} → ${cfg.out}`);
+console.log('moves:', moves.slice(0, 10).map(m=>m.id+'→'+m.club).join(', ') + (moves.length>10?' …':''));
+console.log('nat não resolvidos:', adds.filter(a=>!a.nat).length);

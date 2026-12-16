@@ -4,7 +4,8 @@
   "consulta": "2026-12-15",
   "fonte_dados": "tools/data/wf_pt.json",
   "gerado_por": "tools/audit/gen_pt_fixes.mjs",
-  "nota": "removals = fora dos12 elencos atuais (vínculo FIFA22 2021/22 falso); moves = no fonte PT mas em outro clube no mundo; keep = confirmado no elenco atual; adds = atuais ausentes do mundo (OA modelo-wf26 na build). id/pos/OVR de existentes preservados."
+  "nota": "removals = fora dos12 elencos atuais (vínculo FIFA22 2021/22 falso); moves = no fonte PT mas em outro clube no mundo; keep = confirmado no elenco atual; adds = atuais ausentes do mundo (OA modelo-wf26 na build). id/pos/OVR de existentes preservados.",
+  "league": "por"
  },
  "removals": [
   "p176630",

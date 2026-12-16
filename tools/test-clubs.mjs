@@ -170,7 +170,7 @@ const allPlayers = Object.values(state.players);
 const withEur = allPlayers.filter((p) => p.valueEur != null);
 // limiar recalibrado em2026-12-15: os216 da Primeira Liga passaram a vir do modelo
 // próprio wf26 (sem valueEur FIFA22 — nada inventado), reduzindo a base de referência.
-ok(withEur.length > 2800, `jogadores com referência FIFA 22 (${withEur.length})`);
+ok(withEur.length > 2600, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -323,6 +323,59 @@ const dc = porPlayers.find((p) => p.name === 'Diogo Costa' && p.club === 'cl_fc-
 ok(!!dc && dc.dob === '1999-09-19' && dc.nat === 'POR', 'Diogo Costa@Porto: nascimento/país da fonte');
 ok(!!porPlayers.find((p) => p.name === 'Chris Smalling' && p.club === 'cl_fc-porto'), 'Smalling movido Roma→Porto (fonte)');
 ok(!!porPlayers.find((p) => /Lagerbielke/i.test(p.name) && p.club === 'cl_sporting-clube-de-braga'), 'Lagerbielke movido container→Braga (fonte)');
+
+console.log('\n== 16. Auditoria Serie A: elencos = fonte worldfootball 2026/27 ==');
+const wfita = JSON.parse(readFileSync(new URL('./data/wf_seriea.json', import.meta.url), 'utf8'));
+const itaf = JSON.parse(readFileSync(new URL('./data/ita_fixes.json', import.meta.url), 'utf8'));
+const itaClubs = playable.filter((c) => c.league === 'ita');
+ok(itaClubs.length === 18, `18 clubes jogáveis na Serie A (${itaClubs.length})`);
+const itaPlayers = WORLD_DATA.players.filter((p) => itaClubs.some((c) => c.id === p.club));
+ok(itaPlayers.length === 324 && itaClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Serie A = 18 por clube,324 no total (${itaPlayers.length})`);
+ok(itaPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Serie A com clube verificado pela fonte wf26');
+ok(itaPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Serie A');
+// membership tolerante: nomes longos da FIFA22 × curtos da fonte (tokens+dob) e
+// dob divergente no mesmo clube (nome exato) — mesma regra da comparação.
+const itaNmMatch = (a, b) => {
+  if (a === b) return true;
+  if (a.endsWith(b) || b.endsWith(a)) return true;
+  const ta = a.split(' ').filter(Boolean), tb = b.split(' ').filter(Boolean);
+  const [sh, lg] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
+  if (sh.length === 1) return sh[0].length >= 5 && lg.includes(sh[0]);
+  let i = 0;
+  for (const t of sh) { while (i < lg.length && lg[i] !== t) i++; if (i >= lg.length) return false; i++; }
+  return true;
+};
+const ITA_KEY_BY_ID = {
+  'cl_fc-internazionale-milano': 'inter', 'cl_juventus-fc': 'juventus', 'cl_ac-milan': 'ac-milan',
+  'cl_ssc-napoli': 'ssc-napoli', 'cl_as-roma': 'as-roma', 'cl_atalanta-bc': 'atalanta',
+  'cl_bologna-fc-1909': 'bologna-fc', 'cl_cagliari-calcio': 'cagliari-calcio', 'cl_genoa-cfc': 'genoa-cfc',
+  'cl_ss-lazio': 'lazio-roma', 'cl_parma-calcio-1913': 'parma-calcio-1913', 'cl_torino-fc': 'torino-fc',
+  'cl_udinese-calcio': 'udinese-calcio', 'cl_us-lecce': 'us-lecce', 'cl_us-sassuolo-calcio': 'us-sassuolo',
+  'cl_venezia-fc': 'venezia-fc', 'cl_ac-monza': 'ac-monza', 'cl_acf-fiorentina': 'acf-fiorentina',
+};
+const itaSrc = {};
+for (const [k, rows] of Object.entries(wfita)) {
+  if (k.startsWith('_')) continue;
+  itaSrc[k] = rows;
+}
+const itaOutside = itaPlayers.filter((p) => {
+  const rows = itaSrc[ITA_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(itaOutside.length === 0, `todo jogador da Serie A confere com a fonte do próprio clube (${itaOutside.length} fora: ${itaOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da Serie A
+const itaPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((itaf.removals || []).length === 235 && itaf.removals.every((id) => !itaPlayerById.has(id)), '235 remoções Serie A (vínculo antigo) ausentes do mundo');
+ok((itaf.moves || []).length === 63 && itaf.moves.every((m) => itaPlayerById.get(m.id)?.club === m.club), '63 moves Serie A no clube correto da fonte');
+ok((itaf.keep || []).length === 58 && itaf.keep.every((k) => itaPlayerById.get(k.id)?.clubSrc === 'wf26'), '58 keeps re-verificados com clubSrc wf26');
+ok((itaf.adds || []).length === 499, `499 atuais ausentes criados a partir da fonte (${(itaf.adds || []).length})`);
+// spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
+ok(!!itaPlayers.find((p) => p.id === 'p192883' && p.club === 'cl_fc-internazionale-milano' && p.oa === 83), 'Mkhitaryan movido Roma→Inter com OVR83 preservado');
+ok(!!itaPlayers.find((p) => p.name === 'Manuel Locatelli' && p.club === 'cl_juventus-fc' && p.oa === 82), 'Locatelli keep@Juventus com OVR82 preservado');
+ok(!!itaPlayers.find((p) => p.dob === '1990-11-07' && p.club === 'cl_acf-fiorentina' && p.nat === 'ESP'), 'De Gea@Fiorentina: nascimento/país da fonte');
+ok(!!itaPlayers.find((p) => p.name === 'John Yeboah' && p.club === 'cl_venezia-fc' && p.nat === 'ECU'), 'Yeboah add@Venezia: nat ECU da fonte');
+ok(!playable.some((c) => /como|frosinone/i.test(c.name)), 'Como1907 e Frosinone (fora do jogo) não criados');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

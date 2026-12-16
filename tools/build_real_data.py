@@ -1209,22 +1209,42 @@ def main():
             p['clubSrc'] = 'fifa22'
             fifa_club_applied += 1
 
-    # (g) Primeira Liga: auditoria anti-alucinação — tools/data/pt_fixes.json
-    # (gerado por tools/audit/gen_pt_fixes.mjs em world.json × wf_pt.json, 2026-12-15).
-    # Roda DEPOIS do fallback (todos com clube atribuído): remove de qualquer clube PT
-    # quem não está nos12 elencos atuais do fonte worldfootball (Squad 2026/27) — cobre
-    # também os cortados pelo cap que o fallback reatribuía —, move os que estão no fonte
-    # em outro clube, fixa os confirmados e cria os atuais ausentes (OA: modelo
-    # posicional+idade — avaliação própria do jogo; atributos: modelo da seção4).
-    # id/pos/OVR de existentes preservados.
-    ptf_path = os.path.join(D, 'pt_fixes.json')
-    if os.path.exists(ptf_path):
-        with open(ptf_path, encoding='utf-8') as fh:
+    # (g) Auditoria anti-alucinação MULTI-LIGA — tools/data/*_fixes.json com _meta.league
+    # (pt_fixes=por, ita_fixes=ita; gerados por gen_league_fixes.mjs/gen_pt_fixes.mjs em
+    # world.json × wf_<liga>.json, 2026-12-15/16). Roda DEPOIS do fallback (todos com
+    # clube atribuído): remove de qualquer clube da liga quem não está nos elencos
+    # atuais da fonte worldfootball — cobre também os cortados pelo cap que o fallback
+    # reatribuía —, move os que estão no fonte em outro clube, fixa os confirmados e
+    # cria os atuais ausentes (OA: modelo posicional+idade — avaliação própria do jogo;
+    # atributos: modelo da seção4). id/pos/OVR de existentes preservados.
+    # roster_fixes.json (Bra) não tem _meta.league → aplicado no passe próprio acima.
+    import glob as _glob
+    # claims globais: ids reivindicados por QUALQUER arquivo de correção (moves+keep)
+    # não podem ser removidos nem pulados por outra liga — quem os fonteou vai
+    # movê-los/manter. Evita que o filtro da ita apague alvo de move do por (e vice-versa).
+    _gclaim = set()
+    for _fp2 in sorted(_glob.glob(os.path.join(D, '*_fixes.json'))):
+        with open(_fp2, encoding='utf-8') as _fh2:
+            _f2 = json.load(_fh2)
+        if not (_f2.get('_meta') or {}).get('league'):
+            continue
+        _gclaim |= {m['id'] for m in (_f2.get('moves') or [])}
+        _gclaim |= {(k['id'] if isinstance(k, dict) else k) for k in (_f2.get('keep') or [])}
+    for _fixpath in sorted(_glob.glob(os.path.join(D, '*_fixes.json'))):
+        with open(_fixpath, encoding='utf-8') as fh:
             _ptf = json.load(fh)
+        _lg = (_ptf.get('_meta') or {}).get('league')
+        if not _lg:
+            continue  # roster_fixes (sem league) já aplicado
+        print(f'[passe {os.path.basename(_fixpath)}] liga={_lg} '
+              f'removals={len(_ptf.get("removals") or [])} moves={len(_ptf.get("moves") or [])} '
+              f'keep={len(_ptf.get("keep") or [])} adds={len(_ptf.get("adds") or [])}')
         _club_by_id = {c['id']: c for c in clubs}
-        _pt_keys = {c['key'] for c in clubs if c.get('league') == 'por'}
+        _pt_keys = {c['key'] for c in clubs if c.get('league') == _lg}
         _rem = set(_ptf.get('removals') or [])
         for _id in _rem:
+            if _id in _gclaim:
+                continue  # outra liga vai mover/manter este jogador
             players.pop(_id, None)
         _mv = 0
         for _m in _ptf.get('moves') or []:
@@ -1234,6 +1254,19 @@ def main():
                 _p['clubKey'] = _cmv['key']
                 _p['clubSrc'] = 'wf26'
                 _p['clubId'] = None
+                # dados da fonte preenchem campos quebrados/ausentes (ex.: dob null,
+                # nat OUT em import wc26) — id/pos/OVR/attrs permanecem intactos
+                if not _p.get('dob') and _m.get('dob'):
+                    _p['dob'] = _m['dob']
+                    try:
+                        _y2, _m3, _d2 = int(_m['dob'][:4]), int(_m['dob'][5:7]), int(_m['dob'][8:10])
+                        _p['age'] = 2026 - _y2 - (1 if (_m3, _d2) > (12, 15) else 0)
+                    except Exception:
+                        pass
+                if _m.get('nation') and (not _p.get('nation') or _p.get('nationCode') in (None, 'OUT')):
+                    _p['nation'] = _m['nation']
+                    if _m.get('nat'):
+                        _p['nationCode'] = _m['nat']
                 _mv += 1
         _keep = set()
         for _k in _ptf.get('keep') or []:
@@ -1246,15 +1279,15 @@ def main():
                 _p['clubKey'] = _ck['key']
             _p['clubSrc'] = 'wf26'
             _keep.add(_kid)
-        # filtro dinâmico: qualquer jogador em clube PT fora da whitelist não está no
-        # elenco atual da fonte (vínculo FIFA22 2021/22 falso) → removido.
+        # filtro dinâmico: qualquer jogador em clube da liga fora da whitelist não está no
+        # elenco atual da fonte (vínculo antigo falso) → removido.
         _wl = _keep | {m['id'] for m in (_ptf.get('moves') or [])}
         _dyn = 0
         for _k, _p in list(players.items()):
-            if _p.get('clubKey') in _pt_keys and _k not in _wl:
+            if _p.get('clubKey') in _pt_keys and _k not in _wl and _k not in _gclaim:
                 players.pop(_k)
                 _dyn += 1
-        _sec_pos_pt = {'GK': ['GK'], 'DF': ['CB'], 'MF': ['CM'], 'FW': ['ST']}
+        _sec_pos = {'GK': ['GK'], 'DF': ['CB'], 'MF': ['CM'], 'FW': ['ST']}
         _add = 0
         for _a in _ptf.get('adds') or []:
             _c = _club_by_id.get(_a['club'])
@@ -1282,14 +1315,15 @@ def main():
                 'sofifa': None, 'name': _a['name'], 'shortName': _a['name'],
                 'age': _age, 'oa': _oa, 'oaSrc': 'modelo-wf26',
                 'pot': max(_oa, min(95, _oa + 6)),
-                'positions': list(_sec_pos_pt.get(_sec, ['CM'])),
+                'positions': list(_sec_pos.get(_sec, ['CM'])),
                 'nation': _a.get('nation'), 'nationCode': _a.get('nat'),
                 'height': None, 'weight': None, 'foot': None, 'dob': _a['dob'],
                 'attrs': None, 'aggression': 55,
                 'clubKey': _c['key'], 'clubSrc': 'wf26', 'clubId': None, 'src': 'wf26',
             }
             _add += 1
-        print(f'[pt_fixes] {len(_rem)}+{_dyn} removidos, {_mv} movidos, {len(_keep)} re-verificados, {_add} criados (fonte: worldfootball Primeira Liga 2026/27)')
+        print(f'  [{_lg}] {_rem and len(_rem) or 0}+{_dyn} removidos, {_mv} movidos, {len(_keep)} re-verificados, {_add} criados')
+
 
     # (f) sem avaliação: mantém quem a fonte confirmou no clube (OA documentado
     # por modelo posicional+idade) e exclui apenas quem não tem clube nem OA.
