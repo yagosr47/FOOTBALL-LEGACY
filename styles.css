@@ -391,63 +391,27 @@ table.data td.num, table.data th.num { text-align: right; font-variant-numeric: 
 .card__stat { display: flex; flex-direction: column; min-width: 34px; }
 .card__stat b { font-size: 14px; font-weight: 800; }
 .card__stat span { font-size: 9.5px; color: rgba(255,255,255,.6); letter-spacing: .5px; }
-.card__rarity-label {
-  position: relative; z-index: 2; text-align: center; font-size: 9.5px;
-  letter-spacing: 1.6px; text-transform: uppercase; margin-top: 6px; font-weight: 800; opacity: .9;
-}
+.card__flag { font-style: normal; font-size: 13px; line-height: 1; vertical-align: -1px; }
+.card__crest { display: inline-flex; width: 16px; height: 16px; vertical-align: -3px; }
+.card__crest svg { width: 16px; height: 16px; }
 
-/* Raridades */
-.card--bronze { background: linear-gradient(160deg, #4a3826, #241a10); border-color: #8a6a3f; }
-.card--bronze .card__glow { background: radial-gradient(120px 80px at 50% 30%, rgba(205,127,50,.3), transparent 70%); }
-.card--bronze .card__rarity-label { color: #cd7f32; }
-.card--prata { background: linear-gradient(160deg, #3c465a, #171d29); border-color: #9fadc4; }
-.card--prata .card__glow { background: radial-gradient(120px 80px at 50% 30%, rgba(192,192,214,.28), transparent 70%); }
-.card--prata .card__rarity-label { color: #cfd8e8; }
-.card--ouro { background: linear-gradient(160deg, #5a4a17, #231d07); border-color: #d9b64a; }
-.card--ouro .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(255,206,70,.35), transparent 70%); }
-.card--ouro .card__rarity-label { color: #ffd95e; }
-.card--especial { background: linear-gradient(160deg, #153b5c, #081a2c); border-color: #4db2ff; }
-.card--especial .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(77,178,255,.38), transparent 70%); }
-.card--especial .card__rarity-label { color: #7cc9ff; }
-.card--epica { background: linear-gradient(160deg, #3d1a63, #170a2b); border-color: #b06bff; }
-.card--epica .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(176,107,255,.4), transparent 70%); }
-.card--epica .card__rarity-label { color: #c99aff; }
-.card--lendaria {
-  background: linear-gradient(160deg, #6b1f2f, #2a0a12);
-  border-color: var(--gold);
-  box-shadow: 0 0 18px rgba(212,175,55,.28);
-}
-.card--lendaria .card__glow {
-  background: radial-gradient(140px 100px at 50% 30%, rgba(255,190,80,.42), transparent 72%);
-  animation: shimmer 3.5s linear infinite;
-  background-size: 200% 100%;
-}
-.card--lendaria .card__rarity-label { color: var(--gold); }
-.card--icone {
-  background: linear-gradient(160deg, #101a3d, #05070f);
-  border-color: var(--gold);
-  box-shadow: 0 0 24px rgba(212,175,55,.4);
-}
-.card--icone .card__glow {
-  background:
-    radial-gradient(140px 100px at 50% 30%, rgba(212,175,55,.45), transparent 70%),
-    conic-gradient(from 0deg, transparent 0 12%, rgba(212,175,55,.16) 12% 24%, transparent 24% 36%, rgba(212,175,55,.16) 36% 48%, transparent 48% 60%, rgba(212,175,55,.16) 60% 72%, transparent 72% 84%, rgba(212,175,55,.16) 84% 96%, transparent 96%);
-  animation: spin 9s linear infinite;
-}
-.card--icone .card__rarity-label { color: var(--gold); }
-.card--ultimate {
-  background: linear-gradient(160deg, #0c2135, #04101c);
-  border-color: #38e8ff;
-  box-shadow: 0 0 26px rgba(56,232,255,.4);
-}
-.card--ultimate .card__glow {
-  background:
-    radial-gradient(140px 100px at 50% 30%, rgba(56,232,255,.4), transparent 70%),
-    linear-gradient(120deg, transparent 30%, rgba(255,255,255,.14) 50%, transparent 70%);
-  background-size: 100% 100%, 200% 100%;
-  animation: shimmer 2.6s linear infinite;
-}
-.card--ultimate .card__rarity-label { color: #6ff0ff; }
+/* Categorias visuais — 10 fundos PNG (assets/cards/backgrounds/).
+   A classe vem APENAS do overall (playerCards.rarityFor); nenhum texto de categoria na carta. */
+.card--madeira { background: #2a1c0e url('../assets/cards/backgrounds/madeira.png') center/cover no-repeat; border-color: #7a5230; }
+.card--bronze  { background: #241a10 url('../assets/cards/backgrounds/bronze.png') center/cover no-repeat;  border-color: #b0763a; }
+.card--prata   { background: #171d29 url('../assets/cards/backgrounds/prata.png') center/cover no-repeat;   border-color: #b9c6dc; }
+.card--ouro    { background: #231d07 url('../assets/cards/backgrounds/ouro.png') center/cover no-repeat;    border-color: #e9c451; }
+.card--fogo    { background: #2b0c05 url('../assets/cards/backgrounds/fogo.png') center/cover no-repeat;    border-color: #ff7a33; }
+.card--fogo .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(255,110,40,.35), transparent 70%); }
+.card--magia   { background: #170a2b url('../assets/cards/backgrounds/magia.png') center/cover no-repeat;   border-color: #b06bff; }
+.card--magia .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(176,107,255,.4), transparent 70%); }
+.card--cristal { background: #07202b url('../assets/cards/backgrounds/cristal.png') center/cover no-repeat; border-color: #53e0ff; }
+.card--cristal .card__glow { background: radial-gradient(130px 90px at 50% 30%, rgba(83,224,255,.38), transparent 70%); }
+.card--elite   { background: #10161f url('../assets/cards/backgrounds/elite.png') center/cover no-repeat;   border-color: #cfd8e8; box-shadow: 0 0 16px rgba(207,216,232,.25); }
+.card--lendario { background: #2a0a12 url('../assets/cards/backgrounds/lendario.png') center/cover no-repeat; border-color: var(--gold); box-shadow: 0 0 18px rgba(212,175,55,.3); }
+.card--lendario .card__glow { background: radial-gradient(140px 100px at 50% 30%, rgba(255,190,80,.42), transparent 72%); animation: shimmer 3.5s linear infinite; background-size: 200% 100%; }
+.card--supremo { background: #04101c url('../assets/cards/backgrounds/supremo.png') center/cover no-repeat; border-color: #38e8ff; box-shadow: 0 0 26px rgba(56,232,255,.4); }
+.card--supremo .card__glow { background: radial-gradient(140px 100px at 50% 30%, rgba(56,232,255,.4), transparent 70%), linear-gradient(120deg, transparent 30%, rgba(255,255,255,.14) 50%, transparent 70%); background-size: 100% 100%, 200% 100%; animation: shimmer 2.6s linear infinite; }
 
 .card-grid { display: flex; flex-wrap: wrap; gap: 14px; }
 

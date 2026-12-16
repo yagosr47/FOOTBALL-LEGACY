@@ -11,10 +11,10 @@ export const CUP_ROUNDS = [
 ];
 
 export const CONTINENTAL_ROUNDS = [
-  { id: 'r16', label: 'Oitavas (Continental)', size: 16 },
-  { id: 'quarter', label: 'Quartas (Continental)', size: 8 },
-  { id: 'semi', label: 'Semifinais (Continental)', size: 4 },
-  { id: 'final', label: 'Final (Continental)', size: 2 },
+  { id: 'r16', label: 'Oitavas de final', size: 16 },
+  { id: 'quarter', label: 'Quartas de final', size: 8 },
+  { id: 'semi', label: 'Semifinais', size: 4 },
+  { id: 'final', label: 'Final', size: 2 },
 ];
 
 // ---------------------------------------------------------------------------
@@ -51,6 +51,7 @@ function classicRoundRobin(ids) {
     for (let i = 0; i < n / 2; i++) {
       const a = arr[i];
       const b = arr[n - 1 - i];
+      if (a === b) continue; // número ímpar: time sem jogo na rodada (bye)
       pairs.push(r % 2 === 0 ? [a, b] : [b, a]);
     }
     rounds.push(pairs);
@@ -64,8 +65,27 @@ function classicRoundRobin(ids) {
 // Criação das competições de um país
 // ---------------------------------------------------------------------------
 export function initDomesticCompetitions(state, country, seasonYear, seasonStartDay) {
+  // nomes reais das competições por país (sem torneios inventados)
+  const LEAGUE_NAMES = {
+    ENG: ['Premier League', 'Championship'], ESP: ['LaLiga', 'LaLiga 2'],
+    GER: ['Bundesliga', '2. Bundesliga'], ITA: ['Serie A', 'Serie B'],
+    FRA: ['Ligue 1', 'Ligue 2'], POR: ['Primeira Liga', 'Liga Portugal 2'],
+    NED: ['Eredivisie', 'Eerste Divisie'], BRA: ['Brasileirão Série A', 'Brasileirão Série B'],
+    USA: ['MLS', 'USL Championship'],
+  };
+  const CUP_NAMES = {
+    ENG: 'FA Cup', ESP: 'Copa del Rey', GER: 'DFB-Pokal', ITA: 'Coppa Italia',
+    FRA: 'Coupe de France', POR: 'Taça de Portugal', NED: 'KNVB Beker',
+    BRA: 'Copa do Brasil', USA: 'Leagues Cup',
+  };
+  const SUPER_NAMES = {
+    ENG: 'Community Shield', ESP: 'Supercopa de España', GER: 'DFL-Supercup',
+    ITA: 'Supercoppa Italiana', FRA: 'Trophée des Champions',
+    POR: 'Supertaça Cândido de Oliveira', NED: 'Johan Cruyff Schaal',
+    BRA: 'Supercopa do Brasil', USA: 'US Open Cup',
+  };
   const comps = state.competitions;
-  const countryClubs = state.clubs && Object.values(state.clubs).filter((c) => c.country === country);
+  const countryClubs = state.clubs && Object.values(state.clubs).filter((c) => c.country === country && c.playable !== false && c.division >= 1);
   if (!countryClubs || countryClubs.length < 12) throw new Error('País sem clubes suficientes.');
 
   const d1 = countryClubs.filter((c) => c.division === 1);
@@ -80,11 +100,15 @@ export function initDomesticCompetitions(state, country, seasonYear, seasonStart
 
   // Ligas
   for (const [id, clubs, name, div] of [
-    [league1Id, d1, `Liga ${country.toUpperCase()} — Divisão 1`, 1],
-    [league2Id, d2, `Liga ${country.toUpperCase()} — Divisão 2`, 2],
+    [league1Id, d1, (LEAGUE_NAMES[country] || [`Liga ${country.toUpperCase()} — Divisão 1`])[0], 1],
+    [league2Id, d2, (LEAGUE_NAMES[country] || [, `Liga ${country.toUpperCase()} — Divisão 2`])[1] || `Liga ${country.toUpperCase()} — Divisão 2`, 2],
   ]) {
+    if (!clubs.length) continue; // país sem essa divisão modelada
     comps.leagues[id] = { id, name, country, division: div, clubIds: clubs.map((c) => c.id), season: seasonYear };
     const rr = classicRoundRobin(clubs.map((c) => c.id));
+    // cadência da rodada: cabe na SEASON_LENGTH mesmo com ligas grandes (20/27 clubes)
+    const totalRounds = Math.max(1, rr.length * 2);
+    const cadence = Math.min(7, Math.max(4, Math.floor(280 / totalRounds)));
     const fixtures = [];
     let round = 0;
     for (const pairs of rr) {
@@ -92,7 +116,7 @@ export function initDomesticCompetitions(state, country, seasonYear, seasonStart
         fixtures.push({
           id: `${id}_r${round}_${h}_${a}`,
           competition: id, round, home: h, away: a,
-          day: seasonStartDay + round * 7,
+          day: seasonStartDay + round * cadence,
           played: false, score: null, scorers: [], ratings: {},
         });
       }
@@ -104,7 +128,7 @@ export function initDomesticCompetitions(state, country, seasonYear, seasonStart
       fixtures.push({
         id: `${f.id}_b`, competition: id, round: f.round + rr.length,
         home: f.away, away: f.home,
-        day: seasonStartDay + (f.round + rr.length) * 7,
+        day: seasonStartDay + (f.round + rr.length) * cadence,
         played: false, score: null, scorers: [], ratings: {},
       });
     }
@@ -124,7 +148,7 @@ export function initDomesticCompetitions(state, country, seasonYear, seasonStart
   for (let i = 0; i < pool.length; i += 2) playinPairs.push([pool[i], pool[i + 1]]);
 
   comps.cups[cupId] = {
-    id: cupId, name: `Copa Nacional ${seasonYear}`, country, season: seasonYear,
+    id: cupId, name: `${CUP_NAMES[country] || 'Copa Nacional'} ${seasonYear}`, country, season: seasonYear,
     rested,
     rounds: [
       { id: 'playin', label: CUP_ROUNDS[0].label, matches: playinPairs.map(([h, a], i) => mkTie(`${cupId}_p${i}`, h, a, seasonStartDay + 10)) },
@@ -144,13 +168,13 @@ export function initDomesticCompetitions(state, country, seasonYear, seasonStart
   const cupWinner = lastCupId ? cupChampion(state, lastCupId) : null;
   const superTie = mkTie(superId, champ, (cupWinner && cupWinner !== champ) ? cupWinner : d1[1].id, seasonStartDay - 3);
   comps.cups[superId] = {
-    id: superId, name: `Supercopa ${seasonYear}`, country, season: seasonYear, super: true,
+    id: superId, name: `${SUPER_NAMES[country] || 'Supercopa'} ${seasonYear}`, country, season: seasonYear, super: true,
     rounds: [{ id: 'final', label: 'Final', matches: [superTie] }],
     roundDays: [seasonStartDay - 3],
   };
   comps.trophyNames = comps.trophyNames || {};
-  comps.trophyNames[superId] = 'Supercopa';
-  comps.trophyNames[cupId] = 'Copa Nacional';
+  comps.trophyNames[superId] = SUPER_NAMES[country] || 'Supercopa';
+  comps.trophyNames[cupId] = CUP_NAMES[country] || 'Copa Nacional';
   comps.trophyNames[league1Id] = 'Liga Nacional';
 
   comps.lastLeagueId = comps.lastLeagueId || {};
@@ -178,20 +202,21 @@ export function initContinental(state, seasonYear, seasonStartDay) {
   const comps = state.competitions;
   const prevYear = seasonYear - 1;
   const qualifiers = [];
-  for (const country of ['val', 'nor', 'sol', 'kar']) {
+  const UEFA = ['ENG', 'ESP', 'GER', 'ITA', 'FRA', 'POR', 'NED'];
+  for (const country of UEFA) {
     const prevLeague = Object.values(comps.leagues).find((l) => l.country === country && l.division === 1 && l.season === prevYear);
     if (!prevLeague) continue;
     const table = comps.standings[prevLeague.id];
     const sorted = table.slice().sort((a, b) => b.pts - a.pts || (b.gf - b.ga) - (a.gf - a.ga));
     for (const row of sorted.slice(0, 4)) qualifiers.push(row.clubId);
   }
-  if (qualifiers.length < 8) return null;
+  if (qualifiers.length < 16) return null;
 
   const id = `cont_${seasonYear}`;
   const rng = mulberry32(hashStr(id));
-  const seeded = shuffle(rng, qualifiers);
+  const seeded = shuffle(rng, qualifiers).slice(0, 16);
   comps.continentals[id] = {
-    id, name: `Copa dos Continentes ${seasonYear}`, season: seasonYear,
+    id, name: `UEFA Champions League ${seasonYear}`, season: seasonYear,
     rounds: [
       { id: 'r16', label: CONTINENTAL_ROUNDS[0].label, matches: [] },
       { id: 'quarter', label: CONTINENTAL_ROUNDS[1].label, matches: [] },
@@ -199,7 +224,7 @@ export function initContinental(state, seasonYear, seasonStartDay) {
       { id: 'final', label: CONTINENTAL_ROUNDS[3].label, matches: [] },
     ],
     roundDays: [seasonStartDay + 38, seasonStartDay + 66, seasonStartDay + 123, seasonStartDay + 190],
-    trophy: 'Continental',
+    trophy: 'UEFA Champions League',
   };
   // oitavas: pares cruzados
   const r16 = comps.continentals[id].rounds[0];

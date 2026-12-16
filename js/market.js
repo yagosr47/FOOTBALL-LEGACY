@@ -1,6 +1,6 @@
 // js/market.js — mercado de cartas colecionáveis: pacotes, coleções, desafios, recompensas
 import { mulberry32, hashStr, clamp } from './utils.js';
-import { rollRarity, rarityFor, rarityName } from './playerCards.js';
+import { rollRarity, rarityFor, rarityName, RARITIES } from './playerCards.js';
 import { pushNews } from './news.js';
 import { checkAchievements } from './achievements.js';
 import { validatePurchase } from './security.js';
@@ -43,17 +43,11 @@ export function openPack(state, packId = 'standard') {
   const rarity = rollRarity(rng, pack.luck);
 
   // Escolhe um jogador compatível com a raridade
+  const order = RARITIES.map((r) => r.id);
+  const ri = order.indexOf(rarity);
   const candidates = Object.values(state.players).filter((p) => {
     if (p.retired) return false;
-    const r = rarityFor(p);
-    if (rarity === 'icone') return p.overall >= 84 || p.age >= 33 && p.overall >= 78;
-    if (rarity === 'ultimate') return p.overall >= 90;
-    if (rarity === 'lendaria') return p.overall >= 88;
-    if (rarity === 'epica') return p.overall >= 84 && p.overall <= 92;
-    if (rarity === 'especial') return p.overall >= 78 && p.overall <= 88;
-    if (rarity === 'ouro') return p.overall >= 72 && p.overall <= 82;
-    if (rarity === 'prata') return p.overall >= 64 && p.overall <= 76;
-    return p.overall < 72;
+    return Math.abs(order.indexOf(rarityFor(p)) - ri) <= 1;
   });
   const pool = candidates.length ? candidates : Object.values(state.players);
   const player = pool[Math.floor(rng() * pool.length) % pool.length];
@@ -80,9 +74,9 @@ export function openPack(state, packId = 'standard') {
 }
 
 function upgradeRarity(r) {
-  const order = ['bronze', 'prata', 'ouro', 'especial', 'epica', 'lendaria', 'icone', 'ultimate'];
+  const order = RARITIES.map((x) => x.id);
   const i = order.indexOf(r);
-  return i >= 0 && i < order.length - 1 && order[i] !== 'icone' ? order[i + 1] : r;
+  return i >= 0 && i < order.length - 1 ? order[i + 1] : r;
 }
 
 export function ownedCards(state) {
@@ -93,7 +87,9 @@ export function ownedCards(state) {
 }
 
 function rarityWeight(r) {
-  return { bronze: 1, prata: 2, ouro: 3, especial: 4, epica: 5, lendaria: 6, icone: 7, ultimate: 8 }[r] || 0;
+  const order = RARITIES.map((x) => x.id);
+  const i = order.indexOf(r);
+  return i >= 0 ? i + 1 : 0;
 }
 
 // ---------------------------------------------------------------------------
@@ -103,9 +99,9 @@ export const COLLECTION_DEFS = [
   { id: 'bronze5', name: 'Fundamento Bronze', need: { rarity: 'bronze', count: 5 }, reward: 300 },
   { id: 'prata5', name: 'Prata Firme', need: { rarity: 'prata', count: 5 }, reward: 400 },
   { id: 'ouro5', name: 'Toque de Ouro', need: { rarity: 'ouro', count: 5 }, reward: 600 },
-  { id: 'especial4', name: 'Especiais do Plantel', need: { rarity: 'especial', count: 4 }, reward: 700 },
-  { id: 'epica3', name: 'Três Épicas', need: { rarity: 'epica', count: 3 }, reward: 900 },
-  { id: 'lendaria2', name: 'Duelo de Lendas', need: { rarity: 'lendaria', count: 2 }, reward: 1200 },
+  { id: 'fogo4', name: 'Fogo do Plantel', need: { rarity: 'fogo', count: 4 }, reward: 700 },
+  { id: 'magia3', name: 'Três Magias', need: { rarity: 'magia', count: 3 }, reward: 900 },
+  { id: 'lendario2', name: 'Duelo de Lendas', need: { rarity: 'lendario', count: 2 }, reward: 1200 },
   { id: 'total15', name: 'Colecionador Iniciante', need: { total: 15 }, reward: 500 },
   { id: 'total30', name: 'Colecionador Veterano', need: { total: 30 }, reward: 1200 },
 ];

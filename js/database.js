@@ -1,5 +1,6 @@
 // js/database.js — geração determinística do mundo fictício: países, clubes, jogadores-base
 import { mulberry32, hashStr, pick, randInt, shuffle, clamp } from './utils.js';
+import { WORLD_DATA } from './data/world.js';
 
 export const WORLD_SEED = 20261215;
 
@@ -60,11 +61,22 @@ const STADIUM_NAMES = [
 const NICKNAMES = ['Leões', 'Águias', 'Tigres', 'Falcões', 'Gigantes', 'Estrelas', 'Vulcões', 'Corsários', 'Guerreiros', 'Halcões'];
 
 export const COUNTRIES = [
-  { id: 'val', name: 'Valdória', code: 'VAL', strength: 1.00, style: 'técnico' },
-  { id: 'nor', name: 'Nordheim', code: 'NOR', strength: 0.96, style: 'físico' },
-  { id: 'sol', name: 'Solmara', code: 'SOL', strength: 0.93, style: 'ofensivo' },
-  { id: 'kar', name: 'Karpia', code: 'KAR', strength: 0.90, style: 'defensivo' },
+  { id: 'ENG', name: 'Inglaterra', code: 'ENG', strength: 1.00, style: 'técnico' },
+  { id: 'ESP', name: 'Espanha', code: 'ESP', strength: 0.97, style: 'técnico' },
+  { id: 'GER', name: 'Alemanha', code: 'GER', strength: 0.96, style: 'físico' },
+  { id: 'ITA', name: 'Itália', code: 'ITA', strength: 0.95, style: 'defensivo' },
+  { id: 'BRA', name: 'Brasil', code: 'BRA', strength: 0.95, style: 'ofensivo' },
+  { id: 'FRA', name: 'França', code: 'FRA', strength: 0.94, style: 'ofensivo' },
+  { id: 'POR', name: 'Portugal', code: 'POR', strength: 0.90, style: 'técnico' },
+  { id: 'NED', name: 'Holanda', code: 'NED', strength: 0.90, style: 'ofensivo' },
+  { id: 'USA', name: 'Estados Unidos', code: 'USA', strength: 0.82, style: 'físico' },
 ];
+
+// liga -> país (ids de COUNTRIES)
+const LEAGUE_COUNTRY = {
+  eng: 'ENG', esp: 'ESP', ita: 'ITA', ger: 'GER', fra: 'FRA',
+  por: 'POR', ned: 'NED', bra: 'BRA', mls: 'USA',
+};
 
 export const POSITION_GROUPS = ['GK', 'DF', 'MF', 'FW'];
 export const POSITIONS = ['GK', 'CB', 'LB', 'RB', 'DM', 'CM', 'AM', 'LW', 'RW', 'ST'];
@@ -323,40 +335,139 @@ function generateFreeAgents(rng, count, idStart) {
  * Gera o mundo completo de forma determinística.
  * Mesmo seed => mesmos IDs e mesmos atributos (essencial para o banco de imagens).
  */
+function stableRng(id, seed) {
+  return mulberry32((hashStr(String(id)) ^ seed) >>> 0);
+}
+
+function splitName(full) {
+  const parts = String(full).trim().split(/\s+/);
+  if (parts.length === 1) return { first: parts[0], last: parts[0] };
+  return { first: parts[0], last: parts.slice(1).join(' ') };
+}
+
+/**
+ * Mundo completo determinístico a partir dos dados reais (js/data/world.js).
+ * Mesmo seed => mesmos IDs e mesmos atributos (essencial para o banco de imagens).
+ */
 export function generateWorld(seed = WORLD_SEED) {
-  const rng = mulberry32(seed);
-  const clubs = generateClubs(rng);
-  const players = [];
-  let pid = 1;
+  const data = WORLD_DATA;
+  const leagueTier = {};
+  for (const l of data.leagues) leagueTier[l.id] = l.tier || 1;
+  const clubs = [];
+  const clubById = {};
 
-  for (const club of clubs) {
-    const slots = squadSlots(club.division);
-    // Elenco mais forte em clubes de maior reputação
-    const base = club.division === 1
-      ? 52 + Math.round((club.reputation - 52) * 0.55)   // ~52..71
-      : 44 + Math.round((club.reputation - 34) * 0.5);   // ~44..57
-    const starBoost = club.division === 1 && club.reputation > 74 ? randInt(rng, 6, 12) : 0;
-
-    slots.forEach((position, i) => {
-      let target = base + randInt(rng, -4, 6);
-      const isStar = i === 0 && starBoost > 0; // capitão/estrela
-      if (isStar) target += starBoost;
-      target = clamp(target, 38, 88);
-      const p = generatePlayer(rng, {
-        id: `p_${String(pid).padStart(4, '0')}`,
-        club, position,
-        country: club.country,
-        overallTarget: target,
-        isStar,
-      });
-      players.push(p);
-      pid++;
-    });
+  for (const c of data.clubs) {
+    const rng = stableRng(c.id, seed);
+    const country = c.league ? (LEAGUE_COUNTRY[c.league] || String(c.country || '').toUpperCase())
+      : String(c.country || 'OUT').toUpperCase();
+    const division = c.league ? (leagueTier[c.league] || 1) : 0; // 0 = contêiner, fora das ligas
+    const club = {
+      id: c.id,
+      name: c.name,
+      short: c.short || c.name.slice(0, 3).toUpperCase(),
+      country,
+      division,
+      reputation: c.reputation || 50,
+      nickname: c.nickname || '',
+      stadium: {
+        name: c.stadium?.name && c.stadium.name !== '—' ? c.stadium.name : c.name,
+        capacity: c.stadium?.capacity || 30000,
+      },
+      colors: c.colors || { primary: '#1e3a8a', secondary: '#f8fafc' },
+      budget: 0, // definido na criação da carreira
+      credit: 0,
+      board: { confidence: 65, objectives: [], firedLastSeason: false },
+      fans: { satisfaction: 60 },
+      reputationNat: Math.round((c.reputation || 50) * 0.9),
+      reputationInt: Math.round((c.reputation || 50) * 0.55),
+      titles: { league: 0, cup: 0, continental: 0 },
+      aiManager: pick(rng, FIRST_NAMES) + ' ' + pick(rng, LAST_NAMES),
+      crest: { seed: c.crest?.seed ?? (hashStr(c.id) % 100000) },
+      finances: { wageBudget: 0, lastBalance: 0 },
+      playable: !!c.playable,
+      container: !!c.container,
+      league: c.league || null,
+    };
+    clubs.push(club);
+    clubById[club.id] = club;
   }
 
-  const freeAgents = generateFreeAgents(rng, 44, pid);
-  players.push(...freeAgents);
-  pid += freeAgents.length;
+  const players = [];
+  for (const r of data.players) {
+    const rng = stableRng(r.id, seed);
+    const club = clubById[r.club] || null;
+    const { first, last } = splitName(r.name);
+    const age = r.age || 24;
+    const oa = r.oa || 50;
+    const positions = r.pos ? [r.pos] : ['CM'];
+    const secondary = (Array.isArray(r.sec) ? r.sec : []).filter((x) => x && x !== r.pos).slice(0, 3);
+    const p = {
+      id: r.id,
+      firstName: first,
+      lastName: last,
+      name: r.name,
+      shortName: r.short || r.name,
+      age,
+      nationality: r.nat || 'OUT',
+      position: positions[0],
+      secondary,
+      clubId: club ? club.id : null,
+      attrs: { ...(r.attrs || {}) },
+      discipline: 40 + (hashStr(r.id + 'd') % 58),
+      aggression: r.agr != null ? r.agr : 55,
+      potential: r.pot != null ? r.pot : Math.min(95, oa + 5),
+      foot: r.foot === 'left' || r.foot === 'Esquerdo' ? 'Esquerdo' : 'Direito',
+      height: r.h || 178,
+      weight: r.w || 74,
+      moral: 55 + (hashStr(r.id + 'm') % 31),
+      form: 50 + (hashStr(r.id + 'f') % 31),
+      experience: clamp(age * 3 + (hashStr(r.id + 'e') % 20), 5, 99),
+      fitness: 100,
+      fatigue: 0,
+      injury: null,
+      cards: { yellow: 0, red: 0 },
+      contract: {
+        years: club ? 1 + (hashStr(r.id + 'c') % 4) : 0,
+        wage: 0, // calculado em players.js
+        releaseClause: 0,
+      },
+      seasonStats: { apps: 0, goals: 0, assists: 0, yellow: 0, red: 0, minutes: 0, ratingSum: 0 },
+      career: [{ club: club ? club.name : 'Sem clube', from: Math.max(16, age - 2), to: age }],
+      history: { clubs: club ? [club.id] : [], trophies: [], topScorer: false },
+      youth: age <= 19,
+      trainingFocus: 'auto',
+      portrait: null,
+      portraitOverride: false,
+      // proveniência dos dados reais
+      src: r.src || null,
+      oaSrc: r.oaSrc || null,
+      clubSrc: r.clubSrc || null,
+      attrsSrc: r.attrsSrc || null,
+      dob: r.dob || null,
+      sofifa: r.sofifa || null,
+    };
+    p.overall = oa; // overall da fonte real (não recalculado)
+    p.value = 0;    // calculado em players.js
+    p.wage = 0;
+    players.push(p);
+  }
+
+  // reputação dos clubes jogáveis derivada dos overalls do elenco (dado real)
+  const oaSum = {};
+  const oaN = {};
+  for (const p of players) {
+    if (!p.clubId) continue;
+    oaSum[p.clubId] = (oaSum[p.clubId] || 0) + p.overall;
+    oaN[p.clubId] = (oaN[p.clubId] || 0) + 1;
+  }
+  for (const club of clubs) {
+    if (!club.playable || !oaN[club.id]) continue;
+    const avg = oaSum[club.id] / oaN[club.id];
+    const rep = clamp(Math.round(avg * 1.05), 30, 92);
+    club.reputation = rep;
+    club.reputationNat = Math.round(rep * 0.9);
+    club.reputationInt = Math.round(rep * 0.55);
+  }
 
   return { clubs, players, seed };
 }

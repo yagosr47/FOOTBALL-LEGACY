@@ -18,7 +18,7 @@ import { evaluateBoard, buildObjectives } from './clubManager.js';
 import { autoLineup } from './tactics.js';
 import { srRand } from './utils.js';
 
-export const SEASON_LENGTH = 165;
+export const SEASON_LENGTH = 300; // calendário real: até 38 rodadas + copas
 export const PRESEASON_DAYS = 14;
 
 const DAY_TRAINING = 2;    // treino semanal
@@ -96,7 +96,11 @@ export function ensureWorldSquads(state) {
   let fi = 0;
 
   for (const club of Object.values(state.clubs)) {
-    const target = club.id === state.career?.clubId ? 14 : 16;
+    // clubes não jogáveis (contêineres) não são reforçados
+    if (club.playable === false) continue;
+    // mínimo viável: sem criação de jogadores no mundo real — só livres reais;
+    // regens continuam existindo apenas quando aposentadorias encolhem o elenco.
+    const target = club.id === state.career?.clubId ? 14 : 11;
     let squad = squadOf(state, club.id);
     let guard = 0;
     while (squad.length < target && guard++ < 30) {
