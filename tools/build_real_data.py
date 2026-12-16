@@ -587,6 +587,8 @@ NATIONS = {
  'GBR':('Grã-Bretanha','🇬🇧',0.90),
  'COD':('RDC','🇨🇩',0.80),'MLI':('Mali','🇲🇱',0.82),'BFA':('Burkina Faso','🇧🇫',0.79),
  'GUI':('Guiné','🇬🇳',0.79),'GNB':('Guiné-Bissau','🇬🇼',0.74),'CPV':('Cabo Verde','🇨🇻',0.76),
+ 'DOM':('República Dominicana','🇩🇴',0.46),'LUX':('Luxemburgo','🇱🇺',0.34),
+ 'MTQ':('Martinique','🇲🇶',0.40),'COG':('Congo','🇨🇬',0.44),
  'MOZ':('Moçambique','🇲🇿',0.74),'ZAM':('Zâmbia','🇿🇲',0.76),'ZIM':('Zimbábue','🇿🇼',0.74),
  'UGA':('Uganda','🇺🇬',0.72),'KEN':('Quênia','🇰🇪',0.73),'ETH':('Etiópia','🇪🇹',0.70),
  'BDI':('Burundi','🇧🇮',0.68),'RWA':('Ruanda','🇷🇼',0.68),'TAN':('Tanzânia','🇹🇿',0.71),
@@ -1207,6 +1209,88 @@ def main():
             p['clubSrc'] = 'fifa22'
             fifa_club_applied += 1
 
+    # (g) Primeira Liga: auditoria anti-alucinação — tools/data/pt_fixes.json
+    # (gerado por tools/audit/gen_pt_fixes.mjs em world.json × wf_pt.json, 2026-12-15).
+    # Roda DEPOIS do fallback (todos com clube atribuído): remove de qualquer clube PT
+    # quem não está nos12 elencos atuais do fonte worldfootball (Squad 2026/27) — cobre
+    # também os cortados pelo cap que o fallback reatribuía —, move os que estão no fonte
+    # em outro clube, fixa os confirmados e cria os atuais ausentes (OA: modelo
+    # posicional+idade — avaliação própria do jogo; atributos: modelo da seção4).
+    # id/pos/OVR de existentes preservados.
+    ptf_path = os.path.join(D, 'pt_fixes.json')
+    if os.path.exists(ptf_path):
+        with open(ptf_path, encoding='utf-8') as fh:
+            _ptf = json.load(fh)
+        _club_by_id = {c['id']: c for c in clubs}
+        _pt_keys = {c['key'] for c in clubs if c.get('league') == 'por'}
+        _rem = set(_ptf.get('removals') or [])
+        for _id in _rem:
+            players.pop(_id, None)
+        _mv = 0
+        for _m in _ptf.get('moves') or []:
+            _p = players.get(_m['id'])
+            _cmv = _club_by_id.get(_m['club'])
+            if _p is not None and _cmv is not None:
+                _p['clubKey'] = _cmv['key']
+                _p['clubSrc'] = 'wf26'
+                _p['clubId'] = None
+                _mv += 1
+        _keep = set()
+        for _k in _ptf.get('keep') or []:
+            _kid = _k['id'] if isinstance(_k, dict) else _k
+            _p = players.get(_kid)
+            if _p is None:
+                continue
+            _ck = _club_by_id.get(_k['club']) if isinstance(_k, dict) else None
+            if _ck is not None:
+                _p['clubKey'] = _ck['key']
+            _p['clubSrc'] = 'wf26'
+            _keep.add(_kid)
+        # filtro dinâmico: qualquer jogador em clube PT fora da whitelist não está no
+        # elenco atual da fonte (vínculo FIFA22 2021/22 falso) → removido.
+        _wl = _keep | {m['id'] for m in (_ptf.get('moves') or [])}
+        _dyn = 0
+        for _k, _p in list(players.items()):
+            if _p.get('clubKey') in _pt_keys and _k not in _wl:
+                players.pop(_k)
+                _dyn += 1
+        _sec_pos_pt = {'GK': ['GK'], 'DF': ['CB'], 'MF': ['CM'], 'FW': ['ST']}
+        _add = 0
+        for _a in _ptf.get('adds') or []:
+            _c = _club_by_id.get(_a['club'])
+            if _c is None:
+                continue
+            _key = 'x' + hashlib.md5((norm(_a['name']) + '|' + norm(_a['club'])).encode()).hexdigest()[:8]
+            if _key in players:
+                continue
+            try:
+                _y, _m2, _d = int(_a['dob'][:4]), int(_a['dob'][5:7]), int(_a['dob'][8:10])
+            except Exception:
+                continue
+            _age = 2026 - _y - (1 if (_m2, _d) > (12, 15) else 0)
+            if _age < 15 or _age > 41:
+                continue
+            _sec = _a['sec']
+            _base = {'GK': 58, 'DF': 57, 'MF': 58, 'FW': 60}.get(_sec, 57)
+            if 24 <= _age <= 30:
+                _base += 2
+            elif _age < 22 or _age > 33:
+                _base -= 2
+            _oa = max(45, min(78, _base))
+            players[_key] = {
+                'id': _key,
+                'sofifa': None, 'name': _a['name'], 'shortName': _a['name'],
+                'age': _age, 'oa': _oa, 'oaSrc': 'modelo-wf26',
+                'pot': max(_oa, min(95, _oa + 6)),
+                'positions': list(_sec_pos_pt.get(_sec, ['CM'])),
+                'nation': _a.get('nation'), 'nationCode': _a.get('nat'),
+                'height': None, 'weight': None, 'foot': None, 'dob': _a['dob'],
+                'attrs': None, 'aggression': 55,
+                'clubKey': _c['key'], 'clubSrc': 'wf26', 'clubId': None, 'src': 'wf26',
+            }
+            _add += 1
+        print(f'[pt_fixes] {len(_rem)}+{_dyn} removidos, {_mv} movidos, {len(_keep)} re-verificados, {_add} criados (fonte: worldfootball Primeira Liga 2026/27)')
+
     # (f) sem avaliação: mantém quem a fonte confirmou no clube (OA documentado
     # por modelo posicional+idade) e exclui apenas quem não tem clube nem OA.
     sem_oa = [k for k, p in players.items() if p.get('oa') is None]
@@ -1271,9 +1355,10 @@ def main():
         else:
             loose.append(p)
 
-    # ordena por (oa desc, idade asc)
+    # ordena por (fonte atual primeiro, reais antes dos modelados, oa desc, idade asc)
     for k in by_club:
         by_club[k].sort(key=lambda p: (0 if p.get('clubSrc') == 'wf26' else 1,
+                                         1 if p.get('src') == 'wf26' else 0,
                                          -(p.get('oa') or 50), p.get('age') or 30))
 
     def balance(squad, cap):
@@ -1456,7 +1541,10 @@ def main():
         'nigeria ii':'NGA','germany ii':'GER','germany west':'GER','soviet union':'RUS',
         'czechoslovakia':'CZE','yugoslavia':'SRB','ussr':'RUS','west germany':'GER',
         'holland':'NED','republic of ireland ii':'IRL','northern ireland ii':'NIR',
-        'ivorycoast':'CIV','cotedivoire':'CIV','korea':'KOR','ir iran':'IRN',
+        'ivorycoast':'CIV','cotedivoire':'CIV','ivory coast':'CIV',"côte d'ivoire":'CIV',
+        'bosnia and herzegovina':'BIH','bosnia-herzegovina':'BIH','dominican republic':'DOM',
+        'luxembourg':'LUX','martinique':'MTQ','congo':'COG','republic of the congo':'COG',
+        'korea':'KOR','ir iran':'IRN',
         'brunei darussalam':'BRU','macao':'HKG','china pr ii':'CHN','pfk':'TAH',
         'st kitts and nevis':'SKN','st lucia':'LCA','st vincent and the grenadines':'VCT',
         'cape verde islands':'CPN','netherlands antilles':'CUW','serbia and montenegro':'SRB',
@@ -1469,6 +1557,7 @@ def main():
         'palau':'PLW','nauru':'NRU','marshall islands':'MHL',
     }
 
+    EN_PT_N = {norm(kk): vv for kk, vv in EN_PT.items()}
     out_players = []
     used_ids = set()
     photo_manifest = {}
@@ -1482,7 +1571,8 @@ def main():
             nat_code = p['nationCode']
         elif p.get('nation'):
             k = norm(p['nation'])
-            if k in EN_PT: nat_code = EN_PT[k]
+            if k in EN_PT_N: nat_code = EN_PT_N[k]
+            elif k in EN_PT: nat_code = EN_PT[k]
             else:
                 for code,(pt,fl,st) in NATIONS.items():
                     if norm(pt) == k: nat_code = code; break

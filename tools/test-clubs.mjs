@@ -168,7 +168,9 @@ ok(typeof st.simValue === 'number' && st.simValue > 0, 'valor do elenco (simulad
 console.log('== 8. Valores na moeda certa (referência FIFA 22 em €) ==');
 const allPlayers = Object.values(state.players);
 const withEur = allPlayers.filter((p) => p.valueEur != null);
-ok(withEur.length > 3000, `jogadores com referência FIFA 22 (${withEur.length})`);
+// limiar recalibrado em2026-12-15: os216 da Primeira Liga passaram a vir do modelo
+// próprio wf26 (sem valueEur FIFA22 — nada inventado), reduzindo a base de referência.
+ok(withEur.length > 2800, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -283,6 +285,44 @@ const rfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
 const fixBad = Object.entries(rf.fixes).filter(([id, f]) => !rfPlayerById.has(id) || rfPlayerById.get(id).name !== f.name || rfPlayerById.get(id).dob !== f.dob);
 ok(Object.keys(rf.fixes).length === 227 && fixBad.length === 0, `227 correções aplicadas íntegras (${fixBad.length} com divergência)`);
 ok((rf.removals || []).every((id) => !rfPlayerById.has(id)), 'todas as remoções do roster_fixes ausentes do mundo');
+
+console.log('== 15. Auditoria Primeira Liga: elencos = fonte worldfootball 2026/27 ==');
+const wfpt = JSON.parse(readFileSync(new URL('./data/wf_pt.json', import.meta.url), 'utf8'));
+const ptf = JSON.parse(readFileSync(new URL('./data/pt_fixes.json', import.meta.url), 'utf8'));
+const porClubs = playable.filter((c) => c.league === 'por');
+ok(porClubs.length === 12, `12 clubes jogáveis na Primeira Liga (${porClubs.length})`);
+const porPlayers = WORLD_DATA.players.filter((p) => porClubs.some((c) => c.id === p.club));
+ok(porPlayers.length === 216 && porClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos PT = 18 por clube,216 no total (${porPlayers.length})`);
+ok(porPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador PT com clube verificado pela fonte wf26');
+ok(porPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida no PT');
+// membership: name+dob do jogador ∈ fonte do PRÓPRIO clube
+const PT_KEY_BY_ID = {
+  'cl_fc-porto': 'porto', 'cl_sport-lisboa-e-benfica': 'benfica', 'cl_sporting-clube-de-portugal': 'sporting',
+  'cl_cd-santa-clara': 'santa-clara', 'cl_fc-arouca': 'arouca', 'cl_sporting-clube-de-braga': 'braga',
+  'cl_gil-vicente-fc': 'gil-vicente', 'cl_fc-famalicao': 'famalicao', 'cl_moreirense-fc': 'moreirense',
+  'cl_vitoria-guimaraes': 'vitoria', 'cl_cs-maritimo': 'maritimo', 'cl_gd-estoril-praia': 'estoril',
+};
+const ptSrc = {};
+for (const [k, rows] of Object.entries(wfpt)) {
+  if (k.startsWith('_')) continue;
+  ptSrc[k] = new Set(rows.map((r) => `${normNm(r[1])}|${r[2]}`));
+}
+const ptOutside = porPlayers.filter((p) => !(ptSrc[PT_KEY_BY_ID[p.club]] || new Set()).has(`${normNm(p.name)}|${p.dob}`));
+ok(ptOutside.length === 0, `todo jogador PT confere com a fonte do próprio clube (${ptOutside.length} fora: ${ptOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da Primeira Liga
+const ptfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((ptf.removals || []).length === 211 && ptf.removals.every((id) => !ptfPlayerById.has(id)), '211 remoções PT (vínculo2021/22) ausentes do mundo');
+ok((ptf.moves || []).length === 5 && ptf.moves.every((m) => ptfPlayerById.get(m.id)?.club === m.club), '5 moves PT no clube correto da fonte');
+ok((ptf.keep || []).length === 5 && ptf.keep.every((k) => ptfPlayerById.get(k.id)?.clubSrc === 'wf26'), '5 keeps re-verificados com clubSrc wf26');
+ok((ptf.adds || []).length === 390, `390 atuais ausentes criados a partir da fonte (${(ptf.adds || []).length})`);
+// remoções não voltam por nome (ex.: vínculos stale)
+ok(!porPlayers.some((p) => /守田|villanueva|chindri/i.test(p.name)), 'nomes stale PT (ex.:守田英正) ausentes');
+// spot-checks da fonte
+const dc = porPlayers.find((p) => p.name === 'Diogo Costa' && p.club === 'cl_fc-porto');
+ok(!!dc && dc.dob === '1999-09-19' && dc.nat === 'POR', 'Diogo Costa@Porto: nascimento/país da fonte');
+ok(!!porPlayers.find((p) => p.name === 'Chris Smalling' && p.club === 'cl_fc-porto'), 'Smalling movido Roma→Porto (fonte)');
+ok(!!porPlayers.find((p) => /Lagerbielke/i.test(p.name) && p.club === 'cl_sporting-clube-de-braga'), 'Lagerbielke movido container→Braga (fonte)');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);
