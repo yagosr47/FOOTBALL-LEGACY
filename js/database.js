@@ -372,6 +372,12 @@ export function generateWorld(seed = WORLD_SEED) {
       stadium: {
         name: c.stadium?.name && c.stadium.name !== '—' ? c.stadium.name : c.name,
         capacity: c.stadium?.capacity || 30000,
+        // fatos reais do estádio (club_facts) — capacidade real da fonte vs default de simulação
+        venueQ: c.stadium?.venueQ ?? null,
+        official: c.stadium?.official || 'sourced',
+        sourced: !!c.stadium?.sourced,
+        capacityReal: c.stadium?.capacityReal ?? null,
+        opened: c.stadium?.opened ?? null,
       },
       colors: c.colors || { primary: '#1e3a8a', secondary: '#f8fafc' },
       budget: 0, // definido na criação da carreira
@@ -445,6 +451,8 @@ export function generateWorld(seed = WORLD_SEED) {
       attrsSrc: r.attrsSrc || null,
       dob: r.dob || null,
       sofifa: r.sofifa || null,
+      valueEur: r.valueEur ?? null,   // referência FIFA 22 (€, nov/2021) — nunca inventada
+      wageEur: r.wageEur ?? null,
     };
     p.overall = oa; // overall da fonte real (não recalculado)
     p.value = 0;    // calculado em players.js

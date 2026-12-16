@@ -72,7 +72,7 @@ function leagueTableHTML(state, leagueId) {
           return `
           <tr class="${cls}">
             <td class="num ${posCls}">${r.pos}</td>
-            <td><div class="row" style="gap:8px"><span style="width:22px;height:24px;display:inline-block">${crestSVG(c)}</span> <b>${escapeHTML(c.name)}</b></div></td>
+            <td><div class="row" style="gap:8px"><span style="width:22px;height:24px;display:inline-block">${crestSVG(c)}</span> <b class="club-link" data-act="open-club" data-club="${attr(r.clubId)}">${escapeHTML(c.name)}</b></div></td>
             <td class="num"><b>${r.pts}</b></td><td class="num">${r.p}</td><td class="num">${r.w}</td><td class="num">${r.d}</td><td class="num">${r.l}</td>
             <td class="num">${r.gf}</td><td class="num">${r.ga}</td><td class="num">${r.gf - r.ga}</td>
             <td>${(r.form || []).map((f) => `<span class="chip chip--${f}" style="padding:1px 6px;font-size:10px">${f}</span>`).join('')}</td>

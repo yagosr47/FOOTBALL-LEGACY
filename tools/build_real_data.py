@@ -923,8 +923,15 @@ def main():
     def base_from_fifa(r):
         posl = primary_positions(r['player_positions'])
         nat = r['nationality_name']
+        def _euro(x):
+            try:
+                return int(float(str(x).replace(',', ''))) if str(x).strip() else None
+            except Exception:
+                return None
         return {
             'sofifa': r['sofifa_id'],
+            'valueEur': _euro(r.get('value_eur')),
+            'wageEur': _euro(r.get('wage_eur')),
             'name': r['long_name'] or r['short_name'],
             'shortName': r['short_name'],
             'age': int(r['age']) + 5 if r.get('age') else 26,   # idade em dez/2026
@@ -1464,6 +1471,8 @@ def main():
             'clubSrc': p.get('clubSrc'),
             'attrsSrc': p.get('attrsSrc', 'fifa22'),
             'sofifa': p.get('sofifa'),
+            'valueEur': p.get('valueEur'),
+            'wageEur': p.get('wageEur'),
         })
 
     # clubes finais (com contagem)
@@ -1522,6 +1531,38 @@ def main():
         stats['by_clubSrc'][p.get('clubSrc') or 'sem_clube'] = stats['by_clubSrc'].get(p.get('clubSrc') or 'sem_clube', 0) + 1
         stats['by_attrsSrc'][p.get('attrsSrc') or '—'] = stats['by_attrsSrc'].get(p.get('attrsSrc') or '—', 0) + 1
 
+    # --- dados reais de estádio (club_facts.json) -----------------------------------
+    club_facts = None
+    _cf_path = os.path.join(D, 'club_facts.json')
+    if os.path.exists(_cf_path):
+        with open(_cf_path, encoding='utf-8') as fh:
+            club_facts = json.load(fh)
+        by_cid = {c['id']: c for c in clubs}
+        _st_real = 0
+        for _cid, _f in club_facts.get('clubs', {}).items():
+            _c = by_cid.get(_cid)
+            if not _c:
+                continue
+            _v = club_facts.get('venues', {}).get(_f.get('venue') or '')
+            if not _v:
+                continue
+            _cap = _v.get('capacity')
+            _c['stadium'].update({
+                'name': _v.get('name') or '—',
+                # capacidade real quando documentada; senão mantém default de simulação
+                'capacity': _cap if isinstance(_cap, (int, float)) else 30000,
+                'capacityReal': _cap if isinstance(_cap, (int, float)) else None,
+                'sourced': True,
+                'city': _v.get('city'),
+                'opened': _v.get('opened'),
+                'photo': _v.get('photo'),
+                'venueQ': _f.get('venue'),
+                'commonName': _v.get('commonName'),
+            })
+            _st_real += 1
+        stats['stadiums_real'] = _st_real
+        stats['facts_clubs'] = sum(1 for _cid in club_facts.get('clubs', {}) if _cid in by_cid)
+
     data = {
         'meta': {
             'generated': '2026-12-15',
@@ -1535,6 +1576,9 @@ def main():
                 'openfootball football.json + openfootball/brazil (CC0) — clubes 2026/27',
                 'FBref — clubes MLS 2026',
                 'worldfootball.net — elencos reais Botafogo/Vasco/Cruzeiro (dez/2026)',
+                'Wikidata — estádios, capacidades, fundação, presidentes e técnicos (consulta 15/12/2026)',
+                'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
+                'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
             ],
             'stats': stats,
         },
@@ -1555,6 +1599,21 @@ def main():
     out_json = os.path.join(ROOT, 'js', 'data', 'world.json')
     with open(out_json, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+
+    # módulo ES com fatos reais dos clubes (fontes em _meta)
+    if club_facts:
+        out_cf = os.path.join(ROOT, 'js', 'data', 'club_facts.js')
+        with open(out_cf, 'w', encoding='utf-8') as f:
+            f.write('// GERADO POR tools/build_real_data.py a partir de tools/data/club_facts.json — NÃO EDITAR.\n')
+            f.write('export const FACTS_META = ')
+            json.dump(club_facts.get('_meta', {}), f, ensure_ascii=False, separators=(',', ':'))
+            f.write(';\nexport const CLUB_FACTS = ')
+            json.dump(club_facts.get('clubs', {}), f, ensure_ascii=False, separators=(',', ':'))
+            f.write(';\nexport const VENUES = ')
+            json.dump(club_facts.get('venues', {}), f, ensure_ascii=False, separators=(',', ':'))
+            f.write(';\nexport const CLUB_FINANCE = ')
+            json.dump(club_facts.get('finance', {}), f, ensure_ascii=False, separators=(',', ':'))
+            f.write(';\n')
 
     # relatório
     print(json.dumps(stats, ensure_ascii=False, indent=1)[:4000])
