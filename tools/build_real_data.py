@@ -1547,6 +1547,7 @@ def main():
             if not _v:
                 continue
             _cap = _v.get('capacity')
+            _vkey = str(_f.get('venue') or '')
             _c['stadium'].update({
                 'name': _v.get('name') or '—',
                 # capacidade real quando documentada; senão mantém default de simulação
@@ -1556,7 +1557,8 @@ def main():
                 'city': _v.get('city'),
                 'opened': _v.get('opened'),
                 'photo': _v.get('photo'),
-                'venueQ': _f.get('venue'),
+                # venueQ só quando é item Wikidata real (chaves slug do projeto ficam null)
+                'venueQ': _vkey if re.fullmatch(r'Q\d+', _vkey) else None,
                 'commonName': _v.get('commonName'),
             })
             _st_real += 1
@@ -1577,6 +1579,7 @@ def main():
                 'FBref — clubes MLS 2026',
                 'worldfootball.net — elencos reais Botafogo/Vasco/Cruzeiro (dez/2026)',
                 'Wikidata — estádios, capacidades, fundação, presidentes e técnicos (consulta 15/12/2026)',
+                'Lista de estádios dos clubes jogáveis — nome + capacidade (curadoria do projeto, consulta15/12/2026)',
                 'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
             ],

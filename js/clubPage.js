@@ -402,10 +402,11 @@ function stadiumTab(c, facts) {
   <div class="panel" style="flex:1;min-width:300px">
     <div class="panel__title">${escapeHTML(v.name)}${v.commonName ? ` <small>(${escapeHTML(v.commonName)})</small>` : ''}</div>
     ${photo ? `<div style="margin-bottom:10px">${photo}</div>` : ''}
-    ${row('Relação com o clube', `utilizado como <b>mandante</b> pelo ${escapeHTML(c.name)} <span class="tiny muted">(Wikidata P115 do clube → ${escapeHTML(facts.f.venue)})</span>`)}
+    ${row('Relação com o clube', `utilizado como <b>mandante</b> pelo ${escapeHTML(c.name)}${/^Q\d+$/.test(String(facts.f.venue || '')) ? ` <span class="tiny muted">(Wikidata P115 do clube → ${escapeHTML(facts.f.venue)})</span>` : ''}`)}
     ${row('Capacidade oficial', capReal != null
-      ? `${Number(capReal).toLocaleString('pt-BR')} <span class="tiny muted">(Wikidata P1083 · consulta ${escapeHTML(FACTS_META?.consulted || '—')})</span>`
+      ? `${Number(capReal).toLocaleString('pt-BR')} <span class="tiny muted">(${v.capSrc === 'stadiums_list' ? 'lista de estádios do projeto' : 'Wikidata P1083'} · consulta ${escapeHTML(FACTS_META?.sources?.stadiums?.checked || FACTS_META?.consulted || '—')})</span>`
       : `${na()} <div class="tiny muted">No jogo, a simulação usa ${Number(c.stadium?.capacity || 0).toLocaleString('pt-BR')} (padrão do jogo — não é dado oficial)</div>`)}
+    ${v.capacityNote ? `<div class="tiny muted" style="margin-top:4px">Nota de capacidade: ${escapeHTML(v.capacityNote)}</div>` : ''}
     ${row('Cidade', v.city ? escapeHTML(v.city) : na())}
     ${row('Inauguração', v.opened ? `${v.opened} <span class="tiny muted">(Wikidata P571)${v.openedNote ? ' · ' + escapeHTML(v.openedNote) : ''}</span>` : na())}
     ${row('Tipo (cobertura/estrutura)', na())}
@@ -418,8 +419,9 @@ function stadiumTab(c, facts) {
       ? row('Compartilhado com', `${shared.map(escapeHTML).join(', ')} <span class="tiny muted">(mesmo item Wikidata ${escapeHTML(facts.f.venue)} — os clubes apontam para o mesmo estádio)</span>`)
       : row('Compartilhado', `nenhum outro clube do jogo aponta para este estádio <span class="tiny muted">(verificado entre os ${Object.keys(CLUB_FACTS_COUNT)} clubes com fatos)</span>`)}
     ${v.nameNote ? `<div class="tiny muted" style="margin-top:8px">Nota do nome: ${escapeHTML(v.nameNote)}</div>` : ''}
-    ${srcLine('wikidata')}
-    <div class="tiny muted" style="margin-top:8px">Fotos: Wikimedia Commons (arquivo P18 do estádio), exibidas por hotlink — licença livre no site de origem.</div>
+    ${/^Q\d+$/.test(String(facts.f.venue || '')) ? srcLine('wikidata') : ''}
+    ${srcLine('stadiums')}
+    ${v.photo ? `<div class="tiny muted" style="margin-top:8px">Fotos: Wikimedia Commons (arquivo P18 do estádio), exibidas por hotlink — licença livre no site de origem.</div>` : ''}
   </div>
 </div>`;
 }

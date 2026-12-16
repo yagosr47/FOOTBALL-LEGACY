@@ -35,7 +35,9 @@ for (const id of factIds) {
   const v = VENUES[f.venue];
   if (!v) { ok(false, `${id}: venue ${f.venue} existe em VENUES`); continue; }
   venueLinks++;
-  if (c.stadium.venueQ !== f.venue) ok(false, `${id}: stadium.venueQ liga ao estádio correto`);
+  const isQ = /^Q\d+$/.test(String(f.venue));
+  if (isQ && c.stadium.venueQ !== f.venue) ok(false, `${id}: stadium.venueQ liga ao estádio correto`);
+  if (!isQ && c.stadium.venueQ != null) ok(false, `${id}: chave slug não pode virar venueQ`);
   if (c.stadium.name !== v.name) ok(false, `${id}: nome do estádio bate com a fonte`);
   if (c.stadium.sourced !== true) ok(false, `${id}: estádio marcado como fonteado`);
 }
@@ -60,21 +62,24 @@ ok(WORLD_DATA.clubs.filter((c) => c.playable !== false).every((c) => Number(c.st
 
 console.log('== 5. Compartilhamento de estádio (sem atribuir propriedade errada) ==');
 const byVenue = new Map();
-for (const c of WORLD_DATA.clubs) {
-  if (!c.stadium?.venueQ) continue;
-  if (!byVenue.has(c.stadium.venueQ)) byVenue.set(c.stadium.venueQ, []);
-  byVenue.get(c.stadium.venueQ).push(c.id);
+for (const [id, f] of Object.entries(CLUB_FACTS)) {
+  if (!f.venue) continue;
+  if (!byVenue.has(f.venue)) byVenue.set(f.venue, []);
+  byVenue.get(f.venue).push(id);
 }
-const sanSiro = (byVenue.get('Q133566') || []).sort();
-const maracana = (byVenue.get('Q155174') || []).sort();
-ok(JSON.stringify(sanSiro) === JSON.stringify(['cl_ac-milan', 'cl_fc-internazionale-milano']), 'San Siro: Milan + Inter (compartilhado)');
-ok(JSON.stringify(maracana) === JSON.stringify(['cl_cr-flamengo', 'cl_fluminense-fc']), 'Maracanã: Flamengo + Fluminense (compartilhado)');
-const multi = [...byVenue.entries()].filter(([, ids]) => ids.length > 1).map(([v]) => v).sort();
-ok(JSON.stringify(multi) === JSON.stringify(['Q133566', 'Q155174']), 'exatamente 2 estádios compartilhados entre clubes do jogo');
+const sharedGroups = [...byVenue.entries()].filter(([, ids]) => ids.length > 1);
+const sharedMap = Object.fromEntries(sharedGroups);
+const srt = (a) => [...(a || [])].sort();
+ok(sharedGroups.length === 3, `exatamente 3 estádios compartilhados (${sharedGroups.length})`);
+ok(JSON.stringify(srt(sharedMap.Q133566)) === JSON.stringify(['cl_ac-milan', 'cl_fc-internazionale-milano']), 'San Siro: Milan + Inter (compartilhado)');
+ok(JSON.stringify(srt(sharedMap.Q155174)) === JSON.stringify(['cl_cr-flamengo', 'cl_fluminense-fc']), 'Maracanã: Flamengo + Fluminense (compartilhado)');
+ok(JSON.stringify(srt(sharedMap.Q159884)) === JSON.stringify(['cl_as-roma', 'cl_ss-lazio']), 'Stadio Olimpico: Roma + Lazio (compartilhado)');
 const v1 = clubFactsView('cl_ac-milan');
 const v2 = clubFactsView('cl_cr-flamengo');
 ok(v1.sharedWith.includes('cl_fc-internazionale-milano'), 'visão do clube lista o sócio do estádio');
 ok(v2.sharedWith.includes('cl_fluminense-fc'), 'visão do Flamengo lista o Fluminense');
+const v3 = clubFactsView('cl_as-roma');
+ok(v3.sharedWith.includes('cl_ss-lazio'), 'visão da Roma lista a Lazio (Olimpico)');
 
 console.log('== 6. Dados financeiros com fonte, moeda e ano ==');
 const finIds = Object.keys(CLUB_FINANCE);
@@ -148,6 +153,21 @@ const cReal = worldClubs.get(RM);
 ok(cReal.stadium.name.includes('Bernabéu') && cReal.stadium.capacity === 83186, 'estádio do Real Madrid = Bernabéu 83.186 (fonte)');
 const cFla = worldClubs.get('cl_cr-flamengo');
 ok(cFla.stadium.capacity === 78838 && cFla.stadium.opened === 1950, 'Maracanã 78.838 inaugurado 1950 (fonte)');
+
+console.log('== 11. Cobertura dos 159 clubes jogáveis ==');
+const playable = WORLD_DATA.clubs.filter((c) => c.playable && !c.container);
+ok(playable.length === 159, `159 clubes jogáveis (${playable.length})`);
+ok(playable.every((c) => CLUB_FACTS[c.id]?.venue), 'todo clube jogável tem estádio documentado');
+ok(playable.every((c) => c.stadium?.sourced === true && Number(c.stadium.capacity) > 0), 'todo clube jogável com estádio fonteado e capacidade numérica');
+const spotCap = [['cl_manchester-united-fc', 74310], ['cl_borussia-dortmund', 81365], ['cl_ca-mineiro', 44892], ['cl_fc-barcelona', 105000], ['cl_se-palmeiras', 43713], ['cl_as-monaco-fc', 16360], ['cl_sao-paulo-fc', 66795]];
+const byId = new Map(WORLD_DATA.clubs.map((c) => [c.id, c]));
+ok(spotCap.every(([id, cap]) => byId.get(id)?.stadium?.capacity === cap), 'capacidades spot-check (Old Trafford, Signal Iduna, MRV, Camp Nou, Allianz Parque, Louis II, MorumBIS)');
+const bn = CLUB_FACTS['cl_fc-barcelona']?.venue;
+ok(bn && VENUES[bn]?.capacityNote?.includes('reforma'), 'nota de capacidade parcial preservada (Camp Nou)');
+ok(byId.get('cl_manchester-united-fc').stadium.venueQ === 'Q83457', 'venueQ mantém QID Wikidata quando existe');
+ok(byId.get('cl_everton-fc').stadium.venueQ === null, 'venue slug do projeto não vira venueQ');
+ok(!!CLUB_FACTS['cl_as-monaco-fc'] && !CLUB_FACTS.cl_monaco, 'fatos do Monaco no clube jogável (não no contêiner)');
+ok(Object.values(CLUB_FACTS).filter((f) => f.venue).length === 159, '159 clubes com venue nos fatos');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);
