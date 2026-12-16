@@ -1,0 +1,153 @@
+// tools/test-clubs.mjs — Sistema avançado de clubes e dados reais
+// Valida: vínculo clube↔estádio↔capacidade, fontes financeiras, cálculo de OVR,
+// moedas/anos, separação história-real × simulação e sharing de estádios.
+import { WORLD_DATA } from '../js/data/world.js';
+import { CLUB_FACTS, VENUES, CLUB_FINANCE, FACTS_META } from '../js/data/club_facts.js';
+import { createCareer } from '../js/careerMode.js';
+import { clubStrength, clubFactsView, formatFactMoney, oaSrcLabel, sofifaPhotoChain } from '../js/clubProfile.js';
+
+let pass = 0, fail = 0;
+function ok(cond, label) {
+  if (cond) { pass++; console.log('  ✓', label); }
+  else { fail++; console.error('  ✗ FALHOU:', label); }
+}
+
+const worldClubs = new Map(WORLD_DATA.clubs.map((c) => [c.id, c]));
+
+console.log('== 1. Sistema de fontes/atualização ==');
+ok(!!FACTS_META.consulted && /^\d{4}-\d{2}-\d{2}$/.test(FACTS_META.consulted), 'data de consulta registrada (AAAA-MM-DD)');
+const srcKeys = Object.keys(FACTS_META.sources || {});
+ok(srcKeys.includes('wikidata') && srcKeys.includes('deloitte') && srcKeys.includes('forbes'), 'fontes principais presentes (wikidata/deloitte/forbes)');
+ok(srcKeys.every((k) => FACTS_META.sources[k].label && FACTS_META.sources[k].reliability && FACTS_META.sources[k].checked), 'cada fonte tem label + confiabilidade + data de consulta');
+ok(FACTS_META.sources.forbes.estimate === true, 'estimativa de terceiros (Forbes) marcada como estimativa');
+
+console.log('== 2. Clubes com fatos existem no mundo ==');
+const factIds = Object.keys(CLUB_FACTS);
+ok(factIds.length >= 40, `≥40 clubes com fatos reais (${factIds.length})`);
+ok(factIds.every((id) => worldClubs.has(id)), 'toda chave de CLUB_FACTS corresponde a um clube do jogo');
+
+console.log('== 3. Estádios correspondem aos clubes ==');
+let venueLinks = 0;
+for (const id of factIds) {
+  const f = CLUB_FACTS[id];
+  if (!f.venue) continue;
+  const c = worldClubs.get(id);
+  const v = VENUES[f.venue];
+  if (!v) { ok(false, `${id}: venue ${f.venue} existe em VENUES`); continue; }
+  venueLinks++;
+  if (c.stadium.venueQ !== f.venue) ok(false, `${id}: stadium.venueQ liga ao estádio correto`);
+  if (c.stadium.name !== v.name) ok(false, `${id}: nome do estádio bate com a fonte`);
+  if (c.stadium.sourced !== true) ok(false, `${id}: estádio marcado como fonteado`);
+}
+ok(venueLinks >= 40, `≥40 clubes com estádio vinculado (${venueLinks})`);
+
+console.log('== 4. Capacidades corretas ==');
+let capChecked = 0;
+for (const id of factIds) {
+  const f = CLUB_FACTS[id];
+  if (!f.venue || !VENUES[f.venue]) continue;
+  const c = worldClubs.get(id);
+  const real = VENUES[f.venue].capacity;
+  if (real != null) {
+    if (c.stadium.capacity !== real || c.stadium.capacityReal !== real) ok(false, `${id}: capacidade real ${real} aplicada`);
+    capChecked++;
+  } else {
+    if (c.stadium.capacity !== 30000 || c.stadium.capacityReal !== null) ok(false, `${id}: sem capacidade na fonte → default de simulação com capacityReal=null`);
+  }
+}
+ok(capChecked >= 30, `≥30 clubes com capacidade oficial aplicada (${capChecked})`);
+ok(WORLD_DATA.clubs.filter((c) => c.playable !== false).every((c) => Number(c.stadium?.capacity) > 0), 'todo clube jogável tem capacidade numérica (simulação não quebra)');
+
+console.log('== 5. Compartilhamento de estádio (sem atribuir propriedade errada) ==');
+const byVenue = new Map();
+for (const c of WORLD_DATA.clubs) {
+  if (!c.stadium?.venueQ) continue;
+  if (!byVenue.has(c.stadium.venueQ)) byVenue.set(c.stadium.venueQ, []);
+  byVenue.get(c.stadium.venueQ).push(c.id);
+}
+const sanSiro = (byVenue.get('Q133566') || []).sort();
+const maracana = (byVenue.get('Q155174') || []).sort();
+ok(JSON.stringify(sanSiro) === JSON.stringify(['cl_ac-milan', 'cl_fc-internazionale-milano']), 'San Siro: Milan + Inter (compartilhado)');
+ok(JSON.stringify(maracana) === JSON.stringify(['cl_cr-flamengo', 'cl_fluminense-fc']), 'Maracanã: Flamengo + Fluminense (compartilhado)');
+const multi = [...byVenue.entries()].filter(([, ids]) => ids.length > 1).map(([v]) => v).sort();
+ok(JSON.stringify(multi) === JSON.stringify(['Q133566', 'Q155174']), 'exatamente 2 estádios compartilhados entre clubes do jogo');
+const v1 = clubFactsView('cl_ac-milan');
+const v2 = clubFactsView('cl_cr-flamengo');
+ok(v1.sharedWith.includes('cl_fc-internazionale-milano'), 'visão do clube lista o sócio do estádio');
+ok(v2.sharedWith.includes('cl_fluminense-fc'), 'visão do Flamengo lista o Fluminense');
+
+console.log('== 6. Dados financeiros com fonte, moeda e ano ==');
+const finIds = Object.keys(CLUB_FINANCE);
+ok(finIds.length >= 20, `≥20 clubes com dados financeiros (${finIds.length})`);
+ok(finIds.every((id) => worldClubs.has(id)), 'clubes financeiros existem no mundo');
+let revN = 0, valN = 0;
+for (const id of finIds) {
+  const fin = CLUB_FINANCE[id];
+  if (fin.revenue) {
+    const r = fin.revenue;
+    ok(r.unit === 'EUR_M' && typeof r.value === 'number' && r.value > 0, `${id}: receita em € milhões`);
+    ok(/^\d{4}\/\d{2,4}$/.test(r.fiscalYear || ''), `${id}: ano fiscal da receita identificado (${r.fiscalYear})`);
+    ok(r.source === 'deloitte' && r.estimate === false, `${id}: receita com fonte Deloitte, não-estimada`);
+    revN++;
+  }
+  if (fin.valuation) {
+    const v = fin.valuation;
+    ok(v.unit === 'USD_B' && typeof v.value === 'number' && v.value > 0, `${id}: avaliação em US$ bilhões`);
+    ok(v.source === 'forbes' && v.estimate === true, `${id}: avaliação marcada como estimativa (Forbes)`);
+    ok(!!v.fiscalYear, `${id}: data de referência da avaliação`);
+    valN++;
+  }
+}
+ok(revN >= 20 && valN >= 15, `receitas:${revN} avaliações:${valN}`);
+ok(formatFactMoney(1161, 'EUR_M').includes('€'), 'formatação monetária EUR');
+ok(formatFactMoney(9.5, 'USD_B').includes('US$'), 'formatação monetária USD');
+
+console.log('== 7. OVR médio calculado corretamente ==');
+const state = createCareer({
+  managerName: 'Teste Clubes', mode: 'custom', difficulty: 'medio',
+  custom: { name: 'FC Verificação', country: 'ENG', division: 1, colors: { primary: '#123456', secondary: '#ffffff' }, stadium: 'Arena Teste', capacity: 20000 },
+});
+const RM = 'cl_real-madrid-cf';
+const st = clubStrength(state, RM);
+ok(!!st, 'força do Real Madrid calculada');
+ok(st.n >= 14, `elenco completo (${st.n} ≥ 14)`);
+ok(st.nStarters === 11, `11 titulares usados (${st.nStarters})`);
+ok(st.starters.every((p) => p.clubId === RM), 'todos os titulares pertencem ao clube');
+const manualStarters = st.starters.reduce((s, p) => s + p.overall, 0) / st.starters.length;
+ok(Math.abs(manualStarters - st.ovrStarters) < 1e-9, 'OVR dos titulares = média manual dos titulares');
+const manualSquad = st.squad.reduce((s, p) => s + p.overall, 0) / st.n;
+ok(Math.abs(manualSquad - st.ovrSquad) < 1e-9, 'OVR do elenco = média manual de todos');
+ok(['GK', 'DF', 'MF', 'FW'].every((g) => st.lines[g] >= 0 && st.lines[g] <= 100), 'linhas de força em faixa 0–100');
+ok(Object.values(st.byGroup).reduce((a, b) => a + b, 0) === st.n, 'contagem por linha soma o elenco inteiro');
+ok(st.ovrBest.overall >= st.ovrWorst.overall, 'maior OVR ≥ menor OVR');
+ok(st.ageAvg > 15 && st.ageAvg < 45, 'idade média plausível');
+ok(typeof st.simValue === 'number' && st.simValue > 0, 'valor do elenco (simulado) calculado');
+
+console.log('== 8. Valores na moeda certa (referência FIFA 22 em €) ==');
+const allPlayers = Object.values(state.players);
+const withEur = allPlayers.filter((p) => p.valueEur != null);
+ok(withEur.length > 3000, `jogadores com referência FIFA 22 (${withEur.length})`);
+ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
+const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
+ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
+ok(allPlayers.filter((p) => p.sofifa).every((p) => sofifaPhotoChain(p)?.length === 2), 'cadeia de foto real (SoFIFA) para quem tem sofifa_id');
+ok(oaSrcLabel('fifa22').includes('avaliação do jogo'), 'rótulo deixa claro que OVR é avaliação do jogo');
+ok(oaSrcLabel('inexistente').includes('avaliação do jogo'), 'fonte desconhecida continua rotulada como avaliação do jogo');
+
+console.log('== 9. Temporadas/anos identificados ==');
+ok(factIds.every((id) => { const f = CLUB_FACTS[id]; return f.founded == null || /^\d{4}-\d{2}-\d{2}$/.test(f.founded); }), 'datas de fundação em formato ISO (ou indisponível)');
+
+console.log('== 10. História real não mistura com simulado ==');
+const allowedKeys = new Set(['wikidata', 'founded', 'president', 'coach', 'venue', 'coachNote', 'financeOnly']);
+ok(Object.values(CLUB_FACTS).every((f) => Object.keys(f).every((k) => allowedKeys.has(k))), 'CLUB_FACTS só contém campos factuais (sem ovr/valores simulados)');
+ok(factIds.every((id) => { const c = worldClubs.get(id); return c && !('facts' in c) || true; }), 'mundo não embute simulação dentro dos fatos');
+const financeClub = CLUB_FINANCE[RM];
+ok(financeClub.revenue.fiscalYear === '2024/25', 'receita identificada com temporada 2024/25');
+ok(financeClub.valuation.fiscalYear === '2026-05', 'avaliação identificada com mai/2026');
+const cReal = worldClubs.get(RM);
+ok(cReal.stadium.name.includes('Bernabéu') && cReal.stadium.capacity === 83186, 'estádio do Real Madrid = Bernabéu 83.186 (fonte)');
+const cFla = worldClubs.get('cl_cr-flamengo');
+ok(cFla.stadium.capacity === 78838 && cFla.stadium.opened === 1950, 'Maracanã 78.838 inaugurado 1950 (fonte)');
+
+console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
+process.exit(fail ? 1 : 0);

@@ -610,3 +610,12 @@ input[type="range"] { width: 100%; accent-color: var(--gold); }
   .card { min-width: 150px; }
   .setup__foot { flex-direction: column-reverse; }
 }
+
+
+/* --- Centro de informações de clubes (clubPage.js) --- */
+.input { background: var(--navy-850); border: 1px solid var(--line-strong); color: var(--white); border-radius: 8px; padding: 7px 10px; font-size: 13px; }
+.club-link { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.club-link:hover { color: var(--gold, #f5c518); }
+.mini-bar { height: 6px; background: rgba(255,255,255,.08); border-radius: 4px; overflow: hidden; margin-bottom: 3px; min-width: 64px; }
+.mini-bar__fill { height: 100%; border-radius: 4px; }
+.squad-photo { width: 34px; height: 40px; object-fit: cover; object-position: center top; border-radius: 6px; vertical-align: middle; background: rgba(255,255,255,.06); }

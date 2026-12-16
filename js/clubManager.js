@@ -1,5 +1,6 @@
 // js/clubManager.js — estado do clube: escudo (SVG), uniformes, estádio, metas
 import { hashStr, mulberry32, escapeHTML, attr, clamp } from './utils.js';
+import { CLUB_FINANCE } from './data/club_facts.js';
 
 /** Escudo SVG determinístico por semente do clube. */
 export function crestSVG(club) {
@@ -57,8 +58,14 @@ export function kitPatternSVG(primary, secondary, style) {
 /** Orçamento inicial conforme divisão, reputação e dificuldade. */
 export function initialBudget(club, difficulty) {
   const base = club.division === 1 ? 4_000_000 + club.reputation * 150_000 : 1_200_000 + club.reputation * 60_000;
+  // Referência inicial da carreira: usa a RECEITA REAL documentada (Deloitte, € milhões,
+  // tools/data/club_facts.json) como multiplicador LIMITADO quando disponível. É só a
+  // referência de partida — a partir daí o caixa é simulado; dados históricos reais
+  // (incluindo esta receita) nunca são alterados pelas transferências da carreira.
+  const rev = CLUB_FINANCE[club.id]?.revenue?.value;
+  const revMul = rev == null ? 1 : rev >= 600 ? 2.5 : rev >= 300 ? 2 : rev >= 150 ? 1.5 : rev >= 75 ? 1.25 : 1;
   const diffMul = { facil: 1.5, medio: 1.0, dificil: 0.7, lenda: 0.45 }[difficulty] || 1;
-  return Math.round(base * diffMul / 100_000) * 100_000;
+  return Math.round(base * revMul * diffMul / 100_000) * 100_000;
 }
 
 export function wageBudget(club) {

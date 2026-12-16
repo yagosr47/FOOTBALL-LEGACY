@@ -15,6 +15,7 @@ import { promoteYouth, releaseYouth, hireScout, fireScout } from './youthAcademy
 import { hireStaff, fireStaff } from './staff.js';
 import { openPack } from './market.js';
 import { pushNews, markAllRead, unreadCount } from './news.js';
+import { oaSrcLabel } from './clubProfile.js';
 import { saveGame, listSlots, deleteSlot, exportSlot, importSlot, getPrefs, setPrefs } from './storage.js';
 import { startMatch, openSubsModal, finishLiveMatch, updateLiveDOM } from './matchView.js';
 import { previewNextMatch, advanceDay, advanceUntil, createUsersMatch, recordUsersResult, userMatchesOn, SEASON_LENGTH } from './seasonEngine.js';
@@ -660,6 +661,10 @@ function openPlayerModal(playerId) {
           ${p.youth ? '<span class="pill pill--warn">Promessa</span>' : ''}
           ${state.suspensions?.[p.id] ? '<span class="pill pill--warn">Suspenso</span>' : ''}
         </div>
+
+        <div class="stat-line"><span>Overall (avaliação do jogo)</span><b>${p.overall} <span class="tiny muted">${escapeHTML(oaSrcLabel(p.oaSrc))}</span></b></div>
+        <div class="stat-line"><span>Valor de mercado (simulado)</span><b>${formatMoney(p.value)}</b></div>
+        ${p.valueEur ? `<div class="stat-line"><span>Referência de mercado FIFA 22</span><b>${formatMoney(p.valueEur)} <span class="tiny muted">€ · nov/2021 · fonte: EA SPORTS FIFA 22</span></b></div>` : ''}
 
         <div class="attr-grid" style="margin-bottom:12px">
           ${attrs.map(([label, key]) => {
