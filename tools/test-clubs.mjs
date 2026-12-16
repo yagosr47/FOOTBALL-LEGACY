@@ -3,6 +3,8 @@
 // moedas/anos, separação história-real × simulação e sharing de estádios.
 import { WORLD_DATA } from '../js/data/world.js';
 import { CLUB_FACTS, VENUES, CLUB_FINANCE, FACTS_META } from '../js/data/club_facts.js';
+
+const playable = WORLD_DATA.clubs.filter((c) => c.playable && !c.container);
 import { createCareer } from '../js/careerMode.js';
 import { clubStrength, clubFactsView, formatFactMoney, oaSrcLabel, sofifaPhotoChain } from '../js/clubProfile.js';
 
@@ -81,31 +83,65 @@ ok(v2.sharedWith.includes('cl_fluminense-fc'), 'visão do Flamengo lista o Flumi
 const v3 = clubFactsView('cl_as-roma');
 ok(v3.sharedWith.includes('cl_ss-lazio'), 'visão da Roma lista a Lazio (Olimpico)');
 
-console.log('== 6. Dados financeiros com fonte, moeda e ano ==');
+console.log('== 6. Dados financeiros com fonte, moeda, ano fiscal e estimativa ==');
+const REV_SOURCES = new Set(['deloitte', 'deloitte2025', 'sportsvalue', 'club_reports', 'forbes_mls']);
+const VAL_SOURCES = new Set(['forbes', 'forbes_mls', 'sportsvalue', 'footballbenchmark']);
+const REV_UNITS = new Set(['EUR_M', 'USD_M']);
+const VAL_UNITS = new Set(['USD_B', 'EUR_M']);
 const finIds = Object.keys(CLUB_FINANCE);
-ok(finIds.length >= 20, `≥20 clubes com dados financeiros (${finIds.length})`);
-ok(finIds.every((id) => worldClubs.has(id)), 'clubes financeiros existem no mundo');
-let revN = 0, valN = 0;
-for (const id of finIds) {
-  const fin = CLUB_FINANCE[id];
-  if (fin.revenue) {
-    const r = fin.revenue;
-    ok(r.unit === 'EUR_M' && typeof r.value === 'number' && r.value > 0, `${id}: receita em € milhões`);
-    ok(/^\d{4}\/\d{2,4}$/.test(r.fiscalYear || ''), `${id}: ano fiscal da receita identificado (${r.fiscalYear})`);
-    ok(r.source === 'deloitte' && r.estimate === false, `${id}: receita com fonte Deloitte, não-estimada`);
-    revN++;
+ok(finIds.length === 159, `finance cobre os 159 jogáveis (tem ${finIds.length})`);
+ok(playable.every((c) => CLUB_FINANCE[c.id]), 'todo clube jogável com entrada financeira');
+ok(playable.every((c) => typeof CLUB_FINANCE[c.id].lists === 'string' && CLUB_FINANCE[c.id].lists.length > 10), 'participação em listas preenchida para os 159');
+let revCount = 0;
+let valCount = 0;
+for (const c of playable) {
+  const f = CLUB_FINANCE[c.id] || {};
+  const rev = f.revenue;
+  if (rev) {
+    revCount++;
+    ok(REV_UNITS.has(rev.unit), `${c.name}: receita em moeda conhecida (${rev.unit})`);
+    ok(typeof rev.value === 'number' && rev.value > 0, `${c.name}: receita com valor numérico`);
+    ok(/^\d{4}(\/\d{2,4})?$/.test(rev.fiscalYear), `${c.name}: ano fiscal da receita identificado (${rev.fiscalYear})`);
+    ok(REV_SOURCES.has(rev.source), `${c.name}: receita com fonte documentada (${rev.source})`);
+    ok(rev.estimate === true || rev.estimate === false, `${c.name}: receita marcada como estimativa ou não`);
+    if (rev.breakdown) {
+      const sum = rev.breakdown.broadcast + rev.breakdown.matchday + rev.breakdown.commercial;
+      ok(Math.abs(sum - rev.value) <= 0.6, `${c.name}: soma transmissão+bilheteria+comercial ≈ receita (Δ ${(Math.abs(sum - rev.value)).toFixed(2)})`);
+    }
+  } else {
+    ok(true, `${c.name}: sem receita — "Informação não disponível" (nada inventado)`);
   }
-  if (fin.valuation) {
-    const v = fin.valuation;
-    ok(v.unit === 'USD_B' && typeof v.value === 'number' && v.value > 0, `${id}: avaliação em US$ bilhões`);
-    ok(v.source === 'forbes' && v.estimate === true, `${id}: avaliação marcada como estimativa (Forbes)`);
-    ok(!!v.fiscalYear, `${id}: data de referência da avaliação`);
-    valN++;
+  const val = f.valuation;
+  if (val) {
+    valCount++;
+    ok(VAL_UNITS.has(val.unit), `${c.name}: avaliação em moeda conhecida (${val.unit})`);
+    ok(typeof val.value === 'number' && val.value > 0, `${c.name}: avaliação com valor numérico`);
+    ok(VAL_SOURCES.has(val.source), `${c.name}: avaliação com fonte documentada (${val.source})`);
+    ok(val.estimate === true, `${c.name}: avaliação marcada como estimativa`);
+    ok(typeof val.fiscalYear === 'string' && val.fiscalYear.length > 0, `${c.name}: avaliação com data de referência (${val.fiscalYear})`);
   }
 }
-ok(revN >= 20 && valN >= 15, `receitas:${revN} avaliações:${valN}`);
-ok(formatFactMoney(1161, 'EUR_M').includes('€'), 'formatação monetária EUR');
-ok(formatFactMoney(9.5, 'USD_B').includes('US$'), 'formatação monetária USD');
+ok(revCount >= 60, `receitas documentadas nos jogáveis: ${revCount}`);
+ok(valCount >= 40, `avaliações documentadas nos jogáveis: ${valCount}`);
+ok(!playable.some((c) => CLUB_FINANCE[c.id]?.profit != null || CLUB_FINANCE[c.id]?.debt != null), 'Receita ≠ lucro (nenhum lucro/dívida inventado)');
+// Spot-checks da lista do usuário (15/12/2026) — inclusive onde o jogo mantém edição mais recente
+const fRev = (id) => CLUB_FINANCE[id]?.revenue;
+const fVal = (id) => CLUB_FINANCE[id]?.valuation;
+ok(fRev('cl_real-madrid-cf')?.value === 1161 && fRev('cl_real-madrid-cf')?.fiscalYear === '2024/25' && fRev('cl_real-madrid-cf')?.source === 'deloitte', 'RM mantém Deloitte Money League 2026 (€1.161M, 2024/25) — edição mais recente');
+ok(fVal('cl_inter-miami')?.value === 1.35 && fVal('cl_inter-miami')?.fiscalYear === '2026-05', 'Inter Miami mantém Forbes mai/2026 (US$1,35 bi) — edição mais recente');
+ok(fRev('cl_cr-flamengo')?.value === 331.3 && fRev('cl_cr-flamengo')?.source === 'sportsvalue' && fRev('cl_cr-flamengo')?.fiscalYear === '2025', 'Flamengo: Sports Value exercício 2025 (€331,3M)');
+ok(fRev('cl_cr-flamengo')?.note?.includes('202,7'), 'nota do Flamengo preserva o valor da Deloitte (€202,7M)');
+ok(fRev('cl_olympique-lyonnais')?.value === 264.1 && fRev('cl_olympique-lyonnais')?.source === 'deloitte2025' && fRev('cl_olympique-lyonnais')?.fiscalYear === '2023/24', 'Lyon: Deloitte edição 2025 (€264,1M, 2023/24)');
+ok(fRev('cl_psv')?.value === 158 && fRev('cl_psv')?.source === 'club_reports' && fRev('cl_psv')?.fiscalYear === '2025/26', 'PSV: relatório oficial (superior a €158M, 2025/26)');
+ok(fRev('cl_vfb-stuttgart')?.breakdown?.broadcast === 120.5 && fRev('cl_vfb-stuttgart')?.breakdown?.commercial === 105.6, 'Stuttgart: receita por segmento (120,5/70,2/105,6)');
+ok(fVal('cl_brighton-hove-albion-fc')?.value === 0.91 && fVal('cl_brighton-hove-albion-fc')?.fiscalYear === '2026-05', 'Brighton: avaliação Forbes 2026 (US$0,91 bi)');
+ok(fVal('cl_botafogo-fr')?.value === 0.569 && fVal('cl_botafogo-fr')?.fiscalYear === '2026-12' && fVal('cl_botafogo-fr')?.source === 'sportsvalue', 'Botafogo: Sports Value dez/2026 (US$569M)');
+ok(fRev('cl_atlanta-united')?.unit === 'USD_M' && fRev('cl_atlanta-united')?.estimate === true && fRev('cl_atlanta-united')?.fiscalYear === '2024', 'Atlanta: receita Forbes em US$ milhões marcada como estimativa');
+ok(fRev('cl_chapecoense-af')?.value === 6.8 && fRev('cl_chapecoense-af')?.note?.includes('5,3'), 'Chapecoense: Sports Value + nota da receita operacional (€5,3M)');
+ok(CLUB_FINANCE['cl_sevilla-fc']?.lists?.includes('edição 2025'), 'Sevilla: histórico Deloitte registrado em listas');
+ok(CLUB_FINANCE['cl_afc-ajax']?.lists?.includes('31º'), 'Ajax: Football Benchmark 2026 (31º)');
+ok(CLUB_FINANCE['cl_sporting-clube-de-portugal']?.revenue?.note?.includes('2024/25'), 'Sporting: ressalva do balanço preservada na nota');
+console.log(`   finance: ${finIds.length} clubes, ${revCount} receitas, ${valCount} avaliações`);
 
 console.log('== 7. OVR médio calculado corretamente ==');
 const state = createCareer({
@@ -155,7 +191,6 @@ const cFla = worldClubs.get('cl_cr-flamengo');
 ok(cFla.stadium.capacity === 78838 && cFla.stadium.opened === 1950, 'Maracanã 78.838 inaugurado 1950 (fonte)');
 
 console.log('== 11. Cobertura dos 159 clubes jogáveis ==');
-const playable = WORLD_DATA.clubs.filter((c) => c.playable && !c.container);
 ok(playable.length === 159, `159 clubes jogáveis (${playable.length})`);
 ok(playable.every((c) => CLUB_FACTS[c.id]?.venue), 'todo clube jogável tem estádio documentado');
 ok(playable.every((c) => c.stadium?.sourced === true && Number(c.stadium.capacity) > 0), 'todo clube jogável com estádio fonteado e capacidade numérica');

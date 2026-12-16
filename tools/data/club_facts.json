@@ -42,6 +42,33 @@
         "label": "Presidentes (ou cargo equivalente: Chairman/CEO/proprietário) e técnicos atuais dos clubes jogáveis — curadoria do projeto (lista fornecida em 15/12/2026)",
         "reliability": "média-alta — manual; transições, interinos e cargos vagos preservados no texto. Eredivisie: últimos registros confirmados da base histórica, sujeitos a trocas na temporada 2026/27",
         "checked": "2026-12-15"
+      },
+      "deloitte2025": {
+        "label": "Deloitte Football Money League 2025 — exercício fiscal 2023/24 (edição usada quando a lista não traz a edição 2026)",
+        "reliability": "alta — relatório público da Deloitte",
+        "checked": "2026-12-15"
+      },
+      "sportsvalue": {
+        "label": "Sports Value (Finanças/Valuation TOP Clubes Brasileiros) + EY Brasil — exercício fiscal 2025 em R$ convertidos a € pela cotação média anual do BCE (€1 = R$6,3072); valuation dez/2026 (~R$5,04/US$1)",
+        "reliability": "média — estudos setoriais; valuation é estimativa de terceiros",
+        "checked": "2026-12-15"
+      },
+      "club_reports": {
+        "label": "Balanços/relatórios oficiais dos clubes — Eredivisie (KNVB, exercício 2025/26) e SAD Sporting (2025/26)",
+        "reliability": "média-alta — demonstrativos oficiais dos clubes",
+        "checked": "2026-12-15"
+      },
+      "footballbenchmark": {
+        "label": "Football Benchmark – The European Elite 2026 (valuation em €)",
+        "reliability": "média — estimativa de terceiros",
+        "estimate": true,
+        "checked": "2026-12-15"
+      },
+      "forbes_mls": {
+        "label": "Forbes – Most Valuable Soccer Teams / Most Valuable MLS Teams, edição maio/2025 (receitas: exercício fiscal 2024; valuation: maio/2025)",
+        "reliability": "média — estimativas de terceiros",
+        "estimate": true,
+        "checked": "2026-12-15"
       }
     }
   },
@@ -2470,7 +2497,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League (1º lugar na edição 2025) e Forbes Most Valuable Soccer Teams (1º lugar)"
     },
     "cl_fc-barcelona": {
       "revenue": {
@@ -2492,7 +2520,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League (6º lugar na edição 2025) e Forbes Most Valuable Soccer Teams (3º lugar)"
     },
     "cl_fc-bayern-munchen": {
       "revenue": {
@@ -2514,7 +2543,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (3º lugar) e Forbes Most Valuable Soccer Teams 2026 (6º lugar)"
     },
     "cl_paris-saint-germain-fc": {
       "revenue": {
@@ -2536,7 +2566,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League (3º lugar na edição 2025) e Forbes Most Valuable Soccer Teams (7º lugar)"
     },
     "cl_liverpool-fc": {
       "revenue": {
@@ -2558,7 +2589,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (5º lugar — 1º clube inglês) e Forbes Most Valuable Soccer Teams 2026 (4º lugar)"
     },
     "cl_manchester-city-fc": {
       "revenue": {
@@ -2580,7 +2612,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (6º lugar) e Forbes Most Valuable Soccer Teams 2026 (7º lugar)"
     },
     "cl_arsenal-fc": {
       "revenue": {
@@ -2602,7 +2635,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (7º lugar) e Forbes Most Valuable Soccer Teams 2026 (8º lugar)"
     },
     "cl_manchester-united-fc": {
       "revenue": {
@@ -2624,7 +2658,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (8º lugar) e Forbes Most Valuable Soccer Teams 2026 (3º lugar)"
     },
     "cl_tottenham-hotspur-fc": {
       "revenue": {
@@ -2646,7 +2681,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (9º lugar) e Forbes Most Valuable Soccer Teams 2026 (10º lugar)"
     },
     "cl_chelsea-fc": {
       "revenue": {
@@ -2668,7 +2704,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (10º lugar) e Forbes Most Valuable Soccer Teams 2026 (9º lugar)"
     },
     "cl_fc-internazionale-milano": {
       "revenue": {
@@ -2690,7 +2727,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (11º lugar) e Forbes Most Valuable Soccer Teams 2026 (15º lugar)"
     },
     "cl_borussia-dortmund": {
       "revenue": {
@@ -2712,7 +2750,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (12º lugar) e Forbes Most Valuable Soccer Teams 2026 (13º lugar)"
     },
     "cl_club-atletico-de-madrid": {
       "revenue": {
@@ -2734,7 +2773,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League (12º lugar na edição 2025) e Forbes Most Valuable Soccer Teams (13º lugar)"
     },
     "cl_aston-villa-fc": {
       "revenue": {
@@ -2756,7 +2796,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (14º lugar) e Forbes Most Valuable Soccer Teams 2026 (16º lugar)"
     },
     "cl_ac-milan": {
       "revenue": {
@@ -2778,7 +2819,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (15º lugar) e Forbes Most Valuable Soccer Teams 2026 (14º lugar)"
     },
     "cl_juventus-fc": {
       "revenue": {
@@ -2800,7 +2842,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (16º lugar) e Forbes Most Valuable Soccer Teams 2026 (12º lugar)"
     },
     "cl_newcastle-united-fc": {
       "revenue": {
@@ -2822,7 +2865,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (17º lugar) e Forbes Most Valuable Soccer Teams 2026 (19º lugar)"
     },
     "cl_sport-lisboa-e-benfica": {
       "revenue": {
@@ -2844,7 +2888,8 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (19º lugar — único clube português no Top 20) e Forbes Most Valuable Soccer Teams 2026 (23º lugar)"
     },
     "cl_as-roma": {
       "revenue": {
@@ -2861,15 +2906,25 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
-      }
+      },
+      "lists": "Deloitte Football Money League 2026 (27º lugar) e Forbes Most Valuable Soccer Teams 2026 (24º lugar)"
     },
     "cl_cr-flamengo": {
       "revenue": {
-        "value": 202.7,
+        "value": 331.3,
         "unit": "EUR_M",
-        "fiscalYear": "2024/25",
-        "source": "deloitte",
-        "estimate": false
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 2.089,5 milhões, recorde histórico no futebol brasileiro; na metodologia padronizada da Deloitte (Money League 2026, temporada 2024/25) foram €202,7 milhões"
+      },
+      "lists": "29º no Deloitte Football Money League 2026 (único não europeu no Top 30 mundial; €202,7 milhões na metodologia Deloitte, temporada 2024/25),17º mais valioso do mundo (Sports Value/Forbes 2026) e1º em receita e valuation no Brasil",
+      "valuation": {
+        "value": 1.2,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
       }
     },
     "cl_olympique-de-marseille": {
@@ -2879,7 +2934,8 @@
         "fiscalYear": "2024/25",
         "source": "deloitte",
         "estimate": false
-      }
+      },
+      "lists": "Deloitte Football Money League (19º lugar na edição 2025; presença histórica em edições anteriores da Forbes)"
     },
     "cl_inter-miami": {
       "valuation": {
@@ -2889,6 +2945,15 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
+      },
+      "lists": "Forbes Most Valuable Soccer Teams (Top 30 global, edição 2025), Forbes Most Valuable MLS Teams (2º lugar) e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League",
+      "revenue": {
+        "value": 180,
+        "unit": "USD_M",
+        "fiscalYear": "2024",
+        "source": "forbes_mls",
+        "estimate": true,
+        "note": "sem balanço público auditado"
       }
     },
     "cl_la-galaxy": {
@@ -2899,7 +2964,909 @@
         "fiscalYear": "2026-05",
         "source": "forbes",
         "estimate": true
+      },
+      "lists": "Forbes Most Valuable Soccer Teams (Top 30 global, edição 2025), Forbes Most Valuable MLS Teams (3º lugar) e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League",
+      "revenue": {
+        "value": 95,
+        "unit": "USD_M",
+        "fiscalYear": "2024",
+        "source": "forbes_mls",
+        "estimate": true,
+        "note": "sem balanço público auditado"
       }
+    },
+    "cl_1-fc-koln": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_1-fc-union-berlin": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_1-fsv-mainz-05": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_bayer-04-leverkusen": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_borussia-monchengladbach": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_eintracht-frankfurt": {
+      "lists": "Deloitte Football Money League 2026 (22º lugar)",
+      "revenue": {
+        "value": 269.9,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      }
+    },
+    "cl_fc-augsburg": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_fc-schalke-04": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_hamburger-sv": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_rb-leipzig": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sc-freiburg": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sc-paderborn-07": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sv-werder-bremen": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_tsg-1899-hoffenheim": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_vfb-stuttgart": {
+      "lists": "Deloitte Football Money League 2026 (18º lugar) e Forbes Most Valuable Soccer Teams 2026 (28º lugar)",
+      "revenue": {
+        "value": 296.3,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false,
+        "breakdown": {
+          "broadcast": 120.5,
+          "matchday": 70.2,
+          "commercial": 105.6
+        }
+      },
+      "valuation": {
+        "value": 0.88,
+        "unit": "USD_B",
+        "fiscalYear": "2026-05",
+        "source": "forbes",
+        "estimate": true
+      }
+    },
+    "cl_afc-bournemouth": {
+      "lists": "Deloitte Football Money League 2026 (Top 30 — 13º clube inglês)",
+      "revenue": {
+        "value": 218.5,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      }
+    },
+    "cl_brentford-fc": {
+      "lists": "Deloitte Football Money League 2026 (Top 30 — 15º clube inglês)",
+      "revenue": {
+        "value": 206,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      }
+    },
+    "cl_brighton-hove-albion-fc": {
+      "lists": "Deloitte Football Money League 2026 (Top 30 — 10º clube inglês) e Forbes Most Valuable Soccer Teams 2026 (27º lugar)",
+      "revenue": {
+        "value": 238.7,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      },
+      "valuation": {
+        "value": 0.91,
+        "unit": "USD_B",
+        "fiscalYear": "2026-05",
+        "source": "forbes",
+        "estimate": true
+      }
+    },
+    "cl_coventry-city-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_crystal-palace-fc": {
+      "lists": "Deloitte Football Money League 2026 (Top 30 — 12º clube inglês)",
+      "revenue": {
+        "value": 232.5,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      }
+    },
+    "cl_everton-fc": {
+      "lists": "Deloitte Football Money League 2026 (Top 30 — 11º clube inglês) e Forbes Most Valuable Soccer Teams 2026 (25º lugar)",
+      "revenue": {
+        "value": 234,
+        "unit": "EUR_M",
+        "fiscalYear": "2024/25",
+        "source": "deloitte",
+        "estimate": false
+      },
+      "valuation": {
+        "value": 0.93,
+        "unit": "USD_B",
+        "fiscalYear": "2026-05",
+        "source": "forbes",
+        "estimate": true
+      }
+    },
+    "cl_fulham-fc": {
+      "lists": "Forbes Most Valuable Soccer Teams 2026 (26º lugar); fora do Top 30 da Deloitte 2026",
+      "valuation": {
+        "value": 0.92,
+        "unit": "USD_B",
+        "fiscalYear": "2026-05",
+        "source": "forbes",
+        "estimate": true
+      }
+    },
+    "cl_hull-city-afc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_ipswich-town-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_leeds-united-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_nottingham-forest-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sunderland-afc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_athletic-club": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_ca-osasuna": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_deportivo-alaves": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_elche-cf": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_getafe-cf": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_levante-ud": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_malaga-cf": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_rc-celta-de-vigo": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_rcd-espanyol-de-barcelona": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_rayo-vallecano-de-madrid": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_real-betis-balompie": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_real-sociedad-de-futbol": {
+      "lists": "Deloitte Football Money League (Top 30 na edição 2025; fora do detalhe do Top 20)"
+    },
+    "cl_sevilla-fc": {
+      "lists": "Deloitte Football Money League (presença até a edição 2024; fora do Top 30 na edição 2025)"
+    },
+    "cl_valencia-cf": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_villarreal-cf": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_aj-auxerre": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_as-monaco-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_angers-sco": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_es-troyes-ac": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_fc-lorient": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_le-havre-ac": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_lille-osc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_ogc-nice": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_olympique-lyonnais": {
+      "lists": "Deloitte Football Money League (20º lugar na edição 2025; presença histórica em edições anteriores da Forbes)",
+      "revenue": {
+        "value": 264.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2023/24",
+        "source": "deloitte2025",
+        "estimate": false
+      }
+    },
+    "cl_paris-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_rc-strasbourg-alsace": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_racing-club-de-lens": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_stade-brestois-29": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_stade-rennais-fc-1901": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_toulouse-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte e Top 30 Forbes)"
+    },
+    "cl_ac-monza": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_acf-fiorentina": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_atalanta-bc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_bologna-fc-1909": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_cagliari-calcio": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_genoa-cfc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_parma-calcio-1913": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_ss-lazio": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_ssc-napoli": {
+      "lists": "Nenhuma nos Top 30 (Deloitte 2026 e Forbes 2026); estimativa da Forbes inferior a US$ 800 milhões em 29/05/2026"
+    },
+    "cl_torino-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_us-lecce": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_us-sassuolo-calcio": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_udinese-calcio": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_venezia-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_afc-ajax": {
+      "lists": "31º lugar no Football Benchmark – The European Elite 2026; ausente do Top 20/30 do Deloitte Football Money League 2026 e do Top 30 da Forbes 2026",
+      "revenue": {
+        "value": 188.3,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      },
+      "valuation": {
+        "value": 504,
+        "unit": "EUR_M",
+        "fiscalYear": "2026",
+        "source": "footballbenchmark",
+        "estimate": true
+      }
+    },
+    "cl_az": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 56.5,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "receita operacional; em 2024/25 totalizou €91,2 milhões incluindo ganhos com transferências"
+      }
+    },
+    "cl_fc-groningen": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 29.4,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_fc-twente-65": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 48,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_fc-utrecht": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 53.8,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_feyenoord-rotterdam": {
+      "lists": "28º lugar no Football Benchmark – The European Elite 2026; ausente do Top 20/30 do Deloitte Football Money League 2026 e do Top 30 da Forbes 2026",
+      "revenue": {
+        "value": 115.2,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      },
+      "valuation": {
+        "value": 525,
+        "unit": "EUR_M",
+        "fiscalYear": "2026",
+        "source": "footballbenchmark",
+        "estimate": true
+      }
+    },
+    "cl_fortuna-sittard": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 11.7,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "receita líquida"
+      }
+    },
+    "cl_go-ahead-eagles": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 27.6,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "receita líquida operacional"
+      }
+    },
+    "cl_pec-zwolle": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 18.31,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "receita líquida operacional; totais com transferências e formação: €22,05 milhões"
+      }
+    },
+    "cl_psv": {
+      "lists": "26º lugar no Football Benchmark – The European Elite 2026 (clube mais valioso da Holanda); ausente do Top 20/30 do Deloitte Football Money League 2026 e do Top 30 da Forbes 2026",
+      "revenue": {
+        "value": 158,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "superior a €158 milhões"
+      },
+      "valuation": {
+        "value": 618,
+        "unit": "EUR_M",
+        "fiscalYear": "2026",
+        "source": "footballbenchmark",
+        "estimate": true
+      }
+    },
+    "cl_sc-cambuur-leeuwarden": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 11.8,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_sc-heerenveen": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 25.8,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_sparta-rotterdam": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 22.5,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "receita líquida operacional recorde (€22.503.401)"
+      }
+    },
+    "cl_willem-ii-tilburg": {
+      "lists": "Não figura nos rankings internacionais (Deloitte, Forbes ou Football Benchmark)",
+      "revenue": {
+        "value": 17.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false
+      }
+    },
+    "cl_cd-santa-clara": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_cs-maritimo": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_fc-arouca": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_fc-famalicao": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_fc-porto": {
+      "lists": "Deloitte Football Money League (presença em edições anteriores até 2024; fora do Top 30 nas edições 2025 e 2026)"
+    },
+    "cl_gd-estoril-praia": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_gil-vicente-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_moreirense-fc": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sporting-clube-de-braga": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_sporting-clube-de-portugal": {
+      "lists": "Nenhuma na edição atual (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)",
+      "revenue": {
+        "value": 187.7,
+        "unit": "EUR_M",
+        "fiscalYear": "2025/26",
+        "source": "club_reports",
+        "estimate": false,
+        "note": "rendimentos operacionais sem transações de plantel; em 2024/25 ficou fora do corte do Top 30 da Deloitte Money League"
+      }
+    },
+    "cl_vitoria-guimaraes": {
+      "lists": "Nenhuma (fora do Top 30 Deloitte 2026 e Top 30 Forbes 2026)"
+    },
+    "cl_botafogo-fr": {
+      "lists": "3º em receita e 8º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 220.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 1.388,4 milhões na Botafogo SAF; crescimento de 109% frente a 2024"
+      },
+      "valuation": {
+        "value": 0.569,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_ca-mineiro": {
+      "lists": "10º em receita e 5º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 106.2,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 669,8 milhões na Atlético-MG SAF"
+      },
+      "valuation": {
+        "value": 0.791,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_ca-paranaense": {
+      "lists": "15º em receita e 10º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 69.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 435,9 milhões"
+      },
+      "valuation": {
+        "value": 0.407,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_cr-vasco-da-gama": {
+      "lists": "13º em receita e 12º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 90.4,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 570,2 milhões na Vasco da Gama SAF"
+      },
+      "valuation": {
+        "value": 0.395,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_chapecoense-af": {
+      "lists": "Não figura nos rankings Sports Value TOP 30, Deloitte Football Money League ou Forbes",
+      "revenue": {
+        "value": 6.8,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "receita total (R$ 42,6 milhões); receita operacional líquida de €5,3 milhões"
+      }
+    },
+    "cl_cruzeiro-ec": {
+      "lists": "9º em receita e 6º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 107.4,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 677,2 milhões na Cruzeiro SAF"
+      },
+      "valuation": {
+        "value": 0.689,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_ec-bahia": {
+      "lists": "14º em receita e 15º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 89.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 562,2 milhões na Bahia SAF; crescimento de 88% frente a 2024"
+      },
+      "valuation": {
+        "value": 0.325,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_fluminense-fc": {
+      "lists": "5º em receita e 7º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 162.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 1.022,4 milhões; crescimento de 56% frente a 2024"
+      },
+      "valuation": {
+        "value": 0.627,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_gremio-fbpa": {
+      "lists": "7º em receita e 14º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 116.8,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 736,8 milhões"
+      },
+      "valuation": {
+        "value": 0.355,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_rb-bragantino": {
+      "lists": "12º em receita e 11º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 101,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 637,0 milhões na Red Bull Bragantino Ltda."
+      },
+      "valuation": {
+        "value": 0.401,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_sc-corinthians-paulista": {
+      "lists": "6º em receita e 3º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 154,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 971,1 milhões"
+      },
+      "valuation": {
+        "value": 0.945,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_sc-internacional": {
+      "lists": "11º em receita e 9º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 103.9,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 655,5 milhões"
+      },
+      "valuation": {
+        "value": 0.529,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_se-palmeiras": {
+      "lists": "2º em receita e 2º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 269,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 1.696,4 milhões; crescimento de 48% frente a 2024"
+      },
+      "valuation": {
+        "value": 1.02,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_santos-fc": {
+      "lists": "8º em receita e 13º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 107.6,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 678,5 milhões"
+      },
+      "valuation": {
+        "value": 0.391,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_sao-paulo-fc": {
+      "lists": "4º em receita e 4º em valuation no ranking Sports Value Brasil 2026; ausente do Top 30 Deloitte 2026 e da Forbes Global 2026",
+      "revenue": {
+        "value": 172.1,
+        "unit": "EUR_M",
+        "fiscalYear": "2025",
+        "source": "sportsvalue",
+        "estimate": false,
+        "note": "R$ 1.085,4 milhões; crescimento de 47% frente a 2024"
+      },
+      "valuation": {
+        "value": 0.809,
+        "unit": "USD_B",
+        "fiscalYear": "2026-12",
+        "source": "sportsvalue",
+        "estimate": true
+      }
+    },
+    "cl_nashville-sc": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_new-england-revolution": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_chicago-fire": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_philadelphia-union": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_columbus-crew": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_orlando-city": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_fc-cincinnati": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_red-bull-new-york": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_nycfc": {
+      "lists": "Forbes Most Valuable Soccer Teams (Top 30 global, edição 2025), Forbes Most Valuable MLS Teams (5º lugar) e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League",
+      "revenue": {
+        "value": 78,
+        "unit": "USD_M",
+        "fiscalYear": "2024",
+        "source": "forbes_mls",
+        "estimate": true,
+        "note": "sem balanço público auditado"
+      },
+      "valuation": {
+        "value": 0.875,
+        "unit": "USD_B",
+        "fiscalYear": "2025-05",
+        "source": "forbes_mls",
+        "estimate": true
+      }
+    },
+    "cl_toronto-fc": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_atlanta-united": {
+      "lists": "Forbes Most Valuable Soccer Teams (Top 30 global, edição 2025), Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League",
+      "revenue": {
+        "value": 105,
+        "unit": "USD_M",
+        "fiscalYear": "2024",
+        "source": "forbes_mls",
+        "estimate": true,
+        "note": "sem balanço público auditado"
+      },
+      "valuation": {
+        "value": 0.975,
+        "unit": "USD_B",
+        "fiscalYear": "2025-05",
+        "source": "forbes_mls",
+        "estimate": true
+      }
+    },
+    "cl_d-c-united": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_cf-montreal": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_vancouver-whitecaps": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_fc-dallas": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_sj-earthquakes": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_houston-dynamo": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_lafc": {
+      "lists": "Forbes Most Valuable Soccer Teams (Top 30 global, edição 2025), Forbes Most Valuable MLS Teams (1º lugar) e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League",
+      "revenue": {
+        "value": 150,
+        "unit": "USD_M",
+        "fiscalYear": "2024",
+        "source": "forbes_mls",
+        "estimate": true,
+        "note": "sem balanço público auditado"
+      },
+      "valuation": {
+        "value": 1.25,
+        "unit": "USD_B",
+        "fiscalYear": "2025-05",
+        "source": "forbes_mls",
+        "estimate": true
+      }
+    },
+    "cl_portland-timbers": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_seattle-sounders": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_real-salt-lake": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_minnesota-united": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_colorado-rapids": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_austin-fc": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
+    },
+    "cl_sporting-kansas-city": {
+      "lists": "Forbes Most Valuable MLS Teams e Sportico MLS Franchise Valuations; ausente do Deloitte Football Money League e do Top 30 global da Forbes"
     }
   }
 }
