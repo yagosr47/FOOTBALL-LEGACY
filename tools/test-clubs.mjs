@@ -1,6 +1,7 @@
 // tools/test-clubs.mjs — Sistema avançado de clubes e dados reais
 // Valida: vínculo clube↔estádio↔capacidade, fontes financeiras, cálculo de OVR,
 // moedas/anos, separação história-real × simulação e sharing de estádios.
+import { readFileSync } from 'node:fs';
 import { WORLD_DATA } from '../js/data/world.js';
 import { CLUB_FACTS, VENUES, CLUB_FINANCE, FACTS_META } from '../js/data/club_facts.js';
 
@@ -234,6 +235,54 @@ ok(CLUB_FACTS['cl_afc-ajax'].president.includes('Boekhorst'), 'Ajax: nova direç
 ok(CLUB_FACTS['cl_real-madrid-cf'].president === 'Florentino Pérez', 'Real Florentino mantido (confere com a lista)');
 ok(CLUB_FACTS['cl_afc-ajax'].coach.includes('último registro confirmado'), 'Eredivisie: ressalva de registro exibida no valor');
 ok(!!FACTS_META.sources.people?.checked, 'fonte people registrada com data de consulta');
+
+console.log('== 14. Auditoria anti-alucinação: nomes reais nos elencos BR ==');
+// Fontes de identidade: wf_bra_13.json (13 clubes, worldfootball Squad 2026/27),
+// wf_bra.json (Vasco/Cruzeiro/Botafogo) e wc26_squads.csv (reservas wc26 nos clubes BR).
+const normNm = (s) => String(s || '').normalize('NFKD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z\s]/g, ' ')
+  .replace(/\s+/g, ' ').trim().toLowerCase();
+const wf13 = JSON.parse(readFileSync(new URL('./data/wf_bra_13.json', import.meta.url), 'utf8'));
+const wfTrio = JSON.parse(readFileSync(new URL('./data/wf_bra.json', import.meta.url), 'utf8'));
+const wc26Names = readFileSync(new URL('./data/wc26_squads.csv', import.meta.url), 'utf8')
+  .split('\n').slice(1).filter(Boolean).map((l) => l.split(',')[1]).filter(Boolean);
+const srcNames = new Set(wc26Names.map(normNm));
+for (const [k, rows] of Object.entries(wf13)) {
+  if (k.startsWith('_')) continue;
+  for (const r of rows) srcNames.add(normNm(r[1]));
+}
+for (const [k, rows] of Object.entries(wfTrio)) {
+  if (k.startsWith('_')) continue;
+  for (const r of rows) srcNames.add(normNm(r[1]));
+}
+const braClubs = playable.filter((c) => c.league === 'bra');
+ok(braClubs.length === 16, `16 clubes jogáveis na liga brasileira (${braClubs.length})`);
+const braPlayers = WORLD_DATA.players.filter((p) => p.club && braClubs.some((c) => c.id === p.club));
+ok(braPlayers.length >= 16 * 14, `elencos BR preenchidos (${braPlayers.length} jogadores)`);
+ok(braPlayers.every((p) => p.clubSrc !== 'fifa22'), 'nenhum registro FIFA22 (fictício) restante nos clubes BR');
+const notInSource = braPlayers.filter((p) => p.clubSrc === 'wf26' && !srcNames.has(normNm(p.name)));
+ok(notInSource.length === 0, `todo jogador BR vindo de wf26 vem das fontes de elenco (${notInSource.length} fora: ${notInSource.slice(0, 3).map((p) => p.name).join(', ')})`);
+// clubSrc=wc26 no BRA =7 jogadores reais confirmados (identidade de fifa22-real/wc26; só o clube foi atualizado)
+const wc26Bra = braPlayers.filter((p) => p.clubSrc === 'wc26').map((p) => p.name).sort();
+const wc26BraExpected = ['Alan Javier Franco', 'Fabián Balbuena', 'Francis Apelete Amuzu',
+  'Jhon Fredy Duque Arias', 'Lucas Paquetá', 'Memphis Depay', 'Neymar'].sort();
+ok(JSON.stringify(wc26Bra) === JSON.stringify(wc26BraExpected), `7 jogadores wc26 no BRA = lista confirmada (${wc26Bra.join('; ')})`);
+ok(braPlayers.every((p) => !/barria/i.test(p.name)), 'Kadir Barria (inventado) removido do Botafogo');
+ok(braPlayers.every((p) => !/milazar santoso|vimieiro madeira/i.test(p.name)), 'nomes sintéticos FIFA22 ausentes (amostra São Paulo)');
+const mm = WORLD_DATA.players.find((p) => p.id === 'x41615e0b');
+ok(!!mm && mm.name === 'Gabriel Martinelli' && mm.nat === 'BRA' && mm.club === 'cl_arsenal-fc', 'FPL: Martinelli → Gabriel Martinelli (nome completo + país)');
+ok(!WORLD_DATA.players.some((p) => ['xc3a637cc', 'x5c581443'].includes(p.id)), 'duplicados FPL (Raya/B.Fernandes) removidos');
+ok(!WORLD_DATA.players.some((p) => ['p246033', 'p244363', 'p187598', 'p198640'].includes(p.id)), 'registros stale (Sosa/Fuzato/Tolói/Labyad) removidos dos clubes antigos');
+const spGk = WORLD_DATA.players.find((p) => p.id === 'p230319');
+ok(!!spGk && spGk.name === 'Rafael Monteiro' && spGk.dob === '1989-06-23' && spGk.age === 37 && spGk.pos === 'GK' && spGk.oa === 72,
+  'fix aplicado: id/pos/OVR preservados, nome/nascimento/idade da fonte');
+ok(playable.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length >= 14),
+  'todo clube jogável mantém elenco ≥ 14 após correções');
+const rf = JSON.parse(readFileSync(new URL('./data/roster_fixes.json', import.meta.url), 'utf8'));
+const rfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+const fixBad = Object.entries(rf.fixes).filter(([id, f]) => !rfPlayerById.has(id) || rfPlayerById.get(id).name !== f.name || rfPlayerById.get(id).dob !== f.dob);
+ok(Object.keys(rf.fixes).length === 227 && fixBad.length === 0, `227 correções aplicadas íntegras (${fixBad.length} com divergência)`);
+ok((rf.removals || []).every((id) => !rfPlayerById.has(id)), 'todas as remoções do roster_fixes ausentes do mundo');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

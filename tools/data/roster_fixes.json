@@ -1,0 +1,1397 @@
+{
+ "_meta": {
+  "gerado": "2026-12-15",
+  "fonte_elencos": "worldfootball.net Squad 2026 (2026/27) via tools/data/wf_bra_13.json + wf_bra.json",
+  "regra": "slots clubSrc=fifa22 dos 13 clubes BR pareados por seção (GK/DF/MF/FW), slot ordenado por oa desc × reserva real ordenada por nascimento asc (senioridade). preserva id/pos/oa/pot/attrs/short? nao — short=re nome.",
+  "mecanismo": "tools/build_real_data.py aplica este passe antes de gravar world.js/world.json | campos: name/short/dob/nation/nationCode/age; clubSrc fifa22→wf26; sofifa limpo (foto errada); id/pos/oa/pot/attrs preservados",
+  "total_fixes": 227,
+  "removals": [
+   "x1ac6581e (Kadir Barria, Botafogo — inventado no import wf26; sem reserva FW na fonte)",
+   "xc3a637cc (Raya, Arsenal — duplicado de David Raya Martin)",
+   "x5c581443 (B.Fernandes, Man Utd — duplicado de Bruno Miguel Borges Fernandes)",
+   "p246033 (Santiago Sosa, Atlanta — pessoa agora no Vasco via wf26)",
+   "p244363 (Daniel Cerântula Fuzato, Roma — pessoa agora no Vasco via wf26)",
+   "p187598 (Rafael Tolói, Atalanta — stale; fonte: São Paulo 2026 (pareamento))",
+   "p198640 (Zakaria Labyad, Ajax — stale; fonte: Corinthians 2026 (pareamento))"
+  ]
+ },
+ "fixes": {
+  "p230319": {
+   "name": "Rafael Monteiro",
+   "dob": "1989-06-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230244": {
+   "name": "Rafael Tolói",
+   "dob": "1990-10-10",
+   "nat": "ITA",
+   "nation": "Italy"
+  },
+  "p230213": {
+   "name": "Cédric",
+   "dob": "1991-08-31",
+   "nat": "POR",
+   "nation": "Portugal"
+  },
+  "p230326": {
+   "name": "Robert Arboleda",
+   "dob": "1991-10-22",
+   "nat": "ECU",
+   "nation": "Ecuador"
+  },
+  "p230217": {
+   "name": "Wendell",
+   "dob": "1993-07-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230246": {
+   "name": "Lucas Ramon",
+   "dob": "1994-03-07",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230222": {
+   "name": "Domingos Duarte",
+   "dob": "1995-03-10",
+   "nat": "POR",
+   "nation": "Portugal"
+  },
+  "p230386": {
+   "name": "Enzo Díaz",
+   "dob": "1995-12-07",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230373": {
+   "name": "Victor Sá",
+   "dob": "1994-03-27",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230370": {
+   "name": "Danielzinho",
+   "dob": "1994-11-04",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230242": {
+   "name": "Cauly",
+   "dob": "1995-09-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230385": {
+   "name": "Lucas Moura",
+   "dob": "1992-08-13",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230425": {
+   "name": "Luciano",
+   "dob": "1993-05-18",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230392": {
+   "name": "Jonathan Calleri",
+   "dob": "1993-09-23",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230432": {
+   "name": "André Silva",
+   "dob": "1997-06-03",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230456": {
+   "name": "Ferreira",
+   "dob": "1997-12-31",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230414": {
+   "name": "Artur",
+   "dob": "1998-02-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p234028": {
+   "name": "Ryan Rodrigues",
+   "dob": "2006-11-21",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230182": {
+   "name": "Marcelo Lomba",
+   "dob": "1986-12-18",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230185": {
+   "name": "Bruno Bertinato",
+   "dob": "1998-05-31",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230241": {
+   "name": "Gustavo Gómez",
+   "dob": "1993-05-06",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230371": {
+   "name": "Alexander Barboza",
+   "dob": "1995-03-16",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230229": {
+   "name": "Murilo Cerqueira",
+   "dob": "1997-03-27",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230353": {
+   "name": "Joaquín Piquerez",
+   "dob": "1998-08-24",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p236109": {
+   "name": "Bruno Fuchs",
+   "dob": "1999-04-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230282": {
+   "name": "Khellven",
+   "dob": "2001-02-25",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230248": {
+   "name": "Jefté",
+   "dob": "2003-12-21",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230269": {
+   "name": "Marlon",
+   "dob": "1995-03-27",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230239": {
+   "name": "Lucas Evangelista",
+   "dob": "1995-05-06",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236147": {
+   "name": "Andreas Pereira",
+   "dob": "1996-01-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230440": {
+   "name": "Felipe Anderson",
+   "dob": "1993-04-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230402": {
+   "name": "Jhon Arias",
+   "dob": "1997-09-21",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230427": {
+   "name": "Ramón Sosa",
+   "dob": "1999-08-31",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230501": {
+   "name": "Paulinho",
+   "dob": "2000-07-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230477": {
+   "name": "José Manuel López",
+   "dob": "2000-12-06",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230165": {
+   "name": "Hugo Souza",
+   "dob": "1999-01-31",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p233977": {
+   "name": "Kauê",
+   "dob": "2004-02-08",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230201": {
+   "name": "Gabriel Paulista",
+   "dob": "1990-11-26",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230293": {
+   "name": "André Ramalho",
+   "dob": "1992-02-16",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230254": {
+   "name": "Gustavo Henrique",
+   "dob": "1993-03-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230316": {
+   "name": "Fabrizio Angileri",
+   "dob": "1994-03-15",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230297": {
+   "name": "Hugo",
+   "dob": "1997-08-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230258": {
+   "name": "André Carrillo",
+   "dob": "1991-06-14",
+   "nat": "PER",
+   "nation": "Peru"
+  },
+  "p230364": {
+   "name": "Jesse Lingard",
+   "dob": "1992-12-15",
+   "nat": "ENG",
+   "nation": "England"
+  },
+  "p230429": {
+   "name": "Alex Santana",
+   "dob": "1995-05-13",
+   "nat": "BUL",
+   "nation": "Bulgaria"
+  },
+  "p230359": {
+   "name": "Charles",
+   "dob": "1996-06-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230380": {
+   "name": "Raniele",
+   "dob": "1996-12-31",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230351": {
+   "name": "Allan",
+   "dob": "1997-03-03",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230232": {
+   "name": "Rodrigo Garro",
+   "dob": "1998-01-04",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230436": {
+   "name": "Zakaria Labyad",
+   "dob": "1993-03-09",
+   "nat": "MAR",
+   "nation": "Morocco"
+  },
+  "p230451": {
+   "name": "Vitinho",
+   "dob": "1993-10-09",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230394": {
+   "name": "Pedro Raúl",
+   "dob": "1996-11-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230315": {
+   "name": "João Paulo",
+   "dob": "1995-06-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230379": {
+   "name": "Rodinei",
+   "dob": "1992-01-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230341": {
+   "name": "Luan Peres",
+   "dob": "1994-07-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230366": {
+   "name": "Lucas Veríssimo",
+   "dob": "1995-07-02",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230407": {
+   "name": "Hayner",
+   "dob": "1995-10-02",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230350": {
+   "name": "Zé Ivaldo",
+   "dob": "1997-02-21",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230203": {
+   "name": "Gonzalo Escobar",
+   "dob": "1997-03-16",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230214": {
+   "name": "Igor Vinicius",
+   "dob": "1997-04-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230475": {
+   "name": "Willian Arão",
+   "dob": "1992-03-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230423": {
+   "name": "João Schmidt",
+   "dob": "1993-05-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230424": {
+   "name": "Thaciano",
+   "dob": "1995-05-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230461": {
+   "name": "Christian Oliva",
+   "dob": "1996-06-01",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230464": {
+   "name": "Arthur Melo",
+   "dob": "1996-08-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p234004": {
+   "name": "Gabriel Menino",
+   "dob": "2000-09-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p234025": {
+   "name": "Hyan",
+   "dob": "2004-03-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230498": {
+   "name": "Éverton Cebolinha",
+   "dob": "1996-03-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230299": {
+   "name": "Gabriel Barbosa",
+   "dob": "1996-08-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230323": {
+   "name": "Fábio",
+   "dob": "1980-09-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230332": {
+   "name": "Vitor Eudes",
+   "dob": "1998-10-21",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230337": {
+   "name": "Thiago Silva",
+   "dob": "1984-09-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230381": {
+   "name": "Samuel Xavier",
+   "dob": "1990-06-06",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230199": {
+   "name": "Renê",
+   "dob": "1992-09-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230218": {
+   "name": "Igor Rabello",
+   "dob": "1995-04-28",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230335": {
+   "name": "Ignácio",
+   "dob": "1996-12-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230221": {
+   "name": "Guilherme Arana",
+   "dob": "1997-04-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230372": {
+   "name": "Guga",
+   "dob": "1998-08-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230271": {
+   "name": "PH Ganso",
+   "dob": "1989-10-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230234": {
+   "name": "Alisson",
+   "dob": "1993-06-25",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230466": {
+   "name": "Otávio",
+   "dob": "1994-05-04",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230530": {
+   "name": "Luciano Acosta",
+   "dob": "1994-05-31",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230278": {
+   "name": "David Terans",
+   "dob": "1994-08-11",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230247": {
+   "name": "Nonato",
+   "dob": "1998-03-03",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230273": {
+   "name": "Hércules",
+   "dob": "2000-10-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230507": {
+   "name": "Hulk",
+   "dob": "1986-07-25",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230287": {
+   "name": "Germán Cano",
+   "dob": "1988-02-02",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230324": {
+   "name": "Wéverton",
+   "dob": "1987-12-13",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p233974": {
+   "name": "Gabriel Chapecó",
+   "dob": "2000-03-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230375": {
+   "name": "Marcos Rocha",
+   "dob": "1988-12-11",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230354": {
+   "name": "Walter Kannemann",
+   "dob": "1991-03-14",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230188": {
+   "name": "João Pedro",
+   "dob": "1996-11-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230193": {
+   "name": "Marlon",
+   "dob": "1997-05-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230220": {
+   "name": "Caio Paulista",
+   "dob": "1998-05-11",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230481": {
+   "name": "Filip Krovinović",
+   "dob": "1995-08-29",
+   "nat": "CRO",
+   "nation": "Croatia"
+  },
+  "p230417": {
+   "name": "Danilo Barbosa",
+   "dob": "1996-02-28",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230468": {
+   "name": "Dodi",
+   "dob": "1996-04-17",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230259": {
+   "name": "Felipe Carballo",
+   "dob": "1996-10-04",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230482": {
+   "name": "Mathías Villasanti",
+   "dob": "1997-01-24",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230480": {
+   "name": "José Enamorado",
+   "dob": "1999-01-13",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230439": {
+   "name": "Juan Ignacio Nardoni",
+   "dob": "2002-07-14",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230503": {
+   "name": "Martin Braithwaite",
+   "dob": "1991-06-05",
+   "nat": "DEN",
+   "nation": "Denmark"
+  },
+  "p230516": {
+   "name": "Carlos Vinícius",
+   "dob": "1995-03-25",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230312": {
+   "name": "Sergio Rochet",
+   "dob": "1993-03-23",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p233999": {
+   "name": "Matheus Cunha",
+   "dob": "2001-05-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230313": {
+   "name": "Gabriel Mercado",
+   "dob": "1987-03-18",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230216": {
+   "name": "Guillermo Maripán",
+   "dob": "1994-05-06",
+   "nat": "CHI",
+   "nation": "Chile"
+  },
+  "p230212": {
+   "name": "Juninho",
+   "dob": "1995-02-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230183": {
+   "name": "Félix Torres",
+   "dob": "1997-01-11",
+   "nat": "ECU",
+   "nation": "Ecuador"
+  },
+  "p236075": {
+   "name": "Matheus Bahia",
+   "dob": "1999-08-11",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230362": {
+   "name": "Brian Aguirre",
+   "dob": "2000-07-28",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230398": {
+   "name": "Alexandro Bernabei",
+   "dob": "2000-09-24",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230431": {
+   "name": "Bruno Henrique",
+   "dob": "1989-10-21",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230437": {
+   "name": "Alan Patrick",
+   "dob": "1991-05-13",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230276": {
+   "name": "Niclas Eliasson",
+   "dob": "1995-12-07",
+   "nat": "SWE",
+   "nation": "Sweden"
+  },
+  "p230408": {
+   "name": "Ronaldo",
+   "dob": "1996-10-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230277": {
+   "name": "Paulinho",
+   "dob": "1997-01-08",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236164": {
+   "name": "Thiago Maia",
+   "dob": "1997-03-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236145": {
+   "name": "Calebe",
+   "dob": "2000-04-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230495": {
+   "name": "Antonio Sanabria",
+   "dob": "1996-03-04",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230513": {
+   "name": "Vitinho",
+   "dob": "1999-04-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230320": {
+   "name": "Léo Vieira",
+   "dob": "1990-09-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230166": {
+   "name": "Guido Herrera",
+   "dob": "1992-02-29",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230224": {
+   "name": "David Duarte",
+   "dob": "1995-01-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230339": {
+   "name": "Kanu",
+   "dob": "1997-03-07",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230198": {
+   "name": "Luciano Juba",
+   "dob": "1999-08-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230387": {
+   "name": "Marco Moreno",
+   "dob": "2001-02-20",
+   "nat": "ESP",
+   "nation": "Spain"
+  },
+  "p230196": {
+   "name": "Marcos Victor",
+   "dob": "2001-12-26",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230178": {
+   "name": "Román Gómez",
+   "dob": "2004-07-14",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230403": {
+   "name": "Pedrinho",
+   "dob": "2006-01-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230250": {
+   "name": "Éverton Ribeiro",
+   "dob": "1989-04-10",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230446": {
+   "name": "Michel Araújo",
+   "dob": "1996-09-28",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230420": {
+   "name": "Erick Luis",
+   "dob": "1997-11-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230263": {
+   "name": "Jean Lucas",
+   "dob": "1998-06-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230485": {
+   "name": "Caio Alexandre",
+   "dob": "1999-02-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230447": {
+   "name": "Nicolás Acevedo",
+   "dob": "1999-04-14",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230289": {
+   "name": "Everaldo",
+   "dob": "1991-07-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230474": {
+   "name": "Willian José",
+   "dob": "1991-11-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236191": {
+   "name": "Ademir",
+   "dob": "1995-02-16",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230170": {
+   "name": "Rafael Santos",
+   "dob": "1989-03-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230525": {
+   "name": "Anderson",
+   "dob": "1998-03-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236190": {
+   "name": "Everton",
+   "dob": "1995-04-10",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230400": {
+   "name": "Victor Caetano",
+   "dob": "1997-10-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230334": {
+   "name": "Eduardo Doma",
+   "dob": "1998-08-29",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230356": {
+   "name": "Da Silva",
+   "dob": "1999-11-16",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230228": {
+   "name": "Heitor",
+   "dob": "2000-11-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230187": {
+   "name": "Mancha",
+   "dob": "2001-02-13",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230235": {
+   "name": "Giovanni Augusto",
+   "dob": "1989-09-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230257": {
+   "name": "Camilo",
+   "dob": "1999-02-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p234017": {
+   "name": "Bruno Matias",
+   "dob": "1999-02-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230363": {
+   "name": "Rafael Carvalheira",
+   "dob": "1999-05-26",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p234005": {
+   "name": "Fernando",
+   "dob": "1999-09-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236177": {
+   "name": "Rosivan",
+   "dob": "2000-03-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230450": {
+   "name": "Max",
+   "dob": "2001-05-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236189": {
+   "name": "Kevin Ramírez",
+   "dob": "1994-04-01",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230473": {
+   "name": "Maurício Garcez",
+   "dob": "1997-03-16",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230509": {
+   "name": "Franco Rossi",
+   "dob": "2002-02-26",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230168": {
+   "name": "Tiago Volpi",
+   "dob": "1990-12-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230314": {
+   "name": "Cleiton",
+   "dob": "1997-08-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230360": {
+   "name": "Juninho Capixaba",
+   "dob": "1997-07-06",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230528": {
+   "name": "Ariel Sant'Anna",
+   "dob": "1997-09-27",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230215": {
+   "name": "Eduardo Santos",
+   "dob": "1997-11-28",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230344": {
+   "name": "Alix Vinicius",
+   "dob": "1999-11-06",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230389": {
+   "name": "Guzmán Rodríguez",
+   "dob": "2000-02-08",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230256": {
+   "name": "Gabriel",
+   "dob": "1992-07-10",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230251": {
+   "name": "Matheus Fernandes",
+   "dob": "1998-06-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230457": {
+   "name": "Ramires",
+   "dob": "2000-08-10",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230479": {
+   "name": "Lucas Barbosa",
+   "dob": "2001-02-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230281": {
+   "name": "Fabinho",
+   "dob": "2002-04-09",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236175": {
+   "name": "Caetano",
+   "dob": "2002-05-04",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230253": {
+   "name": "Bruninho",
+   "dob": "2003-03-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230294": {
+   "name": "Eduardo Sasha",
+   "dob": "1992-02-24",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230510": {
+   "name": "Fernando",
+   "dob": "1999-03-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230519": {
+   "name": "Isidro Pitta",
+   "dob": "1999-08-14",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230291": {
+   "name": "Henry Mosquera",
+   "dob": "2001-11-15",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230317": {
+   "name": "Santos",
+   "dob": "1990-03-17",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230195": {
+   "name": "Mycael Pontes",
+   "dob": "2004-03-12",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230401": {
+   "name": "Gilberto",
+   "dob": "1993-03-07",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230295": {
+   "name": "Gastón Benavídez",
+   "dob": "1995-10-23",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230529": {
+   "name": "Leo",
+   "dob": "1996-03-06",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p233982": {
+   "name": "Juan Aguirre",
+   "dob": "1996-08-29",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230333": {
+   "name": "Carlos Terán",
+   "dob": "2000-09-24",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230358": {
+   "name": "Lucas Esquivel",
+   "dob": "2001-10-14",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230526": {
+   "name": "Gilberto Leite",
+   "dob": "2005-03-27",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230274": {
+   "name": "Luiz Gustavo",
+   "dob": "1987-07-23",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230435": {
+   "name": "John Mendoza",
+   "dob": "1992-06-27",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230267": {
+   "name": "Jádson",
+   "dob": "1993-08-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230531": {
+   "name": "Lima",
+   "dob": "1995-11-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230266": {
+   "name": "Juan Camilo Portilla",
+   "dob": "1998-09-12",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230490": {
+   "name": "Alejandro García",
+   "dob": "2001-02-28",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230467": {
+   "name": "Filipinho",
+   "dob": "2001-10-18",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230497": {
+   "name": "Leozinho",
+   "dob": "1998-12-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230506": {
+   "name": "Romeo Benítez",
+   "dob": "2002-11-14",
+   "nat": "PAR",
+   "nation": "Paraguay"
+  },
+  "p230175": {
+   "name": "Éverson",
+   "dob": "1990-07-22",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230225": {
+   "name": "Vitor Hugo",
+   "dob": "1991-05-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230347": {
+   "name": "Léo Duarte",
+   "dob": "1996-07-17",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230197": {
+   "name": "Lyanco",
+   "dob": "1997-02-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230280": {
+   "name": "Ángelo Preciado",
+   "dob": "1998-02-18",
+   "nat": "ECU",
+   "nation": "Ecuador"
+  },
+  "p230230": {
+   "name": "Renan Lodi",
+   "dob": "1998-04-08",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230181": {
+   "name": "Ruan",
+   "dob": "1999-06-07",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230349": {
+   "name": "Dudu",
+   "dob": "1992-01-07",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230463": {
+   "name": "Fred",
+   "dob": "1993-03-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230453": {
+   "name": "Gustavo Scarpa",
+   "dob": "1994-01-05",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p236142": {
+   "name": "Maycon",
+   "dob": "1997-07-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230329": {
+   "name": "Alan Franco",
+   "dob": "1998-08-21",
+   "nat": "ECU",
+   "nation": "Ecuador"
+  },
+  "p230233": {
+   "name": "Igor Gomes",
+   "dob": "1999-03-17",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230459": {
+   "name": "Kevin Castaño",
+   "dob": "2000-09-29",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230384": {
+   "name": "Bernard",
+   "dob": "1992-09-08",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230524": {
+   "name": "Mateo Cassierra",
+   "dob": "1997-04-13",
+   "nat": "COL",
+   "nation": "Colombia"
+  },
+  "p230283": {
+   "name": "Tomás Cuello",
+   "dob": "2000-03-05",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230204": {
+   "name": "Agustín Rossi",
+   "dob": "1995-08-21",
+   "nat": "ARG",
+   "nation": "Argentina"
+  },
+  "p230191": {
+   "name": "Andrew Ventura",
+   "dob": "2001-07-01",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230285": {
+   "name": "Alex Sandro",
+   "dob": "1991-01-26",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230206": {
+   "name": "Danilo",
+   "dob": "1991-07-15",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230219": {
+   "name": "Guillermo Varela",
+   "dob": "1993-03-24",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p236108": {
+   "name": "Léo Ortiz",
+   "dob": "1996-01-03",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230327": {
+   "name": "Léo Pereira",
+   "dob": "1996-01-31",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230245": {
+   "name": "Ayrton Lucas",
+   "dob": "1997-06-19",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230260": {
+   "name": "Emerson Royal",
+   "dob": "1999-01-14",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230426": {
+   "name": "Jorginho",
+   "dob": "1991-12-20",
+   "nat": "ITA",
+   "nation": "Italy"
+  },
+  "p230346": {
+   "name": "Erick Pulgar",
+   "dob": "1994-01-15",
+   "nat": "CHI",
+   "nation": "Chile"
+  },
+  "p230336": {
+   "name": "Giorgian de Arrascaeta",
+   "dob": "1994-06-01",
+   "nat": "URU",
+   "nation": "Uruguay"
+  },
+  "p230286": {
+   "name": "Saúl Ñíguez",
+   "dob": "1994-11-21",
+   "nat": "ESP",
+   "nation": "Spain"
+  },
+  "p230430": {
+   "name": "Bruno Henrique",
+   "dob": "1990-12-30",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230460": {
+   "name": "Luiz Araújo",
+   "dob": "1996-06-02",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230449": {
+   "name": "Pedro",
+   "dob": "1997-06-20",
+   "nat": "BRA",
+   "nation": "Brazil"
+  },
+  "p230493": {
+   "name": "Anthony Valencia",
+   "dob": "2003-07-21",
+   "nat": "ECU",
+   "nation": "Ecuador"
+  }
+ },
+ "renames": {
+  "x41615e0b": {
+   "name": "Gabriel Martinelli",
+   "nat": "BRA"
+  }
+ },
+ "removals": [
+  "x1ac6581e",
+  "xc3a637cc",
+  "x5c581443",
+  "p246033",
+  "p244363",
+  "p187598",
+  "p198640"
+ ]
+}

@@ -1,0 +1,6037 @@
+{
+ "report": {
+  "total": 2855,
+  "perLeague": {
+   "ger": {
+    "clubs": 17,
+    "players": 306,
+    "flagged": 2
+   },
+   "eng": {
+    "clubs": 20,
+    "players": 358,
+    "flagged": 3
+   },
+   "esp": {
+    "clubs": 18,
+    "players": 324,
+    "flagged": 6
+   },
+   "fra": {
+    "clubs": 17,
+    "players": 306,
+    "flagged": 6
+   },
+   "ita": {
+    "clubs": 18,
+    "players": 322,
+    "flagged": 3
+   },
+   "ned": {
+    "clubs": 14,
+    "players": 251,
+    "flagged": 4
+   },
+   "por": {
+    "clubs": 12,
+    "players": 216,
+    "flagged": 1
+   },
+   "bra": {
+    "clubs": 16,
+    "players": 287,
+    "flagged": 132
+   },
+   "mls": {
+    "clubs": 27,
+    "players": 485,
+    "flagged": 5
+   }
+  },
+  "issues": [
+   {
+    "club": "cl_fc-schalke-04",
+    "clubName": "FC Schalke 04",
+    "league": "ger",
+    "id": "p233152",
+    "name": "板仓 晃",
+    "pos": "CB",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_vfb-stuttgart",
+    "clubName": "VfB Stuttgart",
+    "league": "ger",
+    "id": "p232487",
+    "name": "遠藤 航",
+    "pos": "DM",
+    "oa": 78,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_arsenal-fc",
+    "clubName": "Arsenal FC",
+    "league": "eng",
+    "id": "x41615e0b",
+    "name": "Gabriel Martinelli",
+    "pos": "CM",
+    "oa": 67,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_brentford-fc",
+    "clubName": "Brentford FC",
+    "league": "eng",
+    "id": "x97ecb679",
+    "name": "Thiago",
+    "pos": "ST",
+    "oa": 69,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_manchester-city-fc",
+    "clubName": "Manchester City FC",
+    "league": "eng",
+    "id": "p241461",
+    "name": "Ferran Torres García",
+    "pos": "RW",
+    "oa": 82,
+    "reasons": [
+     "dob-29-02"
+    ]
+   },
+   {
+    "club": "cl_athletic-club",
+    "clubName": "Athletic Club",
+    "league": "esp",
+    "id": "p190223",
+    "name": "Mikel Balenziaga Oruesagasti",
+    "pos": "LB",
+    "oa": 75,
+    "reasons": [
+     "dob-29-02"
+    ]
+   },
+   {
+    "club": "cl_fc-barcelona",
+    "clubName": "FC Barcelona",
+    "league": "esp",
+    "id": "p278046",
+    "name": "Pau Cubarsí",
+    "pos": "CB",
+    "oa": 86,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_rcd-espanyol-de-barcelona",
+    "clubName": "RCD Espanyol de Barcelona",
+    "league": "esp",
+    "id": "p221445",
+    "name": "武磊",
+    "pos": "ST",
+    "oa": 75,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_real-madrid-cf",
+    "clubName": "Real Madrid CF",
+    "league": "esp",
+    "id": "p240130",
+    "name": "Éder Gabriel Militão",
+    "pos": "CB",
+    "oa": 82,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_real-sociedad-de-futbol",
+    "clubName": "Real Sociedad de Fútbol",
+    "league": "esp",
+    "id": "x49e48aa9",
+    "name": "Álex Remiro",
+    "pos": "GK",
+    "oa": 56,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_real-sociedad-de-futbol",
+    "clubName": "Real Sociedad de Fútbol",
+    "league": "esp",
+    "id": "xf42ef988",
+    "name": "Ander Barrenetxea",
+    "pos": "ST",
+    "oa": 61,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_as-monaco-fc",
+    "clubName": "AS Monaco FC",
+    "league": "fra",
+    "id": "p179547",
+    "name": "Vito Mannone",
+    "pos": "GK",
+    "oa": 70,
+    "reasons": [
+     "placeholder"
+    ]
+   },
+   {
+    "club": "cl_ogc-nice",
+    "clubName": "OGC Nice",
+    "league": "fra",
+    "id": "xf43e5279",
+    "name": "Moïse Bombito",
+    "pos": "CB",
+    "oa": 57,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_paris-saint-germain-fc",
+    "clubName": "Paris Saint-Germain FC",
+    "league": "fra",
+    "id": "p264652",
+    "name": "Bradley Barcola",
+    "pos": "ST",
+    "oa": 84,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_rc-strasbourg-alsace",
+    "clubName": "RC Strasbourg Alsace",
+    "league": "fra",
+    "id": "x1800df1d",
+    "name": "Mike Penders",
+    "pos": "GK",
+    "oa": 54,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_racing-club-de-lens",
+    "clubName": "Racing Club de Lens",
+    "league": "fra",
+    "id": "xcd9ef16c",
+    "name": "Saud Abdulhamid",
+    "pos": "CB",
+    "oa": 57,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_toulouse-fc",
+    "clubName": "Toulouse FC",
+    "league": "fra",
+    "id": "p237453",
+    "name": "奥奈 武",
+    "pos": "ST",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cagliari-calcio",
+    "clubName": "Cagliari Calcio",
+    "league": "ita",
+    "id": "p199254",
+    "name": "João Pedro Geraldino dos Santos Galvão",
+    "pos": "ST",
+    "oa": 80,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_juventus-fc",
+    "clubName": "Juventus FC",
+    "league": "ita",
+    "id": "p261050",
+    "name": "Francisco Fernandes Conceição",
+    "pos": "RW",
+    "oa": 70,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_parma-calcio-1913",
+    "clubName": "Parma Calcio 1913",
+    "league": "ita",
+    "id": "x0d5f242c",
+    "name": "Zion Suzuki",
+    "pos": "GK",
+    "oa": 56,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_afc-ajax",
+    "clubName": "AFC Ajax",
+    "league": "ned",
+    "id": "x9ca97206",
+    "name": "Rayane Bounida",
+    "pos": "CM",
+    "oa": 55,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_feyenoord-rotterdam",
+    "clubName": "Feyenoord Rotterdam",
+    "league": "ned",
+    "id": "x71db1fa7",
+    "name": "Anis Hadj Moussa",
+    "pos": "ST",
+    "oa": 61,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_pec-zwolle",
+    "clubName": "PEC Zwolle",
+    "league": "ned",
+    "id": "p232599",
+    "name": "中山 雄太",
+    "pos": "DM",
+    "oa": 67,
+    "reasons": [
+     "dup-mesmo-clube:p228704"
+    ]
+   },
+   {
+    "club": "cl_psv",
+    "clubName": "PSV",
+    "league": "ned",
+    "id": "p232639",
+    "name": "堂安 律",
+    "pos": "RW",
+    "oa": 76,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sporting-clube-de-portugal",
+    "clubName": "Sporting Clube de Portugal",
+    "league": "por",
+    "id": "p244778",
+    "name": "Francisco António Machado Mota Castro Trincão",
+    "pos": "RW",
+    "oa": 76,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x9124d3c4",
+    "name": "Gabriel Batista",
+    "pos": "GK",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x26d5eb64",
+    "name": "Warleson",
+    "pos": "GK",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xe30ac2fd",
+    "name": "Arthur Chaves",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x735f1ad8",
+    "name": "Lucas Monzón",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xb55e3091",
+    "name": "Nahuel Ferraresi",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xafcc554e",
+    "name": "Cristian Medina",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x8706b721",
+    "name": "Lucas Villalba",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x408d8155",
+    "name": "Lucão",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x3d3b9349",
+    "name": "Arthur Cabral",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xaa4f2e21",
+    "name": "Danilo",
+    "pos": "ST",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x277d55f5",
+    "name": "Vitinho",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x4c778996",
+    "name": "Júnior Santos",
+    "pos": "ST",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xd0b50b76",
+    "name": "Arthur Izaque",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "xbe71168c",
+    "name": "Ezequiel Moura",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x12d733c4",
+    "name": "Iago Reis",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x6188be0b",
+    "name": "Domingos Andrade",
+    "pos": "CM",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_botafogo-fr",
+    "clubName": "Botafogo FR",
+    "league": "bra",
+    "id": "x883bcc51",
+    "name": "Kauan Lindes",
+    "pos": "CM",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230175",
+    "name": "Éverson",
+    "pos": "GK",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230197",
+    "name": "Lyanco",
+    "pos": "RB",
+    "oa": 77,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230349",
+    "name": "Dudu",
+    "pos": "DM",
+    "oa": 77,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230463",
+    "name": "Fred",
+    "pos": "AM",
+    "oa": 76,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230384",
+    "name": "Bernard",
+    "pos": "ST",
+    "oa": 77,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p236142",
+    "name": "Maycon",
+    "pos": "DM",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-mineiro",
+    "clubName": "CA Mineiro",
+    "league": "bra",
+    "id": "p230181",
+    "name": "Ruan",
+    "pos": "LB",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230317",
+    "name": "Santos",
+    "pos": "GK",
+    "oa": 76,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230401",
+    "name": "Gilberto",
+    "pos": "CB",
+    "oa": 75,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230529",
+    "name": "Leo",
+    "pos": "RB",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230497",
+    "name": "Leozinho",
+    "pos": "ST",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230267",
+    "name": "Jádson",
+    "pos": "AM",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230531",
+    "name": "Lima",
+    "pos": "DM",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ca-paranaense",
+    "clubName": "CA Paranaense",
+    "league": "bra",
+    "id": "p230467",
+    "name": "Filipinho",
+    "pos": "AM",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cr-flamengo",
+    "clubName": "CR Flamengo",
+    "league": "bra",
+    "id": "p230206",
+    "name": "Danilo",
+    "pos": "RB",
+    "oa": 78,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cr-flamengo",
+    "clubName": "CR Flamengo",
+    "league": "bra",
+    "id": "p230426",
+    "name": "Jorginho",
+    "pos": "CM",
+    "oa": 78,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cr-flamengo",
+    "clubName": "CR Flamengo",
+    "league": "bra",
+    "id": "x0808ca67",
+    "name": "Lucas Paquetá",
+    "pos": "CM",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-flamengo",
+    "clubName": "CR Flamengo",
+    "league": "bra",
+    "id": "p230449",
+    "name": "Pedro",
+    "pos": "ST",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xc4cf4b93",
+    "name": "Daniel Fuzato",
+    "pos": "GK",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x45adfd3c",
+    "name": "Pablo",
+    "pos": "GK",
+    "oa": 58,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xd2bc6636",
+    "name": "Riquelme",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xea52764e",
+    "name": "Alan Saldivia",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xd541f37f",
+    "name": "Lucas Freitas",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x3451cba8",
+    "name": "Tucuruí",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xfa67e39a",
+    "name": "Alan Lescano",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x82fc8f0f",
+    "name": "Carlos Gómez",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x24b3b328",
+    "name": "Marino Hinestroza",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x62f90023",
+    "name": "Brenner",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x975ce621",
+    "name": "Facundo Colidio",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x562e6b27",
+    "name": "Loide Augusto",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xf04cf62e",
+    "name": "Nuno Moreira",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x66d55022",
+    "name": "Claudio Spinelli",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "xc6da574c",
+    "name": "Bruno Duarte",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x911f96a5",
+    "name": "Adson",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x645edb0d",
+    "name": "Santiago Sosa",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cr-vasco-da-gama",
+    "clubName": "CR Vasco da Gama",
+    "league": "bra",
+    "id": "x9e19df70",
+    "name": "David Corrêa",
+    "pos": "ST",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p230525",
+    "name": "Anderson",
+    "pos": "GK",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p236190",
+    "name": "Everton",
+    "pos": "CB",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p230228",
+    "name": "Heitor",
+    "pos": "CB",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p230257",
+    "name": "Camilo",
+    "pos": "AM",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p234005",
+    "name": "Fernando",
+    "pos": "DM",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p230187",
+    "name": "Mancha",
+    "pos": "LB",
+    "oa": 67,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p236177",
+    "name": "Rosivan",
+    "pos": "AM",
+    "oa": 67,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_chapecoense-af",
+    "clubName": "Chapecoense AF",
+    "league": "bra",
+    "id": "p230450",
+    "name": "Max",
+    "pos": "AM",
+    "oa": 66,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x30d86e9e",
+    "name": "Vitor Lamounier",
+    "pos": "GK",
+    "oa": 56,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x62ccf58d",
+    "name": "Marcelo",
+    "pos": "GK",
+    "oa": 56,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x44a917c2",
+    "name": "João Marcelo",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xbb2c09e1",
+    "name": "Matías Viña",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x120c7b46",
+    "name": "Gabriel Rojas",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xaadf240f",
+    "name": "Fabrizio Peralta",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xd932e374",
+    "name": "Matheus Henrique",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xbe038754",
+    "name": "Kaio Jorge",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x418f767b",
+    "name": "Gabriel Pec",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x385b78a3",
+    "name": "Bruno Rodrigues",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x7c6c1496",
+    "name": "Matheus Pereira",
+    "pos": "ST",
+    "oa": 62,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x0acdc5c0",
+    "name": "Marquinhos Oliveira",
+    "pos": "ST",
+    "oa": 60,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x578806bd",
+    "name": "Gerson",
+    "pos": "CM",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xce756276",
+    "name": "Chico",
+    "pos": "ST",
+    "oa": 60,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x18131659",
+    "name": "Fabricio Bruno",
+    "pos": "CB",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "xfef0007b",
+    "name": "Felipe Morais",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x23632650",
+    "name": "Keny Arroyo",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_cruzeiro-ec",
+    "clubName": "Cruzeiro EC",
+    "league": "bra",
+    "id": "x986b6d17",
+    "name": "Kenji",
+    "pos": "ST",
+    "oa": 58,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_ec-bahia",
+    "clubName": "EC Bahia",
+    "league": "bra",
+    "id": "p230166",
+    "name": "Guido Herrera",
+    "pos": "GK",
+    "oa": 67,
+    "reasons": [
+     "dob-29-02"
+    ]
+   },
+   {
+    "club": "cl_ec-bahia",
+    "clubName": "EC Bahia",
+    "league": "bra",
+    "id": "p230403",
+    "name": "Pedrinho",
+    "pos": "CB",
+    "oa": 64,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ec-bahia",
+    "clubName": "EC Bahia",
+    "league": "bra",
+    "id": "p230339",
+    "name": "Kanu",
+    "pos": "LB",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ec-bahia",
+    "clubName": "EC Bahia",
+    "league": "bra",
+    "id": "p230289",
+    "name": "Everaldo",
+    "pos": "ST",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_ec-bahia",
+    "clubName": "EC Bahia",
+    "league": "bra",
+    "id": "p236191",
+    "name": "Ademir",
+    "pos": "ST",
+    "oa": 67,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230323",
+    "name": "Fábio",
+    "pos": "GK",
+    "oa": 75,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230199",
+    "name": "Renê",
+    "pos": "RB",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230234",
+    "name": "Alisson",
+    "pos": "DM",
+    "oa": 79,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230507",
+    "name": "Hulk",
+    "pos": "ST",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230466",
+    "name": "Otávio",
+    "pos": "AM",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230335",
+    "name": "Ignácio",
+    "pos": "LB",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230247",
+    "name": "Nonato",
+    "pos": "DM",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230372",
+    "name": "Guga",
+    "pos": "RB",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_fluminense-fc",
+    "clubName": "Fluminense FC",
+    "league": "bra",
+    "id": "p230273",
+    "name": "Hércules",
+    "pos": "AM",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_gremio-fbpa",
+    "clubName": "Grêmio FBPA",
+    "league": "bra",
+    "id": "p230324",
+    "name": "Wéverton",
+    "pos": "GK",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_gremio-fbpa",
+    "clubName": "Grêmio FBPA",
+    "league": "bra",
+    "id": "x32627767",
+    "name": "Fabián Balbuena",
+    "pos": "CB",
+    "oa": 53,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_gremio-fbpa",
+    "clubName": "Grêmio FBPA",
+    "league": "bra",
+    "id": "p230468",
+    "name": "Dodi",
+    "pos": "AM",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_gremio-fbpa",
+    "clubName": "Grêmio FBPA",
+    "league": "bra",
+    "id": "p230193",
+    "name": "Marlon",
+    "pos": "RB",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230314",
+    "name": "Cleiton",
+    "pos": "GK",
+    "oa": 69,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230256",
+    "name": "Gabriel",
+    "pos": "CM",
+    "oa": 81,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230510",
+    "name": "Fernando",
+    "pos": "LW",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230457",
+    "name": "Ramires",
+    "pos": "DM",
+    "oa": 76,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230281",
+    "name": "Fabinho",
+    "pos": "AM",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p236175",
+    "name": "Caetano",
+    "pos": "AM",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_rb-bragantino",
+    "clubName": "RB Bragantino",
+    "league": "bra",
+    "id": "p230253",
+    "name": "Bruninho",
+    "pos": "DM",
+    "oa": 69,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p233977",
+    "name": "Kauê",
+    "pos": "GK",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p230297",
+    "name": "Hugo",
+    "pos": "CB",
+    "oa": 67,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p230359",
+    "name": "Charles",
+    "pos": "CM",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p230380",
+    "name": "Raniele",
+    "pos": "AM",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p230451",
+    "name": "Vitinho",
+    "pos": "RW",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-corinthians-paulista",
+    "clubName": "SC Corinthians Paulista",
+    "league": "bra",
+    "id": "p230351",
+    "name": "Allan",
+    "pos": "CM",
+    "oa": 67,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-internacional",
+    "clubName": "SC Internacional",
+    "league": "bra",
+    "id": "p230212",
+    "name": "Juninho",
+    "pos": "CB",
+    "oa": 78,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-internacional",
+    "clubName": "SC Internacional",
+    "league": "bra",
+    "id": "p230513",
+    "name": "Vitinho",
+    "pos": "ST",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-internacional",
+    "clubName": "SC Internacional",
+    "league": "bra",
+    "id": "p230408",
+    "name": "Ronaldo",
+    "pos": "AM",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-internacional",
+    "clubName": "SC Internacional",
+    "league": "bra",
+    "id": "p230277",
+    "name": "Paulinho",
+    "pos": "AM",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sc-internacional",
+    "clubName": "SC Internacional",
+    "league": "bra",
+    "id": "p236145",
+    "name": "Calebe",
+    "pos": "DM",
+    "oa": 70,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_se-palmeiras",
+    "clubName": "SE Palmeiras",
+    "league": "bra",
+    "id": "p230282",
+    "name": "Khellven",
+    "pos": "CB",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_se-palmeiras",
+    "clubName": "SE Palmeiras",
+    "league": "bra",
+    "id": "p230269",
+    "name": "Marlon",
+    "pos": "AM",
+    "oa": 77,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_se-palmeiras",
+    "clubName": "SE Palmeiras",
+    "league": "bra",
+    "id": "p230501",
+    "name": "Paulinho",
+    "pos": "ST",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_se-palmeiras",
+    "clubName": "SE Palmeiras",
+    "league": "bra",
+    "id": "p230248",
+    "name": "Jefté",
+    "pos": "LB",
+    "oa": 71,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "p230379",
+    "name": "Rodinei",
+    "pos": "CB",
+    "oa": 77,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "p230407",
+    "name": "Hayner",
+    "pos": "CB",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "x4bf83c91",
+    "name": "Neymar",
+    "pos": "CM",
+    "oa": 55,
+    "reasons": [
+     "nome-insuficiente",
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "p230475",
+    "name": "Willian Arão",
+    "pos": "AM",
+    "oa": 76,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "p230424",
+    "name": "Thaciano",
+    "pos": "DM",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_santos-fc",
+    "clubName": "Santos FC",
+    "league": "bra",
+    "id": "p234025",
+    "name": "Hyan",
+    "pos": "AM",
+    "oa": 68,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230213",
+    "name": "Cédric",
+    "pos": "RB",
+    "oa": 75,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230242",
+    "name": "Cauly",
+    "pos": "CM",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230370",
+    "name": "Danielzinho",
+    "pos": "AM",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230425",
+    "name": "Luciano",
+    "pos": "RW",
+    "oa": 76,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230217",
+    "name": "Wendell",
+    "pos": "RB",
+    "oa": 74,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230456",
+    "name": "Ferreira",
+    "pos": "RW",
+    "oa": 73,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_sao-paulo-fc",
+    "clubName": "São Paulo FC",
+    "league": "bra",
+    "id": "p230414",
+    "name": "Artur",
+    "pos": "RW",
+    "oa": 72,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_orlando-city",
+    "clubName": "Orlando City",
+    "league": "mls",
+    "id": "xb82e8f0d",
+    "name": "Braian Ojeda",
+    "pos": "CM",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_orlando-city",
+    "clubName": "Orlando City",
+    "league": "mls",
+    "id": "p242629",
+    "name": "João Gervásio Bragança Moutinho",
+    "pos": "LB",
+    "oa": 70,
+    "reasons": [
+     "terminacao-sintetica-revisar"
+    ]
+   },
+   {
+    "club": "cl_toronto-fc",
+    "clubName": "Toronto FC",
+    "league": "mls",
+    "id": "p231979",
+    "name": "遠藤 翼",
+    "pos": "RW",
+    "oa": 64,
+    "reasons": [
+     "nome-insuficiente"
+    ]
+   },
+   {
+    "club": "cl_minnesota-united",
+    "clubName": "Minnesota United",
+    "league": "mls",
+    "id": "x16068604",
+    "name": "Carlos Harvey",
+    "pos": "CM",
+    "oa": 59,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   },
+   {
+    "club": "cl_minnesota-united",
+    "clubName": "Minnesota United",
+    "league": "mls",
+    "id": "xb86dc722",
+    "name": "James Rodríguez",
+    "pos": "CM",
+    "oa": 55,
+    "reasons": [
+     "atributos-modelo"
+    ]
+   }
+  ],
+  "clubs": [
+   {
+    "id": "cl_1-fc-koln",
+    "name": "1. FC Köln",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_1-fc-union-berlin",
+    "name": "1. FC Union Berlin",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_1-fsv-mainz-05",
+    "name": "1. FSV Mainz 05",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_bayer-04-leverkusen",
+    "name": "Bayer 04 Leverkusen",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_borussia-dortmund",
+    "name": "Borussia Dortmund",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_borussia-monchengladbach",
+    "name": "Borussia Mönchengladbach",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_eintracht-frankfurt",
+    "name": "Eintracht Frankfurt",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-augsburg",
+    "name": "FC Augsburg",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-bayern-munchen",
+    "name": "FC Bayern München",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-schalke-04",
+    "name": "FC Schalke 04",
+    "league": "ger",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p233152",
+      "name": "板仓 晃",
+      "pos": "CB",
+      "oa": 74,
+      "age": 29,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_hamburger-sv",
+    "name": "Hamburger SV",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_rb-leipzig",
+    "name": "RB Leipzig",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sc-freiburg",
+    "name": "SC Freiburg",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sc-paderborn-07",
+    "name": "SC Paderborn 07",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sv-werder-bremen",
+    "name": "SV Werder Bremen",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_tsg-1899-hoffenheim",
+    "name": "TSG 1899 Hoffenheim",
+    "league": "ger",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_vfb-stuttgart",
+    "name": "VfB Stuttgart",
+    "league": "ger",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p232487",
+      "name": "遠藤 航",
+      "pos": "DM",
+      "oa": 78,
+      "age": 33,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_afc-bournemouth",
+    "name": "AFC Bournemouth",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_arsenal-fc",
+    "name": "Arsenal FC",
+    "league": "eng",
+    "total": 17,
+    "flagged": 1,
+    "valid": 16,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x41615e0b",
+      "name": "Gabriel Martinelli",
+      "pos": "CM",
+      "oa": 67,
+      "age": 25,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "fpl",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_aston-villa-fc",
+    "name": "Aston Villa FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_brentford-fc",
+    "name": "Brentford FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x97ecb679",
+      "name": "Thiago",
+      "pos": "ST",
+      "oa": 69,
+      "age": 25,
+      "nat": "OUT",
+      "src": "pos-fifa22",
+      "clubSrc": "fpl",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_brighton-hove-albion-fc",
+    "name": "Brighton & Hove Albion FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_chelsea-fc",
+    "name": "Chelsea FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_coventry-city-fc",
+    "name": "Coventry City FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_crystal-palace-fc",
+    "name": "Crystal Palace FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_everton-fc",
+    "name": "Everton FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fulham-fc",
+    "name": "Fulham FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_hull-city-afc",
+    "name": "Hull City AFC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_ipswich-town-fc",
+    "name": "Ipswich Town FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_leeds-united-fc",
+    "name": "Leeds United FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_liverpool-fc",
+    "name": "Liverpool FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_manchester-city-fc",
+    "name": "Manchester City FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p241461",
+      "name": "Ferran Torres García",
+      "pos": "RW",
+      "oa": 82,
+      "age": 26,
+      "nat": "ESP",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "dob-29-02"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_manchester-united-fc",
+    "name": "Manchester United FC",
+    "league": "eng",
+    "total": 17,
+    "flagged": 0,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_newcastle-united-fc",
+    "name": "Newcastle United FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_nottingham-forest-fc",
+    "name": "Nottingham Forest FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sunderland-afc",
+    "name": "Sunderland AFC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_tottenham-hotspur-fc",
+    "name": "Tottenham Hotspur FC",
+    "league": "eng",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_athletic-club",
+    "name": "Athletic Club",
+    "league": "esp",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p190223",
+      "name": "Mikel Balenziaga Oruesagasti",
+      "pos": "LB",
+      "oa": 75,
+      "age": 38,
+      "nat": "ESP",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "dob-29-02"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ca-osasuna",
+    "name": "CA Osasuna",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_club-atletico-de-madrid",
+    "name": "Club Atlético de Madrid",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_deportivo-alaves",
+    "name": "Deportivo Alavés",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_elche-cf",
+    "name": "Elche CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-barcelona",
+    "name": "FC Barcelona",
+    "league": "esp",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p278046",
+      "name": "Pau Cubarsí",
+      "pos": "CB",
+      "oa": 86,
+      "age": 19,
+      "nat": "ESP",
+      "src": "fc27",
+      "clubSrc": "fc27",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_getafe-cf",
+    "name": "Getafe CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_levante-ud",
+    "name": "Levante UD",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_malaga-cf",
+    "name": "Málaga CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_rc-celta-de-vigo",
+    "name": "RC Celta de Vigo",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_rcd-espanyol-de-barcelona",
+    "name": "RCD Espanyol de Barcelona",
+    "league": "esp",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p221445",
+      "name": "武磊",
+      "pos": "ST",
+      "oa": 75,
+      "age": 34,
+      "nat": "CHN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_rayo-vallecano-de-madrid",
+    "name": "Rayo Vallecano de Madrid",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_real-betis-balompie",
+    "name": "Real Betis Balompié",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_real-madrid-cf",
+    "name": "Real Madrid CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p240130",
+      "name": "Éder Gabriel Militão",
+      "pos": "CB",
+      "oa": 82,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_real-sociedad-de-futbol",
+    "name": "Real Sociedad de Fútbol",
+    "league": "esp",
+    "total": 18,
+    "flagged": 2,
+    "valid": 16,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x49e48aa9",
+      "name": "Álex Remiro",
+      "pos": "GK",
+      "oa": 56,
+      "age": 31,
+      "nat": "ESP",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xf42ef988",
+      "name": "Ander Barrenetxea",
+      "pos": "ST",
+      "oa": 61,
+      "age": 24,
+      "nat": "ESP",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_sevilla-fc",
+    "name": "Sevilla FC",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_valencia-cf",
+    "name": "Valencia CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_villarreal-cf",
+    "name": "Villarreal CF",
+    "league": "esp",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_aj-auxerre",
+    "name": "AJ Auxerre",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_as-monaco-fc",
+    "name": "AS Monaco FC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p179547",
+      "name": "Vito Mannone",
+      "pos": "GK",
+      "oa": 70,
+      "age": 38,
+      "nat": "ITA",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "placeholder"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_angers-sco",
+    "name": "Angers SCO",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_es-troyes-ac",
+    "name": "ES Troyes AC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-lorient",
+    "name": "FC Lorient",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_le-havre-ac",
+    "name": "Le Havre AC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_lille-osc",
+    "name": "Lille OSC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_ogc-nice",
+    "name": "OGC Nice",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "xf43e5279",
+      "name": "Moïse Bombito",
+      "pos": "CB",
+      "oa": 57,
+      "age": 26,
+      "nat": "CAN",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_olympique-lyonnais",
+    "name": "Olympique Lyonnais",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_olympique-de-marseille",
+    "name": "Olympique de Marseille",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_paris-fc",
+    "name": "Paris FC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_paris-saint-germain-fc",
+    "name": "Paris Saint-Germain FC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p264652",
+      "name": "Bradley Barcola",
+      "pos": "ST",
+      "oa": 84,
+      "age": 24,
+      "nat": "FRA",
+      "src": "pos-fifa22",
+      "clubSrc": "fc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_rc-strasbourg-alsace",
+    "name": "RC Strasbourg Alsace",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x1800df1d",
+      "name": "Mike Penders",
+      "pos": "GK",
+      "oa": 54,
+      "age": 20,
+      "nat": "BEL",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_racing-club-de-lens",
+    "name": "Racing Club de Lens",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "xcd9ef16c",
+      "name": "Saud Abdulhamid",
+      "pos": "CB",
+      "oa": 57,
+      "age": 26,
+      "nat": "KSA",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_stade-brestois-29",
+    "name": "Stade Brestois 29",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_stade-rennais-fc-1901",
+    "name": "Stade Rennais FC 1901",
+    "league": "fra",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_toulouse-fc",
+    "name": "Toulouse FC",
+    "league": "fra",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p237453",
+      "name": "奥奈 武",
+      "pos": "ST",
+      "oa": 70,
+      "age": 30,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ac-milan",
+    "name": "AC Milan",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_ac-monza",
+    "name": "AC Monza",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_acf-fiorentina",
+    "name": "ACF Fiorentina",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_as-roma",
+    "name": "AS Roma",
+    "league": "ita",
+    "total": 17,
+    "flagged": 0,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_atalanta-bc",
+    "name": "Atalanta BC",
+    "league": "ita",
+    "total": 17,
+    "flagged": 0,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_bologna-fc-1909",
+    "name": "Bologna FC 1909",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_cagliari-calcio",
+    "name": "Cagliari Calcio",
+    "league": "ita",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p199254",
+      "name": "João Pedro Geraldino dos Santos Galvão",
+      "pos": "ST",
+      "oa": 80,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_fc-internazionale-milano",
+    "name": "FC Internazionale Milano",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_genoa-cfc",
+    "name": "Genoa CFC",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_juventus-fc",
+    "name": "Juventus FC",
+    "league": "ita",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p261050",
+      "name": "Francisco Fernandes Conceição",
+      "pos": "RW",
+      "oa": 70,
+      "age": 23,
+      "nat": "POR",
+      "src": "fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_parma-calcio-1913",
+    "name": "Parma Calcio 1913",
+    "league": "ita",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x0d5f242c",
+      "name": "Zion Suzuki",
+      "pos": "GK",
+      "oa": 56,
+      "age": 23,
+      "nat": "JPN",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ss-lazio",
+    "name": "SS Lazio",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_ssc-napoli",
+    "name": "SSC Napoli",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_torino-fc",
+    "name": "Torino FC",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_us-lecce",
+    "name": "US Lecce",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_us-sassuolo-calcio",
+    "name": "US Sassuolo Calcio",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_udinese-calcio",
+    "name": "Udinese Calcio",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_venezia-fc",
+    "name": "Venezia FC",
+    "league": "ita",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_afc-ajax",
+    "name": "AFC Ajax",
+    "league": "ned",
+    "total": 17,
+    "flagged": 1,
+    "valid": 16,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x9ca97206",
+      "name": "Rayane Bounida",
+      "pos": "CM",
+      "oa": 55,
+      "age": 20,
+      "nat": "MAR",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_az",
+    "name": "AZ",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-groningen",
+    "name": "FC Groningen",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-twente-65",
+    "name": "FC Twente '65",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-utrecht",
+    "name": "FC Utrecht",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_feyenoord-rotterdam",
+    "name": "Feyenoord Rotterdam",
+    "league": "ned",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x71db1fa7",
+      "name": "Anis Hadj Moussa",
+      "pos": "ST",
+      "oa": 61,
+      "age": 24,
+      "nat": "OUT",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_fortuna-sittard",
+    "name": "Fortuna Sittard",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_go-ahead-eagles",
+    "name": "Go Ahead Eagles",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_pec-zwolle",
+    "name": "PEC Zwolle",
+    "league": "ned",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p232599",
+      "name": "中山 雄太",
+      "pos": "DM",
+      "oa": 67,
+      "age": 29,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "dup-mesmo-clube:p228704"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_psv",
+    "name": "PSV",
+    "league": "ned",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p232639",
+      "name": "堂安 律",
+      "pos": "RW",
+      "oa": 76,
+      "age": 28,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_sc-cambuur-leeuwarden",
+    "name": "SC Cambuur-Leeuwarden",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sc-heerenveen",
+    "name": "SC Heerenveen",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sparta-rotterdam",
+    "name": "Sparta Rotterdam",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_willem-ii-tilburg",
+    "name": "Willem II Tilburg",
+    "league": "ned",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_cd-santa-clara",
+    "name": "CD Santa Clara",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_cs-maritimo",
+    "name": "CS Marítimo",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-arouca",
+    "name": "FC Arouca",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-famalicao",
+    "name": "FC Famalicão",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-porto",
+    "name": "FC Porto",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_gd-estoril-praia",
+    "name": "GD Estoril Praia",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_gil-vicente-fc",
+    "name": "Gil Vicente FC",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_moreirense-fc",
+    "name": "Moreirense FC",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sport-lisboa-e-benfica",
+    "name": "Sport Lisboa e Benfica",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sporting-clube-de-braga",
+    "name": "Sporting Clube de Braga",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sporting-clube-de-portugal",
+    "name": "Sporting Clube de Portugal",
+    "league": "por",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p244778",
+      "name": "Francisco António Machado Mota Castro Trincão",
+      "pos": "RW",
+      "oa": 76,
+      "age": 26,
+      "nat": "POR",
+      "src": "fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_vitoria-guimaraes",
+    "name": "Vitória Guimarães",
+    "league": "por",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_botafogo-fr",
+    "name": "Botafogo FR",
+    "league": "bra",
+    "total": 17,
+    "flagged": 17,
+    "valid": 0,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "x9124d3c4",
+      "name": "Gabriel Batista",
+      "pos": "GK",
+      "oa": 60,
+      "age": 28,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x26d5eb64",
+      "name": "Warleson",
+      "pos": "GK",
+      "oa": 60,
+      "age": 30,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xe30ac2fd",
+      "name": "Arthur Chaves",
+      "pos": "CB",
+      "oa": 59,
+      "age": 25,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x735f1ad8",
+      "name": "Lucas Monzón",
+      "pos": "CB",
+      "oa": 59,
+      "age": 25,
+      "nat": "URU",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xb55e3091",
+      "name": "Nahuel Ferraresi",
+      "pos": "CB",
+      "oa": 59,
+      "age": 28,
+      "nat": "VEN",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xafcc554e",
+      "name": "Cristian Medina",
+      "pos": "CM",
+      "oa": 60,
+      "age": 24,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x8706b721",
+      "name": "Lucas Villalba",
+      "pos": "CM",
+      "oa": 60,
+      "age": 25,
+      "nat": "URU",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x408d8155",
+      "name": "Lucão",
+      "pos": "ST",
+      "oa": 62,
+      "age": 26,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x3d3b9349",
+      "name": "Arthur Cabral",
+      "pos": "ST",
+      "oa": 62,
+      "age": 28,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xaa4f2e21",
+      "name": "Danilo",
+      "pos": "ST",
+      "oa": 60,
+      "age": 27,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x277d55f5",
+      "name": "Vitinho",
+      "pos": "CM",
+      "oa": 60,
+      "age": 27,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x4c778996",
+      "name": "Júnior Santos",
+      "pos": "ST",
+      "oa": 60,
+      "age": 32,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xd0b50b76",
+      "name": "Arthur Izaque",
+      "pos": "ST",
+      "oa": 58,
+      "age": 19,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xbe71168c",
+      "name": "Ezequiel Moura",
+      "pos": "ST",
+      "oa": 58,
+      "age": 19,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x12d733c4",
+      "name": "Iago Reis",
+      "pos": "ST",
+      "oa": 58,
+      "age": 19,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x6188be0b",
+      "name": "Domingos Andrade",
+      "pos": "CM",
+      "oa": 58,
+      "age": 23,
+      "nat": "ANG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x883bcc51",
+      "name": "Kauan Lindes",
+      "pos": "CM",
+      "oa": 58,
+      "age": 23,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ca-mineiro",
+    "name": "CA Mineiro",
+    "league": "bra",
+    "total": 18,
+    "flagged": 7,
+    "valid": 11,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230175",
+      "name": "Éverson",
+      "pos": "GK",
+      "oa": 73,
+      "age": 36,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230197",
+      "name": "Lyanco",
+      "pos": "RB",
+      "oa": 77,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230349",
+      "name": "Dudu",
+      "pos": "DM",
+      "oa": 77,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230463",
+      "name": "Fred",
+      "pos": "AM",
+      "oa": 76,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230384",
+      "name": "Bernard",
+      "pos": "ST",
+      "oa": 77,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236142",
+      "name": "Maycon",
+      "pos": "DM",
+      "oa": 73,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230181",
+      "name": "Ruan",
+      "pos": "LB",
+      "oa": 72,
+      "age": 27,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ca-paranaense",
+    "name": "CA Paranaense",
+    "league": "bra",
+    "total": 18,
+    "flagged": 7,
+    "valid": 11,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230317",
+      "name": "Santos",
+      "pos": "GK",
+      "oa": 76,
+      "age": 36,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230401",
+      "name": "Gilberto",
+      "pos": "CB",
+      "oa": 75,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230529",
+      "name": "Leo",
+      "pos": "RB",
+      "oa": 74,
+      "age": 30,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230497",
+      "name": "Leozinho",
+      "pos": "ST",
+      "oa": 74,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230267",
+      "name": "Jádson",
+      "pos": "AM",
+      "oa": 72,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230531",
+      "name": "Lima",
+      "pos": "DM",
+      "oa": 70,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230467",
+      "name": "Filipinho",
+      "pos": "AM",
+      "oa": 68,
+      "age": 25,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_cr-flamengo",
+    "name": "CR Flamengo",
+    "league": "bra",
+    "total": 18,
+    "flagged": 4,
+    "valid": 14,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p230206",
+      "name": "Danilo",
+      "pos": "RB",
+      "oa": 78,
+      "age": 35,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230426",
+      "name": "Jorginho",
+      "pos": "CM",
+      "oa": 78,
+      "age": 34,
+      "nat": "ITA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "x0808ca67",
+      "name": "Lucas Paquetá",
+      "pos": "CM",
+      "oa": 59,
+      "age": 28,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "p230449",
+      "name": "Pedro",
+      "pos": "ST",
+      "oa": 74,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_cr-vasco-da-gama",
+    "name": "CR Vasco da Gama",
+    "league": "bra",
+    "total": 18,
+    "flagged": 18,
+    "valid": 0,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "xc4cf4b93",
+      "name": "Daniel Fuzato",
+      "pos": "GK",
+      "oa": 60,
+      "age": 29,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x45adfd3c",
+      "name": "Pablo",
+      "pos": "GK",
+      "oa": 58,
+      "age": 23,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xd2bc6636",
+      "name": "Riquelme",
+      "pos": "CB",
+      "oa": 59,
+      "age": 24,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xea52764e",
+      "name": "Alan Saldivia",
+      "pos": "CB",
+      "oa": 59,
+      "age": 24,
+      "nat": "URU",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xd541f37f",
+      "name": "Lucas Freitas",
+      "pos": "CB",
+      "oa": 59,
+      "age": 25,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x3451cba8",
+      "name": "Tucuruí",
+      "pos": "CM",
+      "oa": 60,
+      "age": 24,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xfa67e39a",
+      "name": "Alan Lescano",
+      "pos": "CM",
+      "oa": 60,
+      "age": 25,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x82fc8f0f",
+      "name": "Carlos Gómez",
+      "pos": "ST",
+      "oa": 62,
+      "age": 24,
+      "nat": "COL",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x24b3b328",
+      "name": "Marino Hinestroza",
+      "pos": "ST",
+      "oa": 62,
+      "age": 24,
+      "nat": "COL",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x62f90023",
+      "name": "Brenner",
+      "pos": "ST",
+      "oa": 62,
+      "age": 26,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x975ce621",
+      "name": "Facundo Colidio",
+      "pos": "ST",
+      "oa": 62,
+      "age": 26,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x562e6b27",
+      "name": "Loide Augusto",
+      "pos": "ST",
+      "oa": 62,
+      "age": 26,
+      "nat": "ANG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xf04cf62e",
+      "name": "Nuno Moreira",
+      "pos": "ST",
+      "oa": 62,
+      "age": 27,
+      "nat": "POR",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x66d55022",
+      "name": "Claudio Spinelli",
+      "pos": "ST",
+      "oa": 62,
+      "age": 29,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xc6da574c",
+      "name": "Bruno Duarte",
+      "pos": "ST",
+      "oa": 62,
+      "age": 30,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x911f96a5",
+      "name": "Adson",
+      "pos": "CM",
+      "oa": 60,
+      "age": 26,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x645edb0d",
+      "name": "Santiago Sosa",
+      "pos": "CM",
+      "oa": 60,
+      "age": 27,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x9e19df70",
+      "name": "David Corrêa",
+      "pos": "ST",
+      "oa": 60,
+      "age": 31,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_chapecoense-af",
+    "name": "Chapecoense AF",
+    "league": "bra",
+    "total": 18,
+    "flagged": 8,
+    "valid": 10,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230525",
+      "name": "Anderson",
+      "pos": "GK",
+      "oa": 72,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236190",
+      "name": "Everton",
+      "pos": "CB",
+      "oa": 73,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230228",
+      "name": "Heitor",
+      "pos": "CB",
+      "oa": 68,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230257",
+      "name": "Camilo",
+      "pos": "AM",
+      "oa": 71,
+      "age": 27,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p234005",
+      "name": "Fernando",
+      "pos": "DM",
+      "oa": 68,
+      "age": 27,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230187",
+      "name": "Mancha",
+      "pos": "LB",
+      "oa": 67,
+      "age": 25,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236177",
+      "name": "Rosivan",
+      "pos": "AM",
+      "oa": 67,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230450",
+      "name": "Max",
+      "pos": "AM",
+      "oa": 66,
+      "age": 25,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_cruzeiro-ec",
+    "name": "Cruzeiro EC",
+    "league": "bra",
+    "total": 18,
+    "flagged": 18,
+    "valid": 0,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "x30d86e9e",
+      "name": "Vitor Lamounier",
+      "pos": "GK",
+      "oa": 56,
+      "age": 19,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x62ccf58d",
+      "name": "Marcelo",
+      "pos": "GK",
+      "oa": 56,
+      "age": 20,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x44a917c2",
+      "name": "João Marcelo",
+      "pos": "CB",
+      "oa": 59,
+      "age": 26,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xbb2c09e1",
+      "name": "Matías Viña",
+      "pos": "CB",
+      "oa": 59,
+      "age": 29,
+      "nat": "URU",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x120c7b46",
+      "name": "Gabriel Rojas",
+      "pos": "CB",
+      "oa": 59,
+      "age": 29,
+      "nat": "ARG",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xaadf240f",
+      "name": "Fabrizio Peralta",
+      "pos": "CM",
+      "oa": 60,
+      "age": 24,
+      "nat": "PAR",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xd932e374",
+      "name": "Matheus Henrique",
+      "pos": "CM",
+      "oa": 60,
+      "age": 28,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xbe038754",
+      "name": "Kaio Jorge",
+      "pos": "ST",
+      "oa": 62,
+      "age": 24,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x418f767b",
+      "name": "Gabriel Pec",
+      "pos": "ST",
+      "oa": 62,
+      "age": 25,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x385b78a3",
+      "name": "Bruno Rodrigues",
+      "pos": "ST",
+      "oa": 62,
+      "age": 29,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x7c6c1496",
+      "name": "Matheus Pereira",
+      "pos": "ST",
+      "oa": 62,
+      "age": 30,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x0acdc5c0",
+      "name": "Marquinhos Oliveira",
+      "pos": "ST",
+      "oa": 60,
+      "age": 23,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x578806bd",
+      "name": "Gerson",
+      "pos": "CM",
+      "oa": 60,
+      "age": 29,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xce756276",
+      "name": "Chico",
+      "pos": "ST",
+      "oa": 60,
+      "age": 31,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x18131659",
+      "name": "Fabricio Bruno",
+      "pos": "CB",
+      "oa": 59,
+      "age": 30,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xfef0007b",
+      "name": "Felipe Morais",
+      "pos": "ST",
+      "oa": 58,
+      "age": 18,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x23632650",
+      "name": "Keny Arroyo",
+      "pos": "ST",
+      "oa": 58,
+      "age": 20,
+      "nat": "ECU",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "x986b6d17",
+      "name": "Kenji",
+      "pos": "ST",
+      "oa": 58,
+      "age": 20,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_ec-bahia",
+    "name": "EC Bahia",
+    "league": "bra",
+    "total": 18,
+    "flagged": 5,
+    "valid": 13,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230166",
+      "name": "Guido Herrera",
+      "pos": "GK",
+      "oa": 67,
+      "age": 34,
+      "nat": "ARG",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "dob-29-02"
+      ]
+     },
+     {
+      "id": "p230403",
+      "name": "Pedrinho",
+      "pos": "CB",
+      "oa": 64,
+      "age": 20,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230339",
+      "name": "Kanu",
+      "pos": "LB",
+      "oa": 74,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230289",
+      "name": "Everaldo",
+      "pos": "ST",
+      "oa": 72,
+      "age": 35,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236191",
+      "name": "Ademir",
+      "pos": "ST",
+      "oa": 67,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_fluminense-fc",
+    "name": "Fluminense FC",
+    "league": "bra",
+    "total": 18,
+    "flagged": 9,
+    "valid": 9,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230323",
+      "name": "Fábio",
+      "pos": "GK",
+      "oa": 75,
+      "age": 46,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230199",
+      "name": "Renê",
+      "pos": "RB",
+      "oa": 74,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230234",
+      "name": "Alisson",
+      "pos": "DM",
+      "oa": 79,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230507",
+      "name": "Hulk",
+      "pos": "ST",
+      "oa": 74,
+      "age": 40,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230466",
+      "name": "Otávio",
+      "pos": "AM",
+      "oa": 72,
+      "age": 32,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230335",
+      "name": "Ignácio",
+      "pos": "LB",
+      "oa": 71,
+      "age": 30,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230247",
+      "name": "Nonato",
+      "pos": "DM",
+      "oa": 68,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230372",
+      "name": "Guga",
+      "pos": "RB",
+      "oa": 68,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230273",
+      "name": "Hércules",
+      "pos": "AM",
+      "oa": 68,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_gremio-fbpa",
+    "name": "Grêmio FBPA",
+    "league": "bra",
+    "total": 18,
+    "flagged": 4,
+    "valid": 14,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p230324",
+      "name": "Wéverton",
+      "pos": "GK",
+      "oa": 74,
+      "age": 39,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "x32627767",
+      "name": "Fabián Balbuena",
+      "pos": "CB",
+      "oa": 53,
+      "age": 34,
+      "nat": "OUT",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "p230468",
+      "name": "Dodi",
+      "pos": "AM",
+      "oa": 74,
+      "age": 30,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230193",
+      "name": "Marlon",
+      "pos": "RB",
+      "oa": 70,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_rb-bragantino",
+    "name": "RB Bragantino",
+    "league": "bra",
+    "total": 18,
+    "flagged": 7,
+    "valid": 11,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230314",
+      "name": "Cleiton",
+      "pos": "GK",
+      "oa": 69,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230256",
+      "name": "Gabriel",
+      "pos": "CM",
+      "oa": 81,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230510",
+      "name": "Fernando",
+      "pos": "LW",
+      "oa": 72,
+      "age": 27,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230457",
+      "name": "Ramires",
+      "pos": "DM",
+      "oa": 76,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230281",
+      "name": "Fabinho",
+      "pos": "AM",
+      "oa": 71,
+      "age": 24,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236175",
+      "name": "Caetano",
+      "pos": "AM",
+      "oa": 70,
+      "age": 24,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230253",
+      "name": "Bruninho",
+      "pos": "DM",
+      "oa": 69,
+      "age": 23,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_sc-corinthians-paulista",
+    "name": "SC Corinthians Paulista",
+    "league": "bra",
+    "total": 18,
+    "flagged": 6,
+    "valid": 12,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p233977",
+      "name": "Kauê",
+      "pos": "GK",
+      "oa": 71,
+      "age": 22,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230297",
+      "name": "Hugo",
+      "pos": "CB",
+      "oa": 67,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230359",
+      "name": "Charles",
+      "pos": "CM",
+      "oa": 71,
+      "age": 30,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230380",
+      "name": "Raniele",
+      "pos": "AM",
+      "oa": 70,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230451",
+      "name": "Vitinho",
+      "pos": "RW",
+      "oa": 71,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230351",
+      "name": "Allan",
+      "pos": "CM",
+      "oa": 67,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_sc-internacional",
+    "name": "SC Internacional",
+    "league": "bra",
+    "total": 18,
+    "flagged": 5,
+    "valid": 13,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230212",
+      "name": "Juninho",
+      "pos": "CB",
+      "oa": 78,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230513",
+      "name": "Vitinho",
+      "pos": "ST",
+      "oa": 71,
+      "age": 27,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230408",
+      "name": "Ronaldo",
+      "pos": "AM",
+      "oa": 73,
+      "age": 30,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230277",
+      "name": "Paulinho",
+      "pos": "AM",
+      "oa": 72,
+      "age": 29,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p236145",
+      "name": "Calebe",
+      "pos": "DM",
+      "oa": 70,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_se-palmeiras",
+    "name": "SE Palmeiras",
+    "league": "bra",
+    "total": 18,
+    "flagged": 4,
+    "valid": 14,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p230282",
+      "name": "Khellven",
+      "pos": "CB",
+      "oa": 73,
+      "age": 25,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230269",
+      "name": "Marlon",
+      "pos": "AM",
+      "oa": 77,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230501",
+      "name": "Paulinho",
+      "pos": "ST",
+      "oa": 72,
+      "age": 26,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230248",
+      "name": "Jefté",
+      "pos": "LB",
+      "oa": 71,
+      "age": 22,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_santos-fc",
+    "name": "Santos FC",
+    "league": "bra",
+    "total": 18,
+    "flagged": 6,
+    "valid": 12,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230379",
+      "name": "Rodinei",
+      "pos": "CB",
+      "oa": 77,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230407",
+      "name": "Hayner",
+      "pos": "CB",
+      "oa": 72,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "x4bf83c91",
+      "name": "Neymar",
+      "pos": "CM",
+      "oa": 55,
+      "age": 34,
+      "nat": "BRA",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "nome-insuficiente",
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "p230475",
+      "name": "Willian Arão",
+      "pos": "AM",
+      "oa": 76,
+      "age": 34,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     },
+     {
+      "id": "p230424",
+      "name": "Thaciano",
+      "pos": "DM",
+      "oa": 73,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p234025",
+      "name": "Hyan",
+      "pos": "AM",
+      "oa": 68,
+      "age": 22,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_sao-paulo-fc",
+    "name": "São Paulo FC",
+    "league": "bra",
+    "total": 18,
+    "flagged": 7,
+    "valid": 11,
+    "below14": true,
+    "flaggedPlayers": [
+     {
+      "id": "p230213",
+      "name": "Cédric",
+      "pos": "RB",
+      "oa": 75,
+      "age": 35,
+      "nat": "POR",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230242",
+      "name": "Cauly",
+      "pos": "CM",
+      "oa": 73,
+      "age": 31,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230370",
+      "name": "Danielzinho",
+      "pos": "AM",
+      "oa": 74,
+      "age": 32,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230425",
+      "name": "Luciano",
+      "pos": "RW",
+      "oa": 76,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230217",
+      "name": "Wendell",
+      "pos": "RB",
+      "oa": 74,
+      "age": 33,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230456",
+      "name": "Ferreira",
+      "pos": "RW",
+      "oa": 73,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     },
+     {
+      "id": "p230414",
+      "name": "Artur",
+      "pos": "RW",
+      "oa": 72,
+      "age": 28,
+      "nat": "BRA",
+      "src": "fifa22",
+      "clubSrc": "wf26",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_nashville-sc",
+    "name": "Nashville SC",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_inter-miami",
+    "name": "Inter Miami",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_new-england-revolution",
+    "name": "New England Revolution",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_chicago-fire",
+    "name": "Chicago Fire",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_philadelphia-union",
+    "name": "Philadelphia Union",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_columbus-crew",
+    "name": "Columbus Crew",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_orlando-city",
+    "name": "Orlando City",
+    "league": "mls",
+    "total": 18,
+    "flagged": 2,
+    "valid": 16,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "xb82e8f0d",
+      "name": "Braian Ojeda",
+      "pos": "CM",
+      "oa": 59,
+      "age": 25,
+      "nat": "OUT",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "p242629",
+      "name": "João Gervásio Bragança Moutinho",
+      "pos": "LB",
+      "oa": 70,
+      "age": 28,
+      "nat": "POR",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "terminacao-sintetica-revisar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_fc-cincinnati",
+    "name": "FC Cincinnati",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_red-bull-new-york",
+    "name": "Red Bull New York",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_nycfc",
+    "name": "NYCFC",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_toronto-fc",
+    "name": "Toronto FC",
+    "league": "mls",
+    "total": 18,
+    "flagged": 1,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "p231979",
+      "name": "遠藤 翼",
+      "pos": "RW",
+      "oa": 64,
+      "age": 32,
+      "nat": "JPN",
+      "src": "fifa22",
+      "clubSrc": "fifa22",
+      "reasons": [
+       "nome-insuficiente"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_atlanta-united",
+    "name": "Atlanta United",
+    "league": "mls",
+    "total": 17,
+    "flagged": 0,
+    "valid": 17,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_d-c-united",
+    "name": "D.C. United",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_cf-montreal",
+    "name": "CF Montréal",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_vancouver-whitecaps",
+    "name": "Vancouver Whitecaps",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_fc-dallas",
+    "name": "FC Dallas",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sj-earthquakes",
+    "name": "SJ Earthquakes",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_houston-dynamo",
+    "name": "Houston Dynamo",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_lafc",
+    "name": "LAFC",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_portland-timbers",
+    "name": "Portland Timbers",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_seattle-sounders",
+    "name": "Seattle Sounders",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_real-salt-lake",
+    "name": "Real Salt Lake",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_minnesota-united",
+    "name": "Minnesota United",
+    "league": "mls",
+    "total": 18,
+    "flagged": 2,
+    "valid": 16,
+    "below14": false,
+    "flaggedPlayers": [
+     {
+      "id": "x16068604",
+      "name": "Carlos Harvey",
+      "pos": "CM",
+      "oa": 59,
+      "age": 26,
+      "nat": "PAN",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     },
+     {
+      "id": "xb86dc722",
+      "name": "James Rodríguez",
+      "pos": "CM",
+      "oa": 55,
+      "age": 34,
+      "nat": "COL",
+      "src": "pos-fifa22",
+      "clubSrc": "wc26",
+      "reasons": [
+       "atributos-modelo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cl_la-galaxy",
+    "name": "LA Galaxy",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_colorado-rapids",
+    "name": "Colorado Rapids",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_austin-fc",
+    "name": "Austin FC",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   },
+   {
+    "id": "cl_sporting-kansas-city",
+    "name": "Sporting Kansas City",
+    "league": "mls",
+    "total": 18,
+    "flagged": 0,
+    "valid": 18,
+    "below14": false,
+    "flaggedPlayers": []
+   }
+  ]
+ },
+ "crossClub": [
+  {
+   "name": "原口 元気",
+   "n": 16,
+   "clubs": [
+    "1. FC Union Berlin",
+    "1. FSV Mainz 05",
+    "Eintracht Frankfurt",
+    "FC Schalke 04",
+    "VfB Stuttgart",
+    "RCD Espanyol de Barcelona",
+    "Toulouse FC",
+    "AZ",
+    "PEC Zwolle",
+    "PSV",
+    "CD Santa Clara",
+    "GD Estoril Praia",
+    "FC Cincinnati",
+    "Toronto FC",
+    "LAFC"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "p217648",
+     "club": "cl_1-fc-union-berlin",
+     "dob": "1991-05-09",
+     "name": "原口 元気"
+    },
+    {
+     "id": "p221671",
+     "club": "cl_1-fsv-mainz-05",
+     "dob": "1992-08-10",
+     "name": "이재성 李在成"
+    },
+    {
+     "id": "p232730",
+     "club": "cl_eintracht-frankfurt",
+     "dob": "1996-08-05",
+     "name": "鎌田 大地"
+    },
+    {
+     "id": "p233152",
+     "club": "cl_fc-schalke-04",
+     "dob": "1997-01-27",
+     "name": "板仓 晃"
+    },
+    {
+     "id": "p232487",
+     "club": "cl_vfb-stuttgart",
+     "dob": "1993-02-09",
+     "name": "遠藤 航"
+    },
+    {
+     "id": "p221445",
+     "club": "cl_rcd-espanyol-de-barcelona",
+     "dob": "1991-11-19",
+     "name": "武磊"
+    },
+    {
+     "id": "p237453",
+     "club": "cl_toulouse-fc",
+     "dob": "1995-11-08",
+     "name": "奥奈 武"
+    },
+    {
+     "id": "p242916",
+     "club": "cl_az",
+     "dob": "2000-06-28",
+     "name": "菅原 由勢"
+    },
+    {
+     "id": "p228704",
+     "club": "cl_pec-zwolle",
+     "dob": "1994-06-28",
+     "name": "ファン ウェルメスケルケン 際"
+    },
+    {
+     "id": "p232599",
+     "club": "cl_pec-zwolle",
+     "dob": "1997-02-16",
+     "name": "中山 雄太"
+    },
+    {
+     "id": "p232639",
+     "club": "cl_psv",
+     "dob": "1998-06-16",
+     "name": "堂安 律"
+    },
+    {
+     "id": "p242087",
+     "club": "cl_cd-santa-clara",
+     "dob": "1995-05-10",
+     "name": "守田 英正"
+    },
+    {
+     "id": "p237435",
+     "club": "cl_gd-estoril-praia",
+     "dob": "1998-06-18",
+     "name": "食野 亮太郎"
+    },
+    {
+     "id": "p217242",
+     "club": "cl_fc-cincinnati",
+     "dob": "1993-12-24",
+     "name": "久保 裕也"
+    },
+    {
+     "id": "p231979",
+     "club": "cl_toronto-fc",
+     "dob": "1993-08-20",
+     "name": "遠藤 翼"
+    },
+    {
+     "id": "p200104",
+     "club": "cl_lafc",
+     "dob": "1992-07-08",
+     "name": "손흥민 孙兴慜"
+    }
+   ]
+  },
+  {
+   "name": "Danilo",
+   "n": 2,
+   "clubs": [
+    "Botafogo FR",
+    "CR Flamengo"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "xaa4f2e21",
+     "club": "cl_botafogo-fr",
+     "dob": "1999-04-07",
+     "name": "Danilo"
+    },
+    {
+     "id": "p230206",
+     "club": "cl_cr-flamengo",
+     "dob": "1991-07-15",
+     "name": "Danilo"
+    }
+   ]
+  },
+  {
+   "name": "Vitinho",
+   "n": 3,
+   "clubs": [
+    "Botafogo FR",
+    "SC Corinthians Paulista",
+    "SC Internacional"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "x277d55f5",
+     "club": "cl_botafogo-fr",
+     "dob": "1999-07-23",
+     "name": "Vitinho"
+    },
+    {
+     "id": "p230451",
+     "club": "cl_sc-corinthians-paulista",
+     "dob": "1993-10-09",
+     "name": "Vitinho"
+    },
+    {
+     "id": "p230513",
+     "club": "cl_sc-internacional",
+     "dob": "1999-04-01",
+     "name": "Vitinho"
+    }
+   ]
+  },
+  {
+   "name": "Bruno Henrique",
+   "n": 2,
+   "clubs": [
+    "CR Flamengo",
+    "SC Internacional"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "p230430",
+     "club": "cl_cr-flamengo",
+     "dob": "1990-12-30",
+     "name": "Bruno Henrique"
+    },
+    {
+     "id": "p230431",
+     "club": "cl_sc-internacional",
+     "dob": "1989-10-21",
+     "name": "Bruno Henrique"
+    }
+   ]
+  },
+  {
+   "name": "Fernando",
+   "n": 2,
+   "clubs": [
+    "Chapecoense AF",
+    "RB Bragantino"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "p234005",
+     "club": "cl_chapecoense-af",
+     "dob": "1999-09-14",
+     "name": "Fernando"
+    },
+    {
+     "id": "p230510",
+     "club": "cl_rb-bragantino",
+     "dob": "1999-03-01",
+     "name": "Fernando"
+    }
+   ]
+  },
+  {
+   "name": "Marlon",
+   "n": 2,
+   "clubs": [
+    "Grêmio FBPA",
+    "SE Palmeiras"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "p230193",
+     "club": "cl_gremio-fbpa",
+     "dob": "1997-05-20",
+     "name": "Marlon"
+    },
+    {
+     "id": "p230269",
+     "club": "cl_se-palmeiras",
+     "dob": "1995-03-27",
+     "name": "Marlon"
+    }
+   ]
+  },
+  {
+   "name": "Paulinho",
+   "n": 2,
+   "clubs": [
+    "SC Internacional",
+    "SE Palmeiras"
+   ],
+   "sameDob": false,
+   "entries": [
+    {
+     "id": "p230277",
+     "club": "cl_sc-internacional",
+     "dob": "1997-01-08",
+     "name": "Paulinho"
+    },
+    {
+     "id": "p230501",
+     "club": "cl_se-palmeiras",
+     "dob": "2000-07-15",
+     "name": "Paulinho"
+    }
+   ]
+  }
+ ],
+ "dupSofifa": []
+}

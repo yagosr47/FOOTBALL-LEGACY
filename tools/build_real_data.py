@@ -1348,6 +1348,44 @@ def main():
         used_keys.add(p.get('id'))
         final_players.append(p)
 
+    # --------------------------------------------------- correção de nomes (auditoria anti-alucinação)
+    # Fonte: tools/data/roster_fixes.json (gerado em tools/audit/relatorio.md, 2026-12-15).
+    # Substitui identidade (name/dob/nation/nat/age) dos slots FIFA22 fictícios da Série A
+    # pelos jogadores reais de worldfootball.net (Squad 2026/27), remove duplicados/stale e
+    # limpa sofifa (foto não corresponderia à pessoa). id/pos/oa/pot/attrs NÃO são alterados:
+    # o overall continua sendo avaliação própria do jogo.
+    rf_path = os.path.join(D, 'roster_fixes.json')
+    if os.path.exists(rf_path):
+        with open(rf_path, encoding='utf-8') as fh:
+            _rf = json.load(fh)
+        _removals = set(_rf.get('removals') or [])
+        if _removals:
+            final_players = [p for p in final_players if p.get('id') not in _removals]
+        _fx_all = {}
+        _fx_all.update(_rf.get('fixes') or {})
+        _fx_all.update(_rf.get('renames') or {})
+        _applied = 0
+        for p in final_players:
+            fx = _fx_all.get(p.get('id'))
+            if not fx:
+                continue
+            p['name'] = fx['name']
+            p['shortName'] = fx['name']
+            if fx.get('nation'):
+                p['nation'] = fx['nation']
+            if fx.get('nat'):
+                p['nationCode'] = fx['nat']
+            if fx.get('dob'):
+                p['dob'] = fx['dob']
+                _y, _m, _d = int(fx['dob'][:4]), int(fx['dob'][5:7]), int(fx['dob'][8:10])
+                p['age'] = 2026 - _y - (1 if (_m, _d) > (12, 15) else 0)
+            if p.get('clubSrc') == 'fifa22':
+                # clube + identidade agora verificados pela fonte wf26 (2026/27)
+                p['clubSrc'] = 'wf26'
+            p['sofifa'] = None  # id FIFA22 pertencia ao jogador fictício — foto ficaria errada
+            _applied += 1
+        print(f'[roster_fixes] {_applied} renomeados, {len(_removals)} removidos (fonte: {os.path.basename(rf_path)})')
+
     # ---------------------------------------------------------------- saída
     def nation_of(p):
         n = p.get('nation')
