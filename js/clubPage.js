@@ -32,8 +32,10 @@ function srcLine(key) {
 
 function fmtDateBR(iso) {
   if (!iso) return null;
-  const [y, m, d] = String(iso).split('-');
-  if (!y) return String(iso);
+  const str = String(iso);
+  if (/^\d{4}$/.test(str)) return str; // ano sem mês/dia (não inventa dia)
+  const [y, m, d] = str.split('-');
+  if (!y) return str;
   return `${d || '??'}/${m || '??'}/${y}`;
 }
 
@@ -234,9 +236,10 @@ function overviewTab(state, c, st, facts, league) {
 <div class="row" style="gap:14px;align-items:flex-start;flex-wrap:wrap">
   <div class="panel" style="flex:1;min-width:300px">
     <div class="panel__title">Identidade e dados reais <small>fonte: Wikidata (consulta ${escapeHTML(FACTS_META?.consulted || '—')})</small></div>
-    ${row('País', escapeHTML((state.nations?.[c.country]?.name) || c.country || '—'))}
+    ${row('País', escapeHTML(facts?.f?.country || (state.nations?.[c.country]?.name) || c.country || '—'))}
+    ${row('Nome oficial', facts?.f?.officialName ? escapeHTML(facts.f.officialName) : na())}
     ${row('Cidade (estádio)', facts?.venue?.city ? escapeHTML(facts.venue.city) : na())}
-    ${row('Fundação', founded ? `${founded} <span class="tiny muted">(Wikidata P571)</span>` : na())}
+    ${row('Fundação', founded ? `${founded}${facts?.f?.foundedNote ? ` <span class="tiny muted">(${escapeHTML(facts.f.foundedNote)})</span>` : ''} <span class="tiny muted">(lista de identidade · ${escapeHTML(FACTS_META?.sources?.identity?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
     ${row('Técnico atual', facts?.f?.coach ? `${escapeHTML(facts.f.coach)} <span class="tiny muted">(Wikidata P286)</span>` : na())}
     ${row('Presidente', facts?.f?.president ? `${escapeHTML(facts.f.president)} <span class="tiny muted">(Wikidata P488)</span>` : na())}
     ${row('Liga', league ? `${escapeHTML(league.name)} · ${escapeHTML(league.season)}` : na())}
@@ -482,7 +485,7 @@ function historyTab(c, facts) {
 <div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start">
   <div class="panel" style="flex:1;min-width:300px">
     <div class="panel__title">História verificável <small>só o que está documentado</small></div>
-    ${row('Fundação', founded ? `${founded} <span class="tiny muted">(Wikidata P571 · consulta ${escapeHTML(FACTS_META?.consulted || '—')})</span>` : na())}
+    ${row('Fundação', founded ? `${founded}${facts?.f?.foundedNote ? ` <span class="tiny muted">(${escapeHTML(facts.f.foundedNote)})</span>` : ''} <span class="tiny muted">(lista de identidade · ${escapeHTML(FACTS_META?.sources?.identity?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
     ${row('Identidade', facts?.wikidata ? `item Wikidata ${escapeHTML(facts.wikidata)}` : na())}
     ${row('Participação em listas financeiras', facts?.finance?.revenue ? `Deloitte Money League — temporada ${escapeHTML(facts.finance.revenue.fiscalYear)}` : na())}
     ${row('Títulos nacionais/internacionais', `${na()} <div class="tiny muted">Fonte de títulos não consultada nesta versão — nada foi inventado para preencher o campo.</div>`)}

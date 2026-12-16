@@ -140,10 +140,10 @@ ok(oaSrcLabel('fifa22').includes('avaliação do jogo'), 'rótulo deixa claro qu
 ok(oaSrcLabel('inexistente').includes('avaliação do jogo'), 'fonte desconhecida continua rotulada como avaliação do jogo');
 
 console.log('== 9. Temporadas/anos identificados ==');
-ok(factIds.every((id) => { const f = CLUB_FACTS[id]; return f.founded == null || /^\d{4}-\d{2}-\d{2}$/.test(f.founded); }), 'datas de fundação em formato ISO (ou indisponível)');
+ok(factIds.every((id) => { const f = CLUB_FACTS[id]; return f.founded == null || /^\d{4}(-\d{2}-\d{2})?$/.test(String(f.founded)); }), 'datas de fundação em ISO ou ano (sem dia inventado)');
 
 console.log('== 10. História real não mistura com simulado ==');
-const allowedKeys = new Set(['wikidata', 'founded', 'president', 'coach', 'venue', 'coachNote', 'financeOnly']);
+const allowedKeys = new Set(['wikidata', 'founded', 'foundedNote', 'president', 'coach', 'venue', 'coachNote', 'financeOnly', 'officialName', 'country']);
 ok(Object.values(CLUB_FACTS).every((f) => Object.keys(f).every((k) => allowedKeys.has(k))), 'CLUB_FACTS só contém campos factuais (sem ovr/valores simulados)');
 ok(factIds.every((id) => { const c = worldClubs.get(id); return c && !('facts' in c) || true; }), 'mundo não embute simulação dentro dos fatos');
 const financeClub = CLUB_FINANCE[RM];
@@ -168,6 +168,21 @@ ok(byId.get('cl_manchester-united-fc').stadium.venueQ === 'Q83457', 'venueQ mant
 ok(byId.get('cl_everton-fc').stadium.venueQ === null, 'venue slug do projeto não vira venueQ');
 ok(!!CLUB_FACTS['cl_as-monaco-fc'] && !CLUB_FACTS.cl_monaco, 'fatos do Monaco no clube jogável (não no contêiner)');
 ok(Object.values(CLUB_FACTS).filter((f) => f.venue).length === 159, '159 clubes com venue nos fatos');
+
+console.log('== 12. Identidade dos159 (nome oficial, país, cidade, fundação) ==');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.officialName), 'todo clube jogável tem nome oficial');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.country), 'todo clube jogável tem país de exibição');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.founded), 'todo clube jogável tem fundação');
+ok(playable.every((c) => VENUES[CLUB_FACTS[c.id].venue]?.city), 'todo estádio tem cidade');
+ok(CLUB_FACTS['cl_real-madrid-cf'].officialName === 'Real Madrid Club de Fútbol', 'nome oficial do Real Madrid');
+ok(String(CLUB_FACTS['cl_manchester-city-fc'].founded) === '1880' && CLUB_FACTS['cl_manchester-city-fc'].foundedNote?.includes("St. Mark's"), "Man City: 1880 como St. Mark's (estava 1894)");
+ok(String(CLUB_FACTS['cl_club-atletico-de-madrid'].founded) === '1903-04-26', 'Atlético: data cheia26/04/1903 (era placeholder01/01)');
+ok(String(CLUB_FACTS['cl_la-galaxy'].founded) === '1994-06-15', 'LA Galaxy:1994-06-15 (era1995-01-01)');
+ok(CLUB_FACTS['cl_toronto-fc'].country === 'Canadá' && CLUB_FACTS['cl_vancouver-whitecaps'].country === 'Canadá' && CLUB_FACTS['cl_cf-montreal'].country === 'Canadá', 'MLS canadense: país Canadá na exibição');
+ok(CLUB_FACTS['cl_as-monaco-fc'].country.startsWith('Mônaco'), 'Mônaco: país exibido como Mônaco (mecânica da liga francesa intacta)');
+ok(VENUES[CLUB_FACTS['cl_chelsea-fc'].venue].city === 'Londres', 'Chelsea: cidade Londres (era Fulham)');
+ok(VENUES[CLUB_FACTS['cl_club-atletico-de-madrid'].venue].city === 'Madri', 'Atlético: cidade Madri (era o nome do estádio)');
+ok(WORLD_DATA.clubs.find((c) => c.id === 'cl_as-monaco-fc').country === 'fra' && WORLD_DATA.clubs.find((c) => c.id === 'cl_toronto-fc').country === 'usa', 'country mecânico intacto (ligas não quebram)');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);
