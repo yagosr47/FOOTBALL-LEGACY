@@ -184,5 +184,21 @@ ok(VENUES[CLUB_FACTS['cl_chelsea-fc'].venue].city === 'Londres', 'Chelsea: cidad
 ok(VENUES[CLUB_FACTS['cl_club-atletico-de-madrid'].venue].city === 'Madri', 'Atlético: cidade Madri (era o nome do estádio)');
 ok(WORLD_DATA.clubs.find((c) => c.id === 'cl_as-monaco-fc').country === 'fra' && WORLD_DATA.clubs.find((c) => c.id === 'cl_toronto-fc').country === 'usa', 'country mecânico intacto (ligas não quebram)');
 
+console.log('== 13. Presidente e técnico dos 159 ==');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.president), 'todo clube jogável tem presidente/cargo equivalente');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.coach), 'todo clube jogável tem técnico atual');
+ok(CLUB_FACTS['cl_fc-bayern-munchen'].president.includes('Herbert Hainer'), 'Bayern: Herbert Hainer (era Jan-Christian Dreesen)');
+ok(CLUB_FACTS['cl_olympique-lyonnais'].president === 'Michele Kang', 'Lyon: Michele Kang (era Jean-Michel Aulas)');
+ok(CLUB_FACTS['cl_olympique-lyonnais'].coach === 'Carlos Vicens' && !CLUB_FACTS['cl_olympique-lyonnais'].coachNote, 'Lyon: técnico preenchido e nota antiga removida');
+ok(CLUB_FACTS['cl_chelsea-fc'].president.includes('Clearlake'), 'Chelsea: comando Clearlake (era Todd Boehly)');
+ok(CLUB_FACTS['cl_cr-flamengo'].president.includes('Bap'), 'Flamengo: Luiz Eduardo Baptista (Bap) (era Rodolfo Landim)');
+ok(CLUB_FACTS['cl_sc-corinthians-paulista'].coach === 'Fernando Diniz', 'Corinthians: Fernando Diniz (era Clarence Seedorf)');
+ok(CLUB_FACTS['cl_botafogo-fr'].coach === 'Tite' && !CLUB_FACTS['cl_botafogo-fr'].coachNote, 'Botafogo: Tite (era sem técnico)');
+ok(CLUB_FACTS['cl_orlando-city'].coach.includes('Cargo vago'), 'Orlando: cargo vago registrado sem inventar');
+ok(CLUB_FACTS['cl_afc-ajax'].president.includes('Boekhorst'), 'Ajax: nova direção (era Hennie Henrichs)');
+ok(CLUB_FACTS['cl_real-madrid-cf'].president === 'Florentino Pérez', 'Real Florentino mantido (confere com a lista)');
+ok(CLUB_FACTS['cl_afc-ajax'].coach.includes('último registro confirmado'), 'Eredivisie: ressalva de registro exibida no valor');
+ok(!!FACTS_META.sources.people?.checked, 'fonte people registrada com data de consulta');
+
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

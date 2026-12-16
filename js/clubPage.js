@@ -235,13 +235,13 @@ function overviewTab(state, c, st, facts, league) {
   return `
 <div class="row" style="gap:14px;align-items:flex-start;flex-wrap:wrap">
   <div class="panel" style="flex:1;min-width:300px">
-    <div class="panel__title">Identidade e dados reais <small>fonte: Wikidata (consulta ${escapeHTML(FACTS_META?.consulted || '—')})</small></div>
+    <div class="panel__title">Identidade e dados reais <small>fontes: Wikidata + lista do projeto (consulta ${escapeHTML(FACTS_META?.consulted || '—')})</small></div>
     ${row('País', escapeHTML(facts?.f?.country || (state.nations?.[c.country]?.name) || c.country || '—'))}
     ${row('Nome oficial', facts?.f?.officialName ? escapeHTML(facts.f.officialName) : na())}
     ${row('Cidade (estádio)', facts?.venue?.city ? escapeHTML(facts.venue.city) : na())}
     ${row('Fundação', founded ? `${founded}${facts?.f?.foundedNote ? ` <span class="tiny muted">(${escapeHTML(facts.f.foundedNote)})</span>` : ''} <span class="tiny muted">(lista de identidade · ${escapeHTML(FACTS_META?.sources?.identity?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
-    ${row('Técnico atual', facts?.f?.coach ? `${escapeHTML(facts.f.coach)} <span class="tiny muted">(Wikidata P286)</span>` : na())}
-    ${row('Presidente', facts?.f?.president ? `${escapeHTML(facts.f.president)} <span class="tiny muted">(Wikidata P488)</span>` : na())}
+    ${row('Técnico atual', facts?.f?.coach ? `${escapeHTML(facts.f.coach)} <span class="tiny muted">(fonte: presidentes e técnicos · ${escapeHTML(FACTS_META?.sources?.people?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
+    ${row('Presidente', facts?.f?.president ? `${escapeHTML(facts.f.president)} <span class="tiny muted">(fonte: presidentes e técnicos · ${escapeHTML(FACTS_META?.sources?.people?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
     ${row('Liga', league ? `${escapeHTML(league.name)} · ${escapeHTML(league.season)}` : na())}
     ${row('Posição atual', pos ? `${pos.pos}º · ${pos.pts} pts (simulação)` : na())}
   </div>

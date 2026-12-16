@@ -37,6 +37,11 @@
         "label": "Identidade dos clubes jogáveis — nome oficial, país, cidade do estádio e fundação (com notas de refundação/origem) — curadoria do projeto",
         "reliability": "média-alta — lista manual conferida clube a clube; notas preservadas quando a data tem qualifier",
         "checked": "2026-12-15"
+      },
+      "people": {
+        "label": "Presidentes (ou cargo equivalente: Chairman/CEO/proprietário) e técnicos atuais dos clubes jogáveis — curadoria do projeto (lista fornecida em 15/12/2026)",
+        "reliability": "média-alta — manual; transições, interinos e cargos vagos preservados no texto. Eredivisie: últimos registros confirmados da base histórica, sujeitos a trocas na temporada 2026/27",
+        "checked": "2026-12-15"
       }
     }
   },
@@ -1119,7 +1124,7 @@
       "wikidata": "Q7156",
       "founded": "1899-11-29",
       "president": "Joan Laporta",
-      "coach": "Hans-Dieter Flick",
+      "coach": "Hansi Flick",
       "venue": "Q159848",
       "officialName": "Futbol Club Barcelona",
       "country": "Espanha"
@@ -1127,7 +1132,7 @@
     "cl_manchester-city-fc": {
       "wikidata": "Q50602",
       "founded": "1880",
-      "president": "Khaldoon Al Mubarak",
+      "president": "Khaldoon Al Mubarak (Chairman)",
       "coach": "Enzo Maresca",
       "venue": "Q48159",
       "foundedNote": "como St. Mark's; 16/04/1894 como Manchester City",
@@ -1137,8 +1142,8 @@
     "cl_manchester-united-fc": {
       "wikidata": "Q18656",
       "founded": "1878",
-      "president": "Avram Glazer",
-      "coach": "Mauricio Pochettino",
+      "president": "Joel Glazer e Avram Glazer (Executive Co-Chairmen) / Sir Jim Ratcliffe (coproprietário que lidera a operação de futebol)",
+      "coach": "Mauricio Pochettino (assumiu em novembro de 2026 no lugar de Michael Carrick)",
       "venue": "Q83457",
       "foundedNote": "como Newton Heath; 24/04/1902 como Manchester United",
       "officialName": "Manchester United Football Club",
@@ -1147,7 +1152,7 @@
     "cl_liverpool-fc": {
       "wikidata": "Q1130849",
       "founded": "1892-06-03",
-      "president": "Tom Werner",
+      "president": "Tom Werner (Chairman) / John W. Henry (Proprietário principal — Fenway Sports Group)",
       "coach": "Andoni Iraola",
       "venue": "Q45671",
       "officialName": "Liverpool Football Club",
@@ -1156,7 +1161,7 @@
     "cl_arsenal-fc": {
       "wikidata": "Q9617",
       "founded": "1886",
-      "president": "Stan Kroenke",
+      "president": "Stan Kroenke e Josh Kroenke (Co-Chairmen)",
       "coach": "Mikel Arteta",
       "venue": "v_emirates-stadium",
       "officialName": "Arsenal Football Club",
@@ -1165,7 +1170,7 @@
     "cl_fc-bayern-munchen": {
       "wikidata": "Q15789",
       "founded": "1900-02-27",
-      "president": "Jan-Christian Dreesen",
+      "president": "Herbert Hainer (CEO: Jan-Christian Dreesen)",
       "coach": "Vincent Kompany",
       "venue": "Q127429",
       "officialName": "Fußball-Club Bayern München e.V.",
@@ -1174,7 +1179,7 @@
     "cl_borussia-dortmund": {
       "wikidata": "Q41420",
       "founded": "1909-12-19",
-      "president": "Hans-Joachim Watzke",
+      "president": "Hans-Joachim Watzke (CEO: Carsten Cramer)",
       "coach": "Niko Kovač",
       "venue": "Q150928",
       "officialName": "Ballspielverein Borussia 09 e.V. Dortmund",
@@ -1228,7 +1233,7 @@
     "cl_chelsea-fc": {
       "wikidata": "Q9616",
       "founded": "1905-03-10",
-      "president": "Todd Boehly",
+      "president": "Sem chairman isolado após a saída de Todd Boehly em setembro de 2026; comando liderado pela Clearlake Capital (Behdad Eghbali e José E. Feliciano)",
       "coach": "Xabi Alonso",
       "venue": "Q171458",
       "officialName": "Chelsea Football Club",
@@ -1237,7 +1242,7 @@
     "cl_athletic-club": {
       "wikidata": "Q8687",
       "founded": "1898-07-18",
-      "president": null,
+      "president": "Jon Uriarte",
       "coach": "Edin Terzić",
       "venue": "Q182864",
       "officialName": "Athletic Club",
@@ -1246,7 +1251,7 @@
     "cl_sevilla-fc": {
       "wikidata": "Q10329",
       "founded": "1890-01-25",
-      "president": null,
+      "president": "José María del Nido Carrasco",
       "coach": "Luis García Plaza",
       "venue": "Q275429",
       "officialName": "Sevilla Fútbol Club, S.A.D.",
@@ -1264,7 +1269,7 @@
     "cl_tottenham-hotspur-fc": {
       "wikidata": "Q18741",
       "founded": "1882-09-05",
-      "president": "Daniel Levy",
+      "president": "Peter Charrington (Non-Executive Chairman; sucedeu Daniel Levy)",
       "coach": "Roberto De Zerbi",
       "venue": "Q55074091",
       "officialName": "Tottenham Hotspur Football Club",
@@ -1273,8 +1278,8 @@
     "cl_bayer-04-leverkusen": {
       "wikidata": "Q104761",
       "founded": "1904-07-01",
-      "president": "Fernando Carro",
-      "coach": "Carles Martinez Novell",
+      "president": "Fernando Carro (Presidente / CEO)",
+      "coach": "Carles Martínez Novell",
       "venue": "Q15663",
       "officialName": "Bayer 04 Leverkusen Fußball GmbH",
       "country": "Alemanha"
@@ -1282,7 +1287,7 @@
     "cl_rb-leipzig": {
       "wikidata": "Q702455",
       "founded": "2009-05-19",
-      "president": "Oliver Mintzlaff",
+      "president": "Tatjana Haenni (Presidente / CEO)",
       "coach": "Martín Demichelis",
       "venue": "Q210466",
       "officialName": "RasenBallsport Leipzig e.V.",
@@ -1300,7 +1305,7 @@
     "cl_fc-porto": {
       "wikidata": "Q128446",
       "founded": "1893-09-28",
-      "president": null,
+      "president": "André Villas-Boas",
       "coach": "Francesco Farioli",
       "venue": "Q271454",
       "officialName": "Futebol Clube do Porto",
@@ -1310,7 +1315,7 @@
       "wikidata": "Q75729",
       "founded": "1906-07-01",
       "president": "Frederico Varandas",
-      "coach": "Paulo Fonseca",
+      "coach": "Paulo Fonseca (assumiu em novembro de 2026 no lugar de Rui Borges)",
       "venue": "Q287359",
       "officialName": "Sporting Clube de Portugal",
       "country": "Portugal"
@@ -1318,8 +1323,8 @@
     "cl_afc-ajax": {
       "wikidata": "Q81888",
       "founded": "1900-03-18",
-      "president": "Hennie Henrichs",
-      "coach": "Miguel Ángel Sánchez Muñoz",
+      "president": "Ernst Boekhorst (Presidente da Associação) / Menno Geelen (Algemeen Directeur)",
+      "coach": "Francesco Farioli (último registro confirmado até o fim de 2024/25; cargo sujeito a atualização na temporada 2026/27)",
       "venue": "Q207109",
       "officialName": "Amsterdamsche Football Club Ajax",
       "country": "Países Baixos (Holanda)"
@@ -1327,8 +1332,8 @@
     "cl_psv": {
       "wikidata": "Q11938",
       "founded": "1913-08-31",
-      "president": null,
-      "coach": "Peter Bosz",
+      "president": "Robert van der Wallen (Presidente do Conselho) / Marcel Brands (Algemeen Directeur)",
+      "coach": "Peter Bosz (último registro confirmado; sujeito a atualização em 2026/27)",
       "venue": "Q500972",
       "officialName": "Philips Sport Vereniging",
       "country": "Países Baixos (Holanda)"
@@ -1336,8 +1341,8 @@
     "cl_feyenoord-rotterdam": {
       "wikidata": "Q134241",
       "founded": "1908-07-19",
-      "president": null,
-      "coach": "Robin van Persie",
+      "president": "Toon van Bodegom (Presidente do Conselho) / Dennis te Kloese (Algemeen Directeur)",
+      "coach": "Robin van Persie (último registro confirmado; sujeito a atualização em 2026/27)",
       "venue": "Q330298",
       "officialName": "Feyenoord Rotterdam",
       "country": "Países Baixos (Holanda)"
@@ -1345,8 +1350,8 @@
     "cl_olympique-de-marseille": {
       "wikidata": "Q132885",
       "founded": "1899-08-31",
-      "president": "Stéphane Richard",
-      "coach": "Bruno Génésio",
+      "president": "Stéphane Richard (Proprietário: Frank McCourt)",
+      "coach": "Bruno Genesio",
       "venue": "Q202150",
       "officialName": "Olympique de Marseille",
       "country": "França"
@@ -1354,8 +1359,8 @@
     "cl_paris-saint-germain-fc": {
       "wikidata": "Q483020",
       "founded": "1970-08-12",
-      "president": "Nasser Al-Khelaïfi",
-      "coach": "Luis Enrique Martínez García",
+      "president": "Nasser al-Khelaïfi",
+      "coach": "Luis Enrique",
       "venue": "Q193431",
       "officialName": "Paris Saint-Germain Football Club",
       "country": "França"
@@ -1363,10 +1368,9 @@
     "cl_olympique-lyonnais": {
       "wikidata": "Q704",
       "founded": "1950-08-03",
-      "president": "Jean-Michel Aulas",
-      "coach": null,
+      "president": "Michele Kang",
+      "coach": "Carlos Vicens",
       "venue": "Q8507",
-      "coachNote": "Item do técnico (Q111889218) sem rótulo pt/en no Wikidata na consulta — exibido como indisponível.",
       "foundedNote": "origem em 1899",
       "officialName": "Olympique Lyonnais",
       "country": "França"
@@ -1374,8 +1378,8 @@
     "cl_cr-flamengo": {
       "wikidata": "Q17479",
       "founded": "1895-11-17",
-      "president": "Rodolfo Landim",
-      "coach": "Joaquín Papa",
+      "president": "Luiz Eduardo Baptista (Bap)",
+      "coach": "Joaquín Papa (anunciado em 14/12/2026 para substituir Leonardo Jardim)",
       "venue": "Q155174",
       "officialName": "Clube de Regatas do Flamengo",
       "country": "Brasil"
@@ -1383,7 +1387,7 @@
     "cl_se-palmeiras": {
       "wikidata": "Q80964",
       "founded": "1914-08-26",
-      "president": null,
+      "president": "Leila Pereira",
       "coach": "Abel Ferreira",
       "venue": "Q4788902",
       "officialName": "Sociedade Esportiva Palmeiras",
@@ -1392,8 +1396,8 @@
     "cl_sc-corinthians-paulista": {
       "wikidata": "Q35933",
       "founded": "1910-09-01",
-      "president": "Andrés Sánchez",
-      "coach": "Clarence Seedorf",
+      "president": "Armando Mendonça (interino durante licença de Osmar Stabile; posse do eleito Sérgio Janikian suspensa pela Justiça em 10/12/2026)",
+      "coach": "Fernando Diniz",
       "venue": "Q1362236",
       "officialName": "Sport Club Corinthians Paulista",
       "country": "Brasil"
@@ -1401,8 +1405,8 @@
     "cl_sao-paulo-fc": {
       "wikidata": "Q38568",
       "founded": "1930-01-25",
-      "president": null,
-      "coach": "Dorival Júnior",
+      "president": "Harry Massis Júnior (interino após impeachment de Julio Casares; Marcelo Portugal Gouvêa eleito em 10/12/2026 para assumir em janeiro de 2027)",
+      "coach": "Roger Machado (comandou no Brasileirão 2026; nova diretoria definindo 2027)",
       "venue": "Q821761",
       "officialName": "São Paulo Futebol Clube",
       "country": "Brasil"
@@ -1410,8 +1414,8 @@
     "cl_santos-fc": {
       "wikidata": "Q80955",
       "founded": "1912-04-14",
-      "president": null,
-      "coach": "Cuca",
+      "president": "Marcelo Teixeira",
+      "coach": "Cuca (renovado até o fim de 2027)",
       "venue": "Q741755",
       "officialName": "Santos Futebol Clube",
       "country": "Brasil"
@@ -1420,7 +1424,7 @@
       "wikidata": "Q221695",
       "founded": "1903-09-15",
       "president": "Odorico Roman",
-      "coach": "Luís Castro",
+      "coach": "Renato Gaúcho",
       "venue": "Q655753",
       "officialName": "Grêmio Foot-Ball Porto Alegrense",
       "country": "Brasil"
@@ -1428,8 +1432,8 @@
     "cl_sc-internacional": {
       "wikidata": "Q80845",
       "founded": "1909-04-04",
-      "president": null,
-      "coach": "Pablo de Toledo",
+      "president": "Alessandro Barcellos (até 31/12/2026; Roberto Melo eleito em 12/12/2026 para assumir em 01/01/2027)",
+      "coach": "Jair Ventura (anunciado em 15/12/2026)",
       "venue": "Q1050224",
       "officialName": "Sport Club Internacional",
       "country": "Brasil"
@@ -1437,8 +1441,8 @@
     "cl_ca-mineiro": {
       "wikidata": "Q270995",
       "founded": "1908-03-25",
-      "president": null,
-      "coach": "Jorge Sampaoli",
+      "president": "Sérgio Coelho",
+      "coach": "Eduardo Domínguez",
       "venue": "Q97177489",
       "officialName": "Clube Atlético Mineiro",
       "country": "Brasil"
@@ -1446,10 +1450,9 @@
     "cl_botafogo-fr": {
       "wikidata": "Q80958",
       "founded": "1904-08-12",
-      "president": null,
-      "coach": null,
+      "president": "João Paulo Magalhães Lins (Associação; SAF em transição com a GDA Luma após saída de John Textor)",
+      "coach": "Tite",
       "venue": "Q17489",
-      "coachNote": "P286 no Wikidata aponta para item 'position not filled' — sem técnico registrado na consulta.",
       "foundedNote": "futebol; 01/07/1894 regatas",
       "officialName": "Botafogo de Futebol e Regatas",
       "country": "Brasil"
@@ -1457,8 +1460,8 @@
     "cl_fluminense-fc": {
       "wikidata": "Q80987",
       "founded": "1902-07-21",
-      "president": null,
-      "coach": "Marco Aurélio de Oliveira",
+      "president": "Mattheus Montenegro (mandato 2026–2028)",
+      "coach": "Marcão / Luis Zubeldía (atuaram no Brasileirão 2026; comando para 2027 em definição)",
       "venue": "Q155174",
       "officialName": "Fluminense Football Club",
       "country": "Brasil"
@@ -1466,8 +1469,8 @@
     "cl_cruzeiro-ec": {
       "wikidata": "Q188277",
       "founded": "1921-01-02",
-      "president": null,
-      "coach": null,
+      "president": "Pedro Lourenço (SAF)",
+      "coach": "Artur Jorge",
       "venue": "Q910370",
       "officialName": "Cruzeiro Esporte Clube",
       "country": "Brasil"
@@ -1475,8 +1478,8 @@
     "cl_cr-vasco-da-gama": {
       "wikidata": "Q5014111",
       "founded": "1898-08-21",
-      "president": null,
-      "coach": "Fábio Carille",
+      "president": "Pedrinho",
+      "coach": "Pedro Emanuel",
       "venue": "Q721419",
       "officialName": "Club de Regatas Vasco da Gama",
       "country": "Brasil"
@@ -1484,7 +1487,7 @@
     "cl_inter-miami": {
       "wikidata": "Q16844931",
       "founded": "2018-01-29",
-      "president": null,
+      "president": "Jorge Mas (Managing Owner), David Beckham e Jose Mas (Co-Owners)",
       "coach": "Kily González",
       "venue": "v_miami-freedom-park",
       "officialName": "Club Internacional de Fútbol Miami",
@@ -1493,7 +1496,7 @@
     "cl_la-galaxy": {
       "wikidata": "Q204357",
       "founded": "1994-06-15",
-      "president": null,
+      "president": "Philip F. Anschutz (Proprietário — Anschutz Entertainment Group)",
       "coach": "Greg Vanney",
       "venue": "Q200684",
       "officialName": "Los Angeles Galaxy",
@@ -1504,19 +1507,23 @@
       "venue": "v_st-james-park",
       "founded": "1892-12-09",
       "officialName": "Newcastle United Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Yasir Al-Rumayyan (Chairman)",
+      "coach": "Matthias Jaissle"
     },
     "cl_aston-villa-fc": {
       "wikidata": null,
       "venue": "v_villa-park",
       "founded": "1874",
       "officialName": "Aston Villa Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Nassef Sawiris e Wes Edens (Co-Chairmen / V Sports)",
+      "coach": "Unai Emery"
     },
     "cl_as-monaco-fc": {
       "wikidata": "Q180305",
       "founded": "1924-08-23",
-      "president": "Dmitry Rybolovlev",
+      "president": "Dmitri Rybolovlev",
       "coach": "Filipe Luís",
       "venue": "Q318851",
       "officialName": "Association Sportive de Monaco Football Club",
@@ -1526,694 +1533,920 @@
       "venue": "v_vitality-stadium",
       "founded": "1899",
       "officialName": "AFC Bournemouth",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Bill Foley (Chairman / Proprietário via Black Knight Football Club)",
+      "coach": "Marco Rose"
     },
     "cl_brentford-fc": {
       "venue": "v_gtech-community-stadium",
       "founded": "1889-10-10",
       "officialName": "Brentford Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Cliff Crown (Chairman) / Matthew Benham (Proprietário majoritário)",
+      "coach": "Keith Andrews"
     },
     "cl_brighton-hove-albion-fc": {
       "venue": "v_amex-stadium",
       "founded": "1901-06-24",
       "officialName": "Brighton & Hove Albion Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Tony Bloom (Chairman / Proprietário)",
+      "coach": "Fabian Hürzeler"
     },
     "cl_coventry-city-fc": {
       "venue": "v_coventry-building-society-arena",
       "founded": "1883-08-13",
       "officialName": "Coventry City Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Doug King (Chairman / Proprietário)",
+      "coach": "Frank Lampard"
     },
     "cl_crystal-palace-fc": {
       "venue": "v_selhurst-park",
       "founded": "1905-09-10",
       "officialName": "Crystal Palace Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Steve Parish (Chairman)",
+      "coach": "Thomas Frank (assumiu em novembro de 2026 no lugar de Pierre Sage)"
     },
     "cl_everton-fc": {
       "venue": "v_hill-dickinson-stadium",
       "founded": "1878",
       "officialName": "Everton Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Dan Friedkin (Chairman) e Marc Watts (Executive Chairman)",
+      "coach": "David Moyes"
     },
     "cl_fulham-fc": {
       "venue": "v_craven-cottage",
       "founded": "1879",
       "officialName": "Fulham Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Shahid Khan (Chairman / Proprietário)",
+      "coach": "Álvaro Arbeloa"
     },
     "cl_hull-city-afc": {
       "venue": "v_mkm-stadium",
       "founded": "1904-06-28",
       "officialName": "Hull City Association Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Acun Ilıcalı (Chairman / Proprietário)",
+      "coach": "Sergej Jakirović"
     },
     "cl_ipswich-town-fc": {
       "venue": "v_portman-road",
       "founded": "1878-10-16",
       "officialName": "Ipswich Town Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Mark Ashton (Chairman / CEO)",
+      "coach": "Gary O'Neil"
     },
     "cl_leeds-united-fc": {
       "venue": "v_elland-road",
       "founded": "1919-10-17",
       "officialName": "Leeds United Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Paraag Marathe (Chairman)",
+      "coach": "Daniel Farke"
     },
     "cl_nottingham-forest-fc": {
       "venue": "v_city-ground",
       "founded": "1865",
       "officialName": "Nottingham Forest Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Nicholas Randall (Chairman) / Evangelos Marinakis (Proprietário)",
+      "coach": "Oliver Glasner"
     },
     "cl_sunderland-afc": {
       "venue": "v_stadium-of-light",
       "founded": "1879-10-17",
       "officialName": "Sunderland Association Football Club",
-      "country": "Inglaterra (Reino Unido)"
+      "country": "Inglaterra (Reino Unido)",
+      "president": "Kyril Louis-Dreyfus (Chairman / Proprietário majoritário)",
+      "coach": "Régis Le Bris"
     },
     "cl_ca-osasuna": {
       "venue": "v_el-sadar",
       "founded": "1920-10-24",
       "officialName": "Club Atlético Osasuna",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Luis Sabalza",
+      "coach": "Luis Miguel Ramis"
     },
     "cl_deportivo-alaves": {
       "venue": "v_mendizorrotza",
       "founded": "1921-01-23",
       "officialName": "Deportivo Alavés, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Alfonso Fernández de Trocóniz",
+      "coach": "Quique Sánchez Flores"
     },
     "cl_elche-cf": {
       "venue": "v_martinez-valero",
       "founded": "1923-08-28",
       "officialName": "Elche Club de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Joaquín Buitrago Marhuenda",
+      "coach": "Martín Anselmi"
     },
     "cl_getafe-cf": {
       "venue": "v_coliseum",
       "founded": "1983-07-08",
       "foundedNote": "antecessor de 1946",
       "officialName": "Getafe Club de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Ángel Torres Sánchez",
+      "coach": "José Bordalás"
     },
     "cl_levante-ud": {
       "venue": "v_ciutat-de-valencia",
       "founded": "1909-09-09",
       "officialName": "Levante Unión Deportiva, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Pablo Sánchez",
+      "coach": "Luís Castro"
     },
     "cl_malaga-cf": {
       "venue": "v_la-rosaleda",
       "founded": "1904-04-03",
       "foundedNote": "refundação atual em 1994",
       "officialName": "Málaga Club de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "José María Muñoz (administrador judicial; proprietário majoritário Abdullah Al Thani)",
+      "coach": "Paco López (anunciado em 15/12/2026 no lugar de Juanfran Funes)"
     },
     "cl_rc-celta-de-vigo": {
       "venue": "v_abanca-balaidos",
       "founded": "1923-08-23",
       "officialName": "Real Club Celta de Vigo, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Marián Mouriño",
+      "coach": "Claudio Giráldez"
     },
     "cl_rcd-espanyol-de-barcelona": {
       "venue": "v_stage-front-stadium",
       "founded": "1900-10-28",
       "officialName": "Reial Club Deportiu Espanyol de Barcelona, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Alan Pace",
+      "coach": "Eder Sarabia (assumiu em outubro de 2026 após a saída de Manolo González)"
     },
     "cl_rayo-vallecano-de-madrid": {
       "venue": "v_estadio-de-vallecas",
       "founded": "1924-05-29",
       "officialName": "Rayo Vallecano de Madrid, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Raúl Martín Presa",
+      "coach": "Beñat San José"
     },
     "cl_real-betis-balompie": {
       "venue": "v_benito-villamarin",
       "founded": "1907-09-12",
       "officialName": "Real Betis Balompié, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Ángel Haro García",
+      "coach": "Manuel Pellegrini"
     },
     "cl_real-sociedad-de-futbol": {
       "venue": "v_reale-arena",
       "founded": "1909-09-07",
       "officialName": "Real Sociedad de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Jokin Aperribay",
+      "coach": "Pellegrino Matarazzo"
     },
     "cl_valencia-cf": {
       "venue": "v_mestalla",
       "founded": "1919-03-18",
       "officialName": "Valencia Club de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Kiat Lim",
+      "coach": "Javier Aguirre (assumiu em setembro/outubro de 2026 no lugar de Carlos Corberán)"
     },
     "cl_villarreal-cf": {
       "venue": "v_estadio-de-la-ceramica",
       "founded": "1923-03-10",
       "officialName": "Villarreal Club de Fútbol, S.A.D.",
-      "country": "Espanha"
+      "country": "Espanha",
+      "president": "Fernando Roig",
+      "coach": "Iñigo Pérez"
     },
     "cl_ac-monza": {
       "venue": "v_u-power-stadium",
       "founded": "1912-09-01",
       "officialName": "Associazione Calcio Monza S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Lauren Crampsie",
+      "coach": "Ivan Jurić"
     },
     "cl_acf-fiorentina": {
       "venue": "v_artemio-franchi",
       "founded": "1926-08-29",
       "officialName": "ACF Fiorentina S.r.l.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Giuseppe Commisso",
+      "coach": "Paolo Vanoli"
     },
     "cl_atalanta-bc": {
       "venue": "v_gewiss-stadium",
       "founded": "1907-10-17",
       "officialName": "Atalanta Bergamasca Calcio S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Antonio Percassi",
+      "coach": "Maurizio Sarri"
     },
     "cl_bologna-fc-1909": {
       "venue": "v_renato-dall-ara",
       "founded": "1909-10-03",
       "officialName": "Bologna Football Club 1909 S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Joey Saputo",
+      "coach": "Raffaele Palladino"
     },
     "cl_cagliari-calcio": {
       "venue": "v_unipol-domus",
       "founded": "1920-05-30",
       "officialName": "Cagliari Calcio S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Tommaso Giulini",
+      "coach": "Fabio Pisacane"
     },
     "cl_genoa-cfc": {
       "venue": "v_luigi-ferraris",
       "founded": "1893-09-07",
       "officialName": "Genoa Cricket and Football Club S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Dan Șucu",
+      "coach": "Daniele De Rossi"
     },
     "cl_parma-calcio-1913": {
       "venue": "v_ennio-tardini",
       "founded": "1913-07-27",
       "officialName": "Parma Calcio 1913 S.r.l.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Kyle Krause",
+      "coach": "Alberto Gilardino"
     },
     "cl_ss-lazio": {
       "venue": "Q159884",
       "founded": "1900-01-09",
       "officialName": "Società Sportiva Lazio S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Claudio Lotito",
+      "coach": "Gennaro Gattuso"
     },
     "cl_torino-fc": {
       "venue": "v_stadio-olimpico-grande-torino",
       "founded": "1906-12-03",
       "officialName": "Torino Football Club S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Urbano Cairo",
+      "coach": "Ignazio Abate"
     },
     "cl_us-lecce": {
       "venue": "v_via-del-mare",
       "founded": "1908-03-15",
       "officialName": "Unione Sportiva Lecce S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Saverio Sticchi Damiani",
+      "coach": "Eusebio Di Francesco"
     },
     "cl_us-sassuolo-calcio": {
       "venue": "v_mapei-stadium",
       "founded": "1920-07-17",
       "officialName": "Unione Sportiva Sassuolo Calcio S.r.l.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Carlo Rossi",
+      "coach": "Roberto D'Aversa"
     },
     "cl_udinese-calcio": {
       "venue": "v_bluenergy-stadium",
       "founded": "1896-11-30",
       "officialName": "Udinese Calcio S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Franco Soldati",
+      "coach": "Paolo Zanetti"
     },
     "cl_venezia-fc": {
       "venue": "v_pier-luigi-penzo",
       "founded": "1907-12-14",
       "officialName": "Venezia Football Club S.p.A.",
-      "country": "Itália"
+      "country": "Itália",
+      "president": "Francesca Bodie",
+      "coach": "Davide Nicola"
     },
     "cl_1-fc-koln": {
       "venue": "v_rheinenergiestadion",
       "founded": "1948-02-13",
       "officialName": "1. Fußball-Club Köln 01/07 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Jörn Stobbe",
+      "coach": "René Wagner"
     },
     "cl_1-fc-union-berlin": {
       "venue": "v_stadion-an-der-alten-forsterei",
       "founded": "1966-01-20",
       "foundedNote": "origem em 1906",
       "officialName": "1. Fußballclub Union Berlin e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Dirk Zingler",
+      "coach": "Jess Thorup (assumiu no fim de novembro de 2026 no lugar de Mauro Lustrinelli)"
     },
     "cl_1-fsv-mainz-05": {
       "venue": "v_mewa-arena",
       "founded": "1905-03-16",
       "officialName": "1. Fußball- und Sport-Verein Mainz 05 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Stefan Hofmann",
+      "coach": "Urs Fischer"
     },
     "cl_borussia-monchengladbach": {
       "venue": "v_borussia-park",
       "founded": "1900-08-01",
       "officialName": "Borussia Verein für Leibesübungen 1900 e.V. Mönchengladbach",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Rainer Bonhof (anunciou saída prevista da presidência para a reformulação de 2027)",
+      "coach": "Alexander Blessin"
     },
     "cl_eintracht-frankfurt": {
       "venue": "v_deutsche-bank-park",
       "founded": "1899-03-08",
       "officialName": "Eintracht Frankfurt e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Mathias Beck (CEO: Axel Hellmann)",
+      "coach": "Adi Hütter"
     },
     "cl_fc-augsburg": {
       "venue": "v_wwk-arena",
       "founded": "1907-08-08",
       "officialName": "Fußball-Club Augsburg 1907 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Markus Krapf",
+      "coach": "Manuel Baum"
     },
     "cl_fc-schalke-04": {
       "venue": "v_veltins-arena",
       "founded": "1904-05-04",
       "officialName": "Fußballclub Gelsenkirchen-Schalke 04 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Axel Hefer (Presidente do Conselho / Chairman; CEO: Matthias Tillmann)",
+      "coach": "Miron Muslic"
     },
     "cl_hamburger-sv": {
       "venue": "v_volksparkstadion",
       "founded": "1887-09-29",
       "officialName": "Hamburger Sport-Verein e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Henrik Köncke",
+      "coach": "Merlin Polzin"
     },
     "cl_sc-freiburg": {
       "venue": "v_europa-park-stadion",
       "founded": "1904-05-30",
       "officialName": "Sport-Club Freiburg e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Eberhard Fugmann",
+      "coach": "Julian Schuster"
     },
     "cl_sc-paderborn-07": {
       "venue": "v_home-deluxe-arena",
       "founded": "1907",
       "foundedNote": "fusão atual em 1985",
       "officialName": "Sport-Club Paderborn 07 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Thomas Sagel",
+      "coach": "Ralf Kettemann"
     },
     "cl_sv-werder-bremen": {
       "venue": "v_weserstadion",
       "founded": "1899-02-04",
       "officialName": "Sport-Verein \"Werder\" von 1899 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Philipp Mehrtens",
+      "coach": "Daniel Thioune"
     },
     "cl_tsg-1899-hoffenheim": {
       "venue": "v_prezero-arena",
       "founded": "1899-07-01",
       "officialName": "Turn- und Sportgemeinschaft 1899 Hoffenheim e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Jörg Albrecht (Proprietário majoritário: Dietmar Hopp)",
+      "coach": "Christian Ilzer"
     },
     "cl_vfb-stuttgart": {
       "venue": "v_mhparena",
       "founded": "1893-09-09",
       "officialName": "Verein für Bewegungsspiele Stuttgart 1893 e.V.",
-      "country": "Alemanha"
+      "country": "Alemanha",
+      "president": "Dietmar Allgaier (CEO: Alexander Wehrle)",
+      "coach": "Sebastian Hoeneß"
     },
     "cl_aj-auxerre": {
       "venue": "v_stade-de-l-abbe-deschamps",
       "founded": "1905-12-29",
       "officialName": "Association de la Jeunesse Auxerroise",
-      "country": "França"
+      "country": "França",
+      "president": "Baptiste Malherbe (Proprietário: James Zhou)",
+      "coach": "Will Still"
     },
     "cl_angers-sco": {
       "venue": "v_stade-raymond-kopa",
       "founded": "1919-10-10",
       "officialName": "Angers Sporting Club de l'Ouest",
-      "country": "França"
+      "country": "França",
+      "president": "Jérôme Negroni (Presidente do Diretório; Saïd Chabane é o Presidente do Conselho de Vigilância / Proprietário)",
+      "coach": "Stéphane Gilli"
     },
     "cl_es-troyes-ac": {
       "venue": "v_stade-de-l-aube",
       "founded": "1986",
       "foundedNote": "origem em 1900",
       "officialName": "Espérance Sportive Troyes Aube Champagne",
-      "country": "França"
+      "country": "França",
+      "president": "Edwin Pindi (Presidente executivo; propriedade do City Football Group)",
+      "coach": "Stéphane Dumont"
     },
     "cl_fc-lorient": {
       "venue": "v_stade-du-moustoir",
       "founded": "1926-04-02",
       "officialName": "Football Club Lorient-Bretagne Sud",
-      "country": "França"
+      "country": "França",
+      "president": "Loïc Féry",
+      "coach": "Alexandre Dujeux"
     },
     "cl_le-havre-ac": {
       "venue": "v_stade-oceane",
       "founded": "1872",
       "foundedNote": "futebol em 1894",
       "officialName": "Le Havre Athletic Club",
-      "country": "França"
+      "country": "França",
+      "president": "Jean-Michel Roussier (Proprietário: Blue Crow Sports Group)",
+      "coach": "Valérien Ismaël (assumiu em novembro de 2026 no lugar de Didier Digard)"
     },
     "cl_lille-osc": {
       "venue": "v_decathlon-arena",
       "founded": "1944-09-23",
       "officialName": "LOSC Lille (Lille Olympique Sporting Club)",
-      "country": "França"
+      "country": "França",
+      "president": "Olivier Létang",
+      "coach": "Davide Ancelotti"
     },
     "cl_ogc-nice": {
       "venue": "v_allianz-riviera",
       "founded": "1904-07-09",
       "officialName": "Olympique Gymnaste Club de Nice",
-      "country": "França"
+      "country": "França",
+      "president": "Maurice Cohen (Proprietário: INEOS)",
+      "coach": "Olivier Pantaloni"
     },
     "cl_paris-fc": {
       "venue": "v_stade-charlety",
       "founded": "1969-08-01",
       "officialName": "Paris Football Club",
-      "country": "França"
+      "country": "França",
+      "president": "Antoine Arnault (assumiu em novembro de 2026 sucedendo Pierre Ferracci)",
+      "coach": "Liam Rosenior"
     },
     "cl_rc-strasbourg-alsace": {
       "venue": "v_stade-de-la-meinau",
       "founded": "1906",
       "officialName": "Racing Club de Strasbourg Alsace",
-      "country": "França"
+      "country": "França",
+      "president": "Marc Keller (Proprietário: BlueCo)",
+      "coach": "Vitor Matos (assumiu em novembro de 2026 no lugar de Hugo Oliveira)"
     },
     "cl_racing-club-de-lens": {
       "venue": "v_stade-bollaert-delelis",
       "founded": "1906",
       "officialName": "Racing Club de Lens",
-      "country": "França"
+      "country": "França",
+      "president": "Joseph Oughourlian (Diretor-Geral: Benjamin Parrot)",
+      "coach": "Didier Digard (assumiu em novembro de 2026)"
     },
     "cl_stade-brestois-29": {
       "venue": "v_stade-francis-le-ble",
       "founded": "1950",
       "officialName": "Stade Brestois 29",
-      "country": "França"
+      "country": "França",
+      "president": "Denis Le Saint",
+      "coach": "Julien Lachuer"
     },
     "cl_stade-rennais-fc-1901": {
       "venue": "v_roazhon-park",
       "founded": "1901-03-10",
       "officialName": "Stade Rennais Football Club",
-      "country": "França"
+      "country": "França",
+      "president": "Olivier Cloarec (nomeado Presidente Delegado em 14/12/2026 para suceder Arnaud Pouille; Nicolas de Tavernost responde interinamente como PDG durante a transição)",
+      "coach": "Walid Regragui (oficializado em 14/12/2026 no lugar de Franck Haise)"
     },
     "cl_toulouse-fc": {
       "venue": "v_stadium-de-toulouse",
       "founded": "1970-05-25",
       "foundedNote": "origem em 1937",
       "officialName": "Toulouse Football Club",
-      "country": "França"
+      "country": "França",
+      "president": "Richard Declaude (nomeado em 14/12/2026 para suceder Olivier Cloarec)",
+      "coach": "Jens Berthel Askou"
     },
     "cl_cd-santa-clara": {
       "venue": "v_estadio-de-sao-miguel",
       "founded": "1921-01-31",
       "officialName": "Clube Desportivo Santa Clara",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Klauss Câmara (Presidente da SAD; Ricardo Pacheco preside ao Clube)",
+      "coach": "Petit"
     },
     "cl_cs-maritimo": {
       "venue": "v_estadio-do-maritimo",
       "founded": "1910-09-20",
       "officialName": "Club Sport Marítimo",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Carlos André Gomes",
+      "coach": "João Pereira (assumiu em dezembro de 2026 no lugar de Mitchell van der Gaag)"
     },
     "cl_fc-arouca": {
       "venue": "v_estadio-municipal-de-arouca",
       "founded": "1951-12-25",
       "officialName": "Futebol Clube de Arouca",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Carlos Pinho",
+      "coach": "Vítor Severino (assumiu em outubro de 2026 no lugar de Vasco Seabra)"
     },
     "cl_fc-famalicao": {
       "venue": "v_estadio-municipal22-de-junho",
       "founded": "1931-08-21",
       "officialName": "Futebol Clube de Famalicão",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Miguel Ribeiro (Presidente da SAD)",
+      "coach": "Ricardo Silva (efetivado em novembro de 2026 após a saída de Hugo Oliveira)"
     },
     "cl_gd-estoril-praia": {
       "venue": "v_estadio-antonio-coimbra-da-mota",
       "founded": "1939-05-17",
       "officialName": "Grupo Desportivo Estoril Praia",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Maria Begoña Santiago Ramos (SAD; Rui Costa preside ao Clube)",
+      "coach": "João Gião (assumiu em novembro de 2026 após o interino Sérgio Raimundo e Vasco Matos)"
     },
     "cl_gil-vicente-fc": {
       "venue": "v_estadio-cidade-de-barcelos",
       "founded": "1924-05-03",
       "officialName": "Gil Vicente Futebol Clube",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Rui Silva",
+      "coach": "Luís Pinto"
     },
     "cl_moreirense-fc": {
       "venue": "v_parque-joaquim-de-almeida-freitas",
       "founded": "1938-11-01",
       "officialName": "Moreirense Futebol Clube",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "Vítor Magalhães",
+      "coach": "Vasco Botelho da Costa"
     },
     "cl_sporting-clube-de-braga": {
       "venue": "v_estadio-municipal-de-braga",
       "founded": "1921-01-19",
       "officialName": "Sporting Clube de Braga",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "António Salvador",
+      "coach": "Franclim Carvalho (assumiu em outubro de 2026 no lugar de Carlos Vicens)"
     },
     "cl_vitoria-guimaraes": {
       "venue": "v_estadio-d-afonso-henriques",
       "founded": "1922-09-22",
       "officialName": "Vitória Sport Clube",
-      "country": "Portugal"
+      "country": "Portugal",
+      "president": "António Miguel Cardoso",
+      "coach": "Álvaro Pacheco (regressou em dezembro de 2026 no lugar de Tiago Margarido)"
     },
     "cl_az": {
       "venue": "v_afas-stadion",
       "founded": "1967-05-10",
       "officialName": "Alkmaar Zaanstreek",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "René Neelissen (Presidente do Conselho) / Merijn Zeeman (Algemeen Directeur)",
+      "coach": "Maarten Martens (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_fc-groningen": {
       "venue": "v_euroborg",
       "founded": "1971-06-16",
       "officialName": "Football Club Groningen",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Frank van Mosselveld (Algemeen Directeur)",
+      "coach": "Dick Lukkien (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_fc-twente-65": {
       "venue": "v_de-grolsch-veste",
       "founded": "1965-07-01",
       "officialName": "Football Club Twente",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Dominique Scholten (Algemeen Directeur)",
+      "coach": "Joseph Oosting (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_fc-utrecht": {
       "venue": "v_stadion-galgenwaard",
       "founded": "1970-07-01",
       "officialName": "Football Club Utrecht",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Thijs van Es (Algemeen Directeur) / Frans van Seumeren (Proprietário)",
+      "coach": "Ron Jans (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_fortuna-sittard": {
       "venue": "v_fortuna-sittard-stadion",
       "founded": "1968-07-01",
       "officialName": "Fortuna Sittard",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Işıtan Gün (Presidente / Proprietário) / Martijn Merks (Algemeen Directeur)",
+      "coach": "Danny Buijs (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_go-ahead-eagles": {
       "venue": "v_de-adelaarshorst",
       "founded": "1902-12-02",
       "officialName": "Go Ahead Eagles",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Jan Willem van Dop (Algemeen Directeur)",
+      "coach": "Paul Simonis (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_pec-zwolle": {
       "venue": "v_mac-park-stadion",
       "founded": "1910-06-12",
       "officialName": "Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Xander Czaikowski (Algemeen Directeur)",
+      "coach": "Johnny Jansen (último registro confirmado até 2024/25; sujeito a atualização em 2026/27)"
     },
     "cl_sc-cambuur-leeuwarden": {
       "venue": "v_kooi-stadion",
       "founded": "1964-06-19",
       "officialName": "Sportclub Cambuur",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Ard de Graaf (Algemeen Directeur)",
+      "coach": "Henk de Jong (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_sc-heerenveen": {
       "venue": "v_abe-lenstra-stadion",
       "founded": "1920-07-20",
       "officialName": "Sportclub Heerenveen",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Ferry de Haan (Algemeen Directeur)",
+      "coach": "Robin Veldman (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_sparta-rotterdam": {
       "venue": "v_sparta-stadion-het-kasteel",
       "founded": "1888-04-01",
       "officialName": "Sparta Rotterdam",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Leo Ruijs (Presidente) / Manfred Laros (Algemeen Directeur)",
+      "coach": "Maurice Steijn (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_willem-ii-tilburg": {
       "venue": "v_koning-willem-ii-stadion",
       "founded": "1896-08-12",
       "officialName": "Willem II",
-      "country": "Países Baixos (Holanda)"
+      "country": "Países Baixos (Holanda)",
+      "president": "Merijn Goris (Algemeen Directeur)",
+      "coach": "Peter Maes (último registro confirmado; sujeito a atualização em 2026/27)"
     },
     "cl_ca-paranaense": {
       "venue": "v_ligga-arena",
       "founded": "1924-03-26",
       "officialName": "Club Athletico Paranaense",
-      "country": "Brasil"
+      "country": "Brasil",
+      "president": "Mario Celso Petraglia",
+      "coach": "Odair Hellmann"
     },
     "cl_chapecoense-af": {
       "venue": "v_arena-conda",
       "founded": "1973-05-10",
       "officialName": "Associação Chapecoense de Futebol",
-      "country": "Brasil"
+      "country": "Brasil",
+      "president": "Alex Passos",
+      "coach": "Rafael Lacerda"
     },
     "cl_ec-bahia": {
       "venue": "v_casa-de-apostas-arena-fonte-nova",
       "founded": "1931-01-01",
       "officialName": "Esporte Clube Bahia",
-      "country": "Brasil"
+      "country": "Brasil",
+      "president": "Emerson Ferretti (Associação até o fim de 2026; Paulo Tavares eleito em 12/12/2026 para 2027–2029)",
+      "coach": "Rogério Ceni (confirmado para 2027)"
     },
     "cl_rb-bragantino": {
       "venue": "v_nabi-abi-chedid",
       "founded": "1928-01-08",
       "officialName": "Red Bull Bragantino",
-      "country": "Brasil"
+      "country": "Brasil",
+      "president": "gestão corporativa Red Bull (sem presidente associativo)",
+      "coach": "Vagner Mancini (contrato encerrou ao fim de 2026, em negociação para renovar)"
     },
     "cl_atlanta-united": {
       "venue": "v_mercedes-benz-stadium",
       "founded": "2014-04-16",
       "officialName": "Atlanta United FC",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Arthur Blank (Proprietário principal e Chairman)",
+      "coach": "Gerardo \"Tata\" Martino"
     },
     "cl_austin-fc": {
       "venue": "v_q2-stadium",
       "founded": "2019-01-15",
       "officialName": "Austin FC",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Anthony Precourt (Chairman e Proprietário majoritário)",
+      "coach": "Jim Curtin (assumiu em 01/12/2026 no lugar do interino Davy Arnaud)"
     },
     "cl_cf-montreal": {
       "venue": "v_stade-saputo",
       "founded": "2010-05-07",
       "foundedNote": "origem Impact de 1992",
       "officialName": "Club de Foot Montréal",
-      "country": "Canadá"
+      "country": "Canadá",
+      "president": "Joey Saputo (Chairman / Proprietário; clube em processo de venda aberto em novembro de 2026) e Gabriel Gervais (Presidente e CEO)",
+      "coach": "Juan Guerra (apresentado em 10/12/2026 no lugar do interino Philippe Eullaffroy)"
     },
     "cl_chicago-fire": {
       "venue": "v_soldier-field",
       "founded": "1997-10-08",
       "officialName": "Chicago Fire Football Club",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Joe Mansueto (Proprietário e Chairman)",
+      "coach": "Gregg Berhalter"
     },
     "cl_columbus-crew": {
       "venue": "v_lower-com-field",
       "founded": "1994-05-10",
       "officialName": "Columbus Crew",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Dee e Jimmy Haslam (Haslam Sports Group) / Dr. Pete Edwards (Investor-Operator)",
+      "coach": "Laurent Courtois (interino desde maio de 2026 após a saída de Henrik Rydström)"
     },
     "cl_colorado-rapids": {
       "venue": "v_dick-s-sporting-goods-park",
       "founded": "1995-10-17",
       "officialName": "Colorado Rapids",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Pádraig Smith (Presidente) / E. Stanley Kroenke (Proprietário e Chairman)",
+      "coach": "Matt Wells"
     },
     "cl_d-c-united": {
       "venue": "v_audi-field",
       "founded": "1994-06-15",
       "officialName": "D.C. United",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Jason Levien (Co-Chairman e CEO) e Stephen Kaplan (Co-Chairman)",
+      "coach": "Óscar Pareja (anunciado em 14/11/2026 para assumir a partir da temporada 2027, sucedendo René Weiler)"
     },
     "cl_fc-cincinnati": {
       "venue": "v_tql-stadium",
       "founded": "2015-08-12",
       "officialName": "Football Club Cincinnati",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Carl H. Lindner III (Proprietário controlador)",
+      "coach": "Pat Noonan"
     },
     "cl_fc-dallas": {
       "venue": "v_toyota-stadium",
       "founded": "1995-06-06",
       "officialName": "FC Dallas",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Dan Hunt (Presidente) / Clark Hunt (Chairman e CEO)",
+      "coach": "Eric Quill"
     },
     "cl_houston-dynamo": {
       "venue": "v_shell-energy-stadium",
       "founded": "2005-12-15",
       "officialName": "Houston Dynamo FC",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Ted Segal (Proprietário majoritário e Chairman)",
+      "coach": "Ben Olsen"
     },
     "cl_lafc": {
       "venue": "v_bmo-stadium",
       "founded": "2014-10-30",
       "officialName": "Los Angeles Football Club",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Bennett Rosenthal (Lead Managing Owner), Brandon Beck (Co-Managing Owner) e Peter Guber (Executive Chairman)",
+      "coach": "Wilfried Nancy (apresentado em 09/12/2026 para iniciar na temporada 2027, sucedendo o interino Xavi Tamarit)"
     },
     "cl_minnesota-united": {
       "venue": "v_allianz-field",
       "founded": "2010",
       "officialName": "Minnesota United FC",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Dr. Bill McGuire (Managing Partner / Proprietário majoritário)",
+      "coach": "Cameron Knowles"
     },
     "cl_nashville-sc": {
       "venue": "v_geodis-park",
       "founded": "2017-12-20",
       "foundedNote": "origem em 2016",
       "officialName": "Nashville Soccer Club",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "John Ingram (Principal Owner)",
+      "coach": "B. J. Callaghan"
     },
     "cl_new-england-revolution": {
       "venue": "v_gillette-stadium",
       "founded": "1995-06-06",
       "officialName": "New England Revolution",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Brian Bilello (Presidente) / Robert K. Kraft e Jonathan A. Kraft (Investor-Operators)",
+      "coach": "Marko Mitrović"
     },
     "cl_nycfc": {
       "venue": "v_yankee-stadium",
       "founded": "2013-05-21",
       "officialName": "New York City Football Club",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "City Football Group (80%, com Yankee Global Enterprises e Marcelo Claure como sócios minoritários)",
+      "coach": "Pascal Jansen"
     },
     "cl_orlando-city": {
       "venue": "v_inter-co-stadium",
       "founded": "2010-10-25",
       "foundedNote": "franquia MLS em 2013",
       "officialName": "Orlando City Soccer Club",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Mark Wilf (Chairman e Proprietário majoritário) / Jarrod Dillon (Presidente de Operações de Negócios)",
+      "coach": "Cargo vago após a saída do interino Martín Perelman em 23/11/2026 (há acordo verbal noticiado em dezembro de 2026 com o brasileiro André Jardine, ainda pendente de oficialização)"
     },
     "cl_philadelphia-union": {
       "venue": "v_subaru-park",
       "founded": "2008-02-28",
       "officialName": "Philadelphia Union",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Jay Sugarman (Chairman e Proprietário principal)",
+      "coach": "Ryan Richter (efetivado em 09/12/2026 após atuar como interino)"
     },
     "cl_portland-timbers": {
       "venue": "v_providence-park",
       "founded": "2009-03-20",
       "foundedNote": "origem em 1975",
       "officialName": "Portland Timbers",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Merritt Paulson (Proprietário)",
+      "coach": "Martí Cifuentes"
     },
     "cl_real-salt-lake": {
       "venue": "v_america-first-field",
       "founded": "2004-07-14",
       "officialName": "Real Salt Lake",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Steve Miller (Chairman e Governor — Miller Sports + Entertainment) e David Blitzer (Sócio e Alternate Governor)",
+      "coach": "Pablo Mastroeni"
     },
     "cl_red-bull-new-york": {
       "venue": "v_sports-illustrated-stadium",
       "founded": "1994",
       "foundedNote": "como MetroStars",
       "officialName": "New York Red Bulls",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Red Bull GmbH (Proprietária)",
+      "coach": "Michael Bradley"
     },
     "cl_sj-earthquakes": {
       "venue": "v_paypal-park",
       "founded": "1994-06-15",
       "foundedNote": "origem em 1974",
       "officialName": "San Jose Earthquakes",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "John J. Fisher (em processo de transferência de controle para Heath Freeman, aprovado pela MLS em novembro de 2026)",
+      "coach": "Bruce Arena"
     },
     "cl_seattle-sounders": {
       "venue": "v_lumen-field",
       "founded": "2007-11-13",
       "foundedNote": "origem em 1974",
       "officialName": "Seattle Sounders FC",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Adrian Hanauer (Proprietário majoritário)",
+      "coach": "Brian Schmetzer"
     },
     "cl_sporting-kansas-city": {
       "venue": "v_children-s-mercy-park",
       "founded": "1995-06-06",
       "officialName": "Sporting Kansas City",
-      "country": "Estados Unidos"
+      "country": "Estados Unidos",
+      "president": "Sporting Club / Peter Mallouk (acionista majoritário a partir de 2026)",
+      "coach": "Raphaël Wicky"
     },
     "cl_toronto-fc": {
       "venue": "v_bmo-field",
       "founded": "2005-10-27",
       "officialName": "Toronto FC",
-      "country": "Canadá"
+      "country": "Canadá",
+      "president": "Maple Leaf Sports & Entertainment (MLSE, controlada pela Rogers; presidência do clube vaga em 2026)",
+      "coach": "Robin Fraser"
     },
     "cl_vancouver-whitecaps": {
       "venue": "v_bc-place",
       "founded": "2009-03-18",
       "foundedNote": "origem em 1974",
       "officialName": "Vancouver Whitecaps FC",
-      "country": "Canadá"
+      "country": "Canadá",
+      "president": "Jeff Mallett (Co-Owner e Executive Chair; clube em processo de venda)",
+      "coach": "Jesper Sørensen"
     }
   },
   "finance": {
