@@ -34,6 +34,31 @@ export function rarityName(id) {
   return (RARITIES.find((r) => r.id === id) || RARITIES[0]).name;
 }
 
+// Posições em português brasileiro: sigla exibida na carta + nome completo.
+// Os IDs internos (GK, CB, ...) continuam os mesmos no motor do jogo.
+export const POSITIONS_PT = {
+  GK: { short: 'GOL', name: 'Goleiro' },
+  CB: { short: 'ZG', name: 'Zagueiro' },
+  LB: { short: 'LE', name: 'Lateral Esquerdo' },
+  RB: { short: 'LD', name: 'Lateral Direito' },
+  DM: { short: 'VOL', name: 'Volante' },
+  CM: { short: 'MC', name: 'Meio-Campo' },
+  AM: { short: 'MEI', name: 'Meia Ofensivo' },
+  LW: { short: 'PE', name: 'Ponta Esquerda' },
+  RW: { short: 'PD', name: 'Ponta Direita' },
+  ST: { short: 'CA', name: 'Centroavante' },
+};
+
+/** Sigla PT-BR da posição (ex.: CB -> ZG). */
+export function positionShort(pos) {
+  return POSITIONS_PT[pos]?.short || pos || '—';
+}
+
+/** Nome completo PT-BR da posição (ex.: CB -> Zagueiro). */
+export function positionName(pos) {
+  return POSITIONS_PT[pos]?.name || pos || '—';
+}
+
 /** Emoji de bandeira a partir de código FIFA de 2 letras (ex.: BRA 🇧🇷). */
 export function flagEmoji(code) {
   const c = String(code || '').trim().toUpperCase();
@@ -70,7 +95,8 @@ export function renderCard(player, club, opts = {}) {
   const zoom = portraitZoom(player);
   const stats = keyStats(player);
   const rating = player.overall;
-  const pos = player.position;
+  const pos = positionShort(player.position);
+  const posName = positionName(player.position);
   const name = player.lastName || player.name;
   const flag = flagEmoji(player.nationality);
   let crest = '';
@@ -81,7 +107,7 @@ export function renderCard(player, club, opts = {}) {
   <div class="card__glow"></div>
   <div class="card__head">
     <span class="card__rating">${rating}</span>
-    <span class="card__pos">${escapeHTML(pos)}${flag ? ` <i class="card__flag" title="${attr(player.nationality || '')}">${flag}</i>` : ''}</span>
+    <span class="card__pos" title="${attr(posName)}">${escapeHTML(pos)}${flag ? ` <i class="card__flag" title="${attr(player.nationality || '')}">${flag}</i>` : ''}</span>
   </div>
   <div class="card__portrait">
     <img src="${attr(img)}" alt="${attr(player.name)}" loading="lazy"
@@ -91,9 +117,10 @@ export function renderCard(player, club, opts = {}) {
   </div>
   <div class="card__body">
     <div class="card__name">${escapeHTML(name)}</div>
+    <div class="card__position">${escapeHTML(posName)}</div>
     <div class="card__meta">
       ${crest ? `<span class="card__crest">${crest}</span>` : ''}
-      <span>${escapeHTML(club?.short || '—')}</span><span>${player.age}a</span>
+      <span>${escapeHTML(club?.short || '—')}</span><span>${player.age} anos</span>
     </div>
     <div class="card__stats">
       ${stats.map(([k, v]) => `<div class="card__stat"><b>${v}</b><span>${k}</span></div>`).join('')}
@@ -114,9 +141,9 @@ export function renderMiniCard(player, club, opts = {}) {
 <div class="mini-card card--${esc(rar)}${opts.clickable ? ' card--clickable' : ''}" data-player="${attr(player.id)}" ${opts.clickable ? 'tabindex="0" role="button"' : ''}>
   <img class="mini-card__img" src="${attr(img)}" alt="${attr(player.name)}" loading="lazy" style="${portraitObjectStyle(player)}" />
   <div class="mini-card__info">
-    <div class="mini-card__top"><b>${rating}</b> <span>${escapeHTML(player.position)}</span> ${status}</div>
+    <div class="mini-card__top"><b>${rating}</b> <span title="${attr(positionName(player.position))}">${escapeHTML(positionShort(player.position))}</span> ${status}</div>
     <div class="mini-card__name">${escapeHTML(player.lastName || player.name)}</div>
-    <div class="mini-card__sub">${player.age}a · For ${player.fitness | 0}% · Fm ${player.form | 0}</div>
+    <div class="mini-card__sub">${escapeHTML(positionName(player.position))} · ${player.age} anos · Físico ${player.fitness | 0}% · Forma ${player.form | 0}</div>
   </div>
 </div>`;
 }

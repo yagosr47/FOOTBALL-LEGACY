@@ -2,7 +2,7 @@
 import { App, registerActions, navigate, renderCurrent, openModal, closeModal, toast, bar } from './app.js';
 import { escapeHTML, attr, formatMoney, formatMoneyFull, formatDate, clamp } from './utils.js';
 import { crestSVG } from './clubManager.js';
-import { renderCard, renderMiniCard, rarityName, rarityFor } from './playerCards.js';
+import { renderCard, renderMiniCard, rarityName, rarityFor, positionShort, positionName } from './playerCards.js';
 import {
   portraitSrc, portraitObjectStyle, portraitZoom, portraitSVG, svgToDataURI,
   loadImageFile, removeBackground, applyPortraitTransform, searchPortrait, portraitPath,
@@ -862,12 +862,12 @@ function showPackReveal(result) {
   const club = p.clubId ? state.clubs[p.clubId] : null;
   openModal(`
     <div class="pack-open">
-      <div class="modal-title">${result.free ? '🎁 Pacote grátis!' : '🎴 Pacote aberto!'}</div>
+      <div class="modal-title">🎴 Pacote aberto!</div>
       <div class="modal-sub">${result.isNew ? 'Nova carta!' : `Duplicata! Nível ${result.level} (${result.count}ª cópia)`} · ${rarityName(result.rarity)}</div>
       <div class="pack-open__cards">
         ${renderCard(p, club, { size: 'lg' })}
       </div>
-      <div class="pack-open__hint">${escapeHTML(p.name)} · OVR ${p.overall} · ${p.age} anos · ${escapeHTML(club?.name || 'Sem clube')}</div>
+      <div class="pack-open__hint">${escapeHTML(p.name)} · ${escapeHTML(positionName(p.position))} (${escapeHTML(positionShort(p.position))}) · OVR ${p.overall} · ${p.age} anos · ${escapeHTML(club?.name || 'Sem clube')}</div>
       <div class="row" style="justify-content:center;margin-top:16px">
         <button class="btn btn--gold" data-act="close-modal">Continuar</button>
         <button class="btn" data-act="open-player" data-player="${attr(p.id)}">Ver perfil</button>

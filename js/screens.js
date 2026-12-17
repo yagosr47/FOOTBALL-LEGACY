@@ -2,7 +2,7 @@
 import { App, registerScreen, bar, sparkline, navigate, openModal, closeModal, toast } from './app.js';
 import { escapeHTML, attr, formatMoney, formatDate, dayOfWeek, clamp, round1 } from './utils.js';
 import { crestSVG } from './clubManager.js';
-import { renderCard, renderMiniCard, rarityName } from './playerCards.js';
+import { renderCard, renderMiniCard, rarityName, positionShort } from './playerCards.js';
 import { portraitSrc, portraitObjectStyle, portraitZoom, searchPortrait, portraitPath } from './portraits.js';
 import { FORMATIONS, autoLineup, validateLineup, tacticsPitchSVG, MENTALITIES, PRESSINGS, LINES, TEMPOS, PASSING, TRANSITIONS, INSTRUCTIONS, positionFit, slotScore, changeFormation, trainFamiliarity } from './tactics.js';
 import { squadOf, freeAgents, marketValue, refreshDerived, avgRating } from './players.js';
@@ -209,10 +209,11 @@ registerScreen('squad', (state) => {
 
   ${tab === 'prof' && expiring.length ? `<div class="tiny" style="color:var(--orange);margin-bottom:10px">⚠ ${expiring.length} contrato(s) expirando ao fim da temporada: ${expiring.slice(0, 4).map((p) => escapeHTML(p.lastName)).join(', ')}${expiring.length > 4 ? '…' : ''}</div>` : ''}
 
+  ${tab === 'prof' ? squadCardsHTML(state, list) : `
   <div class="squad-list">
-    ${(tab === 'prof' ? list : others).map((p) => renderMiniCard(p, p.clubId ? state.clubs[p.clubId] : null, { clickable: true, status: tab === 'prof' && isSuspended(state, p.id) ? '<span class="pill pill--warn">Susp.</span>' : '' })).join('')
+    ${others.map((p) => renderMiniCard(p, p.clubId ? state.clubs[p.clubId] : null, { clickable: true })).join('')
       || '<div class="muted">Nenhum jogador encontrado.</div>'}
-  </div>
+  </div>`}
 </div>`;
 });
 
@@ -221,6 +222,34 @@ function groupOf(pos) {
   if (['CB', 'LB', 'RB'].includes(pos)) return 'DF';
   if (['DM', 'CM', 'AM'].includes(pos)) return 'MF';
   return 'FW';
+}
+
+// Cartas embutidas no elenco: cartas completas agrupadas por setor do time.
+const SQUAD_SECTORS = [
+  ['GK', '🧤 Goleiros'],
+  ['DF', '🛡️ Defesa'],
+  ['MF', '🎯 Meio-campo'],
+  ['FW', '⚽ Ataque'],
+];
+
+function squadCardsHTML(state, list) {
+  if (!list.length) return '<div class="muted">Nenhum jogador encontrado.</div>';
+  return SQUAD_SECTORS.map(([gid, label]) => {
+    const players = list.filter((p) => groupOf(p.position) === gid);
+    if (!players.length) return '';
+    return `
+    <div class="squad-sector">
+      <div class="squad-sector__title">${label} <span>${players.length} ${players.length === 1 ? 'jogador' : 'jogadores'}</span></div>
+      <div class="card-grid squad-cards">
+        ${players.map((p) => `
+        <div class="squad-card-wrap">
+          ${renderCard(p, p.clubId ? state.clubs[p.clubId] : null, { clickable: true, size: 'sm' })}
+          ${isSuspended(state, p.id) ? '<span class="pill pill--warn squad-card-wrap__badge">Suspenso</span>' : ''}
+          ${p.injury ? `<span class="pill pill--danger squad-card-wrap__badge">Lesionado · ${p.injury.days}d</span>` : ''}
+        </div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
 }
 
 // ===========================================================================
@@ -286,7 +315,7 @@ registerScreen('tactics', (state) => {
           <div class="mini-card" data-act="pick-slot" data-slot="${attr(slot)}">
             <img class="mini-card__img" src="${attr(portraitSrc(p, club))}" alt="" style="${portraitObjectStyle(p)}" />
             <div class="mini-card__info">
-              <div class="mini-card__top"><b>${p.overall}</b> <span>${escapeHTML(p.position)}</span> ${slotDef && slotDef.pos !== p.position ? `<span class="pill pill--warn">${slotDef.pos}</span>` : ''} ${fit < 0.9 ? '<span class="pill pill--danger">fora</span>' : ''}</div>
+              <div class="mini-card__top"><b>${p.overall}</b> <span>${escapeHTML(positionShort(p.position))}</span> ${slotDef && slotDef.pos !== p.position ? `<span class="pill pill--warn">${slotDef.pos}</span>` : ''} ${fit < 0.9 ? '<span class="pill pill--danger">fora</span>' : ''}</div>
               <div class="mini-card__name">${escapeHTML(p.name)}</div>
               <div class="mini-card__sub">${slotDef ? slotDef.pos : slot} · For ${Math.round(p.fitness)}% · Fm ${Math.round(p.form)}</div>
             </div>
@@ -301,7 +330,7 @@ registerScreen('tactics', (state) => {
           return `<div class="mini-card" data-act="open-player" data-player="${attr(p.id)}">
             <img class="mini-card__img" src="${attr(portraitSrc(p, club))}" alt="" style="${portraitObjectStyle(p)}" />
             <div class="mini-card__info">
-              <div class="mini-card__top"><b>${p.overall}</b> <span>${escapeHTML(p.position)}</span></div>
+              <div class="mini-card__top"><b>${p.overall}</b> <span>${escapeHTML(positionShort(p.position))}</span></div>
               <div class="mini-card__name">${escapeHTML(p.name)}</div>
               <div class="mini-card__sub">Reserva · For ${Math.round(p.fitness)}%</div>
             </div>

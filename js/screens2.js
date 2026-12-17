@@ -10,7 +10,7 @@ import { askingPrice, respondToOffer, renewContract, loanOut, recallLoan, sellTo
 import { hireStaff, fireStaff, STAFF_ROLES, staffSummary } from './staff.js';
 import { hireScout, fireScout, promoteYouth, releaseYouth, scoutCandidates } from './youthAcademy.js';
 import { clubFinanceView, wageHealth, adjustBudget } from './finances.js';
-import { PACK_TYPES, openPack, ownedCards, canOpenFreePack, collectionProgress, FREE_PACK_EVERY } from './market.js';
+import { PACK_TYPES, openPack, ownedCards, collectionProgress } from './market.js';
 import { ACHIEVEMENTS, achievementState } from './achievements.js';
 import { myClub, newsItemHTML } from './screens.js';
 
@@ -588,7 +588,6 @@ registerScreen('cards', (state) => {
   const filter = App.uiFilter?.cards || 'all';
   const prog = collectionProgress(state);
   const shown = filter === 'all' ? cards : cards.filter((c) => c.rarity === filter);
-  const free = canOpenFreePack(state);
 
   return `
 <div class="kpi">
@@ -600,19 +599,17 @@ registerScreen('cards', (state) => {
 
 <div class="panel panel--gold">
   <div class="panel__title">Loja de pacotes <small>Cartas são colecionáveis — não duplicam jogadores no elenco</small></div>
-  <div class="choice-grid">
+  <div class="choice-grid pack-grid">
     ${PACK_TYPES.map((p) => `
-      <div class="choice ${p.id === 'standard' && free ? 'selected' : ''}">
+      <div class="choice pack-card pack-card--${p.id}">
+        <div class="pack-card__icon">${p.id === 'legend' ? '👑' : p.id === 'premium' ? '💎' : '🎴'}</div>
         <div class="choice__title">${p.name}</div>
         <div class="choice__desc">${p.desc}</div>
-        <div style="margin-top:10px">
-          ${p.id === 'standard' && free
-            ? `<button class="btn btn--gold btn--block" data-act="open-pack" data-pack="${p.id}">🎁 Pacote grátis disponível!</button>`
-            : `<button class="btn btn--block ${state.cards.coins >= p.cost ? 'btn--gold' : ''}" data-act="open-pack" data-pack="${p.id}" ${state.cards.coins >= p.cost ? '' : 'disabled'}>Abrir · ${p.cost} moedas</button>`}
-        </div>
+        <div class="pack-card__price">${p.cost.toLocaleString('pt-BR')} <small>moedas</small></div>
+        <button class="btn btn--block ${state.cards.coins >= p.cost ? 'btn--gold' : ''}" data-act="open-pack" data-pack="${p.id}" ${state.cards.coins >= p.cost ? '' : 'disabled'}>${state.cards.coins >= p.cost ? 'Abrir pacote' : 'Moedas insuficientes'}</button>
       </div>`).join('')}
   </div>
-  <div class="tiny muted" style="margin-top:8px">Pacote grátis a cada ${FREE_PACK_EVERY} dias de jogo. Duplicatas sobem o nível da carta.</div>
+  <div class="tiny muted" style="margin-top:8px">Sem pacote grátis: moedas vêm de vitórias, coleções, desafios e troféus. Duplicatas sobem o nível da carta.</div>
 </div>
 
 <div class="grid grid--2">

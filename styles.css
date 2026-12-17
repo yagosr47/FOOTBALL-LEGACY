@@ -619,3 +619,124 @@ input[type="range"] { width: 100%; accent-color: var(--gold); }
 .mini-bar { height: 6px; background: rgba(255,255,255,.08); border-radius: 4px; overflow: hidden; margin-bottom: 3px; min-width: 64px; }
 .mini-bar__fill { height: 100%; border-radius: 4px; }
 .squad-photo { width: 34px; height: 40px; object-fit: cover; object-position: center top; border-radius: 6px; vertical-align: middle; background: rgba(255,255,255,.06); }
+
+/* ============================================================
+   Interface organizada + otimização mobile (2026-12)
+   ============================================================ */
+.card__position {
+  font-size: 11px; font-weight: 700; letter-spacing: .8px;
+  text-transform: uppercase; color: var(--gold-soft); margin-top: 2px;
+}
+.card--sm .card__position { font-size: 9.5px; }
+
+/* Elenco: cartas embutidas agrupadas por setor */
+.squad-sector { margin-bottom: 20px; }
+.squad-sector__title {
+  display: flex; align-items: baseline; gap: 10px;
+  font-size: 14px; font-weight: 800; letter-spacing: .6px;
+  text-transform: uppercase; color: var(--white);
+  padding-bottom: 8px; margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.squad-sector__title span {
+  font-size: 11.5px; font-weight: 600; letter-spacing: .3px;
+  text-transform: none; color: var(--grey-2);
+}
+.squad-cards {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+.squad-cards .card { min-width: 0; max-width: none; width: 100%; }
+.squad-card-wrap { position: relative; }
+.squad-card-wrap__badge {
+  position: absolute; left: 8px; bottom: 8px; z-index: 3;
+  box-shadow: 0 4px 12px rgba(0,0,0,.45);
+}
+
+/* Loja de pacotes */
+.pack-card { display: flex; flex-direction: column; gap: 4px; }
+.pack-card__icon { font-size: 30px; line-height: 1; margin-bottom: 4px; }
+.pack-card__price {
+  font-size: 24px; font-weight: 900; color: var(--gold-soft);
+  margin: 10px 0; font-variant-numeric: tabular-nums;
+}
+.pack-card__price small { font-size: 12px; font-weight: 600; color: var(--grey); }
+.pack-card .btn { margin-top: auto; min-height: 44px; }
+.pack-card--legend { border-color: var(--gold-dim); background: linear-gradient(160deg, rgba(212,175,55,.16), rgba(255,255,255,.03)); }
+.pack-card--premium { border-color: rgba(83,224,255,.35); }
+
+/* Escolha de clube */
+.step-title {
+  background: linear-gradient(90deg, #fff, var(--gold-soft));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.step-desc b { color: var(--gold-soft); }
+.club-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.club-choice {
+  display: flex; gap: 12px; align-items: flex-start;
+  position: relative; overflow: hidden; width: 100%;
+  min-height: 96px;
+}
+.club-choice__strip {
+  position: absolute; inset: 0 auto 0 0; width: 5px;
+}
+.club-choice__crest { width: 46px; height: 50px; flex: 0 0 46px; }
+.club-choice__crest svg { width: 100%; height: 100%; }
+.club-choice__body { display: flex; flex-direction: column; gap: 3px; min-width: 0; text-align: left; }
+.club-choice__tag { font-size: 12px; font-weight: 700; color: var(--gold-soft); }
+.club-choice__meta {
+  display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px;
+  font-size: 12px; color: var(--grey);
+}
+.club-choice__picked { color: var(--green); font-weight: 800; }
+
+/* Acessibilidade / toque */
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 860px) {
+  .btn, .tab, .nav-item { min-height: 44px; }
+  .btn--sm { min-height: 38px; }
+  .topbar { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  .topbar__club { font-size: 14.5px; }
+  .topbar__stat { min-width: 0; }
+  .panel { padding: 14px; border-radius: 12px; }
+  .panel__title { flex-wrap: wrap; }
+  .panel__title .row { width: 100%; }
+  .panel__title input[type="search"], .panel__title select { flex: 1; min-width: 0; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: 0 0 auto; }
+  .squad-list { grid-template-columns: 1fr; }
+  .choice-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+  .club-grid { grid-template-columns: 1fr; }
+  .setup__body { padding: 18px 14px; }
+  .setup__foot .btn { flex: 1; min-height: 48px; }
+  .step-title { font-size: 20px; }
+  .form-row { grid-template-columns: 1fr; }
+  input, select, textarea { font-size: 16px; } /* evita zoom automático no iOS */
+  .modal-root { padding: 10px; align-items: start; }
+  .modal-box { max-height: 94dvh; }
+  .toast-root { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+  table.data { font-size: 12.5px; min-width: 480px; }
+  .scoreboard { padding: 12px; gap: 8px; }
+  .commentary { height: 240px; }
+}
+@media (max-width: 560px) {
+  .content { padding: 12px 10px 64px; }
+  .kpi { gap: 8px; }
+  .kpi__value { font-size: 18px; }
+  .card-grid { gap: 10px; }
+  .squad-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .pack-grid { grid-template-columns: 1fr; }
+  .hero { padding: 16px; gap: 14px; }
+  .hero__crest { width: 72px; height: 80px; }
+  .match-banner { padding: 12px; }
+  .match-banner .btn { width: 100%; min-height: 48px; }
+  .topbar__btns .btn { padding: 8px 10px; font-size: 12.5px; }
+  .menu__content { padding: 24px 14px; }
+  .slot-card { padding: 12px; }
+}
