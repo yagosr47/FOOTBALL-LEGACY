@@ -638,8 +638,10 @@ function openPlayerModal(playerId) {
   const isYouth = !!p.inAcademy;
   const attrs = [
     ['Velocidade', 'vel'], ['Finalização', 'fin'], ['Passe', 'pas'], ['Drible', 'dri'],
-    ['Defesa', 'def'], ['Físico', 'phy'], ['Resistência', 'sta'], ['Disciplina', 'discipline'],
-    ['Agressividade', 'aggression'],
+    ['Defesa', 'def'], ['Físico', 'phy'], ['Resistência', 'sta'],
+    ['Cabeceio', 'hd'], ['Posicionamento', 'pos'], ['Poder de chute', 'pow'],
+    ['Visão', 'vis'], ['Reflexos', 'ref'],
+    ['Disciplina', 'discipline'], ['Agressividade', 'aggression'],
   ];
 
   openModal(`
@@ -669,7 +671,7 @@ function openPlayerModal(playerId) {
 
         <div class="attr-grid" style="margin-bottom:12px">
           ${attrs.map(([label, key]) => {
-            const v = p.attrs[key] ?? '—';
+            const v = p.attrs[key] ?? p[key] ?? '—';
             return `<div class="attr-row"><span>${label}</span><div class="bar ${v >= 80 ? 'bar--green' : v < 50 ? 'bar--red' : ''}"><div class="bar__fill" style="width:${Number(v) || 0}%"></div></div><span class="attr-row__val">${v}</span></div>`;
           }).join('')}
         </div>

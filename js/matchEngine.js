@@ -303,9 +303,11 @@ function handleShot(state, match, side, attackTeam, defTeam, quality, r) {
   const shooter = pickAttacker(state, match, side, r);
   if (!shooter) return;
   const shooterFin = shooter.attrs.fin;
-  const onTargetP = clamp(0.44 + quality * 0.32 + (shooterFin - 60) * 0.004, 0.2, 0.85);
+  const shooterPow = shooter.attrs.pow ?? shooterFin;   // poder de chute
+  const shooterPos = shooter.attrs.pos ?? 60;           // posicionamento
+  const onTargetP = clamp(0.44 + quality * 0.32 + (shooterFin - 60) * 0.004 + (shooterPow - 65) * 0.0015, 0.2, 0.85);
   const isOn = r() < onTargetP;
-  const xg = clamp(0.14 + quality * 0.25 + (shooterFin - 55) * 0.003, 0.05, 0.7);
+  const xg = clamp(0.14 + quality * 0.25 + (shooterFin - 55) * 0.003 + (shooterPos - 60) * 0.002, 0.05, 0.7);
   stats.xg = Math.round((stats.xg + xg) * 100) / 100;
   if (!isOn) {
     addEvent(match, match.minute, 'miss', `${shooter.name} arrisca de fora da área — para fora.`, { side, playerId: shooter.id });
@@ -314,8 +316,9 @@ function handleShot(state, match, side, attackTeam, defTeam, quality, r) {
   }
   stats.onTarget++;
   const gk = defTeam.gk;
+  const gkRef = findGK(state, match, side === 'home' ? 'away' : 'home')?.attrs?.ref ?? gk; // reflexos
   const goalP = clamp(
-    0.34 + quality * 0.42 + (shooterFin - 65) * 0.005 - (gk - 65) * 0.004,
+    0.34 + quality * 0.42 + (shooterFin - 65) * 0.005 + (shooterPos - 65) * 0.003 + (shooterPow - 65) * 0.002 - (gkRef - 65) * 0.004,
     0.1, 0.8
   );
   if (r() < goalP) {
@@ -385,7 +388,12 @@ function takePenalty(state, match, side, attackTeam, defTeam, r) {
   if (!shooter) return;
   const gk = findGK(state, match, side === 'home' ? 'away' : 'home');
   addEvent(match, match.minute, 'penalty', `PÊNALTI para o ${attackTeam.short}! ${shooter.name} vai bola na mão.`, { side, playerId: shooter.id });
-  const p = clamp(0.74 + (shooter.attrs.fin - 65) * 0.004 - (gk ? (gk.overall - 65) * 0.003 : 0), 0.5, 0.92);
+  const gkRef = gk?.attrs?.ref ?? gk?.overall;
+  const p = clamp(
+    0.74 + (shooter.attrs.fin - 65) * 0.004 + ((shooter.attrs.pow ?? 65) - 65) * 0.002
+      - (gkRef != null ? (gkRef - 65) * 0.003 : 0),
+    0.5, 0.92,
+  );
   if (r() < p) {
     match.score[side === 'home' ? 0 : 1]++;
     shooter.seasonStats.goals++;
