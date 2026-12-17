@@ -1,0 +1,4804 @@
+{
+ "_meta": {
+  "league": "eng",
+  "src": "worldfootball.net (tools/data/wf_eng.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_eng.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 213,
+   "moves": 41,
+   "keep": 116,
+   "adds": 477
+  }
+ },
+ "removals": [
+  "p243048",
+  "p204082",
+  "p164468",
+  "p193011",
+  "p195479",
+  "p162895",
+  "p243627",
+  "p239015",
+  "p213689",
+  "p231936",
+  "p201118",
+  "x41615e0b",
+  "p260141",
+  "p188567",
+  "p193301",
+  "p254796",
+  "p152908",
+  "p216433",
+  "p233049",
+  "p195859",
+  "p229906",
+  "p221697",
+  "p236515",
+  "p194201",
+  "p259766",
+  "p201303",
+  "p263582",
+  "p221908",
+  "p211048",
+  "p207566",
+  "p228789",
+  "p208004",
+  "p248569",
+  "p186551",
+  "p243019",
+  "p138412",
+  "p143076",
+  "p263522",
+  "p186146",
+  "p204366",
+  "p243231",
+  "p206594",
+  "p207616",
+  "p206585",
+  "x02545ebe",
+  "p184432",
+  "p235454",
+  "p230918",
+  "p215756",
+  "p205897",
+  "p205498",
+  "p225441",
+  "p192505",
+  "p212188",
+  "p208670",
+  "p208421",
+  "p230774",
+  "p173671",
+  "p212487",
+  "p225779",
+  "p213659",
+  "p238058",
+  "p227764",
+  "p187157",
+  "p183706",
+  "p204847",
+  "p222878",
+  "p186449",
+  "p213147",
+  "p229745",
+  "p189690",
+  "p189513",
+  "p186801",
+  "p235026",
+  "p190456",
+  "p206304",
+  "p208135",
+  "p197225",
+  "p200759",
+  "p198717",
+  "p228295",
+  "p221269",
+  "p184111",
+  "p172723",
+  "p225793",
+  "p180216",
+  "p199914",
+  "p211575",
+  "p230005",
+  "p184484",
+  "p198710",
+  "p192991",
+  "p193474",
+  "p225024",
+  "p178250",
+  "p202940",
+  "p215716",
+  "p205186",
+  "p228092",
+  "p258585",
+  "p204502",
+  "p253034",
+  "p241534",
+  "p215412",
+  "p233053",
+  "p216270",
+  "p224842",
+  "p201446",
+  "p236938",
+  "p186562",
+  "p198011",
+  "p54033",
+  "p233050",
+  "p229912",
+  "p240925",
+  "p199321",
+  "p228888",
+  "p196953",
+  "p230807",
+  "p225625",
+  "p197975",
+  "p238958",
+  "p223004",
+  "p220198",
+  "p231406",
+  "p212484",
+  "p206430",
+  "p213634",
+  "p205145",
+  "p213105",
+  "p225667",
+  "p189456",
+  "p189615",
+  "p186156",
+  "p203570",
+  "p198329",
+  "p232080",
+  "p246147",
+  "p206534",
+  "p232104",
+  "p205989",
+  "p192955",
+  "p197061",
+  "p216267",
+  "p209499",
+  "p189509",
+  "p224458",
+  "p201942",
+  "p220971",
+  "p234777",
+  "p208920",
+  "p204884",
+  "p233051",
+  "p135507",
+  "p240638",
+  "p186942",
+  "p237692",
+  "p202652",
+  "p224081",
+  "p201535",
+  "p209297",
+  "p195864",
+  "p139068",
+  "p179813",
+  "p211300",
+  "p212462",
+  "p221363",
+  "p233934",
+  "p203487",
+  "p257238",
+  "p210972",
+  "p189165",
+  "p200478",
+  "p230977",
+  "p205670",
+  "p216388",
+  "p206115",
+  "p200159",
+  "p202750",
+  "p198581",
+  "p227813",
+  "p224656",
+  "p248870",
+  "p236883",
+  "p169214",
+  "p192123",
+  "p215443",
+  "p202445",
+  "p163301",
+  "p190780",
+  "p250797",
+  "p194957",
+  "p240064",
+  "p236209",
+  "p257270",
+  "p190593",
+  "p155885",
+  "p213956",
+  "p216627",
+  "p244895",
+  "p205351",
+  "p222528",
+  "p167948",
+  "p240091",
+  "p220793",
+  "p245279",
+  "p247204",
+  "p222400",
+  "p225953",
+  "p195671",
+  "p235569",
+  "p200949",
+  "p211117"
+ ],
+ "moves": [
+  {
+   "id": "p213991",
+   "club": "cl_crystal-palace-fc",
+   "dob": "1994-10-25",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p202811",
+   "club": "cl_chelsea-fc",
+   "dob": "1992-09-02",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p227678",
+   "club": "cl_arsenal-fc",
+   "dob": "1997-10-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p218659",
+   "club": "cl_hull-city-afc",
+   "dob": "1995-09-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p216393",
+   "club": "cl_manchester-united-fc",
+   "dob": "1997-05-07",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p238717",
+   "club": "cl_coventry-city-fc",
+   "dob": "1993-05-29",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "id": "p183711",
+   "club": "cl_chelsea-fc",
+   "dob": "1990-06-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p239529",
+   "club": "cl_coventry-city-fc",
+   "dob": "1998-01-01",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "id": "p243675",
+   "club": "cl_ipswich-town-fc",
+   "dob": "2000-01-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p229984",
+   "club": "cl_crystal-palace-fc",
+   "dob": "1996-12-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p194150",
+   "club": "cl_sunderland-afc",
+   "dob": "1990-05-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p244067",
+   "club": "cl_chelsea-fc",
+   "dob": "2000-04-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p231943",
+   "club": "cl_tottenham-hotspur-fc",
+   "dob": "1997-05-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p243282",
+   "club": "cl_crystal-palace-fc",
+   "dob": "1999-11-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p231633",
+   "club": "cl_ipswich-town-fc",
+   "dob": "1997-01-09",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "id": "p222104",
+   "club": "cl_tottenham-hotspur-fc",
+   "dob": "1997-09-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p236699",
+   "club": "cl_ipswich-town-fc",
+   "dob": "1996-08-13",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "id": "p196978",
+   "club": "cl_brentford-fc",
+   "dob": "1992-02-27",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p220710",
+   "club": "cl_leeds-united-fc",
+   "dob": "1997-03-22",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "id": "p248602",
+   "club": "cl_ipswich-town-fc",
+   "dob": "2000-09-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p240500",
+   "club": "cl_coventry-city-fc",
+   "dob": "1998-10-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p242656",
+   "club": "cl_arsenal-fc",
+   "dob": "2000-03-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p193331",
+   "club": "cl_manchester-united-fc",
+   "dob": "1990-10-08",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "id": "p239360",
+   "club": "cl_brighton-hove-albion-fc",
+   "dob": "1999-08-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p256675",
+   "club": "cl_tottenham-hotspur-fc",
+   "dob": "1999-02-07",
+   "nation": "Egypt",
+   "nat": "EGY"
+  },
+  {
+   "id": "p241096",
+   "club": "cl_tottenham-hotspur-fc",
+   "dob": "2000-05-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p247851",
+   "club": "cl_arsenal-fc",
+   "dob": "1997-11-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p230978",
+   "club": "cl_coventry-city-fc",
+   "dob": "1997-08-12",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "id": "p237985",
+   "club": "cl_sunderland-afc",
+   "dob": "1998-09-19",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p229880",
+   "club": "cl_aston-villa-fc",
+   "dob": "1997-11-26",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "id": "p243669",
+   "club": "cl_brentford-fc",
+   "dob": "1999-12-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p258230",
+   "club": "cl_brighton-hove-albion-fc",
+   "dob": "2003-03-26",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p198350",
+   "club": "cl_coventry-city-fc",
+   "dob": "1993-07-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p229942",
+   "club": "cl_crystal-palace-fc",
+   "dob": "1998-03-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p251806",
+   "club": "cl_crystal-palace-fc",
+   "dob": "2001-06-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p239373",
+   "club": "cl_ipswich-town-fc",
+   "dob": "1998-08-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p215316",
+   "club": "cl_manchester-city-fc",
+   "dob": "1992-05-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p258936",
+   "club": "cl_newcastle-united-fc",
+   "dob": "2002-07-13",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "id": "p220407",
+   "club": "cl_tottenham-hotspur-fc",
+   "dob": "1989-01-15",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "id": "p247678",
+   "club": "cl_afc-bournemouth",
+   "dob": "2001-08-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p262227",
+   "club": "cl_afc-bournemouth",
+   "dob": "2003-07-11",
+   "nation": "Canada",
+   "nat": "CAN"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p172203",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p256769",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p232999",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p213884",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p236920",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p220196",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p255223",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p224294",
+   "club": "cl_afc-bournemouth"
+  },
+  {
+   "id": "p220901",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p232580",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p243715",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p257711",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p234378",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p222665",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p235794",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p246669",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p241651",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p235790",
+   "club": "cl_arsenal-fc"
+  },
+  {
+   "id": "p200110",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p221660",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p212419",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p227174",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p236987",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p199189",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p231352",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p226162",
+   "club": "cl_aston-villa-fc"
+  },
+  {
+   "id": "p240913",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p224258",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p224494",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p229723",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p241508",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "x97ecb679",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p231445",
+   "club": "cl_brentford-fc"
+  },
+  {
+   "id": "p199915",
+   "club": "cl_brighton-hove-albion-fc"
+  },
+  {
+   "id": "p225863",
+   "club": "cl_brighton-hove-albion-fc"
+  },
+  {
+   "id": "p190765",
+   "club": "cl_brighton-hove-albion-fc"
+  },
+  {
+   "id": "p235152",
+   "club": "cl_brighton-hove-albion-fc"
+  },
+  {
+   "id": "p259307",
+   "club": "cl_chelsea-fc"
+  },
+  {
+   "id": "p256079",
+   "club": "cl_chelsea-fc"
+  },
+  {
+   "id": "p238616",
+   "club": "cl_chelsea-fc"
+  },
+  {
+   "id": "p257534",
+   "club": "cl_chelsea-fc"
+  },
+  {
+   "id": "p204825",
+   "club": "cl_coventry-city-fc"
+  },
+  {
+   "id": "p234741",
+   "club": "cl_coventry-city-fc"
+  },
+  {
+   "id": "p235744",
+   "club": "cl_coventry-city-fc"
+  },
+  {
+   "id": "p233306",
+   "club": "cl_crystal-palace-fc"
+  },
+  {
+   "id": "p206516",
+   "club": "cl_crystal-palace-fc"
+  },
+  {
+   "id": "p235353",
+   "club": "cl_crystal-palace-fc"
+  },
+  {
+   "id": "p236461",
+   "club": "cl_crystal-palace-fc"
+  },
+  {
+   "id": "p204935",
+   "club": "cl_everton-fc"
+  },
+  {
+   "id": "p202695",
+   "club": "cl_everton-fc"
+  },
+  {
+   "id": "p207599",
+   "club": "cl_everton-fc"
+  },
+  {
+   "id": "p244380",
+   "club": "cl_everton-fc"
+  },
+  {
+   "id": "p206517",
+   "club": "cl_everton-fc"
+  },
+  {
+   "id": "p192563",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p200726",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p224221",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p229348",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p222501",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p235883",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p240273",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p213655",
+   "club": "cl_fulham-fc"
+  },
+  {
+   "id": "p224099",
+   "club": "cl_hull-city-afc"
+  },
+  {
+   "id": "p206561",
+   "club": "cl_ipswich-town-fc"
+  },
+  {
+   "id": "p229266",
+   "club": "cl_leeds-united-fc"
+  },
+  {
+   "id": "p244238",
+   "club": "cl_leeds-united-fc"
+  },
+  {
+   "id": "p231554",
+   "club": "cl_leeds-united-fc"
+  },
+  {
+   "id": "p221479",
+   "club": "cl_leeds-united-fc"
+  },
+  {
+   "id": "p212831",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p262621",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p203376",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p225100",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p253149",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p246104",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p256630",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p235805",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p233731",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p239837",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p242516",
+   "club": "cl_liverpool-fc"
+  },
+  {
+   "id": "p230621",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p239818",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p253124",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p246420",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p239085",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p207410",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p251517",
+   "club": "cl_manchester-city-fc"
+  },
+  {
+   "id": "p163264",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p254803",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p235243",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p203263",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p205988",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p236401",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p212198",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p243014",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p233064",
+   "club": "cl_manchester-united-fc"
+  },
+  {
+   "id": "p198039",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p210047",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p198032",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p234742",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p206085",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p223334",
+   "club": "cl_newcastle-united-fc"
+  },
+  {
+   "id": "p199641",
+   "club": "cl_nottingham-forest-fc"
+  },
+  {
+   "id": "p238095",
+   "club": "cl_nottingham-forest-fc"
+  },
+  {
+   "id": "p235173",
+   "club": "cl_nottingham-forest-fc"
+  },
+  {
+   "id": "p236015",
+   "club": "cl_nottingham-forest-fc"
+  },
+  {
+   "id": "p240740",
+   "club": "cl_nottingham-forest-fc"
+  },
+  {
+   "id": "p243908",
+   "club": "cl_sunderland-afc"
+  },
+  {
+   "id": "p199503",
+   "club": "cl_sunderland-afc"
+  },
+  {
+   "id": "p216464",
+   "club": "cl_sunderland-afc"
+  },
+  {
+   "id": "p246350",
+   "club": "cl_sunderland-afc"
+  },
+  {
+   "id": "p251810",
+   "club": "cl_sunderland-afc"
+  },
+  {
+   "id": "p264453",
+   "club": "cl_tottenham-hotspur-fc"
+  },
+  {
+   "id": "p238216",
+   "club": "cl_tottenham-hotspur-fc"
+  },
+  {
+   "id": "p245367",
+   "club": "cl_tottenham-hotspur-fc"
+  },
+  {
+   "id": "p220697",
+   "club": "cl_tottenham-hotspur-fc"
+  },
+  {
+   "id": "p247394",
+   "club": "cl_tottenham-hotspur-fc"
+  },
+  {
+   "id": "p225539",
+   "club": "cl_tottenham-hotspur-fc"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "GK",
+   "name": "Kepa",
+   "dob": "1994-10-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "GK",
+   "name": "Jack Porter",
+   "dob": "2008-07-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Cristhian Mosquera",
+   "dob": "2004-06-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Piero Hincapié",
+   "dob": "2002-01-09",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Theo Julienne",
+   "dob": "2008-01-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Myles Lewis-Skelly",
+   "dob": "2006-09-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Marli Salmon",
+   "dob": "2009-08-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Jurriën Timber",
+   "dob": "2001-06-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Marcell Washington",
+   "dob": "2007-08-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "DF",
+   "name": "Ben White",
+   "dob": "1997-10-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "MF",
+   "name": "Maalik Hashi",
+   "dob": "2008-09-03",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "MF",
+   "name": "Ifeoluwa Ibrahim",
+   "dob": "2008-01-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "MF",
+   "name": "Martín Zubimendi",
+   "dob": "1999-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "MF",
+   "name": "Mikel Merino",
+   "dob": "1996-06-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "FW",
+   "name": "Max Dowman",
+   "dob": "2009-12-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "FW",
+   "name": "Andre Harriman-Annous",
+   "dob": "2007-12-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "FW",
+   "name": "Noni Madueke",
+   "dob": "2002-03-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "FW",
+   "name": "Ceadach O’Neill",
+   "dob": "2008-04-10",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_arsenal-fc",
+   "sec": "FW",
+   "name": "Christos Tzolis",
+   "dob": "2002-01-30",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "GK",
+   "name": "Owen Asemota",
+   "dob": "2008-04-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "GK",
+   "name": "Zion Suzuki",
+   "dob": "2002-08-21",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "GK",
+   "name": "James Wright",
+   "dob": "2004-12-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "DF",
+   "name": "Modou Keba Cissé",
+   "dob": "2005-08-04",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "DF",
+   "name": "Taylor Harwood-Bellis",
+   "dob": "2002-01-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "DF",
+   "name": "Ian Maatsen",
+   "dob": "2002-03-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "DF",
+   "name": "Pau Torres",
+   "dob": "1997-01-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "DF",
+   "name": "Matteo Ruggeri",
+   "dob": "2002-07-11",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "Lamare Bogarde",
+   "dob": "2004-01-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "Leon Goretzka",
+   "dob": "1995-02-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "George Hemmings",
+   "dob": "2007-03-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "João Gomes",
+   "dob": "2001-02-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "Johan Manzambi",
+   "dob": "2005-10-14",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "John McGinn",
+   "dob": "1994-10-18",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "MF",
+   "name": "Amadou Onana",
+   "dob": "2001-08-16",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "FW",
+   "name": "Alysson Edward",
+   "dob": "2006-05-05",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "FW",
+   "name": "Alejandro Garnacho",
+   "dob": "2004-07-01",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "FW",
+   "name": "Nicolas Jackson",
+   "dob": "2001-06-20",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "FW",
+   "name": "Brian Madjo",
+   "dob": "2009-01-12",
+   "nation": "Luxembourg",
+   "nat": "LUX"
+  },
+  {
+   "club": "cl_aston-villa-fc",
+   "sec": "FW",
+   "name": "Ibrahim Mbaye",
+   "dob": "2008-01-24",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "GK",
+   "name": "Ellery Balcombe",
+   "dob": "1999-10-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "GK",
+   "name": "Hákon Valdimarsson",
+   "dob": "2001-10-13",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Nathan Collins",
+   "dob": "2001-04-30",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "El Hadji Diouf",
+   "dob": "2004-12-28",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Benjamin Fredrick",
+   "dob": "2005-05-28",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Aaron Hickey",
+   "dob": "2002-06-10",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Michael Kayode",
+   "dob": "2004-07-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Ji-soo Kim",
+   "dob": "2004-12-24",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Jannik Schuster",
+   "dob": "2006-05-16",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "DF",
+   "name": "Sepp van den Berg",
+   "dob": "2001-12-20",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Fabio Carvalho",
+   "dob": "2002-08-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Vitaly Janelt",
+   "dob": "1998-05-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Keane Lewis-Potter",
+   "dob": "2001-02-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Antoni Milambo",
+   "dob": "2005-04-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Mamadou Sangaré",
+   "dob": "2002-06-26",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "MF",
+   "name": "Yegor Yarmolyuk",
+   "dob": "2004-03-01",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "FW",
+   "name": "Kaye Furo",
+   "dob": "2007-02-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "FW",
+   "name": "Gustavo Nunes",
+   "dob": "2005-11-20",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "FW",
+   "name": "Dango Ouattara",
+   "dob": "2002-02-11",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "FW",
+   "name": "Kevin Schade",
+   "dob": "2001-11-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_brentford-fc",
+   "sec": "FW",
+   "name": "Thiago",
+   "dob": "2001-06-26",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "GK",
+   "name": "Steven Hall",
+   "dob": "2005-01-16",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "GK",
+   "name": "Thomas McGill",
+   "dob": "2000-03-25",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "GK",
+   "name": "Jason Steele",
+   "dob": "1990-08-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "GK",
+   "name": "Bart Verbruggen",
+   "dob": "2002-08-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "DF",
+   "name": "Costinha",
+   "dob": "2000-03-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "DF",
+   "name": "Maxim De Cuyper",
+   "dob": "2000-12-22",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "DF",
+   "name": "Michael Svoboda",
+   "dob": "1998-10-15",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "DF",
+   "name": "Luka Vušković",
+   "dob": "2007-02-24",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Yasin Ayari",
+   "dob": "2003-10-06",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Femi Azeez",
+   "dob": "2001-06-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Chema Andrés",
+   "dob": "2005-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Diego Gómez",
+   "dob": "2003-03-27",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Jack Hinshelwood",
+   "dob": "2005-04-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Younes Ibrahim",
+   "dob": "2008-02-16",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Shane Nti",
+   "dob": "2007-05-07",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Matt O'Riley",
+   "dob": "2000-11-21",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Mats Wieffer",
+   "dob": "1999-11-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Malick Yalcouyé",
+   "dob": "2005-11-18",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "MF",
+   "name": "Zadok Yohanna",
+   "dob": "2007-06-29",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Promise David",
+   "dob": "2001-07-03",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Evan Ferguson",
+   "dob": "2004-10-19",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Charalampos Kostoulas",
+   "dob": "2007-05-30",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Yankuba Minteh",
+   "dob": "2004-07-22",
+   "nation": "Gambia",
+   "nat": "GAM"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Kaoru Mitoma",
+   "dob": "1997-05-20",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Nehemiah Oriola",
+   "dob": "2007-06-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Ibrahim Osman",
+   "dob": "2004-11-29",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Georginio Rutter",
+   "dob": "2002-04-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_brighton-hove-albion-fc",
+   "sec": "FW",
+   "name": "Stefanos Tzimas",
+   "dob": "2006-01-06",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "GK",
+   "name": "Mike Penders",
+   "dob": "2005-07-31",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "GK",
+   "name": "Teddy Sharman-Lowe",
+   "dob": "2003-03-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "GK",
+   "name": "Gabriel Słonina",
+   "dob": "2004-05-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Josh Acheampong",
+   "dob": "2006-05-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Aaron Anselmino",
+   "dob": "2005-04-29",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Levi Colwill",
+   "dob": "2003-02-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Wesley Fofana",
+   "dob": "2000-12-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Jorrel Hato",
+   "dob": "2006-03-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Reece James",
+   "dob": "1999-12-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Marco Palestra",
+   "dob": "2005-03-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Pep Chavarría",
+   "dob": "1998-04-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "DF",
+   "name": "Olutayo Subuloye",
+   "dob": "2007-12-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "MF",
+   "name": "Valentín Barco",
+   "dob": "2004-07-23",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "MF",
+   "name": "Roméo Lavia",
+   "dob": "2004-01-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "MF",
+   "name": "Mahdi Nicoll-Jazuli",
+   "dob": "2010-01-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "MF",
+   "name": "Reggie Watson",
+   "dob": "2010-01-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Emmanuel Emegha",
+   "dob": "2003-02-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Estêvão",
+   "dob": "2007-04-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Geovany Quenda",
+   "dob": "2007-04-30",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Jamie Gittens",
+   "dob": "2004-08-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "João Pedro",
+   "dob": "2001-09-26",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Morgan Rogers",
+   "dob": "2002-07-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chelsea-fc",
+   "sec": "FW",
+   "name": "Danny Welbeck",
+   "dob": "1990-11-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "GK",
+   "name": "Carl Rushworth",
+   "dob": "2001-07-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Aurèle Amenda",
+   "dob": "2003-07-31",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Jake Bidwell",
+   "dob": "1993-03-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Jay Dasilva",
+   "dob": "1998-04-22",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Kaine Kesler-Hayden",
+   "dob": "2002-10-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Joel Latibeaudiere",
+   "dob": "2000-01-06",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Stephen Mfuni",
+   "dob": "2008-02-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Bobby Thomas",
+   "dob": "2001-01-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "DF",
+   "name": "Milan van Ewijk",
+   "dob": "2000-09-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Josh Eccles",
+   "dob": "2000-04-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Matt Grimes",
+   "dob": "1995-07-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Ephron Mason-Clarke",
+   "dob": "1999-08-25",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Jack Rudoni",
+   "dob": "2001-06-14",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Victor Torp",
+   "dob": "1999-07-30",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "MF",
+   "name": "Caleb Yirenkyi",
+   "dob": "2006-01-15",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Sidiki Chérif",
+   "dob": "2006-12-15",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Yann-Alexandre Gboho",
+   "dob": "2001-01-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Tatsuhiro Sakamoto",
+   "dob": "1996-10-22",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Ellis Simms",
+   "dob": "2001-01-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Loum Tchaouna",
+   "dob": "2003-09-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_coventry-city-fc",
+   "sec": "FW",
+   "name": "Haji Wright",
+   "dob": "1998-03-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "GK",
+   "name": "Lucca Benetton",
+   "dob": "2010-08-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "GK",
+   "name": "Walter Benítez",
+   "dob": "1993-01-19",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "GK",
+   "name": "Remi Matthews",
+   "dob": "1994-02-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Honest Ahanor",
+   "dob": "2008-02-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Dean Benamar",
+   "dob": "2008-05-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Jaydee Canvot",
+   "dob": "2006-07-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "George King",
+   "dob": "2007-03-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Tyrick Mitchell",
+   "dob": "1999-09-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Óscar Mingueza",
+   "dob": "1999-05-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Chadi Riad",
+   "dob": "2003-06-17",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Chris Richards",
+   "dob": "2000-03-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Takehiro Tomiyasu",
+   "dob": "1998-11-05",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "DF",
+   "name": "Charlie Walker-Smith",
+   "dob": "2007-09-19",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Cheick Doucouré",
+   "dob": "2000-01-08",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Nathanael Kalembo",
+   "dob": "2010-10-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Daichi Kamada",
+   "dob": "1996-08-05",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Anan Khalaili",
+   "dob": "2004-09-03",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Dario Osorio",
+   "dob": "2004-01-24",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Adam Wharton",
+   "dob": "2004-02-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "MF",
+   "name": "Sebastian Williams",
+   "dob": "2007-01-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "FW",
+   "name": "Zavier Gozo",
+   "dob": "2007-03-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "FW",
+   "name": "Evann Guessand",
+   "dob": "2001-07-01",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "FW",
+   "name": "Eddie Nketiah",
+   "dob": "1999-05-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "FW",
+   "name": "Jørgen Strand Larsen",
+   "dob": "2000-02-06",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_crystal-palace-fc",
+   "sec": "FW",
+   "name": "Yéremy Pino",
+   "dob": "2002-10-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "GK",
+   "name": "Tom King",
+   "dob": "1995-03-09",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "GK",
+   "name": "George Pickford",
+   "dob": "2007-02-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "GK",
+   "name": "Mark Travers",
+   "dob": "1999-05-18",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "DF",
+   "name": "Jarrad Branthwaite",
+   "dob": "2002-06-27",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "DF",
+   "name": "Ainsley Maitland-Niles",
+   "dob": "1997-08-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "DF",
+   "name": "Jake O’Brien",
+   "dob": "2001-05-15",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Carlos Alcaraz",
+   "dob": "2002-11-30",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Harrison Armstrong",
+   "dob": "2007-01-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Kiernan Dewsbury-Hall",
+   "dob": "1998-09-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Harvey Foster",
+   "dob": "2007-02-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "James Garner",
+   "dob": "2001-03-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Hayden Hackney",
+   "dob": "2002-06-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Christian Nørgaard",
+   "dob": "1994-03-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Malik Olayiwola",
+   "dob": "2009-01-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "MF",
+   "name": "Merlin Röhl",
+   "dob": "2002-07-05",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "FW",
+   "name": "Thierno Barry",
+   "dob": "2002-10-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "FW",
+   "name": "Tyler Dibling",
+   "dob": "2006-02-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "FW",
+   "name": "Tyrique George",
+   "dob": "2006-02-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "FW",
+   "name": "Braiden Graham",
+   "dob": "2007-11-07",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_everton-fc",
+   "sec": "FW",
+   "name": "Brennan Johnson",
+   "dob": "2001-05-23",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "GK",
+   "name": "Dino Kaiser",
+   "dob": "2007-02-09",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "DF",
+   "name": "David Affengruber",
+   "dob": "2001-03-19",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "DF",
+   "name": "Calvin Bassey",
+   "dob": "1999-12-31",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "DF",
+   "name": "Jorge Cuenca",
+   "dob": "1999-11-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "DF",
+   "name": "Kenny Tete",
+   "dob": "1995-10-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Sander Berge",
+   "dob": "1998-02-14",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Tom Cairney",
+   "dob": "1991-01-20",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Dan Casey",
+   "dob": "2007-08-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "César Palacios",
+   "dob": "2004-11-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Shea Charles",
+   "dob": "2003-11-05",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Joshua King",
+   "dob": "2007-01-03",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Hugo Larsson",
+   "dob": "2004-06-27",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Manuel Ángel",
+   "dob": "2004-03-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Chibuzo Nwoko",
+   "dob": "2005-12-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "MF",
+   "name": "Harrison Reed",
+   "dob": "1995-01-27",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Oscar Bobb",
+   "dob": "2003-07-12",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Gonzalo García",
+   "dob": "2004-03-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Kevin",
+   "dob": "2003-01-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Jonah Kusi-Asare",
+   "dob": "2007-07-04",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Rodrigo Muniz",
+   "dob": "2001-05-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fulham-fc",
+   "sec": "FW",
+   "name": "Macauley Zepa",
+   "dob": "2008-07-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "GK",
+   "name": "Jack Butland",
+   "dob": "1993-03-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "GK",
+   "name": "Archie Howard",
+   "dob": "2006-12-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "GK",
+   "name": "Dillon Phillips",
+   "dob": "1995-06-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "GK",
+   "name": "Konstantinos Tzolakis",
+   "dob": "2002-11-08",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Semi Ajayi",
+   "dob": "1993-11-09",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "John Egan",
+   "dob": "1992-10-20",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Ryan Giles",
+   "dob": "2000-01-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Lucas Herrington",
+   "dob": "2007-09-05",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Charlie Hughes",
+   "dob": "2003-10-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Paddy McNair",
+   "dob": "1995-04-27",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Nobel Mendy",
+   "dob": "2004-09-03",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "DF",
+   "name": "Brooke Norton-Cuffy",
+   "dob": "2004-01-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Matt Crooks",
+   "dob": "1994-01-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Kieran Dowell",
+   "dob": "1997-10-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Lucas Gourna-Douath",
+   "dob": "2003-08-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Darko Gyabi",
+   "dob": "2004-02-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Jens Hjertø-Dahl",
+   "dob": "2005-10-31",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Tim Iroegbunam",
+   "dob": "2003-06-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Eliot Matazo",
+   "dob": "2002-02-15",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Hidemasa Morita",
+   "dob": "1995-05-10",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Christos Mouzakitis",
+   "dob": "2006-12-25",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Abdülkadir Ömür",
+   "dob": "1999-06-25",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Regan Slater",
+   "dob": "1999-09-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Elliot Stroud",
+   "dob": "2002-06-22",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "MF",
+   "name": "Óscar Zambrano",
+   "dob": "2004-04-20",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Ilyas Ansah",
+   "dob": "2004-11-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Mohamed Belloumi",
+   "dob": "2002-06-01",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Mohamed-Ali Cho",
+   "dob": "2004-01-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Joe Gelhardt",
+   "dob": "2002-05-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Oliver McBurnie",
+   "dob": "1996-06-04",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Sorba Thomas",
+   "dob": "1999-01-25",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_hull-city-afc",
+   "sec": "FW",
+   "name": "Robinio Vaz",
+   "dob": "2007-02-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "GK",
+   "name": "David Button",
+   "dob": "1989-02-27",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "GK",
+   "name": "Alex Palmer",
+   "dob": "1996-08-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "DF",
+   "name": "Leif Davis",
+   "dob": "1999-12-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "DF",
+   "name": "Darnell Furlong",
+   "dob": "1995-10-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "DF",
+   "name": "Cédric Kipré",
+   "dob": "1996-12-09",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "DF",
+   "name": "Dara O’Shea",
+   "dob": "1999-03-04",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "DF",
+   "name": "Abdoul Ouattara",
+   "dob": "2005-10-22",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Charlie Compton",
+   "dob": "2007-09-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Julio Enciso",
+   "dob": "2004-01-23",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Florentino",
+   "dob": "1999-08-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Azor Matusiwa",
+   "dob": "1998-04-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Kasey McAteer",
+   "dob": "2001-11-22",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Anis Mehmeti",
+   "dob": "2001-01-09",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Marcelino Núñez",
+   "dob": "2000-03-01",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Exequiel Palacios",
+   "dob": "1998-10-05",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "MF",
+   "name": "Jack Taylor",
+   "dob": "1998-06-23",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Chuba Akpom",
+   "dob": "1995-10-09",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Jack Clarke",
+   "dob": "2000-11-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Emersonn",
+   "dob": "2004-07-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Issahaku Fatawu",
+   "dob": "2004-03-08",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Daizen Maeda",
+   "dob": "1997-10-20",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Jaden Philogene",
+   "dob": "2002-02-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ipswich-town-fc",
+   "sec": "FW",
+   "name": "Sindre Walle Egeli",
+   "dob": "2006-06-21",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "GK",
+   "name": "Alex Cairns",
+   "dob": "1993-01-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "GK",
+   "name": "Rory Mahady",
+   "dob": "2006-08-16",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "GK",
+   "name": "Darryl Ombang",
+   "dob": "2005-07-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "GK",
+   "name": "James Trafford",
+   "dob": "2002-10-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "GK",
+   "name": "Michael Zetterer",
+   "dob": "1995-07-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Melvin Bard",
+   "dob": "2000-11-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Jayden Bogle",
+   "dob": "2000-07-27",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Alfie Cresswell",
+   "dob": "2007-07-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Nico Elvedi",
+   "dob": "1996-09-30",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Gabriel Gudmundsson",
+   "dob": "1999-04-29",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Jayden Lienou",
+   "dob": "2008-04-08",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "DF",
+   "name": "Tarik Muharemović",
+   "dob": "2003-02-28",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Brenden Aaronson",
+   "dob": "2000-10-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Ethan Ampadu",
+   "dob": "2000-09-14",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Rhys Chadwick",
+   "dob": "2007-02-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Ilia Gruev",
+   "dob": "2000-05-06",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Freddie Lane",
+   "dob": "2007-09-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Sean Longstaff",
+   "dob": "1997-10-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Callum Mills",
+   "dob": "2008-09-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Ollie Pickles",
+   "dob": "2007-10-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Anton Stach",
+   "dob": "1998-11-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "MF",
+   "name": "Ao Tanaka",
+   "dob": "1998-09-10",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "FW",
+   "name": "Jean Bahoya",
+   "dob": "2005-05-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "FW",
+   "name": "Dan James",
+   "dob": "1997-11-10",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "FW",
+   "name": "Mateo Joseph",
+   "dob": "2003-10-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "FW",
+   "name": "Lukas Nmecha",
+   "dob": "1998-12-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_leeds-united-fc",
+   "sec": "FW",
+   "name": "Noah Okafor",
+   "dob": "2000-05-24",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "GK",
+   "name": "Harvey Davies",
+   "dob": "2003-09-03",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "GK",
+   "name": "Vítězslav Jaroš",
+   "dob": "2001-07-23",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "GK",
+   "name": "Freddie Woodman",
+   "dob": "1997-03-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Ronald Araujo",
+   "dob": "1999-03-07",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Conor Bradley",
+   "dob": "2003-07-09",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Luke Chambers",
+   "dob": "2004-06-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Jérémy Jacquet",
+   "dob": "2005-07-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Milos Kerkez",
+   "dob": "2003-11-07",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Giovanni Leoni",
+   "dob": "2006-12-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Wellity Lucky",
+   "dob": "2006-01-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Mor Talla N’Diaye",
+   "dob": "2008-01-06",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "DF",
+   "name": "Kostas Tsimikas",
+   "dob": "1996-05-12",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "MF",
+   "name": "Wataru Endō",
+   "dob": "1993-02-09",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "MF",
+   "name": "Michael Laffey",
+   "dob": "2005-10-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "MF",
+   "name": "James McConnell",
+   "dob": "2004-09-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "MF",
+   "name": "Trey Nyoni",
+   "dob": "2007-06-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "MF",
+   "name": "Dominik Szoboszlai",
+   "dob": "2000-10-25",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Bradley Barcola",
+   "dob": "2002-09-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Jayden Danns",
+   "dob": "2006-01-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Hugo Ekitiké",
+   "dob": "2002-06-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Kaide Gordon",
+   "dob": "2004-10-05",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Lewis Koumas",
+   "dob": "2005-09-19",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Rio Ngumoha",
+   "dob": "2008-08-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Joshua Sonni-Lambie",
+   "dob": "2007-11-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Víctor Muñoz",
+   "dob": "2003-07-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_liverpool-fc",
+   "sec": "FW",
+   "name": "Will Wright",
+   "dob": "2008-04-03",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "GK",
+   "name": "Marcus Bettinelli",
+   "dob": "1992-05-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Rayan Aït Nouri",
+   "dob": "2001-06-06",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Kaden Braithwaite",
+   "dob": "2008-02-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Marc Guéhi",
+   "dob": "2000-07-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Abduqodir Khusanov",
+   "dob": "2004-02-29",
+   "nation": "Uzbekistan",
+   "nat": "UZB"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Rico Lewis",
+   "dob": "2004-11-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Kian Noble",
+   "dob": "2007-02-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Nico O’Reilly",
+   "dob": "2005-03-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Vitor Reis",
+   "dob": "2006-01-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "DF",
+   "name": "Josh Wilson-Esbrand",
+   "dob": "2002-12-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Elliot Anderson",
+   "dob": "2002-11-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Ayyoub Bouaddi",
+   "dob": "2007-10-02",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Rayan Cherki",
+   "dob": "2003-08-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Enzo Fernández",
+   "dob": "2001-01-17",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Phil Foden",
+   "dob": "2000-05-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Dexter Oliver",
+   "dob": "2008-12-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "MF",
+   "name": "Floyd Samba",
+   "dob": "2009-01-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "FW",
+   "name": "Allan",
+   "dob": "2004-04-19",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "FW",
+   "name": "Ryan McAidoo",
+   "dob": "2008-06-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "FW",
+   "name": "Iliman Ndiaye",
+   "dob": "2000-03-06",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_manchester-city-fc",
+   "sec": "FW",
+   "name": "Antoine Semenyo",
+   "dob": "2000-01-07",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "GK",
+   "name": "Freddie Heath",
+   "dob": "2007-09-25",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "GK",
+   "name": "Solomon Honor",
+   "dob": "2006-06-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "GK",
+   "name": "Dermot Mee",
+   "dob": "2002-11-20",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Harry Amass",
+   "dob": "2007-03-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Daniel Armer",
+   "dob": "2007-10-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Diogo Dalot",
+   "dob": "1999-03-18",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Patrick Dorgu",
+   "dob": "2004-10-26",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Ayden Heaven",
+   "dob": "2006-09-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Jaydan Kamason",
+   "dob": "2006-12-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Godwill Kukonki",
+   "dob": "2008-02-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Diego León",
+   "dob": "2007-04-03",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Lisandro Martínez",
+   "dob": "1998-01-18",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Reece Munro",
+   "dob": "2006-12-16",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "DF",
+   "name": "Leny Yoro",
+   "dob": "2005-11-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Andrey Santos",
+   "dob": "2004-05-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Carlos Baleba",
+   "dob": "2004-01-03",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Jack Fletcher",
+   "dob": "2007-03-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Tyler Fletcher",
+   "dob": "2007-03-19",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Kobbie Mainoo",
+   "dob": "2005-04-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Jim Thwaites",
+   "dob": "2007-12-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "MF",
+   "name": "Manuel Ugarte",
+   "dob": "2001-04-11",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Amad Diallo",
+   "dob": "2002-07-11",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Shea Lacey",
+   "dob": "2007-04-14",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Bendito Mantato",
+   "dob": "2008-01-25",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Matheus Cunha",
+   "dob": "1999-05-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Marcus Rashford",
+   "dob": "1997-10-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Benjamin Šeško",
+   "dob": "2003-05-31",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Tynan Thompson",
+   "dob": "2008-04-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_manchester-united-fc",
+   "sec": "FW",
+   "name": "Joshua Zirkzee",
+   "dob": "2001-05-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "GK",
+   "name": "Ewen Jaouen",
+   "dob": "2005-12-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "GK",
+   "name": "Nick Pope",
+   "dob": "1992-04-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Sven Botman",
+   "dob": "2000-01-12",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Amar Dedić",
+   "dob": "2002-08-18",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Lewis Hall",
+   "dob": "2004-09-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Tino Livramento",
+   "dob": "2002-11-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Miodrag Pivaš",
+   "dob": "2005-05-17",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "DF",
+   "name": "Malick Thiaw",
+   "dob": "2001-08-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Aladji Bamba",
+   "dob": "2006-07-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Lewis Miley",
+   "dob": "2006-05-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Mason Miley",
+   "dob": "2008-09-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Nico González",
+   "dob": "2002-01-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Jacob Ramsey",
+   "dob": "2001-05-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Sean Steur",
+   "dob": "2008-01-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "MF",
+   "name": "Joe Willock",
+   "dob": "1999-08-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Afner Cá",
+   "dob": "2007-07-08",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Anthony Elanga",
+   "dob": "2002-04-27",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Matias Fernandez-Pardo",
+   "dob": "2005-02-03",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Michael Mills",
+   "dob": "2009-02-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "William Osula",
+   "dob": "2003-08-04",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Vakhtang Salia",
+   "dob": "2007-08-30",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Kyran Thompson",
+   "dob": "2009-09-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Bazoumana Touré",
+   "dob": "2006-03-02",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_newcastle-united-fc",
+   "sec": "FW",
+   "name": "Yoane Wissa",
+   "dob": "1996-09-03",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "GK",
+   "name": "Steven Benda",
+   "dob": "1998-10-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "GK",
+   "name": "Aaron Bott",
+   "dob": "2004-09-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "GK",
+   "name": "John Victor",
+   "dob": "1996-02-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Ola Aina",
+   "dob": "1996-10-08",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Ousmane Diomande",
+   "dob": "2003-12-04",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Jair Cunha",
+   "dob": "2005-03-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Daniel Muñoz",
+   "dob": "1996-05-25",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Murillo",
+   "dob": "2002-07-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Luca Netz",
+   "dob": "2003-05-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Nicolò Savona",
+   "dob": "2003-03-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "DF",
+   "name": "Neco Williams",
+   "dob": "2001-04-13",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "MF",
+   "name": "Nicolás Domínguez",
+   "dob": "1998-06-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "MF",
+   "name": "James McAtee",
+   "dob": "2002-10-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "MF",
+   "name": "Grady McDonnell",
+   "dob": "2008-02-17",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "MF",
+   "name": "Xaver Schlager",
+   "dob": "1997-09-28",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "MF",
+   "name": "Ryan Yates",
+   "dob": "1997-11-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "FW",
+   "name": "Liam Delap",
+   "dob": "2003-02-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "FW",
+   "name": "Igor Jesus",
+   "dob": "2001-02-25",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "FW",
+   "name": "Arnaud Kalimuendo",
+   "dob": "2002-01-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "FW",
+   "name": "Dan Ndoye",
+   "dob": "2000-10-25",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_nottingham-forest-fc",
+   "sec": "FW",
+   "name": "Chris Wood",
+   "dob": "1991-12-07",
+   "nation": "New Zealand",
+   "nat": "NZL"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "GK",
+   "name": "Joe Cowan",
+   "dob": "2009-07-14",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "GK",
+   "name": "Melker Ellborg",
+   "dob": "2003-05-22",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "GK",
+   "name": "Robin Roefs",
+   "dob": "2003-01-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Omar Alderete",
+   "dob": "1996-12-26",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Aji Alese",
+   "dob": "2001-01-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Trai Hume",
+   "dob": "2002-03-18",
+   "nation": "Northern Ireland",
+   "nat": "NIR"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Jenson Jones",
+   "dob": "2006-06-26",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Dayann Methalie",
+   "dob": "2006-02-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Thomas Meunier",
+   "dob": "1991-09-12",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Nordi Mukiele",
+   "dob": "1997-11-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Luke O’Nien",
+   "dob": "1994-11-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "DF",
+   "name": "Reinildo",
+   "dob": "1994-01-21",
+   "nation": "Mozambique",
+   "nat": "MOZ"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Jules Ahoka",
+   "dob": "2006-05-08",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Juan Angulo",
+   "dob": "2008-01-12",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Abdoullah Ba",
+   "dob": "2003-07-31",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Habib Diarra",
+   "dob": "2004-01-03",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Archie Lightfoot",
+   "dob": "2008-01-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Tom Proctor",
+   "dob": "2009-06-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Chris Rigg",
+   "dob": "2007-06-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Noah Sadiki",
+   "dob": "2004-12-17",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "MF",
+   "name": "Jack Whittaker",
+   "dob": "2006-10-14",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Nilson Angulo",
+   "dob": "2003-06-19",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Jocelin Ta Bi",
+   "dob": "2005-02-09",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Malick Fofana",
+   "dob": "2005-03-31",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Wilson Isidor",
+   "dob": "2000-08-27",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Romaine Mundle",
+   "dob": "2003-04-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Trey Ogunsuyi",
+   "dob": "2006-11-26",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Felix Scott",
+   "dob": "2007-12-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Chemsdine Talbi",
+   "dob": "2005-05-09",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_sunderland-afc",
+   "sec": "FW",
+   "name": "Timur Tuterov",
+   "dob": "2005-06-11",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "GK",
+   "name": "Brandon Austin",
+   "dob": "1999-01-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "GK",
+   "name": "Luca Gunter",
+   "dob": "2005-03-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "GK",
+   "name": "Antonín Kinský",
+   "dob": "2003-03-13",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Ben Davies",
+   "dob": "1993-04-24",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Pedro Porro",
+   "dob": "1999-09-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Andy Robertson",
+   "dob": "1994-03-11",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "James Rowswell",
+   "dob": "2006-07-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Marcos Senesi",
+   "dob": "1997-05-10",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Destiny Udogie",
+   "dob": "2002-11-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "DF",
+   "name": "Jan Paul van Hecke",
+   "dob": "2000-06-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Rodrigo Bentancur",
+   "dob": "1997-06-25",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Lucas Bergvall",
+   "dob": "2006-02-02",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Archie Gray",
+   "dob": "2006-03-12",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Rio Kyerematen",
+   "dob": "2005-06-09",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Mateus Fernandes",
+   "dob": "2004-07-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Callum Olusesi",
+   "dob": "2007-03-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "MF",
+   "name": "Lucá Williams-Barnett",
+   "dob": "2008-10-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "FW",
+   "name": "Mohammed Kudus",
+   "dob": "2000-08-02",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "FW",
+   "name": "Mykhaylo Mudryk",
+   "dob": "2001-01-05",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "FW",
+   "name": "Wilson Odobert",
+   "dob": "2004-11-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "FW",
+   "name": "Sávinho",
+   "dob": "2004-04-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_tottenham-hotspur-fc",
+   "sec": "FW",
+   "name": "Mathys Tel",
+   "dob": "2005-04-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "GK",
+   "name": "Mack Allan",
+   "dob": "2006-02-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "GK",
+   "name": "Michele Di Gregorio",
+   "dob": "1997-07-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "GK",
+   "name": "Đorđe Petrović",
+   "dob": "1999-10-08",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Max Aarons",
+   "dob": "2000-01-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "António Silva",
+   "dob": "2003-10-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Bafodé Diakité",
+   "dob": "2001-01-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "James Hill",
+   "dob": "2002-01-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Juanlu Sánchez",
+   "dob": "2003-08-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Veljko Milosavljević",
+   "dob": "2007-06-28",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Adam Smith",
+   "dob": "1991-04-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Julio Soler",
+   "dob": "2005-02-16",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "DF",
+   "name": "Harold William",
+   "dob": "2007-05-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Ryan Christie",
+   "dob": "1995-02-22",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Malcom Dacosta",
+   "dob": "2008-04-17",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Alex Scott",
+   "dob": "2003-08-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Charlie Stevens",
+   "dob": "2007-05-31",
+   "nation": "Wales",
+   "nat": "WAL"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Marcus Tavernier",
+   "dob": "1999-03-22",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Alex Tóth",
+   "dob": "2005-10-23",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "MF",
+   "name": "Ben Winterburn",
+   "dob": "2004-09-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "FW",
+   "name": "Álvaro Rodríguez",
+   "dob": "2004-07-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "FW",
+   "name": "Evanilson",
+   "dob": "1999-10-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "FW",
+   "name": "Ben Gannon-Doak",
+   "dob": "2005-11-11",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "FW",
+   "name": "Junior Kroupi",
+   "dob": "2006-06-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_afc-bournemouth",
+   "sec": "FW",
+   "name": "Rayan",
+   "dob": "2006-08-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  }
+ ]
+}

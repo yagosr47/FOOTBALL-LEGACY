@@ -1,0 +1,3834 @@
+{
+ "arsenal-fc": [
+  [
+   "GK",
+   "David Raya",
+   "1995-09-15",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Kepa",
+   "1994-10-03",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Illan Meslier",
+   "2000-03-02",
+   "France"
+  ],
+  [
+   "GK",
+   "Jack Porter",
+   "2008-07-15",
+   "England"
+  ],
+  [
+   "DF",
+   "Riccardo Calafiori",
+   "2002-05-19",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Cristhian Mosquera",
+   "2004-06-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Gabriel Magalhães",
+   "1997-12-19",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Piero Hincapié",
+   "2002-01-09",
+   "Ecuador"
+  ],
+  [
+   "DF",
+   "Theo Julienne",
+   "2008-01-11",
+   "England"
+  ],
+  [
+   "DF",
+   "Ezri Konsa",
+   "1997-10-23",
+   "England"
+  ],
+  [
+   "DF",
+   "Myles Lewis-Skelly",
+   "2006-09-26",
+   "England"
+  ],
+  [
+   "DF",
+   "William Saliba",
+   "2001-03-24",
+   "France"
+  ],
+  [
+   "DF",
+   "Marli Salmon",
+   "2009-08-29",
+   "England"
+  ],
+  [
+   "DF",
+   "Jurriën Timber",
+   "2001-06-17",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Marcell Washington",
+   "2007-08-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Ben White",
+   "1997-10-08",
+   "England"
+  ],
+  [
+   "MF",
+   "Bruno Guimarães",
+   "1997-11-16",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Eberechi Eze",
+   "1998-06-29",
+   "England"
+  ],
+  [
+   "MF",
+   "Maalik Hashi",
+   "2008-09-03",
+   "England"
+  ],
+  [
+   "MF",
+   "Ifeoluwa Ibrahim",
+   "2008-01-20",
+   "England"
+  ],
+  [
+   "MF",
+   "Martín Zubimendi",
+   "1999-02-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Mikel Merino",
+   "1996-06-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Martin Ødegaard",
+   "1998-12-17",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Declan Rice",
+   "1999-01-14",
+   "England"
+  ],
+  [
+   "FW",
+   "Max Dowman",
+   "2009-12-31",
+   "England"
+  ],
+  [
+   "FW",
+   "Viktor Gyökeres",
+   "1998-06-04",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Andre Harriman-Annous",
+   "2007-12-28",
+   "England"
+  ],
+  [
+   "FW",
+   "Kai Havertz",
+   "1999-06-11",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Noni Madueke",
+   "2002-03-10",
+   "England"
+  ],
+  [
+   "FW",
+   "Ceadach O’Neill",
+   "2008-04-10",
+   "Northern Ireland"
+  ],
+  [
+   "FW",
+   "Bukayo Saka",
+   "2001-09-05",
+   "England"
+  ],
+  [
+   "FW",
+   "Christos Tzolis",
+   "2002-01-30",
+   "Greece"
+  ]
+ ],
+ "aston-villa": [
+  [
+   "GK",
+   "Owen Asemota",
+   "2008-04-12",
+   "England"
+  ],
+  [
+   "GK",
+   "Marco Bizot",
+   "1991-03-10",
+   "Netherlands"
+  ],
+  [
+   "GK",
+   "Zion Suzuki",
+   "2002-08-21",
+   "Japan"
+  ],
+  [
+   "GK",
+   "James Wright",
+   "2004-12-02",
+   "England"
+  ],
+  [
+   "DF",
+   "Matty Cash",
+   "1997-08-07",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Modou Keba Cissé",
+   "2005-08-04",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Taylor Harwood-Bellis",
+   "2002-01-30",
+   "England"
+  ],
+  [
+   "DF",
+   "Victor Lindelöf",
+   "1994-07-17",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Ian Maatsen",
+   "2002-03-10",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Tyrone Mings",
+   "1993-03-13",
+   "England"
+  ],
+  [
+   "DF",
+   "Pau Torres",
+   "1997-01-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Matteo Ruggeri",
+   "2002-07-11",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Aaron Wan-Bissaka",
+   "1997-11-26",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Ross Barkley",
+   "1993-12-05",
+   "England"
+  ],
+  [
+   "MF",
+   "Lamare Bogarde",
+   "2004-01-05",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Emiliano Buendía",
+   "1996-12-25",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Leon Goretzka",
+   "1995-02-06",
+   "Germany"
+  ],
+  [
+   "MF",
+   "George Hemmings",
+   "2007-03-04",
+   "England"
+  ],
+  [
+   "MF",
+   "João Gomes",
+   "2001-02-12",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Boubacar Kamara",
+   "1999-11-23",
+   "France"
+  ],
+  [
+   "MF",
+   "Johan Manzambi",
+   "2005-10-14",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "John McGinn",
+   "1994-10-18",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Amadou Onana",
+   "2001-08-16",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Tammy Abraham",
+   "1997-10-02",
+   "England"
+  ],
+  [
+   "FW",
+   "Alysson Edward",
+   "2006-05-05",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Alejandro Garnacho",
+   "2004-07-01",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Nicolas Jackson",
+   "2001-06-20",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Brian Madjo",
+   "2009-01-12",
+   "Luxembourg"
+  ],
+  [
+   "FW",
+   "Ibrahim Mbaye",
+   "2008-01-24",
+   "Senegal"
+  ]
+ ],
+ "brentford-fc": [
+  [
+   "GK",
+   "Ellery Balcombe",
+   "1999-10-15",
+   "England"
+  ],
+  [
+   "GK",
+   "Caoimhín Kelleher",
+   "1998-11-23",
+   "Ireland"
+  ],
+  [
+   "GK",
+   "Hákon Valdimarsson",
+   "2001-10-13",
+   "Iceland"
+  ],
+  [
+   "DF",
+   "Kristoffer Ajer",
+   "1998-04-17",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Nathan Collins",
+   "2001-04-30",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "El Hadji Diouf",
+   "2004-12-28",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Benjamin Fredrick",
+   "2005-05-28",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Rico Henry",
+   "1997-07-08",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Aaron Hickey",
+   "2002-06-10",
+   "Scotland"
+  ],
+  [
+   "DF",
+   "Michael Kayode",
+   "2004-07-10",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Ji-soo Kim",
+   "2004-12-24",
+   "South Korea"
+  ],
+  [
+   "DF",
+   "Jannik Schuster",
+   "2006-05-16",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Sepp van den Berg",
+   "2001-12-20",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Mikkel Damsgaard",
+   "2000-07-03",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Joshua Dasilva",
+   "1998-10-23",
+   "England"
+  ],
+  [
+   "MF",
+   "Fabio Carvalho",
+   "2002-08-30",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Vitaly Janelt",
+   "1998-05-10",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Mathias Jensen",
+   "1996-01-01",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Keane Lewis-Potter",
+   "2001-02-22",
+   "England"
+  ],
+  [
+   "MF",
+   "Antoni Milambo",
+   "2005-04-03",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Mamadou Sangaré",
+   "2002-06-26",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Yegor Yarmolyuk",
+   "2004-03-01",
+   "Ukraine"
+  ],
+  [
+   "FW",
+   "Jaidon Anthony",
+   "1999-12-01",
+   "England"
+  ],
+  [
+   "FW",
+   "Kaye Furo",
+   "2007-02-06",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Gustavo Nunes",
+   "2005-11-20",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Dango Ouattara",
+   "2002-02-11",
+   "Burkina Faso"
+  ],
+  [
+   "FW",
+   "Kevin Schade",
+   "2001-11-27",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Thiago",
+   "2001-06-26",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Callum Wilson",
+   "1992-02-27",
+   "England"
+  ]
+ ],
+ "brighton--hove-albion": [
+  [
+   "GK",
+   "Steven Hall",
+   "2005-01-16",
+   "Australia"
+  ],
+  [
+   "GK",
+   "Thomas McGill",
+   "2000-03-25",
+   "England"
+  ],
+  [
+   "GK",
+   "Jason Steele",
+   "1990-08-18",
+   "England"
+  ],
+  [
+   "GK",
+   "Bart Verbruggen",
+   "2002-08-18",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Olivier Boscagli",
+   "1997-11-18",
+   "France"
+  ],
+  [
+   "DF",
+   "Costinha",
+   "2000-03-26",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Maxim De Cuyper",
+   "2000-12-22",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Lewis Dunk",
+   "1991-11-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Jaouen Hadjam",
+   "2003-03-26",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Ferdi Kadıoğlu",
+   "1999-10-07",
+   "Turkey"
+  ],
+  [
+   "DF",
+   "Pascal Struijk",
+   "1999-08-11",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Michael Svoboda",
+   "1998-10-15",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Luka Vušković",
+   "2007-02-24",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Yasin Ayari",
+   "2003-10-06",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Femi Azeez",
+   "2001-06-05",
+   "England"
+  ],
+  [
+   "MF",
+   "Chema Andrés",
+   "2005-04-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Diego Gómez",
+   "2003-03-27",
+   "Paraguay"
+  ],
+  [
+   "MF",
+   "Pascal Groß",
+   "1991-06-15",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Jack Hinshelwood",
+   "2005-04-11",
+   "England"
+  ],
+  [
+   "MF",
+   "Younes Ibrahim",
+   "2008-02-16",
+   "Australia"
+  ],
+  [
+   "MF",
+   "Shane Nti",
+   "2007-05-07",
+   "England"
+  ],
+  [
+   "MF",
+   "Matt O'Riley",
+   "2000-11-21",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Mats Wieffer",
+   "1999-11-16",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Malick Yalcouyé",
+   "2005-11-18",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Zadok Yohanna",
+   "2007-06-29",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Promise David",
+   "2001-07-03",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Evan Ferguson",
+   "2004-10-19",
+   "Ireland"
+  ],
+  [
+   "FW",
+   "Charalampos Kostoulas",
+   "2007-05-30",
+   "Greece"
+  ],
+  [
+   "FW",
+   "Yankuba Minteh",
+   "2004-07-22",
+   "Gambia"
+  ],
+  [
+   "FW",
+   "Kaoru Mitoma",
+   "1997-05-20",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Nehemiah Oriola",
+   "2007-06-11",
+   "England"
+  ],
+  [
+   "FW",
+   "Ibrahim Osman",
+   "2004-11-29",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Georginio Rutter",
+   "2002-04-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Stefanos Tzimas",
+   "2006-01-06",
+   "Greece"
+  ]
+ ],
+ "chelsea-fc": [
+  [
+   "GK",
+   "Emiliano Martínez",
+   "1992-09-02",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Mike Penders",
+   "2005-07-31",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Teddy Sharman-Lowe",
+   "2003-03-30",
+   "England"
+  ],
+  [
+   "GK",
+   "Gabriel Słonina",
+   "2004-05-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Josh Acheampong",
+   "2006-05-05",
+   "England"
+  ],
+  [
+   "DF",
+   "Aaron Anselmino",
+   "2005-04-29",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Levi Colwill",
+   "2003-02-26",
+   "England"
+  ],
+  [
+   "DF",
+   "Wesley Fofana",
+   "2000-12-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Malo Gusto",
+   "2003-05-19",
+   "France"
+  ],
+  [
+   "DF",
+   "Jorrel Hato",
+   "2006-03-07",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Reece James",
+   "1999-12-08",
+   "England"
+  ],
+  [
+   "DF",
+   "Maxence Lacroix",
+   "2000-04-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Marco Palestra",
+   "2005-03-03",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Pep Chavarría",
+   "1998-04-10",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Olutayo Subuloye",
+   "2007-12-18",
+   "England"
+  ],
+  [
+   "MF",
+   "Valentín Barco",
+   "2004-07-23",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Moisés Caicedo",
+   "2001-11-02",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Jordan Henderson",
+   "1990-06-17",
+   "England"
+  ],
+  [
+   "MF",
+   "Roméo Lavia",
+   "2004-01-06",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Mahdi Nicoll-Jazuli",
+   "2010-01-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Cole Palmer",
+   "2002-05-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Reggie Watson",
+   "2010-01-26",
+   "England"
+  ],
+  [
+   "FW",
+   "Emmanuel Emegha",
+   "2003-02-03",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Estêvão",
+   "2007-04-24",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Geovany Quenda",
+   "2007-04-30",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Jamie Gittens",
+   "2004-08-08",
+   "England"
+  ],
+  [
+   "FW",
+   "João Pedro",
+   "2001-09-26",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Pedro Neto",
+   "2000-03-09",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Morgan Rogers",
+   "2002-07-26",
+   "England"
+  ],
+  [
+   "FW",
+   "Danny Welbeck",
+   "1990-11-26",
+   "England"
+  ]
+ ],
+ "coventry-city": [
+  [
+   "GK",
+   "Daniel Bentley",
+   "1993-07-13",
+   "England"
+  ],
+  [
+   "GK",
+   "Carl Rushworth",
+   "2001-07-02",
+   "England"
+  ],
+  [
+   "GK",
+   "Ben Wilson",
+   "1992-08-09",
+   "England"
+  ],
+  [
+   "DF",
+   "Aurèle Amenda",
+   "2003-07-31",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Jake Bidwell",
+   "1993-03-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Jay Dasilva",
+   "1998-04-22",
+   "Wales"
+  ],
+  [
+   "DF",
+   "Kaine Kesler-Hayden",
+   "2002-10-23",
+   "England"
+  ],
+  [
+   "DF",
+   "Joel Latibeaudiere",
+   "2000-01-06",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Stephen Mfuni",
+   "2008-02-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Ethan Pinnock",
+   "1993-05-29",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Bobby Thomas",
+   "2001-01-30",
+   "England"
+  ],
+  [
+   "DF",
+   "Milan van Ewijk",
+   "2000-09-08",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Luke Woolfenden",
+   "1998-10-21",
+   "England"
+  ],
+  [
+   "MF",
+   "Josh Eccles",
+   "2000-04-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Matt Grimes",
+   "1995-07-15",
+   "England"
+  ],
+  [
+   "MF",
+   "Gustavo Hamer",
+   "1997-06-24",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Ephron Mason-Clarke",
+   "1999-08-25",
+   "England"
+  ],
+  [
+   "MF",
+   "Frank Onyeka",
+   "1998-01-01",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Jack Rudoni",
+   "2001-06-14",
+   "England"
+  ],
+  [
+   "MF",
+   "Victor Torp",
+   "1999-07-30",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Caleb Yirenkyi",
+   "2006-01-15",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Taiwo Awoniyi",
+   "1997-08-12",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Sidiki Chérif",
+   "2006-12-15",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Yann-Alexandre Gboho",
+   "2001-01-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Tatsuhiro Sakamoto",
+   "1996-10-22",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Ellis Simms",
+   "2001-01-05",
+   "England"
+  ],
+  [
+   "FW",
+   "Loum Tchaouna",
+   "2003-09-08",
+   "France"
+  ],
+  [
+   "FW",
+   "Brandon Thomas-Asante",
+   "1998-12-29",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Haji Wright",
+   "1998-03-27",
+   "USA"
+  ]
+ ],
+ "crystal-palace": [
+  [
+   "GK",
+   "Lucca Benetton",
+   "2010-08-08",
+   "England"
+  ],
+  [
+   "GK",
+   "Walter Benítez",
+   "1993-01-19",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Dean Henderson",
+   "1997-03-12",
+   "England"
+  ],
+  [
+   "GK",
+   "Remi Matthews",
+   "1994-02-10",
+   "England"
+  ],
+  [
+   "DF",
+   "Honest Ahanor",
+   "2008-02-23",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Dean Benamar",
+   "2008-05-31",
+   "England"
+  ],
+  [
+   "DF",
+   "Jaydee Canvot",
+   "2006-07-29",
+   "France"
+  ],
+  [
+   "DF",
+   "Ben Chilwell",
+   "1996-12-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Axel Disasi",
+   "1998-03-11",
+   "France"
+  ],
+  [
+   "DF",
+   "George King",
+   "2007-03-20",
+   "England"
+  ],
+  [
+   "DF",
+   "Tyrick Mitchell",
+   "1999-09-01",
+   "England"
+  ],
+  [
+   "DF",
+   "Óscar Mingueza",
+   "1999-05-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Chadi Riad",
+   "2003-06-17",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Chris Richards",
+   "2000-03-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Takehiro Tomiyasu",
+   "1998-11-05",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Charlie Walker-Smith",
+   "2007-09-19",
+   "Wales"
+  ],
+  [
+   "MF",
+   "Cheick Doucouré",
+   "2000-01-08",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Will Hughes",
+   "1995-04-17",
+   "England"
+  ],
+  [
+   "MF",
+   "Nathanael Kalembo",
+   "2010-10-28",
+   "England"
+  ],
+  [
+   "MF",
+   "Daichi Kamada",
+   "1996-08-05",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Anan Khalaili",
+   "2004-09-03",
+   "Israel"
+  ],
+  [
+   "MF",
+   "Jefferson Lerma",
+   "1994-10-25",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Dario Osorio",
+   "2004-01-24",
+   "Chile"
+  ],
+  [
+   "MF",
+   "Quinten Timber",
+   "2001-06-17",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Adam Wharton",
+   "2004-02-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Sebastian Williams",
+   "2007-01-10",
+   "England"
+  ],
+  [
+   "FW",
+   "Zavier Gozo",
+   "2007-03-22",
+   "USA"
+  ],
+  [
+   "FW",
+   "Evann Guessand",
+   "2001-07-01",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Jean-Philippe Mateta",
+   "1997-06-28",
+   "France"
+  ],
+  [
+   "FW",
+   "Dwight McNeil",
+   "1999-11-22",
+   "England"
+  ],
+  [
+   "FW",
+   "Eddie Nketiah",
+   "1999-05-30",
+   "England"
+  ],
+  [
+   "FW",
+   "Ismaïla Sarr",
+   "1998-02-25",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Jørgen Strand Larsen",
+   "2000-02-06",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Yéremy Pino",
+   "2002-10-20",
+   "Spain"
+  ]
+ ],
+ "everton-fc": [
+  [
+   "GK",
+   "Tom King",
+   "1995-03-09",
+   "Wales"
+  ],
+  [
+   "GK",
+   "George Pickford",
+   "2007-02-06",
+   "England"
+  ],
+  [
+   "GK",
+   "Jordan Pickford",
+   "1994-03-07",
+   "England"
+  ],
+  [
+   "GK",
+   "Mark Travers",
+   "1999-05-18",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "Jarrad Branthwaite",
+   "2002-06-27",
+   "England"
+  ],
+  [
+   "DF",
+   "Michael Keane",
+   "1993-01-11",
+   "England"
+  ],
+  [
+   "DF",
+   "Ainsley Maitland-Niles",
+   "1997-08-29",
+   "England"
+  ],
+  [
+   "DF",
+   "Vitaliy Mykolenko",
+   "1999-05-29",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Jake O’Brien",
+   "2001-05-15",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "James Tarkowski",
+   "1992-11-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Carlos Alcaraz",
+   "2002-11-30",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Harrison Armstrong",
+   "2007-01-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Kiernan Dewsbury-Hall",
+   "1998-09-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Harvey Foster",
+   "2007-02-22",
+   "England"
+  ],
+  [
+   "MF",
+   "James Garner",
+   "2001-03-13",
+   "England"
+  ],
+  [
+   "MF",
+   "Hayden Hackney",
+   "2002-06-26",
+   "England"
+  ],
+  [
+   "MF",
+   "Christian Nørgaard",
+   "1994-03-10",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Malik Olayiwola",
+   "2009-01-08",
+   "England"
+  ],
+  [
+   "MF",
+   "Merlin Röhl",
+   "2002-07-05",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Thierno Barry",
+   "2002-10-21",
+   "France"
+  ],
+  [
+   "FW",
+   "Tyler Dibling",
+   "2006-02-17",
+   "England"
+  ],
+  [
+   "FW",
+   "Tyrique George",
+   "2006-02-04",
+   "England"
+  ],
+  [
+   "FW",
+   "Braiden Graham",
+   "2007-11-07",
+   "Northern Ireland"
+  ],
+  [
+   "FW",
+   "Jack Grealish",
+   "1995-09-10",
+   "England"
+  ],
+  [
+   "FW",
+   "Brennan Johnson",
+   "2001-05-23",
+   "Wales"
+  ]
+ ],
+ "fulham-fc": [
+  [
+   "GK",
+   "Dino Kaiser",
+   "2007-02-09",
+   "England"
+  ],
+  [
+   "GK",
+   "Benjamin Lecomte",
+   "1991-04-26",
+   "France"
+  ],
+  [
+   "GK",
+   "Bernd Leno",
+   "1992-03-04",
+   "Germany"
+  ],
+  [
+   "DF",
+   "David Affengruber",
+   "2001-03-19",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Joachim Andersen",
+   "1996-05-31",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Calvin Bassey",
+   "1999-12-31",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Timothy Castagne",
+   "1995-12-05",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Jorge Cuenca",
+   "1999-11-17",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Antonee Robinson",
+   "1997-08-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Ryan Sessegnon",
+   "2000-05-18",
+   "England"
+  ],
+  [
+   "DF",
+   "Kenny Tete",
+   "1995-10-09",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Sander Berge",
+   "1998-02-14",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Tom Cairney",
+   "1991-01-20",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Dan Casey",
+   "2007-08-30",
+   "England"
+  ],
+  [
+   "MF",
+   "César Palacios",
+   "2004-11-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Shea Charles",
+   "2003-11-05",
+   "Northern Ireland"
+  ],
+  [
+   "MF",
+   "Joshua King",
+   "2007-01-03",
+   "England"
+  ],
+  [
+   "MF",
+   "Hugo Larsson",
+   "2004-06-27",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Manuel Ángel",
+   "2004-03-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Chibuzo Nwoko",
+   "2005-12-05",
+   "England"
+  ],
+  [
+   "MF",
+   "Harrison Reed",
+   "1995-01-27",
+   "England"
+  ],
+  [
+   "MF",
+   "Emile Smith Rowe",
+   "2000-07-28",
+   "England"
+  ],
+  [
+   "FW",
+   "Oscar Bobb",
+   "2003-07-12",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Gonzalo García",
+   "2004-03-24",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Alex Iwobi",
+   "1996-05-03",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Kevin",
+   "2003-01-04",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Jonah Kusi-Asare",
+   "2007-07-04",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Rodrigo Muniz",
+   "2001-05-04",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Macauley Zepa",
+   "2008-07-07",
+   "France"
+  ]
+ ],
+ "hull-city": [
+  [
+   "GK",
+   "Jack Butland",
+   "1993-03-10",
+   "England"
+  ],
+  [
+   "GK",
+   "Archie Howard",
+   "2006-12-02",
+   "England"
+  ],
+  [
+   "GK",
+   "Dillon Phillips",
+   "1995-06-11",
+   "England"
+  ],
+  [
+   "GK",
+   "Konstantinos Tzolakis",
+   "2002-11-08",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Semi Ajayi",
+   "1993-11-09",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Lewie Coyle",
+   "1995-10-15",
+   "England"
+  ],
+  [
+   "DF",
+   "John Egan",
+   "1992-10-20",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "Ryan Giles",
+   "2000-01-26",
+   "England"
+  ],
+  [
+   "DF",
+   "Lucas Herrington",
+   "2007-09-05",
+   "Australia"
+  ],
+  [
+   "DF",
+   "Charlie Hughes",
+   "2003-10-16",
+   "England"
+  ],
+  [
+   "DF",
+   "Paddy McNair",
+   "1995-04-27",
+   "Northern Ireland"
+  ],
+  [
+   "DF",
+   "Nobel Mendy",
+   "2004-09-03",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Brooke Norton-Cuffy",
+   "2004-01-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Matt Targett",
+   "1995-09-18",
+   "England"
+  ],
+  [
+   "MF",
+   "Matt Crooks",
+   "1994-01-20",
+   "England"
+  ],
+  [
+   "MF",
+   "Kieran Dowell",
+   "1997-10-10",
+   "England"
+  ],
+  [
+   "MF",
+   "Lucas Gourna-Douath",
+   "2003-08-05",
+   "France"
+  ],
+  [
+   "MF",
+   "Darko Gyabi",
+   "2004-02-18",
+   "England"
+  ],
+  [
+   "MF",
+   "Jens Hjertø-Dahl",
+   "2005-10-31",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Tim Iroegbunam",
+   "2003-06-30",
+   "England"
+  ],
+  [
+   "MF",
+   "Eliot Matazo",
+   "2002-02-15",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Hidemasa Morita",
+   "1995-05-10",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Christos Mouzakitis",
+   "2006-12-25",
+   "Greece"
+  ],
+  [
+   "MF",
+   "Abdülkadir Ömür",
+   "1999-06-25",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Regan Slater",
+   "1999-09-11",
+   "England"
+  ],
+  [
+   "MF",
+   "Elliot Stroud",
+   "2002-06-22",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Óscar Zambrano",
+   "2004-04-20",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Ilyas Ansah",
+   "2004-11-08",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Mohamed Belloumi",
+   "2002-06-01",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Mohamed-Ali Cho",
+   "2004-01-19",
+   "France"
+  ],
+  [
+   "FW",
+   "Joe Gelhardt",
+   "2002-05-04",
+   "England"
+  ],
+  [
+   "FW",
+   "Oliver McBurnie",
+   "1996-06-04",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Sorba Thomas",
+   "1999-01-25",
+   "Wales"
+  ],
+  [
+   "FW",
+   "Robinio Vaz",
+   "2007-02-17",
+   "France"
+  ]
+ ],
+ "ipswich-town": [
+  [
+   "GK",
+   "David Button",
+   "1989-02-27",
+   "England"
+  ],
+  [
+   "GK",
+   "Alex Palmer",
+   "1996-08-10",
+   "England"
+  ],
+  [
+   "GK",
+   "Kjell Scherpen",
+   "2000-01-23",
+   "Netherlands"
+  ],
+  [
+   "GK",
+   "Christian Walton",
+   "1995-11-09",
+   "England"
+  ],
+  [
+   "DF",
+   "Leif Davis",
+   "1999-12-31",
+   "England"
+  ],
+  [
+   "DF",
+   "Issa Diop",
+   "1997-01-09",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Darnell Furlong",
+   "1995-10-31",
+   "England"
+  ],
+  [
+   "DF",
+   "Jacob Greaves",
+   "2000-09-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Cédric Kipré",
+   "1996-12-09",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Dara O’Shea",
+   "1999-03-04",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "Abdoul Ouattara",
+   "2005-10-22",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Charlie Compton",
+   "2007-09-05",
+   "England"
+  ],
+  [
+   "MF",
+   "Julio Enciso",
+   "2004-01-23",
+   "Paraguay"
+  ],
+  [
+   "MF",
+   "Florentino",
+   "1999-08-19",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Saša Lukić",
+   "1996-08-13",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Azor Matusiwa",
+   "1998-04-28",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Kasey McAteer",
+   "2001-11-22",
+   "Ireland"
+  ],
+  [
+   "MF",
+   "Anis Mehmeti",
+   "2001-01-09",
+   "Albania"
+  ],
+  [
+   "MF",
+   "Marcelino Núñez",
+   "2000-03-01",
+   "Chile"
+  ],
+  [
+   "MF",
+   "Exequiel Palacios",
+   "1998-10-05",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Jack Taylor",
+   "1998-06-23",
+   "Ireland"
+  ],
+  [
+   "FW",
+   "Chuba Akpom",
+   "1995-10-09",
+   "England"
+  ],
+  [
+   "FW",
+   "Jack Clarke",
+   "2000-11-23",
+   "England"
+  ],
+  [
+   "FW",
+   "Emersonn",
+   "2004-07-16",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Issahaku Fatawu",
+   "2004-03-08",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Zian Flemming",
+   "1998-08-01",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Daizen Maeda",
+   "1997-10-20",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Jaden Philogene",
+   "2002-02-08",
+   "England"
+  ],
+  [
+   "FW",
+   "Sindre Walle Egeli",
+   "2006-06-21",
+   "Norway"
+  ]
+ ],
+ "leeds-united": [
+  [
+   "GK",
+   "Alex Cairns",
+   "1993-01-04",
+   "England"
+  ],
+  [
+   "GK",
+   "Rory Mahady",
+   "2006-08-16",
+   "Scotland"
+  ],
+  [
+   "GK",
+   "Darryl Ombang",
+   "2005-07-11",
+   "England"
+  ],
+  [
+   "GK",
+   "James Trafford",
+   "2002-10-10",
+   "England"
+  ],
+  [
+   "GK",
+   "Michael Zetterer",
+   "1995-07-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Melvin Bard",
+   "2000-11-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Jaka Bijol",
+   "1999-02-05",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "Jayden Bogle",
+   "2000-07-27",
+   "England"
+  ],
+  [
+   "DF",
+   "Alfie Cresswell",
+   "2007-07-15",
+   "England"
+  ],
+  [
+   "DF",
+   "Nico Elvedi",
+   "1996-09-30",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Gabriel Gudmundsson",
+   "1999-04-29",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "James Justin",
+   "1998-02-23",
+   "England"
+  ],
+  [
+   "DF",
+   "Jayden Lienou",
+   "2008-04-08",
+   "Wales"
+  ],
+  [
+   "DF",
+   "Tarik Muharemović",
+   "2003-02-28",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Joe Rodon",
+   "1997-10-22",
+   "Wales"
+  ],
+  [
+   "MF",
+   "Brenden Aaronson",
+   "2000-10-22",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ethan Ampadu",
+   "2000-09-14",
+   "Wales"
+  ],
+  [
+   "MF",
+   "Rhys Chadwick",
+   "2007-02-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Ilia Gruev",
+   "2000-05-06",
+   "Bulgaria"
+  ],
+  [
+   "MF",
+   "Freddie Lane",
+   "2007-09-24",
+   "England"
+  ],
+  [
+   "MF",
+   "Sean Longstaff",
+   "1997-10-30",
+   "England"
+  ],
+  [
+   "MF",
+   "Callum Mills",
+   "2008-09-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Ollie Pickles",
+   "2007-10-11",
+   "England"
+  ],
+  [
+   "MF",
+   "Anton Stach",
+   "1998-11-15",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ao Tanaka",
+   "1998-09-10",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Jean Bahoya",
+   "2005-05-07",
+   "France"
+  ],
+  [
+   "FW",
+   "Dominic Calvert-Lewin",
+   "1997-03-16",
+   "England"
+  ],
+  [
+   "FW",
+   "Dan James",
+   "1997-11-10",
+   "Wales"
+  ],
+  [
+   "FW",
+   "Mateo Joseph",
+   "2003-10-19",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Lukas Nmecha",
+   "1998-12-14",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Noah Okafor",
+   "2000-05-24",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Harry Wilson",
+   "1997-03-22",
+   "Wales"
+  ]
+ ],
+ "liverpool-fc": [
+  [
+   "GK",
+   "Alisson Becker",
+   "1992-10-02",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Harvey Davies",
+   "2003-09-03",
+   "England"
+  ],
+  [
+   "GK",
+   "Vítězslav Jaroš",
+   "2001-07-23",
+   "Czech Republic"
+  ],
+  [
+   "GK",
+   "Giorgi Mamardashvili",
+   "2000-09-29",
+   "Georgia"
+  ],
+  [
+   "GK",
+   "Freddie Woodman",
+   "1997-03-04",
+   "England"
+  ],
+  [
+   "DF",
+   "Ronald Araujo",
+   "1999-03-07",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Conor Bradley",
+   "2003-07-09",
+   "Northern Ireland"
+  ],
+  [
+   "DF",
+   "Luke Chambers",
+   "2004-06-24",
+   "England"
+  ],
+  [
+   "DF",
+   "Jeremie Frimpong",
+   "2000-12-10",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Joe Gomez",
+   "1997-05-23",
+   "England"
+  ],
+  [
+   "DF",
+   "Jérémy Jacquet",
+   "2005-07-13",
+   "France"
+  ],
+  [
+   "DF",
+   "Milos Kerkez",
+   "2003-11-07",
+   "Hungary"
+  ],
+  [
+   "DF",
+   "Giovanni Leoni",
+   "2006-12-21",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Wellity Lucky",
+   "2006-01-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Mor Talla N’Diaye",
+   "2008-01-06",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Kostas Tsimikas",
+   "1996-05-12",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Virgil van Dijk",
+   "1991-07-08",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Wataru Endō",
+   "1993-02-09",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Ryan Gravenberch",
+   "2002-05-16",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Michael Laffey",
+   "2005-10-11",
+   "England"
+  ],
+  [
+   "MF",
+   "Alexis Mac Allister",
+   "1998-12-24",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "James McConnell",
+   "2004-09-13",
+   "England"
+  ],
+  [
+   "MF",
+   "Trey Nyoni",
+   "2007-06-30",
+   "England"
+  ],
+  [
+   "MF",
+   "Dominik Szoboszlai",
+   "2000-10-25",
+   "Hungary"
+  ],
+  [
+   "MF",
+   "Florian Wirtz",
+   "2003-05-03",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Bradley Barcola",
+   "2002-09-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Federico Chiesa",
+   "1997-10-25",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Jayden Danns",
+   "2006-01-16",
+   "England"
+  ],
+  [
+   "FW",
+   "Hugo Ekitiké",
+   "2002-06-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Cody Gakpo",
+   "1999-05-07",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Kaide Gordon",
+   "2004-10-05",
+   "England"
+  ],
+  [
+   "FW",
+   "Alexander Isak",
+   "1999-09-21",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Lewis Koumas",
+   "2005-09-19",
+   "Wales"
+  ],
+  [
+   "FW",
+   "Rio Ngumoha",
+   "2008-08-29",
+   "England"
+  ],
+  [
+   "FW",
+   "Joshua Sonni-Lambie",
+   "2007-11-16",
+   "England"
+  ],
+  [
+   "FW",
+   "Víctor Muñoz",
+   "2003-07-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Will Wright",
+   "2008-04-03",
+   "England"
+  ]
+ ],
+ "manchester-city": [
+  [
+   "GK",
+   "Marcus Bettinelli",
+   "1992-05-24",
+   "England"
+  ],
+  [
+   "GK",
+   "Gianluigi Donnarumma",
+   "1999-02-25",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Gerónimo Rulli",
+   "1992-05-20",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Rayan Aït Nouri",
+   "2001-06-06",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Kaden Braithwaite",
+   "2008-02-08",
+   "England"
+  ],
+  [
+   "DF",
+   "Marc Guéhi",
+   "2000-07-13",
+   "England"
+  ],
+  [
+   "DF",
+   "Joško Gvardiol",
+   "2002-01-23",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Abduqodir Khusanov",
+   "2004-02-29",
+   "Uzbekistan"
+  ],
+  [
+   "DF",
+   "Rico Lewis",
+   "2004-11-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Matheus Nunes",
+   "1998-08-27",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Kian Noble",
+   "2007-02-26",
+   "England"
+  ],
+  [
+   "DF",
+   "Nico O’Reilly",
+   "2005-03-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Rúben Dias",
+   "1997-05-14",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Vitor Reis",
+   "2006-01-12",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Josh Wilson-Esbrand",
+   "2002-12-26",
+   "England"
+  ],
+  [
+   "MF",
+   "Elliot Anderson",
+   "2002-11-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Ayyoub Bouaddi",
+   "2007-10-02",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Rayan Cherki",
+   "2003-08-17",
+   "France"
+  ],
+  [
+   "MF",
+   "Enzo Fernández",
+   "2001-01-17",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Phil Foden",
+   "2000-05-28",
+   "England"
+  ],
+  [
+   "MF",
+   "Mateo Kovačić",
+   "1994-05-06",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Dexter Oliver",
+   "2008-12-02",
+   "England"
+  ],
+  [
+   "MF",
+   "Floyd Samba",
+   "2009-01-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Allan",
+   "2004-04-19",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Jérémy Doku",
+   "2002-05-27",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Erling Haaland",
+   "2000-07-21",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Ryan McAidoo",
+   "2008-06-24",
+   "England"
+  ],
+  [
+   "FW",
+   "Iliman Ndiaye",
+   "2000-03-06",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Antoine Semenyo",
+   "2000-01-07",
+   "Ghana"
+  ]
+ ],
+ "manchester-united": [
+  [
+   "GK",
+   "Karl Darlow",
+   "1990-10-08",
+   "Wales"
+  ],
+  [
+   "GK",
+   "Freddie Heath",
+   "2007-09-25",
+   "England"
+  ],
+  [
+   "GK",
+   "Tom Heaton",
+   "1986-04-15",
+   "England"
+  ],
+  [
+   "GK",
+   "Solomon Honor",
+   "2006-06-08",
+   "England"
+  ],
+  [
+   "GK",
+   "Senne Lammens",
+   "2002-07-07",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Dermot Mee",
+   "2002-11-20",
+   "Northern Ireland"
+  ],
+  [
+   "DF",
+   "Harry Amass",
+   "2007-03-16",
+   "England"
+  ],
+  [
+   "DF",
+   "Daniel Armer",
+   "2007-10-22",
+   "England"
+  ],
+  [
+   "DF",
+   "Matthijs de Ligt",
+   "1999-08-12",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Diogo Dalot",
+   "1999-03-18",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Patrick Dorgu",
+   "2004-10-26",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Ayden Heaven",
+   "2006-09-22",
+   "England"
+  ],
+  [
+   "DF",
+   "Jaydan Kamason",
+   "2006-12-08",
+   "England"
+  ],
+  [
+   "DF",
+   "Godwill Kukonki",
+   "2008-02-06",
+   "England"
+  ],
+  [
+   "DF",
+   "Diego León",
+   "2007-04-03",
+   "Paraguay"
+  ],
+  [
+   "DF",
+   "Harry Maguire",
+   "1993-03-05",
+   "England"
+  ],
+  [
+   "DF",
+   "Lisandro Martínez",
+   "1998-01-18",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Noussair Mazraoui",
+   "1997-11-14",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Reece Munro",
+   "2006-12-16",
+   "Wales"
+  ],
+  [
+   "DF",
+   "Luke Shaw",
+   "1995-07-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Leny Yoro",
+   "2005-11-13",
+   "France"
+  ],
+  [
+   "MF",
+   "Andrey Santos",
+   "2004-05-03",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Carlos Baleba",
+   "2004-01-03",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Bruno Fernandes",
+   "1994-09-08",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Jack Fletcher",
+   "2007-03-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Tyler Fletcher",
+   "2007-03-19",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Kobbie Mainoo",
+   "2005-04-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Mason Mount",
+   "1999-01-10",
+   "England"
+  ],
+  [
+   "MF",
+   "Jim Thwaites",
+   "2007-12-20",
+   "England"
+  ],
+  [
+   "MF",
+   "Youri Tielemans",
+   "1997-05-07",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Manuel Ugarte",
+   "2001-04-11",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Amad Diallo",
+   "2002-07-11",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Shea Lacey",
+   "2007-04-14",
+   "England"
+  ],
+  [
+   "FW",
+   "Bendito Mantato",
+   "2008-01-25",
+   "England"
+  ],
+  [
+   "FW",
+   "Matheus Cunha",
+   "1999-05-27",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Bryan Mbeumo",
+   "1999-08-07",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Marcus Rashford",
+   "1997-10-31",
+   "England"
+  ],
+  [
+   "FW",
+   "Benjamin Šeško",
+   "2003-05-31",
+   "Slovenia"
+  ],
+  [
+   "FW",
+   "Tynan Thompson",
+   "2008-04-17",
+   "England"
+  ],
+  [
+   "FW",
+   "Joshua Zirkzee",
+   "2001-05-22",
+   "Netherlands"
+  ]
+ ],
+ "newcastle-united": [
+  [
+   "GK",
+   "Mark Gillespie",
+   "1992-03-27",
+   "England"
+  ],
+  [
+   "GK",
+   "Lukáš Horníček",
+   "2002-07-13",
+   "Czech Republic"
+  ],
+  [
+   "GK",
+   "Ewen Jaouen",
+   "2005-12-29",
+   "France"
+  ],
+  [
+   "GK",
+   "Nick Pope",
+   "1992-04-19",
+   "England"
+  ],
+  [
+   "DF",
+   "Sven Botman",
+   "2000-01-12",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Dan Burn",
+   "1992-05-09",
+   "England"
+  ],
+  [
+   "DF",
+   "Amar Dedić",
+   "2002-08-18",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Lewis Hall",
+   "2004-09-08",
+   "England"
+  ],
+  [
+   "DF",
+   "Tino Livramento",
+   "2002-11-12",
+   "England"
+  ],
+  [
+   "DF",
+   "Miodrag Pivaš",
+   "2005-05-17",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Fabian Schär",
+   "1991-12-20",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Malick Thiaw",
+   "2001-08-08",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Aladji Bamba",
+   "2006-07-14",
+   "France"
+  ],
+  [
+   "MF",
+   "Joelinton",
+   "1996-08-14",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Lewis Miley",
+   "2006-05-01",
+   "England"
+  ],
+  [
+   "MF",
+   "Mason Miley",
+   "2008-09-29",
+   "England"
+  ],
+  [
+   "MF",
+   "Nico González",
+   "2002-01-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jacob Ramsey",
+   "2001-05-28",
+   "England"
+  ],
+  [
+   "MF",
+   "Sean Steur",
+   "2008-01-11",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Joe Willock",
+   "1999-08-20",
+   "England"
+  ],
+  [
+   "FW",
+   "Afner Cá",
+   "2007-07-08",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Harvey Barnes",
+   "1997-12-09",
+   "England"
+  ],
+  [
+   "FW",
+   "Anthony Elanga",
+   "2002-04-27",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Matias Fernandez-Pardo",
+   "2005-02-03",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Michael Mills",
+   "2009-02-18",
+   "England"
+  ],
+  [
+   "FW",
+   "Jacob Murphy",
+   "1995-02-24",
+   "England"
+  ],
+  [
+   "FW",
+   "William Osula",
+   "2003-08-04",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Vakhtang Salia",
+   "2007-08-30",
+   "Georgia"
+  ],
+  [
+   "FW",
+   "Kyran Thompson",
+   "2009-09-06",
+   "England"
+  ],
+  [
+   "FW",
+   "Bazoumana Touré",
+   "2006-03-02",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Yoane Wissa",
+   "1996-09-03",
+   "DR Congo"
+  ]
+ ],
+ "nottingham-forest": [
+  [
+   "GK",
+   "Steven Benda",
+   "1998-10-01",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Aaron Bott",
+   "2004-09-06",
+   "England"
+  ],
+  [
+   "GK",
+   "John Victor",
+   "1996-02-13",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Matz Sels",
+   "1992-02-26",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Ola Aina",
+   "1996-10-08",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Ousmane Diomande",
+   "2003-12-04",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Jair Cunha",
+   "2005-03-07",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Nikola Milenković",
+   "1997-10-12",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Daniel Muñoz",
+   "1996-05-25",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Murillo",
+   "2002-07-04",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Luca Netz",
+   "2003-05-15",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Nicolò Savona",
+   "2003-03-19",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Neco Williams",
+   "2001-04-13",
+   "Wales"
+  ],
+  [
+   "MF",
+   "Nicolás Domínguez",
+   "1998-06-28",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Morgan Gibbs-White",
+   "2000-01-27",
+   "England"
+  ],
+  [
+   "MF",
+   "James McAtee",
+   "2002-10-18",
+   "England"
+  ],
+  [
+   "MF",
+   "Grady McDonnell",
+   "2008-02-17",
+   "Ireland"
+  ],
+  [
+   "MF",
+   "Ibrahim Sangaré",
+   "1997-12-02",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Xaver Schlager",
+   "1997-09-28",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Ryan Yates",
+   "1997-11-21",
+   "England"
+  ],
+  [
+   "FW",
+   "Liam Delap",
+   "2003-02-08",
+   "England"
+  ],
+  [
+   "FW",
+   "Callum Hudson-Odoi",
+   "2000-11-07",
+   "England"
+  ],
+  [
+   "FW",
+   "Igor Jesus",
+   "2001-02-25",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Arnaud Kalimuendo",
+   "2002-01-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Dan Ndoye",
+   "2000-10-25",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Chris Wood",
+   "1991-12-07",
+   "New Zealand"
+  ]
+ ],
+ "sunderland-afc": [
+  [
+   "GK",
+   "Joe Cowan",
+   "2009-07-14",
+   "England"
+  ],
+  [
+   "GK",
+   "Melker Ellborg",
+   "2003-05-22",
+   "Sweden"
+  ],
+  [
+   "GK",
+   "Simon Moore",
+   "1990-05-19",
+   "England"
+  ],
+  [
+   "GK",
+   "Robin Roefs",
+   "2003-01-17",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Omar Alderete",
+   "1996-12-26",
+   "Paraguay"
+  ],
+  [
+   "DF",
+   "Aji Alese",
+   "2001-01-17",
+   "England"
+  ],
+  [
+   "DF",
+   "Daniel Ballard",
+   "1999-09-22",
+   "Northern Ireland"
+  ],
+  [
+   "DF",
+   "Kevin Danso",
+   "1998-09-19",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Trai Hume",
+   "2002-03-18",
+   "Northern Ireland"
+  ],
+  [
+   "DF",
+   "Jenson Jones",
+   "2006-06-26",
+   "England"
+  ],
+  [
+   "DF",
+   "Dayann Methalie",
+   "2006-02-15",
+   "France"
+  ],
+  [
+   "DF",
+   "Thomas Meunier",
+   "1991-09-12",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Nordi Mukiele",
+   "1997-11-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Luke O’Nien",
+   "1994-11-21",
+   "England"
+  ],
+  [
+   "DF",
+   "Reinildo",
+   "1994-01-21",
+   "Mozambique"
+  ],
+  [
+   "MF",
+   "Jules Ahoka",
+   "2006-05-08",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Juan Angulo",
+   "2008-01-12",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Abdoullah Ba",
+   "2003-07-31",
+   "France"
+  ],
+  [
+   "MF",
+   "Alan Browne",
+   "1995-04-15",
+   "Ireland"
+  ],
+  [
+   "MF",
+   "Habib Diarra",
+   "2004-01-03",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Enzo Le Fée",
+   "2000-02-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Archie Lightfoot",
+   "2008-01-01",
+   "England"
+  ],
+  [
+   "MF",
+   "Tom Proctor",
+   "2009-06-19",
+   "England"
+  ],
+  [
+   "MF",
+   "Chris Rigg",
+   "2007-06-18",
+   "England"
+  ],
+  [
+   "MF",
+   "Noah Sadiki",
+   "2004-12-17",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Jack Whittaker",
+   "2006-10-14",
+   "England"
+  ],
+  [
+   "MF",
+   "Granit Xhaka",
+   "1992-09-27",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Nilson Angulo",
+   "2003-06-19",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Jocelin Ta Bi",
+   "2005-02-09",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Brian Brobbey",
+   "2002-02-01",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Malick Fofana",
+   "2005-03-31",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Wilson Isidor",
+   "2000-08-27",
+   "Haiti"
+  ],
+  [
+   "FW",
+   "Romaine Mundle",
+   "2003-04-24",
+   "England"
+  ],
+  [
+   "FW",
+   "Trey Ogunsuyi",
+   "2006-11-26",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Felix Scott",
+   "2007-12-17",
+   "England"
+  ],
+  [
+   "FW",
+   "Chemsdine Talbi",
+   "2005-05-09",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Timur Tuterov",
+   "2005-06-11",
+   "Ukraine"
+  ]
+ ],
+ "tottenham-hotspur": [
+  [
+   "GK",
+   "Brandon Austin",
+   "1999-01-08",
+   "England"
+  ],
+  [
+   "GK",
+   "Martin Dúbravka",
+   "1989-01-15",
+   "Slovakia"
+  ],
+  [
+   "GK",
+   "Luca Gunter",
+   "2005-03-23",
+   "England"
+  ],
+  [
+   "GK",
+   "Antonín Kinský",
+   "2003-03-13",
+   "Czech Republic"
+  ],
+  [
+   "DF",
+   "Tosin Adarabioyo",
+   "1997-09-24",
+   "England"
+  ],
+  [
+   "DF",
+   "Ben Davies",
+   "1993-04-24",
+   "Wales"
+  ],
+  [
+   "DF",
+   "Pedro Porro",
+   "1999-09-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Andy Robertson",
+   "1994-03-11",
+   "Scotland"
+  ],
+  [
+   "DF",
+   "James Rowswell",
+   "2006-07-13",
+   "England"
+  ],
+  [
+   "DF",
+   "Marcos Senesi",
+   "1997-05-10",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Destiny Udogie",
+   "2002-11-28",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Micky van de Ven",
+   "2001-04-19",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Jan Paul van Hecke",
+   "2000-06-08",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Rodrigo Bentancur",
+   "1997-06-25",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Lucas Bergvall",
+   "2006-02-02",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Conor Gallagher",
+   "2000-02-06",
+   "England"
+  ],
+  [
+   "MF",
+   "Archie Gray",
+   "2006-03-12",
+   "England"
+  ],
+  [
+   "MF",
+   "Dejan Kulusevski",
+   "2000-04-25",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Rio Kyerematen",
+   "2005-06-09",
+   "England"
+  ],
+  [
+   "MF",
+   "James Maddison",
+   "1996-11-23",
+   "England"
+  ],
+  [
+   "MF",
+   "Mateus Fernandes",
+   "2004-07-10",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Callum Olusesi",
+   "2007-03-11",
+   "England"
+  ],
+  [
+   "MF",
+   "Xavi Simons",
+   "2003-04-21",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Sandro Tonali",
+   "2000-05-08",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Lucá Williams-Barnett",
+   "2008-10-01",
+   "England"
+  ],
+  [
+   "FW",
+   "Mohammed Kudus",
+   "2000-08-02",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Omar Marmoush",
+   "1999-02-07",
+   "Egypt"
+  ],
+  [
+   "FW",
+   "Mykhaylo Mudryk",
+   "2001-01-05",
+   "Ukraine"
+  ],
+  [
+   "FW",
+   "Wilson Odobert",
+   "2004-11-28",
+   "France"
+  ],
+  [
+   "FW",
+   "Richarlison",
+   "1997-05-10",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Sávinho",
+   "2004-04-10",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Dominic Solanke",
+   "1997-09-14",
+   "England"
+  ],
+  [
+   "FW",
+   "Mathys Tel",
+   "2005-04-27",
+   "France"
+  ]
+ ],
+ "afc-bournemouth": [
+  [
+   "GK",
+   "Mack Allan",
+   "2006-02-19",
+   "England"
+  ],
+  [
+   "GK",
+   "Michele Di Gregorio",
+   "1997-07-27",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Fraser Forster",
+   "1988-03-17",
+   "England"
+  ],
+  [
+   "GK",
+   "Đorđe Petrović",
+   "1999-10-08",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Max Aarons",
+   "2000-01-04",
+   "England"
+  ],
+  [
+   "DF",
+   "António Silva",
+   "2003-10-30",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Julián Araujo",
+   "2001-08-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Bafodé Diakité",
+   "2001-01-06",
+   "France"
+  ],
+  [
+   "DF",
+   "James Hill",
+   "2002-01-10",
+   "England"
+  ],
+  [
+   "DF",
+   "Juanlu Sánchez",
+   "2003-08-15",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Veljko Milosavljević",
+   "2007-06-28",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Adam Smith",
+   "1991-04-29",
+   "England"
+  ],
+  [
+   "DF",
+   "Julio Soler",
+   "2005-02-16",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Adrien Truffert",
+   "2001-11-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Harold William",
+   "2007-05-31",
+   "England"
+  ],
+  [
+   "MF",
+   "Tyler Adams",
+   "1999-02-14",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ryan Christie",
+   "1995-02-22",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Lewis Cook",
+   "1997-02-03",
+   "England"
+  ],
+  [
+   "MF",
+   "Malcom Dacosta",
+   "2008-04-17",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Justin Kluivert",
+   "1999-05-05",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Alex Scott",
+   "2003-08-21",
+   "England"
+  ],
+  [
+   "MF",
+   "Charlie Stevens",
+   "2007-05-31",
+   "Wales"
+  ],
+  [
+   "MF",
+   "Marcus Tavernier",
+   "1999-03-22",
+   "England"
+  ],
+  [
+   "MF",
+   "Alex Tóth",
+   "2005-10-23",
+   "Hungary"
+  ],
+  [
+   "MF",
+   "Ben Winterburn",
+   "2004-09-04",
+   "England"
+  ],
+  [
+   "FW",
+   "Amine Adli",
+   "2000-05-10",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Álvaro Rodríguez",
+   "2004-07-14",
+   "Spain"
+  ],
+  [
+   "FW",
+   "David Brooks",
+   "1997-07-08",
+   "Wales"
+  ],
+  [
+   "FW",
+   "Evanilson",
+   "1999-10-06",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Ben Gannon-Doak",
+   "2005-11-11",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Daniel Jebbison",
+   "2003-07-11",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Junior Kroupi",
+   "2006-06-23",
+   "France"
+  ],
+  [
+   "FW",
+   "Rayan",
+   "2006-08-03",
+   "Brazil"
+  ]
+ ]
+}

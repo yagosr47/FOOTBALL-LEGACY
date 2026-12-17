@@ -59,6 +59,18 @@ const CONFIG = {
     'sc-heerenveen':'cl_sc-heerenveen', 'sparta-rotterdam':'cl_sparta-rotterdam',
     'willem-ii':'cl_willem-ii-tilburg',
   }},
+  eng: { src: 'tools/data/wf_eng.json', out: 'tools/data/eng_fixes.json', key2id: {
+    'afc-bournemouth':'cl_afc-bournemouth', 'arsenal-fc':'cl_arsenal-fc',
+    'aston-villa':'cl_aston-villa-fc', 'brentford-fc':'cl_brentford-fc',
+    'brighton--hove-albion':'cl_brighton-hove-albion-fc', 'chelsea-fc':'cl_chelsea-fc',
+    'coventry-city':'cl_coventry-city-fc', 'crystal-palace':'cl_crystal-palace-fc',
+    'everton-fc':'cl_everton-fc', 'fulham-fc':'cl_fulham-fc',
+    'hull-city':'cl_hull-city-afc', 'ipswich-town':'cl_ipswich-town-fc',
+    'leeds-united':'cl_leeds-united-fc', 'liverpool-fc':'cl_liverpool-fc',
+    'manchester-city':'cl_manchester-city-fc', 'manchester-united':'cl_manchester-united-fc',
+    'newcastle-united':'cl_newcastle-united-fc', 'nottingham-forest':'cl_nottingham-forest-fc',
+    'sunderland-afc':'cl_sunderland-afc', 'tottenham-hotspur':'cl_tottenham-hotspur-fc',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }
