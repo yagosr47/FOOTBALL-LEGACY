@@ -150,7 +150,9 @@ export function ensurePlayerAttrs(p) {
 
 export const POSITION_WEIGHTS = {
   //            vel   fin   pas   dri   def   phy   sta | hd    pos   pow   vis   ref | cro   mar   tlv | acc   agt   jmp | cmp   con | gkh   gkv
-  GK: { vel: 0.04, fin: 0.01, pas: 0.14, dri: 0.04, def: 0.47, phy: 0.20, sta: 0.10, hd: 0.02, pos: 0.03, pow: 0.02, vis: 0.06, ref: 0.30, cro: 0.00, mar: 0.02, tlv: 0.00, acc: 0.02, agt: 0.03, jmp: 0.05, cmp: 0.05, con: 0.05, gkh: 0.16, gkv: 0.14 },
+  // GK: com a semântica nova (reflexos/manuseio/mergulho = atributos de goleiro),
+  //     `defesa` de goleiro no documento é baixa — o peso migrou de def p/ ref/gkh/gkv.
+  GK: { vel: 0.02, fin: 0.01, pas: 0.06, dri: 0.01, def: 0.03, phy: 0.06, sta: 0.06, hd: 0.01, pos: 0.10, pow: 0.02, vis: 0.03, ref: 0.27, cro: 0.00, mar: 0.01, tlv: 0.00, acc: 0.02, agt: 0.02, jmp: 0.04, cmp: 0.05, con: 0.05, gkh: 0.23, gkv: 0.21 },
   CB: { vel: 0.12, fin: 0.02, pas: 0.10, dri: 0.05, def: 0.36, phy: 0.25, sta: 0.10, hd: 0.10, pos: 0.07, pow: 0.03, vis: 0.02, ref: 0.01, cro: 0.01, mar: 0.13, tlv: 0.01, acc: 0.03, agt: 0.01, jmp: 0.08, cmp: 0.03, con: 0.05, gkh: 0.00, gkv: 0.00 },
   LB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11, hd: 0.04, pos: 0.06, pow: 0.05, vis: 0.05, ref: 0.01, cro: 0.08, mar: 0.07, tlv: 0.03, acc: 0.06, agt: 0.04, jmp: 0.02, cmp: 0.02, con: 0.03, gkh: 0.00, gkv: 0.00 },
   RB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11, hd: 0.04, pos: 0.06, pow: 0.05, vis: 0.05, ref: 0.01, cro: 0.08, mar: 0.07, tlv: 0.03, acc: 0.06, agt: 0.04, jmp: 0.02, cmp: 0.02, con: 0.03, gkh: 0.00, gkv: 0.00 },
@@ -482,7 +484,7 @@ export function generateWorld(seed = WORLD_SEED) {
       secondary,
       clubId: club ? club.id : null,
       attrs: { ...(r.attrs || {}) },
-      discipline: 40 + (hashStr(r.id + 'd') % 58),
+      discipline: r.disc != null ? r.disc : 40 + (hashStr(r.id + 'd') % 58),
       aggression: r.agr != null ? r.agr : 55,
       potential: r.pot != null ? r.pot : Math.min(95, oa + 5),
       foot: r.foot === 'left' || r.foot === 'Esquerdo' ? 'Esquerdo' : 'Direito',

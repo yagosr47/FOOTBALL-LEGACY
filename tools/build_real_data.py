@@ -763,6 +763,64 @@ def read_csv(path, delim=',', enc='utf-8-sig'):
     with open(path, encoding=enc, newline='') as f:
         return list(csv.DictReader(f, delimiter=delim))
 
+def apply_laliga_attrs(data):
+    """Sobrepõe os atributos da LaLiga pelo documento do usuário
+    (tools/data/laliga_atributos.csv — 324 jogadores × 22 atributos + geral
+    + disciplina + agressividade). Idempotente e determinística."""
+    path = os.path.join(D, 'laliga_atributos.csv')
+    if not os.path.exists(path):
+        return 0
+
+    def _norm(s):
+        s = unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode().lower()
+        return ' '.join(s.split())
+
+    # chave do atributo no jogo ← coluna do documento
+    COL = {'fin': 'finalizacao', 'pas': 'passe', 'dri': 'drible', 'cro': 'cruzamento',
+           'pow': 'poder_de_chute', 'hd': 'cabeceio', 'mar': 'marcacao', 'tlv': 'tiro_livre',
+           'def': 'defesa', 'vel': 'velocidade', 'acc': 'aceleracao', 'agt': 'agilidade',
+           'jmp': 'salto', 'phy': 'fisico', 'sta': 'resistencia', 'pos': 'posicionamento',
+           'vis': 'visao', 'cmp': 'frialdade', 'con': 'concentracao', 'ref': 'reflexos',
+           'gkh': 'manuseio', 'gkv': 'mergulho'}
+    esp_ids = {}
+    for c in data['clubs']:
+        if c.get('league') == 'esp' and c.get('playable') and not c.get('container'):
+            esp_ids[_norm(c['name'])] = c['id']
+
+    def club_id(cc):
+        n = _norm(cc)
+        for nm, cid in esp_ids.items():
+            if n == nm or n in nm or nm in n:
+                return cid
+        return None
+
+    by_club = defaultdict(list)
+    for p in data['players']:
+        if p.get('club'):
+            by_club[p['club']].append(p)
+
+    applied = 0
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        for r in csv.DictReader(f):
+            cid = club_id(r['clube'])
+            if not cid:
+                continue
+            cands = [p for p in by_club.get(cid, []) if _norm(p['name']) == _norm(r['jogador'])]
+            if len(cands) != 1:
+                continue
+            p = cands[0]
+            p['attrs'] = {k: int(r[c]) for k, c in COL.items()}
+            oa = int(r['geral'])
+            p['oa'] = oa
+            p['pot'] = max(oa, p.get('pot') or oa)
+            p['agr'] = int(r['agressividade'])
+            p['disc'] = int(r['disciplina'])
+            p['oaSrc'] = 'attrs-laliga'
+            p['attrsSrc'] = 'attrs-laliga'
+            applied += 1
+    return applied
+
+
 def main():
     report = []
     leagues_raw = json.load(open(os.path.join(D, 'leagues_raw.json'), encoding='utf-8'))
@@ -1757,6 +1815,7 @@ def main():
                 'Lista de estádios dos clubes jogáveis — nome + capacidade (curadoria do projeto, consulta15/12/2026)',
                 'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
+                'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade) — documento do usuário laliga_atributos_324_jogadores_v2.csv (dez/2026)',
             ],
             'stats': stats,
         },
@@ -1765,6 +1824,9 @@ def main():
         'clubs': out_clubs,
         'players': out_players,
     }
+
+    # documento de atributos da LaLiga (sobrepõe attrs/geral/disciplina/agressividade)
+    stats['laliga_attrs_doc'] = apply_laliga_attrs(data)
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)
     out_js = os.path.join(ROOT, 'js', 'data', 'world.js')
