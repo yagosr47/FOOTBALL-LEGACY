@@ -4,6 +4,7 @@ import { escapeHTML, attr, formatMoney } from './utils.js';
 import { COUNTRIES } from './database.js';
 import { createCareer, emptyStateForSetup, DIFFICULTIES } from './careerMode.js';
 import { listSlots, loadGame, deleteSlot, saveGame, importSlot, getPrefs, setPrefs } from './storage.js';
+import { syncOwnedToSquad } from './market.js';
 import { crestSVG, kitPatternSVG } from './clubManager.js';
 import { refreshAll, registerUIActions, bindGlobalEvents, renderTopbar } from './ui.js';
 
@@ -416,6 +417,8 @@ export async function enterGame(state, slot) {
   App.screen = 'overview';
   App.liveMatch = null;
   App.pendingMatch = null;
+  // cartas já ganhas em pacotes integram o elenco (uma vez por save)
+  try { syncOwnedToSquad(state); } catch (e) { console.error('[sync-cards]', e); }
 
   document.getElementById('setup')?.classList.add('hidden');
   hideMenu();

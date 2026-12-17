@@ -1,6 +1,8 @@
 // js/market.js — mercado de cartas colecionáveis: pacotes, coleções, desafios, recompensas
 import { mulberry32, hashStr, clamp } from './utils.js';
 import { rollRarity, rarityFor, rarityName, RARITIES } from './playerCards.js';
+import { squadOf, refreshDerived, recordTransfer } from './players.js';
+import { MIN_SQUAD } from './transfers.js';
 import { pushNews } from './news.js';
 import { checkAchievements } from './achievements.js';
 import { validatePurchase } from './security.js';
@@ -26,6 +28,30 @@ export function awardMatchCoins(state, result) {
   return bonus;
 }
 
+/** Pode ser trazido para o elenco sem deixar o clube de origem abaixo do mínimo. */
+function canJoinSquad(state, p) {
+  if (p.retired || p.inAcademy) return false;
+  const careerClub = state.career?.clubId;
+  if (!careerClub) return false;
+  if (!p.clubId) return true; // agente livre: já pode vir
+  if (p.clubId === careerClub) return true; // já é nosso
+  return squadOf(state, p.clubId).length > MIN_SQUAD; // origem fica ≥ mínimo
+}
+
+/** Contrata o jogador para o clube da carreira (assinatura vinda de carta/pacote). */
+function signForCareerClub(state, p, fromName) {
+  const clubId = state.career.clubId;
+  p.clubId = clubId;
+  p.contract = {
+    years: p.age <= 21 ? 4 : 3,
+    wage: p.wage || Math.max(800, Math.round(p.value * 0.012 / 100) * 100),
+    releaseClause: 0,
+  };
+  refreshDerived(p);
+  p.moral = clamp((p.moral || 50) + 8, 1, 100);
+  if (fromName) recordTransfer(p, fromName, state.clubs[clubId]?.name || 'Seu clube');
+}
+
 /** Abre um pacote: retorna a carta obtida. Sem pacote grátis. */
 export function openPack(state, packId = 'standard') {
   const pack = PACK_TYPES.find((p) => p.id === packId) || PACK_TYPES[0];
@@ -42,12 +68,14 @@ export function openPack(state, packId = 'standard') {
   // Pacote Base: além da luck baixa, 90% das aberturas excluem cartas
   // acima de 80 de overall (chance reduzida, não zerada).
   const baseCap = pack.id === 'standard' && rng() < 0.9;
-  const candidates = Object.values(state.players).filter((p) => {
-    if (p.retired) return false;
+  const byRarity = Object.values(state.players).filter((p) => {
+    if (p.retired || p.inAcademy) return false;
     if (baseCap && p.overall > 80) return false;
     return Math.abs(order.indexOf(rarityFor(p)) - ri) <= 1;
   });
-  const pool = candidates.length ? candidates : Object.values(state.players);
+  // prefere jogadores que podem entrar no elenco da carreira (carta = reforço)
+  const movable = byRarity.filter((p) => canJoinSquad(state, p));
+  const pool = movable.length ? movable : (byRarity.length ? byRarity : Object.values(state.players));
   const player = pool[Math.floor(rng() * pool.length) % pool.length];
   if (!player) throw new Error('Banco de jogadores vazio.');
 
@@ -68,7 +96,55 @@ export function openPack(state, packId = 'standard') {
   // Coleções
   checkCollections(state);
 
-  return { player, rarity: card.rarity, count: card.count, isNew, level: card.level, cost };
+  // Carta vira reforço: quem sai do pacote entra no elenco do clube da carreira
+  let joinedSquad = false;
+  let alreadyInSquad = false;
+  const careerClub = state.career?.clubId || null;
+  if (careerClub && !player.retired && !player.inAcademy) {
+    if (player.clubId === careerClub) {
+      alreadyInSquad = true;
+    } else if (canJoinSquad(state, player)) {
+      const fromName = player.clubId ? (state.clubs[player.clubId]?.name || 'outro clube') : 'Mercado livre';
+      signForCareerClub(state, player, fromName);
+      joinedSquad = true;
+      pushNews(state, {
+        title: `${player.name} chega ao elenco via pacote`,
+        text: fromName === 'Mercado livre'
+          ? `Reforço assinado com a carta ${rarityName(card.rarity)}.`
+          : `Contratado do ${fromName} com a carta ${rarityName(card.rarity)}.`,
+        category: 'Elenco',
+      });
+    }
+  }
+
+  return { player, rarity: card.rarity, count: card.count, isNew, level: card.level, cost, joinedSquad, alreadyInSquad };
+}
+
+/**
+ * Sincroniza o acervo com o elenco: cartas já ganhas em pacotes passam a
+ * integrar o clube da carreira (executado uma vez por save — flag squadSynced).
+ */
+export function syncOwnedToSquad(state) {
+  const clubId = state.career?.clubId;
+  if (!clubId || !state.cards || state.cards.squadSynced) return 0;
+  state.cards.squadSynced = true;
+  let moved = 0;
+  for (const owned of Object.values(state.cards.owned || {})) {
+    const p = state.players[owned.playerId];
+    if (!p || p.retired || p.inAcademy || p.clubId === clubId) continue;
+    if (!canJoinSquad(state, p)) continue;
+    const fromName = p.clubId ? (state.clubs[p.clubId]?.name || null) : 'Mercado livre';
+    signForCareerClub(state, p, fromName);
+    moved++;
+  }
+  if (moved) {
+    pushNews(state, {
+      title: moved === 1 ? '1 carta do acervo entrou no elenco' : `${moved} cartas do acervo entraram no elenco`,
+      text: 'Jogadores ganhos em pacotes passaram a integrar o seu elenco.',
+      category: 'Elenco',
+    });
+  }
+  return moved;
 }
 
 function upgradeRarity(r) {

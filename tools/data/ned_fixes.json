@@ -1,0 +1,3662 @@
+{
+ "_meta": {
+  "league": "ned",
+  "src": "worldfootball.net (tools/data/wf_ned.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_ned.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 208,
+   "moves": 22,
+   "keep": 27,
+   "adds": 396
+  }
+ },
+ "removals": [
+  "p262262",
+  "p261294",
+  "p251805",
+  "p241854",
+  "p219814",
+  "p235844",
+  "p199434",
+  "p205693",
+  "p258826",
+  "p239881",
+  "p246459",
+  "p231237",
+  "p209839",
+  "p229150",
+  "p223255",
+  "p198658",
+  "p252463",
+  "p231836",
+  "p242162",
+  "p257484",
+  "p260825",
+  "p262394",
+  "p255236",
+  "p223737",
+  "p240681",
+  "p209378",
+  "p200425",
+  "p223566",
+  "p262219",
+  "p234198",
+  "p246179",
+  "p255233",
+  "p228568",
+  "p234740",
+  "p204136",
+  "p256326",
+  "p237152",
+  "p252910",
+  "p261652",
+  "p262100",
+  "p235800",
+  "p254276",
+  "p222576",
+  "p234925",
+  "p258168",
+  "p228762",
+  "p245209",
+  "p252382",
+  "p229435",
+  "p254268",
+  "p216860",
+  "p184457",
+  "p262858",
+  "p203725",
+  "p240271",
+  "p178319",
+  "p232107",
+  "p158800",
+  "p207725",
+  "p253376",
+  "p234195",
+  "p200223",
+  "p204370",
+  "p227633",
+  "p259064",
+  "p225114",
+  "p261478",
+  "p213613",
+  "p244602",
+  "p198147",
+  "p231601",
+  "p220314",
+  "p236506",
+  "p199813",
+  "p251830",
+  "p263637",
+  "p216289",
+  "p210377",
+  "p233500",
+  "p261444",
+  "p199386",
+  "p222262",
+  "p248507",
+  "p237393",
+  "p236649",
+  "p219260",
+  "p202803",
+  "p238014",
+  "p261225",
+  "p228980",
+  "p255337",
+  "p227835",
+  "p200424",
+  "p229354",
+  "p204684",
+  "p243402",
+  "p231503",
+  "p263903",
+  "p222165",
+  "p263724",
+  "p246353",
+  "p222900",
+  "p239406",
+  "p262397",
+  "p240227",
+  "p264212",
+  "p245392",
+  "p229764",
+  "p246427",
+  "p236393",
+  "p262399",
+  "p241693",
+  "p262267",
+  "p262403",
+  "p199568",
+  "p209371",
+  "p251456",
+  "p228120",
+  "p228704",
+  "p232599",
+  "p209372",
+  "p243641",
+  "p246231",
+  "p258560",
+  "p246123",
+  "p228644",
+  "p251565",
+  "p251330",
+  "p210007",
+  "x9d2d3a97",
+  "p212187",
+  "p199767",
+  "p193158",
+  "p232639",
+  "p204399",
+  "p244621",
+  "p211368",
+  "p220854",
+  "p215533",
+  "p262254",
+  "p223687",
+  "p200200",
+  "p262340",
+  "p262255",
+  "p204184",
+  "p242381",
+  "p239405",
+  "p226702",
+  "p242686",
+  "p238536",
+  "p262256",
+  "p216251",
+  "p207499",
+  "p207740",
+  "p208878",
+  "p225337",
+  "p183567",
+  "p223738",
+  "p213000",
+  "p220230",
+  "p235519",
+  "p211195",
+  "p251626",
+  "p223962",
+  "p239200",
+  "p243223",
+  "p186452",
+  "p263169",
+  "p258165",
+  "p227537",
+  "p235516",
+  "p204397",
+  "p246957",
+  "p247658",
+  "p204367",
+  "p193443",
+  "p212120",
+  "p204476",
+  "p216193",
+  "p188621",
+  "p250805",
+  "p185171",
+  "p229210",
+  "p264234",
+  "p229212",
+  "p223370",
+  "p192561",
+  "p258437",
+  "p206269",
+  "p244344",
+  "p223686",
+  "p220593",
+  "p212040",
+  "p202060",
+  "p263555",
+  "p199566",
+  "p215527",
+  "p225507",
+  "p258824",
+  "p229176",
+  "p233178",
+  "p234202",
+  "p213949",
+  "p245732",
+  "p243733",
+  "p235197",
+  "p232311",
+  "p189936"
+ ],
+ "moves": [
+  {
+   "id": "p223689",
+   "club": "cl_fc-twente-65",
+   "dob": "1992-08-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p199550",
+   "club": "cl_sparta-rotterdam",
+   "dob": "1992-02-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p236572",
+   "club": "cl_afc-ajax",
+   "dob": "1999-11-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p239361",
+   "club": "cl_fc-utrecht",
+   "dob": "1998-01-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p236571",
+   "club": "cl_afc-ajax",
+   "dob": "1998-05-14",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "id": "p226436",
+   "club": "cl_willem-ii-tilburg",
+   "dob": "1997-05-20",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p259466",
+   "club": "cl_sc-cambuur-leeuwarden",
+   "dob": "2001-11-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p198006",
+   "club": "cl_sparta-rotterdam",
+   "dob": "1989-04-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p218212",
+   "club": "cl_sc-heerenveen",
+   "dob": "1994-04-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p217585",
+   "club": "cl_sparta-rotterdam",
+   "dob": "1994-08-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p262790",
+   "club": "cl_feyenoord-rotterdam",
+   "dob": "1997-07-15",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p251754",
+   "club": "cl_sc-heerenveen",
+   "dob": "1998-01-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p236037",
+   "club": "cl_fc-groningen",
+   "dob": "1996-05-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p228279",
+   "club": "cl_fc-twente-65",
+   "dob": "1996-11-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p237895",
+   "club": "cl_willem-ii-tilburg",
+   "dob": "1996-01-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p254789",
+   "club": "cl_psv",
+   "dob": "2000-03-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p236480",
+   "club": "cl_afc-ajax",
+   "dob": "1996-08-30",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "id": "p260779",
+   "club": "cl_afc-ajax",
+   "dob": "2002-01-01",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "id": "p231448",
+   "club": "cl_feyenoord-rotterdam",
+   "dob": "1999-12-10",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p241187",
+   "club": "cl_psv",
+   "dob": "2000-07-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p200698",
+   "club": "cl_go-ahead-eagles",
+   "dob": "1990-10-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p226539",
+   "club": "cl_pec-zwolle",
+   "dob": "1994-06-20",
+   "nation": "Denmark",
+   "nat": "DEN"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p190815",
+   "club": "cl_afc-ajax"
+  },
+  {
+   "id": "p264220",
+   "club": "cl_afc-ajax"
+  },
+  {
+   "id": "x9ca97206",
+   "club": "cl_afc-ajax"
+  },
+  {
+   "id": "p203483",
+   "club": "cl_afc-ajax"
+  },
+  {
+   "id": "p200260",
+   "club": "cl_afc-ajax"
+  },
+  {
+   "id": "p200696",
+   "club": "cl_az"
+  },
+  {
+   "id": "p260076",
+   "club": "cl_az"
+  },
+  {
+   "id": "p199422",
+   "club": "cl_az"
+  },
+  {
+   "id": "p199833",
+   "club": "cl_fc-twente-65"
+  },
+  {
+   "id": "p208462",
+   "club": "cl_fc-twente-65"
+  },
+  {
+   "id": "p252383",
+   "club": "cl_fc-twente-65"
+  },
+  {
+   "id": "p210010",
+   "club": "cl_fc-utrecht"
+  },
+  {
+   "id": "x1796cb34",
+   "club": "cl_feyenoord-rotterdam"
+  },
+  {
+   "id": "p260521",
+   "club": "cl_feyenoord-rotterdam"
+  },
+  {
+   "id": "x71db1fa7",
+   "club": "cl_feyenoord-rotterdam"
+  },
+  {
+   "id": "p197860",
+   "club": "cl_fortuna-sittard"
+  },
+  {
+   "id": "p192559",
+   "club": "cl_go-ahead-eagles"
+  },
+  {
+   "id": "p228363",
+   "club": "cl_go-ahead-eagles"
+  },
+  {
+   "id": "p244676",
+   "club": "cl_pec-zwolle"
+  },
+  {
+   "id": "p220763",
+   "club": "cl_pec-zwolle"
+  },
+  {
+   "id": "p233098",
+   "club": "cl_pec-zwolle"
+  },
+  {
+   "id": "p241171",
+   "club": "cl_psv"
+  },
+  {
+   "id": "p251804",
+   "club": "cl_psv"
+  },
+  {
+   "id": "p235149",
+   "club": "cl_psv"
+  },
+  {
+   "id": "p241509",
+   "club": "cl_psv"
+  },
+  {
+   "id": "p181458",
+   "club": "cl_psv"
+  },
+  {
+   "id": "p235663",
+   "club": "cl_psv"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_afc-ajax",
+   "sec": "GK",
+   "name": "Aymean el Hani",
+   "dob": "2007-05-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "GK",
+   "name": "Joeri Heerkens",
+   "dob": "2006-05-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "GK",
+   "name": "Charlie Setford",
+   "dob": "2004-05-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "GK",
+   "name": "Marc ter Stegen",
+   "dob": "1992-04-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Aaron Bouwman",
+   "dob": "2007-08-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Caio Henrique",
+   "dob": "1997-07-31",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Anton Gaaei",
+   "dob": "2002-11-19",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Dies Janse",
+   "dob": "2006-01-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Jofre Torrents",
+   "dob": "2007-01-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Thilo Kehrer",
+   "dob": "1996-09-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "DF",
+   "name": "Lucas Rosa",
+   "dob": "2000-04-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Mohamed Abdalla",
+   "dob": "2009-10-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Sofyan Amrabat",
+   "dob": "1996-08-21",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Rayane Bounida",
+   "dob": "2006-03-03",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Julian Brandt",
+   "dob": "1996-05-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Oscar Gloukh",
+   "dob": "2004-04-01",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Jano Monserrate",
+   "dob": "2006-01-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Jorthy Mokio",
+   "dob": "2008-02-29",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "MF",
+   "name": "Abdellah Ouazane",
+   "dob": "2009-01-15",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Tolu Arokodare",
+   "dob": "2000-11-23",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Kasper Dolberg",
+   "dob": "1997-10-06",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Oliver Edvardsen",
+   "dob": "1999-03-19",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Marcos Leonardo",
+   "dob": "2003-05-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Diego Pugno",
+   "dob": "2006-07-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_afc-ajax",
+   "sec": "FW",
+   "name": "Viktor Tsygankov",
+   "dob": "1997-11-15",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_az",
+   "sec": "GK",
+   "name": "Jari De Busser",
+   "dob": "1999-10-21",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_az",
+   "sec": "GK",
+   "name": "Ismail Ka",
+   "dob": "2006-03-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "GK",
+   "name": "Rome-Jayden Owusu-Oduro",
+   "dob": "2004-07-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "GK",
+   "name": "Jeroen Zoet",
+   "dob": "1991-01-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Mateo Chávez",
+   "dob": "2004-05-12",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Mees de Wit",
+   "dob": "1998-04-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Elijah Dijkstra",
+   "dob": "2006-08-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Wouter Goes",
+   "dob": "2004-06-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Wesley Hoedt",
+   "dob": "1994-03-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Rion Ichihara",
+   "dob": "2005-07-07",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Denso Kasius",
+   "dob": "2002-10-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Seiya Maikuma",
+   "dob": "1997-10-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Andrea Natali",
+   "dob": "2008-01-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Lewis Schouten",
+   "dob": "2004-02-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Saviola Simons",
+   "dob": "2007-05-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "DF",
+   "name": "Kevin van Ouytsel",
+   "dob": "2007-07-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Valdemar Byskov",
+   "dob": "2005-01-25",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Hessel de Wit",
+   "dob": "2007-01-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Dave Kwakman",
+   "dob": "2004-08-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Enoch Mastoras",
+   "dob": "2006-05-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Julian Oerip",
+   "dob": "2006-10-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Stije Resink",
+   "dob": "2003-05-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Julian Sijbrands",
+   "dob": "2007-08-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "MF",
+   "name": "Kees Smit",
+   "dob": "2006-01-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Jerolldino Bergraaf",
+   "dob": "2006-07-05",
+   "nation": "Curaçao",
+   "nat": "CUW"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Wassim Bouziane",
+   "dob": "2006-12-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Ro-Zangelo Daal",
+   "dob": "2004-02-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Tycho de Wit",
+   "dob": "2007-01-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Jasper Hartog",
+   "dob": "2006-03-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Jizz Hornkamp",
+   "dob": "1998-03-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Bendegúz Kovács",
+   "dob": "2007-03-31",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Mexx Meerdink",
+   "dob": "2003-07-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Ayoub Oufkir",
+   "dob": "2006-01-04",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Calvin Stengs",
+   "dob": "1998-12-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Yoël van den Ban",
+   "dob": "2006-01-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_az",
+   "sec": "FW",
+   "name": "Weslley Patati",
+   "dob": "2003-10-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Pelle Boevink",
+   "dob": "1998-01-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Daan Erdman",
+   "dob": "2009-07-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Rijk Janse",
+   "dob": "2002-04-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Lovro Štubljar",
+   "dob": "2004-08-09",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Jesse Tetteroo",
+   "dob": "2006-02-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "GK",
+   "name": "Etienne Vaessen",
+   "dob": "1995-07-26",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Thijmen Blokzijl",
+   "dob": "2005-02-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Nikolas Brandis",
+   "dob": "2005-05-06",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Márk Csinger",
+   "dob": "2003-05-31",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Hans Hateboer",
+   "dob": "1994-01-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Malcolm Jeng",
+   "dob": "2005-03-09",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Tyrique Mercera",
+   "dob": "2003-12-19",
+   "nation": "Curaçao",
+   "nat": "CUW"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Jesper Mosselaar",
+   "dob": "2005-02-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Wouter Prins",
+   "dob": "2004-02-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Marco Rente",
+   "dob": "1997-02-25",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "DF",
+   "name": "Elvis van der Laan",
+   "dob": "2008-02-29",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Tika de Jonge",
+   "dob": "2003-03-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Jismerai Dillema",
+   "dob": "2007-02-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Jahelille Hall",
+   "dob": "2007-11-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Travis Hernes",
+   "dob": "2005-11-04",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Tygo Land",
+   "dob": "2006-01-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Alvin Nordin",
+   "dob": "2007-12-24",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "Jorg Schreuders",
+   "dob": "2004-09-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "MF",
+   "name": "David van der Werff",
+   "dob": "2004-08-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Nils Eggens",
+   "dob": "2005-04-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Ryan Metu",
+   "dob": "2008-08-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Jacob Ondrejka",
+   "dob": "2002-09-02",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Thom van Bergen",
+   "dob": "2004-01-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Brynjólfur Willumsson",
+   "dob": "2000-08-12",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_fc-groningen",
+   "sec": "FW",
+   "name": "Oskar Zawada",
+   "dob": "1996-02-01",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "GK",
+   "name": "Yannick Gerritsen",
+   "dob": "2006-02-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "GK",
+   "name": "Remko Pasveer",
+   "dob": "1983-11-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Aske Adelgaard",
+   "dob": "2003-11-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Max Bruns",
+   "dob": "2002-11-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Krzysztof Kurowski",
+   "dob": "2006-08-29",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Stav Lemkin",
+   "dob": "2003-04-02",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Jip Meilink",
+   "dob": "2007-10-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Ruud Nijstad",
+   "dob": "2008-01-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Michał Rosiak",
+   "dob": "2005-10-12",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Björn Titulaer",
+   "dob": "2007-08-13",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "DF",
+   "name": "Bart van Rooij",
+   "dob": "2001-05-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Jordy Bawuah",
+   "dob": "2006-11-17",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Gijs Besselink",
+   "dob": "2004-06-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Kristian Hlynsson",
+   "dob": "2004-01-23",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Benjamin Nagel",
+   "dob": "2007-11-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Thomas van den Belt",
+   "dob": "2001-06-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "MF",
+   "name": "Daouda Weidmann",
+   "dob": "2003-05-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Nigel Groenewald",
+   "dob": "2007-02-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Sondre Ørjasæter",
+   "dob": "2003-11-28",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Marko Pjaca",
+   "dob": "1995-05-06",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Daan Rots",
+   "dob": "2001-07-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Younes Taha",
+   "dob": "2002-11-27",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Filip Thorvaldsen",
+   "dob": "2006-04-15",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Naci Ünüvar",
+   "dob": "2003-06-13",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_fc-twente-65",
+   "sec": "FW",
+   "name": "Lucas Vennegoor of Hesselink",
+   "dob": "2006-03-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "GK",
+   "name": "Vasilis Barkas",
+   "dob": "1994-05-30",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "GK",
+   "name": "Mees Eppink",
+   "dob": "2006-03-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "GK",
+   "name": "Kevin Gadellaa",
+   "dob": "2003-03-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "GK",
+   "name": "Sergio Padt",
+   "dob": "1990-06-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Matisse Didden",
+   "dob": "2001-10-08",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Siebe Horemans",
+   "dob": "1998-06-02",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Per Kloosterboer",
+   "dob": "2005-03-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Jakov Medić",
+   "dob": "1998-09-07",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Guus Offerhaus",
+   "dob": "2001-01-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Neville Ogidi Nwankwo",
+   "dob": "2002-10-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Nikos Panagiotou",
+   "dob": "2000-05-12",
+   "nation": "Cyprus",
+   "nat": "CYP"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Kevin Paredes",
+   "dob": "2003-05-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Viggo Plantinga",
+   "dob": "2007-05-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Ferdinand Pohl",
+   "dob": "2007-02-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Jamie Schuldes",
+   "dob": "2007-01-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Niklas Vesterlund",
+   "dob": "1999-06-06",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "DF",
+   "name": "Arthur Zagré",
+   "dob": "2001-10-04",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "MF",
+   "name": "Oualid Agougil",
+   "dob": "2005-08-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "MF",
+   "name": "Alonzo Engwanda",
+   "dob": "2003-01-27",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "MF",
+   "name": "Victor Jensen",
+   "dob": "2000-02-08",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "MF",
+   "name": "Davy van den Berg",
+   "dob": "2000-02-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "MF",
+   "name": "Jaygo van Ommeren",
+   "dob": "2008-05-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Nordin Amrabat",
+   "dob": "1987-03-31",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Ángel Alarcón",
+   "dob": "2004-05-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Adrian Blake",
+   "dob": "2005-07-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Marius Broholm",
+   "dob": "2004-12-26",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Yoann Cathline",
+   "dob": "2002-07-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Miliano Jonathans",
+   "dob": "2004-04-05",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Noah Ohio",
+   "dob": "2003-01-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Emmanuel Owen",
+   "dob": "2007-06-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Artem Stepanov",
+   "dob": "2007-08-10",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_fc-utrecht",
+   "sec": "FW",
+   "name": "Sem van Duijn",
+   "dob": "2004-03-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "GK",
+   "name": "Mannou Berger",
+   "dob": "2004-10-15",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "GK",
+   "name": "Liam Bossin",
+   "dob": "1996-07-15",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "GK",
+   "name": "Tjark Ernst",
+   "dob": "2003-03-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "GK",
+   "name": "Florian Kastenmeier",
+   "dob": "1997-06-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Thomas Beelen",
+   "dob": "2001-06-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Javi López",
+   "dob": "2002-03-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Thijs Kraaijeveld",
+   "dob": "2007-05-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Mika",
+   "dob": "2001-07-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Bart Nieuwkoop",
+   "dob": "1996-03-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Givairo Read",
+   "dob": "2006-06-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Dani Slory",
+   "dob": "2008-11-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Gijs Smal",
+   "dob": "1997-08-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Jeremiah St. Juste",
+   "dob": "1996-10-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Tsuyoshi Watanabe",
+   "dob": "1997-02-05",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "DF",
+   "name": "Tijme Wessels",
+   "dob": "2007-02-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Jakub Moder",
+   "dob": "1999-04-07",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Sem Steijn",
+   "dob": "2001-11-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Oussama Targhalline",
+   "dob": "2002-05-20",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Luciano Valente",
+   "dob": "2003-10-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Tobias van den Elshout",
+   "dob": "2007-02-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Charles Vanhoutte",
+   "dob": "1998-09-16",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "MF",
+   "name": "Gjivai Zechiël",
+   "dob": "2004-06-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Theodoros Delianidis",
+   "dob": "2006-03-11",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Gaoussou Diarra",
+   "dob": "2002-11-21",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Gonçalo Borges",
+   "dob": "2001-03-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Anis Hadj Moussa",
+   "dob": "2002-02-11",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Nacho Ferri",
+   "dob": "2004-10-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Jerayno Schaken",
+   "dob": "2009-06-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Shaqueel van Persie",
+   "dob": "2006-11-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_feyenoord-rotterdam",
+   "sec": "FW",
+   "name": "Jivayno Zinhagel",
+   "dob": "2009-04-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "GK",
+   "name": "Matěj Kovář",
+   "dob": "2000-05-17",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "GK",
+   "name": "Khadim Ngom",
+   "dob": "2006-08-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "GK",
+   "name": "Nick Olij",
+   "dob": "1995-08-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "GK",
+   "name": "Tijn Smolenaars",
+   "dob": "2005-02-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Ryan Flamingo",
+   "dob": "2002-12-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Filip Kostić",
+   "dob": "1992-11-01",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Fabian Merién",
+   "dob": "2008-09-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Adamo Nagalo",
+   "dob": "2002-09-22",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Kiliann Sildillia",
+   "dob": "2002-05-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "DF",
+   "name": "Yarek Gąsiorowski",
+   "dob": "2005-01-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "MF",
+   "name": "Shuryjano Cornecion",
+   "dob": "2008-06-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "MF",
+   "name": "Noah Fernandez",
+   "dob": "2008-01-09",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "MF",
+   "name": "Kodai Sano",
+   "dob": "2003-09-25",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "MF",
+   "name": "Ayoni Santos",
+   "dob": "2005-07-18",
+   "nation": "Cape Verde",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "MF",
+   "name": "Paul Wanner",
+   "dob": "2005-12-23",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Esmir Bajraktarević",
+   "dob": "2005-03-10",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Amir Bouhamdi",
+   "dob": "2008-06-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Mikkel Hansen",
+   "dob": "2009-01-25",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Sam Lammers",
+   "dob": "1997-04-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Dennis Man",
+   "dob": "1998-08-26",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Sami Ouaissa",
+   "dob": "2004-10-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Ricardo Pepi",
+   "dob": "2003-01-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Alassane Pléa",
+   "dob": "1993-03-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_psv",
+   "sec": "FW",
+   "name": "Ruben van Bommel",
+   "dob": "2004-08-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "GK",
+   "name": "Mattijs Branderhorst",
+   "dob": "1993-12-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "GK",
+   "name": "Luuk Koopmans",
+   "dob": "1993-11-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "GK",
+   "name": "Kaylen Reitmaier",
+   "dob": "2004-04-05",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Alhaji Bah",
+   "dob": "2008-02-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Jasper Dahlhaus",
+   "dob": "2001-11-27",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Nick de Groot",
+   "dob": "2001-08-20",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Justin Hubner",
+   "dob": "2003-09-14",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Iván Márquez",
+   "dob": "1994-06-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Rodrigo Guth",
+   "dob": "2000-11-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Daley Sinkgraven",
+   "dob": "1995-07-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Kevin van Burgsteden",
+   "dob": "2007-10-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Syb van Ottele",
+   "dob": "2002-02-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "DF",
+   "name": "Siebe Wylin",
+   "dob": "2003-05-27",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Shiloh 't Zand",
+   "dob": "2003-05-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Philip Brittijn",
+   "dob": "2004-04-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Gâni Büyükhan",
+   "dob": "2009-10-07",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Moussa Gbemou",
+   "dob": "2007-09-09",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Mohamed Ihattaren",
+   "dob": "2002-02-12",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Edouard Michut",
+   "dob": "2003-03-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Yassin Oukili",
+   "dob": "2001-01-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "MF",
+   "name": "Sven Simons",
+   "dob": "2004-03-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "FW",
+   "name": "Anthony Descotte",
+   "dob": "2003-08-03",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "FW",
+   "name": "Kristoffer Peterson",
+   "dob": "1994-11-28",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "FW",
+   "name": "Ole Romeny",
+   "dob": "2000-06-20",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "FW",
+   "name": "David Stockbrink",
+   "dob": "2006-10-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fortuna-sittard",
+   "sec": "FW",
+   "name": "Lequincio Zeefuik",
+   "dob": "2004-11-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "GK",
+   "name": "Jasper Cillessen",
+   "dob": "1989-04-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "GK",
+   "name": "Kjetil Haug",
+   "dob": "1998-06-12",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "GK",
+   "name": "Thomas Hulleman",
+   "dob": "2009-12-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "GK",
+   "name": "Nando Verdoni",
+   "dob": "2004-09-27",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Julius Dirksen",
+   "dob": "2003-02-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Tomas Galvez",
+   "dob": "2005-01-28",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Dean James",
+   "dob": "2000-04-30",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Tino Jukić",
+   "dob": "2001-10-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Terence Lantveld",
+   "dob": "2006-12-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Pim Saathof",
+   "dob": "2003-12-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Alfons Sampsted",
+   "dob": "1998-04-06",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Dani Tijman",
+   "dob": "2006-06-13",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Giovanni van Zwam",
+   "dob": "2004-01-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "DF",
+   "name": "Eus Waayers",
+   "dob": "2006-08-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Evert Linthorst",
+   "dob": "2000-03-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Melle Meulensteen",
+   "dob": "1999-07-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Yassir Salah Rahmouni",
+   "dob": "2006-06-13",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Mathis Suray",
+   "dob": "2001-07-26",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Søren Tengstedt",
+   "dob": "2000-06-30",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "MF",
+   "name": "Robbin Weijenberg",
+   "dob": "2004-11-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Thibo Baeten",
+   "dob": "2002-06-04",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Ofosu Boakye",
+   "dob": "2007-07-10",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Victor Edvardsen",
+   "dob": "1996-01-14",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Erik Flataker",
+   "dob": "2004-12-26",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Richonell Margaret",
+   "dob": "2000-07-07",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Stefán Sigurðarson",
+   "dob": "2001-01-27",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_go-ahead-eagles",
+   "sec": "FW",
+   "name": "Oskar Sivertsen",
+   "dob": "2004-02-15",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "GK",
+   "name": "Len Bakker",
+   "dob": "2006-06-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "GK",
+   "name": "Tom de Graaff",
+   "dob": "2004-12-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "GK",
+   "name": "Duke Verduin",
+   "dob": "2003-10-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Olivier Aertssen",
+   "dob": "2004-08-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Torben Bos",
+   "dob": "2006-09-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Jan Bürger",
+   "dob": "2007-03-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Simon Graves",
+   "dob": "1999-05-22",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Dylan Ruward",
+   "dob": "2005-01-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Damian van der Haar",
+   "dob": "2004-01-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Tijs Velthuis",
+   "dob": "2002-01-12",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Nick Viergever",
+   "dob": "1989-08-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "DF",
+   "name": "Milan Westerhuis",
+   "dob": "2008-09-28",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Nick Fichtinger",
+   "dob": "2004-04-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Filip Krastev",
+   "dob": "2001-10-15",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Thijs Oosting",
+   "dob": "2000-05-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Jadiel Pereira da Gama",
+   "dob": "2009-12-15",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Gabriël Reiziger",
+   "dob": "2005-10-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Givaro Renwarin",
+   "dob": "2008-02-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Tobias Sommer",
+   "dob": "2001-11-27",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "MF",
+   "name": "Gilles van der Wal",
+   "dob": "2008-06-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Ibrahim Cissoko",
+   "dob": "2003-03-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Koen Kostons",
+   "dob": "1999-09-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Dylan Mbayo",
+   "dob": "2001-10-11",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Elias Sørensen",
+   "dob": "1999-09-18",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Sydney van Hooijdonk",
+   "dob": "2000-02-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_pec-zwolle",
+   "sec": "FW",
+   "name": "Ody Velanas",
+   "dob": "1998-06-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "GK",
+   "name": "Matthijs Kalisvaart",
+   "dob": "2006-06-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "GK",
+   "name": "Jasper Meijster",
+   "dob": "2005-01-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "GK",
+   "name": "Luca Plogmann",
+   "dob": "2000-03-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Jamal Amofa",
+   "dob": "1998-11-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Amar Bakkati",
+   "dob": "2007-09-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Ismaël Baouf",
+   "dob": "2006-09-17",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Jorn Berkhout",
+   "dob": "2002-03-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Devid Eugene Bouah",
+   "dob": "2001-08-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Morgan Costarelli",
+   "dob": "2005-04-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Lucas Jetten",
+   "dob": "2007-06-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Rik Mulders",
+   "dob": "2000-08-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Billy van Duijl",
+   "dob": "2005-10-04",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "DF",
+   "name": "Reen Zandstra",
+   "dob": "2007-05-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Ethan Apkakou",
+   "dob": "2006-10-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Wout Asselman",
+   "dob": "2005-01-20",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Rafik el Arguioui",
+   "dob": "2005-07-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Mathieu Maertens",
+   "dob": "1995-03-27",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Nicky Souren",
+   "dob": "1999-12-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Wessel van der Goot",
+   "dob": "2008-04-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Wiebe van der Heide",
+   "dob": "2006-05-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Daan Visser",
+   "dob": "2004-11-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "MF",
+   "name": "Damian Westerhof",
+   "dob": "2008-12-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Nicolas Binder",
+   "dob": "2002-01-13",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Sami Bouhoudane",
+   "dob": "2008-01-13",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Jason Ceka",
+   "dob": "1999-11-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Ilyes Hamache",
+   "dob": "2003-02-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Iwan Henstra",
+   "dob": "2006-10-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Wiebe Kooistra",
+   "dob": "2006-07-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Fabian Kvam",
+   "dob": "2005-10-18",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Danyello Look",
+   "dob": "2007-03-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Louka Vanderbruggen",
+   "dob": "2007-01-09",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Skye Vink",
+   "dob": "2006-07-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-cambuur-leeuwarden",
+   "sec": "FW",
+   "name": "Buddy Vogelzang",
+   "dob": "2005-11-23",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "GK",
+   "name": "Bernt Klaverboer",
+   "dob": "2005-09-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "GK",
+   "name": "Sten Kremers",
+   "dob": "2004-02-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "GK",
+   "name": "Timo Schreuder",
+   "dob": "2006-09-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Darling Bladi",
+   "dob": "2004-06-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Oliver Braude",
+   "dob": "2004-02-21",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Mats Egbring",
+   "dob": "2006-09-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Mees Hilgers",
+   "dob": "2001-05-13",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Hristiyan Petrov",
+   "dob": "2002-06-24",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Jimte Scholten",
+   "dob": "2006-03-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Maas Willemsen",
+   "dob": "2003-04-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "DF",
+   "name": "Vasilios Zagaritis",
+   "dob": "2001-05-04",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Anass Bouziane",
+   "dob": "2006-12-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Nolhan Courtens",
+   "dob": "2006-12-20",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Marcus Linday",
+   "dob": "2003-06-02",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Ringo Meerveld",
+   "dob": "2002-12-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Dirk Proper",
+   "dob": "2002-02-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "MF",
+   "name": "Levi Smans",
+   "dob": "2004-03-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Marko Farji",
+   "dob": "2004-03-16",
+   "nation": "Iraq",
+   "nat": "IRQ"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Lanroy Machine",
+   "dob": "2005-10-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Luca Oyen",
+   "dob": "2003-03-14",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Maxence Rivera",
+   "dob": "2002-05-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Kirayno Schaken",
+   "dob": "2009-06-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Jacob Trenskow",
+   "dob": "2000-11-26",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Roberts Uldriķis",
+   "dob": "1998-04-03",
+   "nation": "Latvia",
+   "nat": "LVA"
+  },
+  {
+   "club": "cl_sc-heerenveen",
+   "sec": "FW",
+   "name": "Dylan Vente",
+   "dob": "1999-05-09",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "GK",
+   "name": "Filip Bednarek",
+   "dob": "1992-09-26",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "GK",
+   "name": "Michael Brouwer",
+   "dob": "1993-01-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "GK",
+   "name": "Pascal Kuiper",
+   "dob": "2004-03-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "GK",
+   "name": "Duncan Lindhout",
+   "dob": "2008-12-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "GK",
+   "name": "Rik Suur",
+   "dob": "2006-11-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Max de Ligt",
+   "dob": "2004-07-20",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Djomar Giersthove",
+   "dob": "2005-03-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Lushendry Martes",
+   "dob": "2008-05-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Boyd Reith",
+   "dob": "1999-05-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Teo Quintero",
+   "dob": "1999-03-02",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Nick Verschuren",
+   "dob": "2005-01-13",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Giannino Vianello",
+   "dob": "2007-06-10",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "DF",
+   "name": "Marvin Young",
+   "dob": "2005-10-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "MF",
+   "name": "Julian Baas",
+   "dob": "2002-04-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "MF",
+   "name": "Isaac Babadi",
+   "dob": "2005-04-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "MF",
+   "name": "Cedric Hatenboer",
+   "dob": "2005-03-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "MF",
+   "name": "Alwande Roaldsøy",
+   "dob": "2004-06-09",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "MF",
+   "name": "Robin van Cruijsen",
+   "dob": "2006-02-20",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Joël Ideho",
+   "dob": "2003-07-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Andrej Kostić",
+   "dob": "2007-01-16",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Shunsuke Mito",
+   "dob": "2002-09-28",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Casper Terho",
+   "dob": "2003-06-24",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Mitchell van Bergen",
+   "dob": "1999-08-27",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sparta-rotterdam",
+   "sec": "FW",
+   "name": "Milan Zonneveld",
+   "dob": "2003-10-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "GK",
+   "name": "Karst de Leeuw",
+   "dob": "2004-04-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "GK",
+   "name": "Maxime Delanghe",
+   "dob": "2001-05-23",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "GK",
+   "name": "Thomas Didillon-Hödl",
+   "dob": "1995-11-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "GK",
+   "name": "Tygo Kotte",
+   "dob": "2007-03-27",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "GK",
+   "name": "Wouter van der Steen",
+   "dob": "1990-06-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Alessandro Ciranni",
+   "dob": "1996-06-28",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Maxim Dekker",
+   "dob": "2004-04-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Amine Et-Taïbi",
+   "dob": "2003-02-05",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Justin Hoogma",
+   "dob": "1998-06-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Mats Lemmens",
+   "dob": "2002-03-10",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Jens Mathijsen",
+   "dob": "2007-08-15",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Finn Stam",
+   "dob": "2003-04-13",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Nathan Tjoe-A-On",
+   "dob": "2001-12-22",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "DF",
+   "name": "Per van Loon",
+   "dob": "2004-12-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Kasper Boogaard",
+   "dob": "2006-01-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Divano Fernandez Iglesias",
+   "dob": "2007-07-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Amine Lachkar",
+   "dob": "2003-04-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Thijs Muller",
+   "dob": "2007-04-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Jari Schuurman",
+   "dob": "1997-02-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Calvin Twigt",
+   "dob": "2003-01-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Uriël van Aalst",
+   "dob": "2006-08-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Julian van Esdonk",
+   "dob": "2006-04-27",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Tonny Vilhena",
+   "dob": "1995-01-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Sebas Wermenbol",
+   "dob": "2006-07-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "MF",
+   "name": "Anass Zarrouk",
+   "dob": "2006-07-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Armin Ćulum",
+   "dob": "2003-11-05",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Eser Gürbüz",
+   "dob": "2007-03-06",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Devin Haen",
+   "dob": "2004-06-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Luca Maal",
+   "dob": "2008-02-08",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Ismael Mouhoul",
+   "dob": "2006-07-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Chido Obi-Martin",
+   "dob": "2007-11-29",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Jaden Slory",
+   "dob": "2005-05-09",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_willem-ii-tilburg",
+   "sec": "FW",
+   "name": "Thomas Verheydt",
+   "dob": "1992-01-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  }
+ ]
+}

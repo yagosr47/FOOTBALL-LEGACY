@@ -13,7 +13,7 @@ import { renewContract, respondToOffer, makeOffer, askingPrice, toggleShortlist,
 import { setTrainingFocus, TRAINING_TYPES } from './training.js';
 import { promoteYouth, releaseYouth, hireScout, fireScout } from './youthAcademy.js';
 import { hireStaff, fireStaff } from './staff.js';
-import { openPack } from './market.js';
+import { openPack, syncOwnedToSquad } from './market.js';
 import { pushNews, markAllRead, unreadCount } from './news.js';
 import { oaSrcLabel } from './clubProfile.js';
 import { saveGame, listSlots, deleteSlot, exportSlot, importSlot, getPrefs, setPrefs } from './storage.js';
@@ -491,6 +491,7 @@ export function registerUIActions() {
           const { importSlot: imp } = await import('./storage.js');
           const state = await imp(App.slot, text);
           App.state = state;
+          try { syncOwnedToSquad(state); } catch (e) { console.error('[sync-cards]', e); }
           closeModal();
           refreshAll();
           toast('Save importado com sucesso!', 'success');
@@ -868,6 +869,8 @@ function showPackReveal(result) {
         ${renderCard(p, club, { size: 'lg' })}
       </div>
       <div class="pack-open__hint">${escapeHTML(p.name)} · ${escapeHTML(positionName(p.position))} (${escapeHTML(positionShort(p.position))}) · OVR ${p.overall} · ${p.age} anos · ${escapeHTML(club?.name || 'Sem clube')}</div>
+      ${result.joinedSquad ? `<div class="pack-open__hint" style="color:var(--gold-soft);font-weight:800">⚡ ${escapeHTML(p.name)} entrou no seu elenco!</div>` : ''}
+      ${result.alreadyInSquad ? `<div class="pack-open__hint" style="color:var(--green)">✓ ${escapeHTML(p.name)} já estava no seu elenco</div>` : ''}
       <div class="row" style="justify-content:center;margin-top:16px">
         <button class="btn btn--gold" data-act="close-modal">Continuar</button>
         <button class="btn" data-act="open-player" data-player="${attr(p.id)}">Ver perfil</button>

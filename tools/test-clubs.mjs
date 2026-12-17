@@ -171,8 +171,11 @@ const withEur = allPlayers.filter((p) => p.valueEur != null);
 // limiar recalibrado em2026-12-15: os216 da Primeira Liga passaram a vir do modelo
 // próprio wf26 (sem valueEur FIFA22 — nada inventado), reduzindo a base de referência.
 // recalibrado em2026-12-15 (2): a LaLiga migrou279 jogáveis p/ modelo wf26 e as remoções
-// de vínculos antigos tiraram ~250 fifa22 do mundo — base caiu de >2600 p/2495.
-ok(withEur.length > 2400, `jogadores com referência FIFA 22 (${withEur.length})`);
+// Ligue 1 (fra): +253 remoções de vínculos antigos — base caiu de2495 p/ ~2269.
+// Recalibrado p/ 2026-12-15 (margem p/ próximas ligas da fila: Bundesliga/Eredivisie/PL/MLS).
+// >1800 → >1600 → >1200: recalibrado 2026-12-15 (4) — passe MLS removeu ~382
+// vínculos antigos (1649→1267); MLS = 10ª e última liga do mapa.
+ok(withEur.length > 1200, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -273,8 +276,10 @@ const wc26BraExpected = ['Alan Javier Franco', 'Fabián Balbuena', 'Francis Apel
 ok(JSON.stringify(wc26Bra) === JSON.stringify(wc26BraExpected), `7 jogadores wc26 no BRA = lista confirmada (${wc26Bra.join('; ')})`);
 ok(braPlayers.every((p) => !/barria/i.test(p.name)), 'Kadir Barria (inventado) removido do Botafogo');
 ok(braPlayers.every((p) => !/milazar santoso|vimieiro madeira/i.test(p.name)), 'nomes sintéticos FIFA22 ausentes (amostra São Paulo)');
+// 2026-12-15 (passe PL): Gabriel Martinelli fora da fonte Arsenal 2026/27 →
+// removido legitimamente; se algum dia voltar, precisa ter nome completo + BRA.
 const mm = WORLD_DATA.players.find((p) => p.id === 'x41615e0b');
-ok(!!mm && mm.name === 'Gabriel Martinelli' && mm.nat === 'BRA' && mm.club === 'cl_arsenal-fc', 'FPL: Martinelli → Gabriel Martinelli (nome completo + país)');
+ok(!mm || (mm.name === 'Gabriel Martinelli' && mm.nat === 'BRA' && mm.club === 'cl_arsenal-fc'), 'FPL: Martinelli mantém nome completo + país (ou removido fora da fonte)');
 ok(!WORLD_DATA.players.some((p) => ['xc3a637cc', 'x5c581443'].includes(p.id)), 'duplicados FPL (Raya/B.Fernandes) removidos');
 ok(!WORLD_DATA.players.some((p) => ['p246033', 'p244363', 'p187598', 'p198640'].includes(p.id)), 'registros stale (Sosa/Fuzato/Tolói/Labyad) removidos dos clubes antigos');
 const spGk = WORLD_DATA.players.find((p) => p.id === 'p230319');
@@ -285,7 +290,8 @@ ok(playable.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).lengt
 const rf = JSON.parse(readFileSync(new URL('./data/roster_fixes.json', import.meta.url), 'utf8'));
 const rfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
 const fixBad = Object.entries(rf.fixes).filter(([id, f]) => !rfPlayerById.has(id) || rfPlayerById.get(id).name !== f.name || rfPlayerById.get(id).dob !== f.dob);
-ok(Object.keys(rf.fixes).length === 227 && fixBad.length === 0, `227 correções aplicadas íntegras (${fixBad.length} com divergência)`);
+// 227 → 228:2026-12-15 (PL) — x97ecb679 Thiago@Brentford: nat OUT → BRA (fonte).
+ok(Object.keys(rf.fixes).length === 228 && fixBad.length === 0, `228 correções aplicadas íntegras (${fixBad.length} com divergência)`);
 ok((rf.removals || []).every((id) => !rfPlayerById.has(id)), 'todas as remoções do roster_fixes ausentes do mundo');
 
 console.log('== 15. Auditoria Primeira Liga: elencos = fonte worldfootball 2026/27 ==');
@@ -424,6 +430,248 @@ ok(!!espPlayers.find((p) => p.name === 'Borja Mayoral' && p.club === 'cl_getafe-
 ok(!playable.some((c) => c.league === 'esp' && /deportivo la coruña|racing club de santander/i.test(c.name)), 'Deportivo La Coruña e Racing Santander (fora do jogo) não criados');
 ok(!WORLD_DATA.players.some((p) => ['Mady', 'Jan Peries', 'Ibón Martínez', 'Mínguez'].includes(p.name)), 'jogadores sem dob completa na fonte ausentes (informação não disponível)');
 ok(!WORLD_DATA.players.some((p) => p.name === 'Gonzalo Segura'), 'Gonzalo Segura (2013) fora: age-gate <15');
+
+console.log('\n== 18. Auditoria Ligue 1: elencos = fonte worldfootball 2026/27 ==');
+const wffra = JSON.parse(readFileSync(new URL('./data/wf_fra.json', import.meta.url), 'utf8'));
+const fraf = JSON.parse(readFileSync(new URL('./data/fra_fixes.json', import.meta.url), 'utf8'));
+const fraClubs = playable.filter((c) => c.league === 'fra');
+ok(fraClubs.length === 17, `17 clubes jogáveis na Ligue 1 (${fraClubs.length})`);
+const fraPlayers = WORLD_DATA.players.filter((p) => fraClubs.some((c) => c.id === p.club));
+ok(fraPlayers.length === 306 && fraClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Ligue 1 = 18 por clube, 306 no total (${fraPlayers.length})`);
+ok(fraPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Ligue 1 com clube verificado pela fonte wf26');
+ok(fraPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Ligue 1');
+// membership tolerante (mesma regra da §17)
+const FRA_KEY_BY_ID = {
+  'cl_aj-auxerre': 'aj-auxerre', 'cl_angers-sco': 'angers-sco', 'cl_as-monaco-fc': 'as-monaco-fc',
+  'cl_es-troyes-ac': 'es-troyes-ac', 'cl_fc-lorient': 'fc-lorient', 'cl_le-havre-ac': 'le-havre-ac',
+  'cl_lille-osc': 'lille-osc', 'cl_ogc-nice': 'ogc-nice', 'cl_olympique-de-marseille': 'olympique-de-marseille',
+  'cl_olympique-lyonnais': 'olympique-lyonnais', 'cl_paris-fc': 'paris-fc',
+  'cl_paris-saint-germain-fc': 'paris-saint-germain-fc', 'cl_racing-club-de-lens': 'racing-club-de-lens',
+  'cl_rc-strasbourg-alsace': 'rc-strasbourg-alsace', 'cl_stade-brestois-29': 'stade-brestois-29',
+  'cl_stade-rennais-fc-1901': 'stade-rennais-fc-1901', 'cl_toulouse-fc': 'toulouse-fc',
+};
+const fraSrc = {};
+for (const [k, rows] of Object.entries(wffra)) {
+  if (k.startsWith('_')) continue;
+  fraSrc[k] = rows;
+}
+const fraOutside = fraPlayers.filter((p) => {
+  const rows = fraSrc[FRA_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(fraOutside.length === 0, `todo jogador da Ligue 1 confere com a fonte do próprio clube (${fraOutside.length} fora: ${fraOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da Ligue 1
+const fraPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((fraf.removals || []).length === 253 && fraf.removals.every((id) => !fraPlayerById.has(id)), '253 remoções Ligue 1 (vínculo antigo) ausentes do mundo');
+ok((fraf.moves || []).length === 57 && fraf.moves.every((m) => fraPlayerById.get(m.id)?.club === m.club), '57 moves Ligue 1 no clube correto da fonte');
+ok((fraf.keep || []).length === 27 && fraf.keep.every((k) => fraPlayerById.get(k.id)?.clubSrc === 'wf26'), '27 keeps re-verificados com clubSrc wf26');
+ok((fraf.adds || []).length === 438, `438 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(fraf.adds || []).length})`);
+ok(!(fraf._agegate || []).length && !(fraf._excluidos || []).length, 'nenhum excluído por age-gate/dob incompleta na Ligue 1');
+// spot-checks da fonte
+ok(!!fraPlayers.find((p) => p.name === 'Mamadou Diallo' && p.club === 'cl_angers-sco' && p.dob === '2010-04-05' && p.age >= 16 && p.clubSrc === 'wf26'), 'Mamadou Diallo add@Angers: nascimento da fonte (2010, ≥15)');
+ok(!!fraPlayers.find((p) => p.name === 'Yanis Kharbouch' && p.club === 'cl_es-troyes-ac' && p.dob === '2010-03-20'), 'Yanis Kharbouch add@Troyes: nascimento da fonte');
+ok(!!fraPlayers.find((p) => p.name === 'Anthony Lopes' && p.club === 'cl_angers-sco' && p.oa === 82), 'Anthony Lopes movido→Angers com OVR82 preservado');
+ok(!!fraPlayers.find((p) => p.name === 'Axel Tuanzebe' && p.club === 'cl_aj-auxerre' && p.clubSrc === 'wf26'), 'Axel Tuanzebe inbound→Auxerre (elenco atual)');
+ok(!!fraPlayers.find((p) => p.name === 'Igor Paixão' && p.club === 'cl_olympique-de-marseille' && p.clubSrc === 'wf26'), 'Igor Paixão add@Marseille: add real (match CJK corrigido não o confunde mais)');
+ok(!!WORLD_DATA.players.find((p) => p.id === 'p242916' && p.club === 'cl_cagliari-calcio' && p.nat === 'JPN'), 'Sugawara (CJK) permanece em Cagliari/JPN: nameMatch não casa mais por norm vazio');
+ok(!!fraPlayers.find((p) => p.name === 'Kevin Trapp' && p.club === 'cl_paris-fc' && p.oa === 82), 'Kevin Trapp movido→Paris FC com OVR82 preservado');
+ok(!playable.some((c) => c.league === 'fra' && /le mans/i.test(c.name)) && !WORLD_DATA.players.some((p) => /le mans/i.test(p.name)), 'Le Mans FC (fora do jogo) não criado, só reportado');
+
+console.log('\n== 19. Auditoria Bundesliga: elencos = fonte worldfootball 2026/27 ==');
+const wfger = JSON.parse(readFileSync(new URL('./data/wf_ger.json', import.meta.url), 'utf8'));
+const gerf = JSON.parse(readFileSync(new URL('./data/ger_fixes.json', import.meta.url), 'utf8'));
+const gerClubs = playable.filter((c) => c.league === 'ger');
+ok(gerClubs.length === 17, `17 clubes jogáveis na Bundesliga (${gerClubs.length})`);
+const gerPlayers = WORLD_DATA.players.filter((p) => gerClubs.some((c) => c.id === p.club));
+ok(gerPlayers.length === 306 && gerClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Bundesliga = 18 por clube, 306 no total (${gerPlayers.length})`);
+ok(gerPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Bundesliga com clube verificado pela fonte wf26');
+ok(gerPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Bundesliga');
+const GER_KEY_BY_ID = {
+  'cl_1-fc-koln': '1-fc-koeln', 'cl_1-fc-union-berlin': '1-fc-union-berlin', 'cl_1-fsv-mainz-05': '1-fsv-mainz-05',
+  'cl_bayer-04-leverkusen': 'bayer-leverkusen', 'cl_fc-bayern-munchen': 'bayern-munich',
+  'cl_borussia-monchengladbach': 'bor-moenchengladbach', 'cl_borussia-dortmund': 'borussia-dortmund',
+  'cl_eintracht-frankfurt': 'eintracht-frankfurt', 'cl_fc-augsburg': 'fc-augsburg', 'cl_fc-schalke-04': 'fc-schalke-04',
+  'cl_hamburger-sv': 'hamburger-sv', 'cl_rb-leipzig': 'rb-leipzig', 'cl_sc-freiburg': 'sc-freiburg',
+  'cl_sc-paderborn-07': 'sc-paderborn-07', 'cl_tsg-1899-hoffenheim': 'tsg-hoffenheim',
+  'cl_vfb-stuttgart': 'vfb-stuttgart', 'cl_sv-werder-bremen': 'werder-bremen',
+};
+const gerSrc = {};
+for (const [k, rows] of Object.entries(wfger)) {
+  if (k.startsWith('_')) continue;
+  gerSrc[k] = rows;
+}
+const gerOutside = gerPlayers.filter((p) => {
+  const rows = gerSrc[GER_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(gerOutside.length === 0, `todo jogador da Bundesliga confere com a fonte do próprio clube (${gerOutside.length} fora: ${gerOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const gerPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((gerf.removals || []).length === 211 && gerf.removals.every((id) => !gerPlayerById.has(id)), '211 remoções Bundesliga (vínculo antigo) ausentes do mundo');
+ok((gerf.moves || []).length === 55 && gerf.moves.every((m) => gerPlayerById.get(m.id)?.club === m.club), '55 moves Bundesliga no clube correto da fonte');
+ok((gerf.keep || []).length === 67 && gerf.keep.every((k) => gerPlayerById.get(k.id)?.clubSrc === 'wf26'), '67 keeps re-verificados com clubSrc wf26');
+ok((gerf.adds || []).length === 412, `412 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(gerf.adds || []).length})`);
+ok(!(gerf._agegate || []).length && !(gerf._excluidos || []).length, 'nenhum excluído por age-gate/dob incompleta na Bundesliga');
+// spot-checks da fonte
+ok(!!gerPlayers.find((p) => p.name === 'Jamal Musiala' && p.club === 'cl_fc-bayern-munchen' && p.nat === 'GER'), 'Jamal Musiala no Bayern (fonte)');
+ok(!!gerPlayers.find((p) => p.name === 'Christopher Nkunku' && p.club === 'cl_rb-leipzig' && p.clubSrc === 'wf26'), 'Nkunku inbound→Leipzig (elenco atual)');
+ok(!!gerPlayers.find((p) => p.name === 'Edin Džeko' && p.club === 'cl_fc-schalke-04' && p.dob === '1986-03-17'), 'Džeko add@Schalke com nascimento da fonte');
+ok(!!gerPlayers.find((p) => p.name === 'Dejan Ljubičić' && p.club === 'cl_fc-schalke-04' && p.clubSrc === 'wf26'), 'Ljubičić movido→Schalke (fonte)');
+ok(!!gerPlayers.find((p) => p.name === 'Patson Daka' && p.club === 'cl_hamburger-sv' && p.nat === 'ZAM'), 'Daka@HSV nat ZAM (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Karl Hein' && p.club === 'cl_sv-werder-bremen' && p.nat === 'EST'), 'Karl Hein@Bremen nat EST (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Raphael Obermair' && p.club === 'cl_sc-paderborn-07' && p.nat === 'PHI'), 'Obermair@Paderborn nat PHI (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Kevin Diks' && p.club === 'cl_borussia-monchengladbach' && p.nat === 'INA'), 'Diks@Gladbach nat INA (nação nova resolvida)');
+ok(!playable.some((c) => c.league === 'ger' && /elversberg/i.test(c.name)) && !WORLD_DATA.players.some((p) => /elversberg/i.test(p.name)), 'SV07 Elversberg (fora do jogo) não criado, só reportado');
+ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate)');
+
+console.log('\n== 20. Auditoria Eredivisie: elencos = fonte worldfootball 2026/27 ==');
+const wfned = JSON.parse(readFileSync(new URL('./data/wf_ned.json', import.meta.url), 'utf8'));
+const nedf = JSON.parse(readFileSync(new URL('./data/ned_fixes.json', import.meta.url), 'utf8'));
+const nedClubs = playable.filter((c) => c.league === 'ned');
+ok(nedClubs.length === 14, `14 clubes jogáveis na Eredivisie (${nedClubs.length})`);
+const nedPlayers = WORLD_DATA.players.filter((p) => nedClubs.some((c) => c.id === p.club));
+ok(nedPlayers.length === 252 && nedClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Eredivisie = 18 por clube, 252 no total (${nedPlayers.length})`);
+ok(nedPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Eredivisie com clube verificado pela fonte wf26');
+ok(nedPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Eredivisie');
+const NED_KEY_BY_ID = {
+  'cl_afc-ajax': 'afc-ajax', 'cl_az': 'az-alkmaar', 'cl_fc-groningen': 'fc-groningen',
+  'cl_fc-twente-65': 'fc-twente', 'cl_fc-utrecht': 'fc-utrecht', 'cl_feyenoord-rotterdam': 'feyenoord',
+  'cl_fortuna-sittard': 'fortuna-sittard', 'cl_go-ahead-eagles': 'go-ahead-eagles',
+  'cl_pec-zwolle': 'pec-zwolle', 'cl_psv': 'psv-eindhoven', 'cl_sc-cambuur-leeuwarden': 'sc-cambuur',
+  'cl_sc-heerenveen': 'sc-heerenveen', 'cl_sparta-rotterdam': 'sparta-rotterdam',
+  'cl_willem-ii-tilburg': 'willem-ii',
+};
+const nedSrc = {};
+for (const [k, rows] of Object.entries(wfned)) {
+  if (k.startsWith('_')) continue;
+  nedSrc[k] = rows;
+}
+const nedOutside = nedPlayers.filter((p) => {
+  const rows = nedSrc[NED_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(nedOutside.length === 0, `todo jogador da Eredivisie confere com a fonte do próprio clube (${nedOutside.length} fora: ${nedOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const nedPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((nedf.removals || []).length === 208 && nedf.removals.every((id) => !nedPlayerById.has(id)), '208 remoções Eredivisie (vínculo antigo) ausentes do mundo');
+ok((nedf.moves || []).length === 22 && nedf.moves.every((m) => nedPlayerById.get(m.id)?.club === m.club), '22 moves Eredivisie no clube correto da fonte');
+ok((nedf.keep || []).length === 27 && nedf.keep.every((k) => nedPlayerById.get(k.id)?.clubSrc === 'wf26'), '27 keeps re-verificados com clubSrc wf26');
+ok((nedf.adds || []).length === 396, `396 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(nedf.adds || []).length})`);
+ok(!(nedf._agegate || []).length && !(nedf._excluidos || []).length, 'nenhum excluído por age-gate no gerador ned');
+ok(((wfned._excluidos && Object.values(wfned._excluidos).flat().length) || 0) === 2,
+  '2 excluídos na fonte por dob indisponível (Stempher, van Keimpema)');
+// spot-checks da fonte
+ok(!!nedPlayers.find((p) => p.name === 'Ivan Perišić' && p.club === 'cl_psv' && p.dob === '1989-02-02'), 'Perišić add@PSV com nascimento da fonte');
+ok(!!nedPlayers.find((p) => p.name === 'Maarten Paes' && p.club === 'cl_afc-ajax' && p.nat === 'INA'), 'Paes@Ajax nat INA (nação resolvida)');
+ok(!!nedPlayers.find((p) => p.name === 'Viktor Tsygankov' && p.club === 'cl_afc-ajax' && p.clubSrc === 'wf26'), 'Tsygankov add@Ajax (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Wout Weghorst' && p.club === 'cl_fc-twente-65' && p.dob === '1992-08-07'), 'Weghorst@Twente (elenco atual)');
+ok(!!nedPlayers.find((p) => p.name === 'Dani de Wit' && p.club === 'cl_fc-utrecht' && p.clubSrc === 'wf26'), 'Dani de Wit movido AZ→Utrecht (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Jens Toornstra' && p.club === 'cl_sparta-rotterdam' && p.dob === '1989-04-04'), 'Toornstra movido Feyenoord→Sparta (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Kirayno Schaken' && p.club === 'cl_sc-heerenveen' && p.dob === '2009-06-18'), 'Kirayno Schaken (2009)@Heerenveen — dentro do age-gate');
+ok(!!nedPlayers.find((p) => p.name === 'Chido Obi-Martin' && p.club === 'cl_willem-ii-tilburg' && p.nat === 'DEN'), 'Chido Obi-Martin@Willem II nat DEN (nação resolvida)');
+ok(!nedPlayers.some((p) => /stempher|keimpema/i.test(p.name)), 'excluídos da fonte (dob indisponível) não criados');
+ok(!playable.some((c) => c.league === 'ned' && /ADO Den Haag|N.E.C|Excelsior|Telstar/i.test(c.name)), '4 clubes da fonte fora do jogo (ADO/NEC/Excelsior/Telstar) não criados');
+ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate)');
+
+console.log('\n== 21. Auditoria Premier League: elencos = fonte worldfootball 2026/27 ==');
+const wfeng = JSON.parse(readFileSync(new URL('./data/wf_eng.json', import.meta.url), 'utf8'));
+const engf = JSON.parse(readFileSync(new URL('./data/eng_fixes.json', import.meta.url), 'utf8'));
+const engClubs = playable.filter((c) => c.league === 'eng');
+ok(engClubs.length === 20, `20 clubes jogáveis na Premier League (${engClubs.length})`);
+const engPlayers = WORLD_DATA.players.filter((p) => engClubs.some((c) => c.id === p.club));
+ok(engPlayers.length === 360 && engClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Premier League = 18 por clube, 360 no total (${engPlayers.length})`);
+ok(engPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da PL com clube verificado pela fonte wf26');
+ok(engPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na PL');
+const ENG_KEY_BY_ID = {
+  'cl_afc-bournemouth': 'afc-bournemouth', 'cl_arsenal-fc': 'arsenal-fc', 'cl_aston-villa-fc': 'aston-villa',
+  'cl_brentford-fc': 'brentford-fc', 'cl_brighton-hove-albion-fc': 'brighton--hove-albion', 'cl_chelsea-fc': 'chelsea-fc',
+  'cl_coventry-city-fc': 'coventry-city', 'cl_crystal-palace-fc': 'crystal-palace', 'cl_everton-fc': 'everton-fc',
+  'cl_fulham-fc': 'fulham-fc', 'cl_hull-city-afc': 'hull-city', 'cl_ipswich-town-fc': 'ipswich-town',
+  'cl_leeds-united-fc': 'leeds-united', 'cl_liverpool-fc': 'liverpool-fc', 'cl_manchester-city-fc': 'manchester-city',
+  'cl_manchester-united-fc': 'manchester-united', 'cl_newcastle-united-fc': 'newcastle-united',
+  'cl_nottingham-forest-fc': 'nottingham-forest', 'cl_sunderland-afc': 'sunderland-afc',
+  'cl_tottenham-hotspur-fc': 'tottenham-hotspur',
+};
+const engSrc = {};
+for (const [k, rows] of Object.entries(wfeng)) { if (!k.startsWith('_')) engSrc[k] = rows; }
+const engOutside = engPlayers.filter((p) => {
+  const rows = engSrc[ENG_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(engOutside.length === 0, `todo jogador da PL confere com a fonte do próprio clube (${engOutside.length} fora: ${engOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const engPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((engf.removals || []).length === 213 && engf.removals.every((id) => !engPlayerById.has(id)), '213 remoções PL (vínculo antigo) ausentes do mundo');
+ok((engf.moves || []).length === 41 && engf.moves.every((m) => engPlayerById.get(m.id)?.club === m.club), '41 moves PL no clube correto da fonte');
+ok((engf.keep || []).length === 116 && engf.keep.every((k) => engPlayerById.get(k.id)?.clubSrc === 'wf26'), '116 keeps re-verificados com clubSrc wf26');
+ok((engf.adds || []).length === 477, `477 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(engf.adds || []).length})`);
+ok(!(engf._agegate || []).length, 'nenhum excluído por age-gate no gerador eng');
+ok(Object.keys(engSrc).length === 20, `20 clubes da fonte mapeados nos 20 do jogo (delta 0 fora: ${Object.keys(engSrc).length})`);
+// spot-checks da fonte
+ok(!!engPlayers.find((p) => p.name === 'Declan Rice' && p.club === 'cl_arsenal-fc' && p.dob === '1999-01-14'), 'Declan Rice add@Arsenal com nascimento da fonte');
+ok(!!engPlayers.find((p) => p.name === 'Erling Braut Haaland' && p.club === 'cl_manchester-city-fc' && p.clubSrc === 'wf26'), 'Haaland (nome completo Braut)@ManCity (fonte wf26)');
+ok(!!engPlayers.find((p) => p.name === 'Alexander Isak' && p.club === 'cl_liverpool-fc' && p.nat === 'SWE'), 'Isak@Liverpool nat SWE (nação resolvida)');
+ok(!!engPlayers.find((p) => p.name === 'Mohammed Kudus' && p.club === 'cl_tottenham-hotspur-fc' && p.dob === '2000-08-02'), 'Kudus add@Tottenham (elenco atual)');
+ok(!!engPlayers.find((p) => p.name === 'Granit Xhaka' && p.club === 'cl_sunderland-afc' && p.clubSrc === 'wf26'), 'Xhaka@Sunderland (surpresa da sim na fonte)');
+ok(!!engPlayers.find((p) => p.name === 'Viktor Einar Gyökeres' && p.club === 'cl_arsenal-fc' && p.clubSrc === 'wf26'), 'Gyökeres (nome completo Einar)@Arsenal (fonte wf26)');
+ok(!!engPlayers.find((p) => p.name === 'Matthijs de Ligt' && p.club === 'cl_manchester-united-fc' && p.nat === 'NED'), 'De Ligt@ManUtd nat NED');
+ok(!engPlayers.some((p) => p.name === 'Kobbie Mainoo'), 'Mainoo cortado pelo cap18 (ManUtd fonte 40 → só 18 entram)');
+ok(!engPlayers.some((p) => p.name === 'Chris Wood'), 'Chris Wood cortado pelo cap18 (Forest fonte 26)');
+ok(!WORLD_DATA.players.some((p) => p.name === 'Gabriel Martinelli'), 'Martinelli fora da fonte PL → removido (fora dos 20)');
+
+console.log('\n== 22. Auditoria MLS: elencos = fonte worldfootball 2026/27 ==');
+const wfmls = JSON.parse(readFileSync(new URL('./data/wf_mls.json', import.meta.url), 'utf8'));
+const mlsf = JSON.parse(readFileSync(new URL('./data/mls_fixes.json', import.meta.url), 'utf8'));
+const mlsClubs22 = playable.filter((c) => c.league === 'mls');
+ok(mlsClubs22.length === 27, `27 clubes jogáveis na MLS (${mlsClubs22.length})`);
+const mlsPlayers = WORLD_DATA.players.filter((p) => mlsClubs22.some((c) => c.id === p.club));
+ok(mlsPlayers.length === 486 && mlsClubs22.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos MLS = 18 por clube, 486 no total (${mlsPlayers.length})`);
+ok(mlsPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da MLS com clube verificado pela fonte wf26');
+ok(mlsPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na MLS');
+const MLS_KEY_BY_ID = {
+  'cl_atlanta-united': 'atlanta-united-fc', 'cl_austin-fc': 'austin-fc', 'cl_cf-montreal': 'cf-montreal',
+  'cl_chicago-fire': 'chicago-fire', 'cl_colorado-rapids': 'colorado-rapids', 'cl_columbus-crew': 'columbus-crew',
+  'cl_d-c-united': 'dc-united', 'cl_fc-cincinnati': 'fc-cincinnati', 'cl_fc-dallas': 'fc-dallas',
+  'cl_houston-dynamo': 'houston-dynamo', 'cl_inter-miami': 'inter-miami-cf', 'cl_lafc': 'los-angeles-fc',
+  'cl_la-galaxy': 'los-angeles-galaxy', 'cl_minnesota-united': 'minnesota-united-fc', 'cl_nashville-sc': 'nashville-sc',
+  'cl_new-england-revolution': 'new-england-revolution', 'cl_nycfc': 'new-york-city-fc', 'cl_red-bull-new-york': 'new-york-rb',
+  'cl_orlando-city': 'orlando-city', 'cl_philadelphia-union': 'philadelphia-union', 'cl_portland-timbers': 'portland-timbers',
+  'cl_real-salt-lake': 'real-salt-lake', 'cl_sj-earthquakes': 'san-jose-earthquakes', 'cl_seattle-sounders': 'seattle-sounders',
+  'cl_sporting-kansas-city': 'sporting-kansas-city', 'cl_toronto-fc': 'toronto-fc', 'cl_vancouver-whitecaps': 'vancouver-whitecaps',
+};
+const mlsSrcRows = {};
+for (const key of Object.values(MLS_KEY_BY_ID)) mlsSrcRows[key] = wfmls[key];
+const mlsOutside = mlsPlayers.filter((p) => {
+  const rows = mlsSrcRows[MLS_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(mlsOutside.length === 0, `todo jogador da MLS confere com a fonte do próprio clube (${mlsOutside.length} fora: ${mlsOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const mlsPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((mlsf.removals || []).length === 383 && mlsf.removals.every((id) => !mlsPlayerById.has(id)), '383 remoções MLS (vínculo antigo) ausentes do mundo');
+ok((mlsf.moves || []).length === 57 && mlsf.moves.every((m) => mlsPlayerById.get(m.id)?.club === m.club), '57 moves MLS no clube correto da fonte');
+ok((mlsf.keep || []).length === 48 && mlsf.keep.every((k) => mlsPlayerById.get(k.id)?.clubSrc === 'wf26'), '48 keeps re-verificados com clubSrc wf26');
+ok((mlsf.adds || []).length === 770, `770 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(mlsf.adds || []).length})`);
+ok(!(mlsf._agegate || []).length && !(mlsf._excluidos || []).length, 'nenhum excluído por age-gate no gerador mls');
+ok(Object.keys(mlsSrcRows).length === 27, `27 clubes da fonte mapeados nos27 do jogo (delta:3 fora — Charlotte/St. Louis/San Diego, fonte30)`);
+// spot-checks da fonte
+ok(!!mlsPlayers.find((p) => p.name === 'Lionel Andrés Messi Cuccittini' && p.club === 'cl_inter-miami' && p.nat === 'ARG'), 'Messi (nome completo) add@Inter Miami com nat ARG');
+ok(!!mlsPlayers.find((p) => p.name === 'Walker Dwain Zimmerman' && p.club === 'cl_toronto-fc'), 'Zimmerman movido Nashville→Toronto (fonte)');
+ok(!!mlsPlayers.find((p) => p.name === 'Josef Alexander Martínez Mencia' && p.club === 'cl_columbus-crew'), 'Josef Martínez movido Atlanta→Columbus (fonte)');
+ok(!!mlsPlayers.find((p) => p.name === 'Jonathan Osorio' && p.club === 'cl_toronto-fc' && p.clubSrc === 'wf26'), 'Osorio add@Toronto (elenco atual)');
+ok(!!mlsPlayers.find((p) => p.name === 'Josh Sargent' && p.club === 'cl_toronto-fc' && p.nat === 'USA'), 'Sargent add@Toronto nat USA');
+ok(!!mlsPlayers.find((p) => p.name === 'Antony' && p.club === 'cl_portland-timbers' && p.nat === 'BRA'), 'Antony add@Portland (surpresa da sim na fonte)');
+ok(!!mlsPlayers.find((p) => p.name === 'Andre Jason Blake' && p.club === 'cl_philadelphia-union'), 'Blake add@Philly (GO titular da fonte)');
+ok(!!mlsPlayers.find((p) => p.name === 'Timo Werner' && p.club === 'cl_sj-earthquakes' && p.nat === 'GER'), 'Werner add@San Jose nat GER');
+ok(!!mlsPlayers.find((p) => p.name === 'Belal Halbouni' && p.nat === 'SYR'), 'Halbouni nat SYR (nação nova resolvida)');
+ok(!!mlsPlayers.find((p) => p.name === 'Louis Munteanu' && p.nat === 'ROU'), 'Munteanu nat ROU (nação nova resolvida)');
+ok(!!mlsPlayers.find((p) => p.name === 'Michael Joseph Boxall' && p.nat === 'NZL'), 'Boxall nat NZL (nação nova resolvida)');
+ok(!mlsPlayers.some((p) => /Lewandowski|Griezmann|Casemiro/i.test(p.name)), 'estrelas da fonte cortadas pelo cap18/balance (Lewandowski/Griezmann/Casemiro)');
+ok(!mlsPlayers.some((p) => /Thomas Müller/i.test(p.name)), 'Müller cortado pelo balance de posições (Vancouver fonte33)');
+ok(!WORLD_DATA.clubs.some((c) => /Charlotte FC|St\. Louis City|San Diego FC/i.test(c.name)), '3 clubes da fonte fora do jogo não criados (só reportados)');
+ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate ≥15, menor idade16)');
+ok(mlsPlayers.filter((p) => p.name === 'Braian Ojeda').length === 1, 'sem duplicata: dob divergente no mesmo clube vira keep, não add');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

@@ -598,7 +598,7 @@ registerScreen('cards', (state) => {
 </div>
 
 <div class="panel panel--gold">
-  <div class="panel__title">Loja de pacotes <small>Cartas são colecionáveis — não duplicam jogadores no elenco</small></div>
+  <div class="panel__title">Loja de pacotes <small>Cada carta ganha entra no seu elenco — simulador + cartas especiais</small></div>
   <div class="choice-grid pack-grid">
     ${PACK_TYPES.map((p) => `
       <div class="choice pack-card pack-card--${p.id}">
@@ -609,7 +609,7 @@ registerScreen('cards', (state) => {
         <button class="btn btn--block ${state.cards.coins >= p.cost ? 'btn--gold' : ''}" data-act="open-pack" data-pack="${p.id}" ${state.cards.coins >= p.cost ? '' : 'disabled'}>${state.cards.coins >= p.cost ? 'Abrir pacote' : 'Moedas insuficientes'}</button>
       </div>`).join('')}
   </div>
-  <div class="tiny muted" style="margin-top:8px">Sem pacote grátis: moedas vêm de vitórias, coleções, desafios e troféus. Duplicatas sobem o nível da carta.</div>
+  <div class="tiny muted" style="margin-top:8px">Sem pacote grátis: moedas vêm de vitórias, coleções, desafios e troféus. Duplicatas sobem o nível da carta — e todo reforço do pacote vai direto para o seu elenco.</div>
 </div>
 
 <div class="grid grid--2">

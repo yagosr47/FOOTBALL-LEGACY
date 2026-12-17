@@ -5,7 +5,7 @@ import { standingsFor, topScorers } from '../js/competitions.js';
 import { playFullMatch } from '../js/matchEngine.js';
 import { autoLineup, validateLineup } from '../js/tactics.js';
 import { makeOffer, generateIncomingOffer, respondToOffer } from '../js/transfers.js';
-import { openPack, ownedCards } from '../js/market.js';
+import { openPack, ownedCards, syncOwnedToSquad } from '../js/market.js';
 import { hireScout, monthlyScouting, promoteYouth } from '../js/youthAcademy.js';
 import { hireStaff } from '../js/staff.js';
 import { squadOf } from '../js/players.js';
@@ -48,6 +48,15 @@ const pack = openPack(st2, 'standard');
 ok(!!pack.player, `pacote aberto: ${pack.player.name} [${pack.rarity}]`);
 ok(ownedCards(st2).length >= 1, 'carta na coleção');
 ok(st2.cards.coins === coinsBefore - pack.cost, 'moedas debitadas');
+ok(pack.player.clubId === st2.career.clubId, `carta do pacote entrou no elenco (${pack.joinedSquad ? 'reforço novo' : 'já presente'})`);
+// migração: carta antiga fora do elenco é sincronizada na entrada
+const outsiderS = Object.values(st2.players).find((p) => p.clubId && p.clubId !== st2.career.clubId && !p.retired && !p.inAcademy);
+if (outsiderS) {
+  st2.cards.owned[`${outsiderS.id}`] = { playerId: outsiderS.id, rarity: 'ouro', count: 1, firstRarity: 'ouro' };
+  const syncN = syncOwnedToSquad(st2);
+  ok(syncN >= 1 && outsiderS.clubId === st2.career.clubId, `sync do acervo migra cartas para o elenco (${syncN})`);
+  ok(syncOwnedToSquad(st2) === 0, 'sync idempotente (só roda uma vez por save)');
+} else ok(true, 'sem jogadores de fora para sync (ok)');
 
 console.log('== 3. Temporada completa ==');
 const leagueId1 = st2.season.leagueId;

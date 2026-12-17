@@ -33,6 +33,58 @@ const CONFIG = {
     'rcd-espanyol-de-barcelona':'cl_rcd-espanyol-de-barcelona', 'malaga-cf':'cl_malaga-cf',
     'levante-ud':'cl_levante-ud', 'elche-cf':'cl_elche-cf',
   }},
+  fra: { src: 'tools/data/wf_fra.json', out: 'tools/data/fra_fixes.json', key2id: {
+    'angers-sco':'cl_angers-sco', 'aj-auxerre':'cl_aj-auxerre', 'as-monaco-fc':'cl_as-monaco-fc',
+    'es-troyes-ac':'cl_es-troyes-ac', 'fc-lorient':'cl_fc-lorient', 'le-havre-ac':'cl_le-havre-ac',
+    'lille-osc':'cl_lille-osc', 'ogc-nice':'cl_ogc-nice', 'olympique-de-marseille':'cl_olympique-de-marseille',
+    'olympique-lyonnais':'cl_olympique-lyonnais', 'paris-fc':'cl_paris-fc',
+    'paris-saint-germain-fc':'cl_paris-saint-germain-fc', 'racing-club-de-lens':'cl_racing-club-de-lens',
+    'rc-strasbourg-alsace':'cl_rc-strasbourg-alsace', 'stade-brestois-29':'cl_stade-brestois-29',
+    'stade-rennais-fc-1901':'cl_stade-rennais-fc-1901', 'toulouse-fc':'cl_toulouse-fc',
+  }},
+  ger: { src: 'tools/data/wf_ger.json', out: 'tools/data/ger_fixes.json', key2id: {
+    '1-fc-koeln':'cl_1-fc-koln', '1-fc-union-berlin':'cl_1-fc-union-berlin', '1-fsv-mainz-05':'cl_1-fsv-mainz-05',
+    'bayer-leverkusen':'cl_bayer-04-leverkusen', 'bayern-munich':'cl_fc-bayern-munchen',
+    'bor-moenchengladbach':'cl_borussia-monchengladbach', 'borussia-dortmund':'cl_borussia-dortmund',
+    'eintracht-frankfurt':'cl_eintracht-frankfurt', 'fc-augsburg':'cl_fc-augsburg', 'fc-schalke-04':'cl_fc-schalke-04',
+    'hamburger-sv':'cl_hamburger-sv', 'rb-leipzig':'cl_rb-leipzig', 'sc-freiburg':'cl_sc-freiburg',
+    'sc-paderborn-07':'cl_sc-paderborn-07', 'tsg-hoffenheim':'cl_tsg-1899-hoffenheim',
+    'vfb-stuttgart':'cl_vfb-stuttgart', 'werder-bremen':'cl_sv-werder-bremen',
+  }},
+  ned: { src: 'tools/data/wf_ned.json', out: 'tools/data/ned_fixes.json', key2id: {
+    'afc-ajax':'cl_afc-ajax', 'az-alkmaar':'cl_az', 'fc-groningen':'cl_fc-groningen',
+    'fc-twente':'cl_fc-twente-65', 'fc-utrecht':'cl_fc-utrecht', 'feyenoord':'cl_feyenoord-rotterdam',
+    'fortuna-sittard':'cl_fortuna-sittard', 'go-ahead-eagles':'cl_go-ahead-eagles',
+    'pec-zwolle':'cl_pec-zwolle', 'psv-eindhoven':'cl_psv', 'sc-cambuur':'cl_sc-cambuur-leeuwarden',
+    'sc-heerenveen':'cl_sc-heerenveen', 'sparta-rotterdam':'cl_sparta-rotterdam',
+    'willem-ii':'cl_willem-ii-tilburg',
+  }},
+  eng: { src: 'tools/data/wf_eng.json', out: 'tools/data/eng_fixes.json', key2id: {
+    'afc-bournemouth':'cl_afc-bournemouth', 'arsenal-fc':'cl_arsenal-fc',
+    'aston-villa':'cl_aston-villa-fc', 'brentford-fc':'cl_brentford-fc',
+    'brighton--hove-albion':'cl_brighton-hove-albion-fc', 'chelsea-fc':'cl_chelsea-fc',
+    'coventry-city':'cl_coventry-city-fc', 'crystal-palace':'cl_crystal-palace-fc',
+    'everton-fc':'cl_everton-fc', 'fulham-fc':'cl_fulham-fc',
+    'hull-city':'cl_hull-city-afc', 'ipswich-town':'cl_ipswich-town-fc',
+    'leeds-united':'cl_leeds-united-fc', 'liverpool-fc':'cl_liverpool-fc',
+    'manchester-city':'cl_manchester-city-fc', 'manchester-united':'cl_manchester-united-fc',
+    'newcastle-united':'cl_newcastle-united-fc', 'nottingham-forest':'cl_nottingham-forest-fc',
+    'sunderland-afc':'cl_sunderland-afc', 'tottenham-hotspur':'cl_tottenham-hotspur-fc',
+  }},
+  mls: { src: 'tools/data/wf_mls.json', out: 'tools/data/mls_fixes.json', key2id: {
+    'atlanta-united-fc':'cl_atlanta-united', 'austin-fc':'cl_austin-fc', 'cf-montreal':'cl_cf-montreal',
+    'chicago-fire':'cl_chicago-fire', 'colorado-rapids':'cl_colorado-rapids', 'columbus-crew':'cl_columbus-crew',
+    'dc-united':'cl_d-c-united', 'fc-cincinnati':'cl_fc-cincinnati', 'fc-dallas':'cl_fc-dallas',
+    'houston-dynamo':'cl_houston-dynamo', 'inter-miami-cf':'cl_inter-miami',
+    'los-angeles-fc':'cl_lafc', 'los-angeles-galaxy':'cl_la-galaxy',
+    'minnesota-united-fc':'cl_minnesota-united', 'nashville-sc':'cl_nashville-sc',
+    'new-england-revolution':'cl_new-england-revolution', 'new-york-city-fc':'cl_nycfc',
+    'new-york-rb':'cl_red-bull-new-york', 'orlando-city':'cl_orlando-city',
+    'philadelphia-union':'cl_philadelphia-union', 'portland-timbers':'cl_portland-timbers',
+    'real-salt-lake':'cl_real-salt-lake', 'san-jose-earthquakes':'cl_sj-earthquakes',
+    'seattle-sounders':'cl_seattle-sounders', 'sporting-kansas-city':'cl_sporting-kansas-city',
+    'toronto-fc':'cl_toronto-fc', 'vancouver-whitecaps':'cl_vancouver-whitecaps',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }
@@ -42,6 +94,8 @@ const SRC = JSON.parse(readFileSync(cfg.src, 'utf8'));
 const norm = (s) => String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z\s]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
 const nameMatch = (a, b) => {
   if (a === b) return true;
+  // nomes CJK normalizam para '' — nunca casar string vazia (endsWith('') casa tudo)
+  if (!a || !b) return false;
   if (a.endsWith(b) || b.endsWith(a)) return true;
   const ta = a.split(' ').filter(Boolean), tb = b.split(' ').filter(Boolean);
   const [sh, lg] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
@@ -120,6 +174,12 @@ for (const r of srcRows) {
     }
   }
   // sem fallback por nome: dobs divergentes = pessoas diferentes (ex.: dois Mohamed Kaba)
+  if (!exact) {
+    // mesmo nome no MESMO clube com dob divergente = mesma pessoa (dado da fonte mais novo);
+    // Loop A já marcou keep — não recriar duplicata
+    const sameClub = (worldIdx[norm(name)] || []).find(p => p.club === key2club[clubKey].id);
+    if (sameClub) exact = sameClub;
+  }
   if (exact) {
     if (exact.club === key2club[clubKey].id) {
       if (!keepSet.has(exact.id)) { keep.push({id:exact.id, club:key2club[clubKey].id}); keepSet.add(exact.id); }

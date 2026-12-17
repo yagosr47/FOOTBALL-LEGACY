@@ -4,7 +4,7 @@
   "fonte_elencos": "worldfootball.net Squad 2026 (2026/27) via tools/data/wf_bra_13.json + wf_bra.json",
   "regra": "slots clubSrc=fifa22 dos 13 clubes BR pareados por seção (GK/DF/MF/FW), slot ordenado por oa desc × reserva real ordenada por nascimento asc (senioridade). preserva id/pos/oa/pot/attrs/short? nao — short=re nome.",
   "mecanismo": "tools/build_real_data.py aplica este passe antes de gravar world.js/world.json | campos: name/short/dob/nation/nationCode/age; clubSrc fifa22→wf26; sofifa limpo (foto errada); id/pos/oa/pot/attrs preservados",
-  "total_fixes": 227,
+  "total_fixes": 228,
   "removals": [
    "x1ac6581e (Kadir Barria, Botafogo — inventado no import wf26; sem reserva FW na fonte)",
    "xc3a637cc (Raya, Arsenal — duplicado de David Raya Martin)",
@@ -13,7 +13,8 @@
    "p244363 (Daniel Cerântula Fuzato, Roma — pessoa agora no Vasco via wf26)",
    "p187598 (Rafael Tolói, Atalanta — stale; fonte: São Paulo 2026 (pareamento))",
    "p198640 (Zakaria Labyad, Ajax — stale; fonte: Corinthians 2026 (pareamento))"
-  ]
+  ],
+  "nota_2026_12_15_pl": "x97ecb679 Thiago@Brentford: nat OUT pré-existente resolvido p/ BRA via fonte PL (dob null -> 2001-06-26)"
  },
  "fixes": {
   "p230319": {
@@ -1377,6 +1378,12 @@
    "dob": "2003-07-21",
    "nat": "ECU",
    "nation": "Ecuador"
+  },
+  "x97ecb679": {
+   "name": "Thiago",
+   "dob": "2001-06-26",
+   "nat": "BRA",
+   "nation": "Brazil"
   }
  },
  "renames": {

@@ -587,6 +587,7 @@ NATIONS = {
  'GBR':('Grã-Bretanha','🇬🇧',0.90),
  'COD':('RDC','🇨🇩',0.80),'MLI':('Mali','🇲🇱',0.82),'BFA':('Burkina Faso','🇧🇫',0.79),
  'GUI':('Guiné','🇬🇳',0.79),'GNB':('Guiné-Bissau','🇬🇼',0.74),'CPV':('Cabo Verde','🇨🇻',0.76),
+ 'SLE':('Serra Leoa','🇸🇱',0.68),
  'DOM':('República Dominicana','🇩🇴',0.46),'LUX':('Luxemburgo','🇱🇺',0.34),
  'MTQ':('Martinique','🇲🇶',0.40),'COG':('Congo','🇨🇬',0.44),
  'GLP':('Guadeloupe','🇬🇱',0.44),'GAM':('Gâmbia','🇬🇲',0.72),
@@ -620,6 +621,7 @@ NATIONS = {
  'ARU':('Aruba','🇦🇼',0.62),'GUF':('Guiana Francesa','🇬🇫',0.64),'SUR':('Suriname','🇸🇷',0.64),
  'GUY':('Guiana','🇬🇾',0.64),'BLZ':('Belize','🇧🇿',0.62),
  'MLT2':('Malta','🇲🇹',0.62),
+ 'CAF':('República Centro-Africana','🇨🇫',0.62),'MTN':('Mauritânia','🇲🇷',0.66),
  'OUT':('Internacional','🌍',0.80),
 }
 
@@ -1572,7 +1574,7 @@ def main():
         'china pr':'CHN','korea north':'PRK','saudi':'KSA','usa ii':'USA','united states ii':'USA',
         'new south wales':'AUS','victoria':'AUS','queensland':'AUS','scotland ii':'SCO',
         'england ii':'ENG','rep. of ireland':'IRL','trinidad & tobago':'TRI','st. kitts and nevis':'SKN',
-        'sao tome and principe':'STP','st. lucia':'LCA','st. vincent and the grenadines':'VCT',
+        'sao tome and principe':'STP','st. lucia':'LCA','saint lucia':'LCA','st. vincent and the grenadines':'VCT',
         'antigua and barbuda':'ATG','dominica':'DMA','grenada':'GRD','barbados':'BRB',
         'bermuda':'BER','puerto rico':'PUR','cayman islands':'CYM','curacao':'CUW','aruba':'ARU',
         'french guiana':'GUF','suriname':'SUR','guyana':'GUY','belize':'BLZ','bahamas':'BAH',

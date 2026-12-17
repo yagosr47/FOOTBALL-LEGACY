@@ -103,6 +103,19 @@ App.actions['open-pack']({ dataset: { pack: 'standard' } });
 ok(state.cards.coins < 1000, 'pacote aberto e moedas debitadas');
 ok(document.getElementById('modalBox').innerHTML.includes('card'), 'revelação da carta exibida');
 closeModal();
+// carta do pacote entra no elenco do clube da carreira
+const { openPack } = await import('../js/market.js');
+const rPack = openPack(state, 'standard');
+ok(rPack.player.clubId === state.career.clubId, `carta do pacote no elenco (${rPack.player.name})`);
+ok(rPack.joinedSquad === true || rPack.alreadyInSquad === true, 'reforço confirmado (novo ou já presente)');
+
+// backdrop do menu mobile esconde ao navegar (bug: tela fica escura e bloqueia toques)
+const bd = document.getElementById('sidebarBackdrop');
+document.body.classList.add('sidebar-open');
+bd.classList.remove('hidden');
+navigate('overview');
+ok(!document.body.classList.contains('sidebar-open'), 'sidebar fecha ao navegar');
+ok(bd.classList.contains('hidden'), 'backdrop escondido ao navegar — sem tela escura no mobile');
 
 // mercado: proposta de compra por IA (geração)
 const { generateIncomingOffer, respondToOffer, makeOffer } = await import('../js/transfers.js');

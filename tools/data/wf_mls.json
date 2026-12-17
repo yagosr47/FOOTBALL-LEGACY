@@ -1,0 +1,5306 @@
+{
+ "atlanta-united-fc": [
+  [
+   "GK",
+   "Jayden Hibbert",
+   "2004-08-05",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Lucas Hoyos",
+   "1989-05-29",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Junior Alonso",
+   "1993-02-09",
+   "Paraguay"
+  ],
+  [
+   "DF",
+   "Elías Báez",
+   "2004-10-18",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Daniel Chica",
+   "2002-02-18",
+   "USA"
+  ],
+  [
+   "DF",
+   "Dominik Chong-Qui",
+   "2007-12-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Paulo Díaz",
+   "1994-08-25",
+   "Chile"
+  ],
+  [
+   "DF",
+   "Matt Edwards",
+   "2003-02-16",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tomás Jacob",
+   "2004-04-20",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Toto Majub",
+   "2006-06-03",
+   "Uganda"
+  ],
+  [
+   "DF",
+   "Enea Mihaj",
+   "1998-07-05",
+   "Albania"
+  ],
+  [
+   "MF",
+   "Steven Alzate",
+   "1998-09-08",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Mauricio Amaro",
+   "2005-07-19",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Luke Brennan",
+   "2005-02-24",
+   "USA"
+  ],
+  [
+   "MF",
+   "Enzo Dovlo",
+   "2003-07-23",
+   "France"
+  ],
+  [
+   "MF",
+   "Jay Fortune",
+   "2002-12-30",
+   "Trinidad & Tobago"
+  ],
+  [
+   "MF",
+   "Giuliano Galoppo",
+   "1999-06-18",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Adrian Gill",
+   "2006-01-03",
+   "USA"
+  ],
+  [
+   "MF",
+   "Andrew Jardines",
+   "2006-02-15",
+   "USA"
+  ],
+  [
+   "MF",
+   "Aleksey Miranchuk",
+   "1995-10-17",
+   "Russia"
+  ],
+  [
+   "MF",
+   "Tristan Muyumba",
+   "1997-03-07",
+   "France"
+  ],
+  [
+   "MF",
+   "Santiago Pita",
+   "2007-06-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Will Reilly",
+   "2002-12-03",
+   "USA"
+  ],
+  [
+   "MF",
+   "Cooper Sanchez",
+   "2008-03-26",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ignacio Suarez",
+   "2009-04-03",
+   "USA"
+  ],
+  [
+   "FW",
+   "Miguel Almirón",
+   "1994-02-10",
+   "Paraguay"
+  ],
+  [
+   "FW",
+   "Cameron Dunbar",
+   "2002-10-22",
+   "USA"
+  ],
+  [
+   "FW",
+   "Breel Embolo",
+   "1997-02-14",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Arif Kovač",
+   "2006-09-08",
+   "USA"
+  ],
+  [
+   "FW",
+   "Fafà Picault",
+   "1991-02-23",
+   "Haiti"
+  ],
+  [
+   "FW",
+   "Sergio Santos",
+   "1994-09-04",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Cayman Togashi",
+   "1993-08-10",
+   "Japan"
+  ]
+ ],
+ "austin-fc": [
+  [
+   "GK",
+   "Charlie Farrar",
+   "2003-08-08",
+   "England"
+  ],
+  [
+   "GK",
+   "Damian Las",
+   "2002-04-11",
+   "USA"
+  ],
+  [
+   "GK",
+   "Erik Lauta",
+   "2003-07-26",
+   "USA"
+  ],
+  [
+   "GK",
+   "Brad Stuver",
+   "1991-04-16",
+   "USA"
+  ],
+  [
+   "DF",
+   "Chris Applewhite",
+   "2007-08-23",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jon Bell",
+   "1997-08-26",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Patrick Cayelli",
+   "2004-01-07",
+   "USA"
+  ],
+  [
+   "DF",
+   "Mikkel Desler",
+   "1995-02-19",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Mateja Đorđević",
+   "2003-01-17",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Jon Gallagher",
+   "1996-02-23",
+   "Ireland"
+  ],
+  [
+   "DF",
+   "Guilherme Biro",
+   "2000-05-01",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Brendan Hines-Ike",
+   "1994-11-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Žan Kolmanič",
+   "2000-03-03",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "Joseph Rosales",
+   "2000-11-06",
+   "Honduras"
+  ],
+  [
+   "DF",
+   "Oleksandr Svatok",
+   "1994-09-27",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Riley Thomas",
+   "2002-03-15",
+   "USA"
+  ],
+  [
+   "MF",
+   "Micah Burton",
+   "2006-03-26",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ilie Sánchez",
+   "1990-11-21",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jorge Alastuey",
+   "2003-05-14",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Besard Šabović",
+   "1998-01-05",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Ervin Torres",
+   "2007-11-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Stefan Dobrijević",
+   "2003-10-18",
+   "USA"
+  ],
+  [
+   "FW",
+   "Przemysław Płacheta",
+   "1998-03-23",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Christian Ramírez",
+   "1991-04-04",
+   "USA"
+  ],
+  [
+   "FW",
+   "Facundo Torres",
+   "2000-04-13",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Myrto Uzuni",
+   "1995-05-31",
+   "Albania"
+  ],
+  [
+   "FW",
+   "Brandon Vázquez",
+   "1998-10-14",
+   "USA"
+  ]
+ ],
+ "cf-montreal": [
+  [
+   "GK",
+   "Sebastian Breza",
+   "1998-03-15",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Emil Gazdov",
+   "2003-09-11",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Thomas Gillier",
+   "2004-05-28",
+   "Chile"
+  ],
+  [
+   "GK",
+   "Samsy Keita",
+   "2009-07-27",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Dawid Bugaj",
+   "2004-07-09",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Brayan Ceballos",
+   "2001-05-24",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Brandan Craig",
+   "2004-04-07",
+   "USA"
+  ],
+  [
+   "DF",
+   "Bode Hidalgo",
+   "2002-02-22",
+   "USA"
+  ],
+  [
+   "DF",
+   "Efraín Morales",
+   "2004-03-04",
+   "Bolivia"
+  ],
+  [
+   "DF",
+   "Jalen Neal",
+   "2003-08-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Luca Petrasso",
+   "2000-06-16",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Viktor Radojević",
+   "2004-07-14",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Brayan Vera",
+   "1999-01-15",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Franuel Amaya",
+   "2000-09-26",
+   "USA"
+  ],
+  [
+   "MF",
+   "Wiki Carmona",
+   "2003-02-24",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Olger Escobar",
+   "2006-09-11",
+   "Guatemala"
+  ],
+  [
+   "MF",
+   "Fabian Herbers",
+   "1993-08-17",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Matthew Longstaff",
+   "2000-03-21",
+   "England"
+  ],
+  [
+   "MF",
+   "Ivan Losenko",
+   "2004-07-24",
+   "Ukraine"
+  ],
+  [
+   "MF",
+   "Victor Loturi",
+   "2001-05-21",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Josh Nteziryayo",
+   "2008-11-15",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Dani Pereira",
+   "2000-07-14",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Samuel Piette",
+   "1994-11-12",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Prince Owusu",
+   "1997-01-07",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Daniel Ríos",
+   "1995-02-22",
+   "Mexico"
+  ],
+  [
+   "FW",
+   "Alexis Sánchez",
+   "1988-12-19",
+   "Chile"
+  ],
+  [
+   "FW",
+   "Dante Sealy",
+   "2003-04-17",
+   "Trinidad & Tobago"
+  ],
+  [
+   "FW",
+   "Noah Streit",
+   "2005-10-11",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Hennadiy Synchuk",
+   "2006-07-10",
+   "Ukraine"
+  ]
+ ],
+ "chicago-fire": [
+  [
+   "GK",
+   "Chris Brady",
+   "2004-03-03",
+   "USA"
+  ],
+  [
+   "GK",
+   "Josh Cohen",
+   "1992-08-18",
+   "USA"
+  ],
+  [
+   "GK",
+   "Jeffrey Gal",
+   "1993-04-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Noah Allen",
+   "2004-04-28",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Jonathan Dean",
+   "1997-05-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jack Elliott",
+   "1995-08-25",
+   "England"
+  ],
+  [
+   "DF",
+   "Andrew Gutman",
+   "1996-10-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Andreas Hanche-Olsen",
+   "1997-01-17",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Leonardo Barroso",
+   "2005-06-12",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Mbekezeli Mbokazi",
+   "2005-09-19",
+   "South Africa"
+  ],
+  [
+   "DF",
+   "Mauricio Pineda",
+   "1997-10-17",
+   "USA"
+  ],
+  [
+   "DF",
+   "Sam Rogers",
+   "1999-05-17",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jack Sandmeyer",
+   "2002-10-18",
+   "USA"
+  ],
+  [
+   "MF",
+   "André Franco",
+   "1998-04-12",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Dje D’Avilla",
+   "2003-05-05",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Johan Gómez",
+   "2001-07-23",
+   "USA"
+  ],
+  [
+   "MF",
+   "Maren Haile-Selassie",
+   "1999-03-13",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Robin Lod",
+   "1993-04-17",
+   "Finland"
+  ],
+  [
+   "MF",
+   "Anzor Mekvabishvili",
+   "2001-06-05",
+   "Georgia"
+  ],
+  [
+   "MF",
+   "Sergio Oregel",
+   "2005-05-16",
+   "USA"
+  ],
+  [
+   "MF",
+   "Oscar Pineda",
+   "2008-07-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "David Poręba",
+   "2002-12-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Anton Salétros",
+   "1996-04-12",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Robert Turdean",
+   "2010-01-14",
+   "USA"
+  ],
+  [
+   "MF",
+   "Brody Williams",
+   "2010-03-14",
+   "South Africa"
+  ],
+  [
+   "FW",
+   "Jonathan Bamba",
+   "1996-03-26",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Dean Boltz",
+   "2006-06-07",
+   "USA"
+  ],
+  [
+   "FW",
+   "Puso Dithejane",
+   "2004-07-24",
+   "South Africa"
+  ],
+  [
+   "FW",
+   "Robert Lewandowski",
+   "1988-08-21",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Philip Zinckernagel",
+   "1994-12-16",
+   "Denmark"
+  ]
+ ],
+ "colorado-rapids": [
+  [
+   "GK",
+   "Adam Beaudry",
+   "2006-04-18",
+   "USA"
+  ],
+  [
+   "GK",
+   "Nick Defreitas-Hansen",
+   "2001-07-10",
+   "Denmark"
+  ],
+  [
+   "GK",
+   "Bryan Dowd",
+   "2002-03-08",
+   "USA"
+  ],
+  [
+   "GK",
+   "Zack Steffen",
+   "1995-04-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Reggie Cannon",
+   "1998-06-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Noah Cobb",
+   "2005-07-20",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jonathan De La Fuente",
+   "2009-06-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Grant Gilmore",
+   "2008-06-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Rob Holding",
+   "1995-09-20",
+   "England"
+  ],
+  [
+   "DF",
+   "Loïc Williams",
+   "2002-01-07",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Miguel Navarro",
+   "1999-02-26",
+   "Venezuela"
+  ],
+  [
+   "DF",
+   "Vincent Rinaldi",
+   "2007-01-18",
+   "USA"
+  ],
+  [
+   "DF",
+   "Keegan Rosenberry",
+   "1993-12-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nathan Tchoumba",
+   "2010-11-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kosi Thompson",
+   "2003-01-27",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Jackson Travis",
+   "2004-02-23",
+   "USA"
+  ],
+  [
+   "MF",
+   "Paxten Aaronson",
+   "2003-08-26",
+   "USA"
+  ],
+  [
+   "MF",
+   "Christopher Aquino",
+   "2006-03-31",
+   "USA"
+  ],
+  [
+   "MF",
+   "Josh Atencio",
+   "2002-01-31",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ali Fadal",
+   "2004-01-14",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Wayne Frederick",
+   "2004-06-13",
+   "Trinidad & Tobago"
+  ],
+  [
+   "MF",
+   "Ted Ku-DiPietro",
+   "2002-01-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Youssef Maziz",
+   "1998-06-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Hamzat Ojediran",
+   "2003-11-14",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Sayed Abu Farkhi",
+   "2006-05-11",
+   "Israel"
+  ],
+  [
+   "FW",
+   "Mamadou Billo Diop",
+   "2006-09-14",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Alex Harris",
+   "2005-02-16",
+   "USA"
+  ],
+  [
+   "FW",
+   "Bryce Jamison",
+   "2006-01-06",
+   "USA"
+  ],
+  [
+   "FW",
+   "Georgi Minoungou",
+   "2002-07-25",
+   "Burkina Faso"
+  ],
+  [
+   "FW",
+   "Donavan Phillip",
+   "2005-01-04",
+   "Saint Lucia"
+  ],
+  [
+   "FW",
+   "Ibrahim Sadiq",
+   "2000-05-07",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Kimani Stewart-Baynes",
+   "2005-01-17",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Morgan Whittaker",
+   "2001-01-07",
+   "England"
+  ],
+  [
+   "FW",
+   "Darren Yapi",
+   "2004-11-19",
+   "USA"
+  ]
+ ],
+ "columbus-crew": [
+  [
+   "GK",
+   "Evan Bush",
+   "1986-03-06",
+   "USA"
+  ],
+  [
+   "GK",
+   "Nicholas Hagen",
+   "1996-08-02",
+   "Guatemala"
+  ],
+  [
+   "GK",
+   "Stanislav Lapkes",
+   "2006-03-03",
+   "Belarus"
+  ],
+  [
+   "GK",
+   "Luke Pruter",
+   "2001-09-03",
+   "USA"
+  ],
+  [
+   "GK",
+   "Patrick Schulte",
+   "2001-03-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Malte Amundsen",
+   "1998-02-11",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Eric Bailly",
+   "1994-04-12",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Tristan Brown",
+   "2007-10-17",
+   "USA"
+  ],
+  [
+   "DF",
+   "Rudy Camacho",
+   "1991-03-05",
+   "France"
+  ],
+  [
+   "DF",
+   "Andrés Herrera",
+   "1998-11-03",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Brooks Lennon",
+   "1997-09-22",
+   "USA"
+  ],
+  [
+   "DF",
+   "Steven Moreira",
+   "1994-08-13",
+   "Cape Verde Islands"
+  ],
+  [
+   "DF",
+   "Cesar Ruvalcaba",
+   "2007-07-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Sean Zawadzki",
+   "2000-04-21",
+   "USA"
+  ],
+  [
+   "MF",
+   "André Gomes",
+   "1993-07-30",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Sekou Bangoura",
+   "2002-04-05",
+   "Guinea"
+  ],
+  [
+   "MF",
+   "Brais Méndez",
+   "1997-01-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Dylan Chambost",
+   "1997-08-19",
+   "France"
+  ],
+  [
+   "MF",
+   "Johann Chirinos",
+   "2005-06-11",
+   "USA"
+  ],
+  [
+   "MF",
+   "Mohamed Farsi",
+   "1999-12-16",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Taha Habroune",
+   "2006-02-05",
+   "USA"
+  ],
+  [
+   "MF",
+   "Tarun Karumanchi",
+   "2003-04-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Santiago Rodríguez",
+   "2000-01-08",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Amar Sejdič",
+   "1996-11-29",
+   "USA"
+  ],
+  [
+   "FW",
+   "Wessam Abou Ali",
+   "1999-01-04",
+   "Palestine"
+  ],
+  [
+   "FW",
+   "Chase Adams",
+   "2008-04-17",
+   "USA"
+  ],
+  [
+   "FW",
+   "Kevin Gbamblé",
+   "2006-12-31",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Lautaro Giaccone",
+   "2001-02-01",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Josef Martínez",
+   "1993-05-19",
+   "Venezuela"
+  ],
+  [
+   "FW",
+   "Gonzalo Tapia",
+   "2002-02-18",
+   "Chile"
+  ],
+  [
+   "FW",
+   "Jamal Thiaré",
+   "1993-03-31",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Anass Zaroury",
+   "2000-11-07",
+   "Morocco"
+  ]
+ ],
+ "fc-cincinnati": [
+  [
+   "GK",
+   "Roman Celentano",
+   "2000-09-14",
+   "USA"
+  ],
+  [
+   "GK",
+   "Connor Dale",
+   "2010-06-29",
+   "USA"
+  ],
+  [
+   "GK",
+   "Evan Louro",
+   "1996-01-19",
+   "USA"
+  ],
+  [
+   "GK",
+   "Fabian Mrozek",
+   "2003-09-28",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Andrei Chirilă",
+   "2008-08-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Teenage Hadebe",
+   "1995-09-17",
+   "Zimbabwe"
+  ],
+  [
+   "DF",
+   "Nick Hagglund",
+   "1992-09-14",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tyrell Malacia",
+   "1999-08-17",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Julián Malatini",
+   "2001-05-31",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Alvas Powell",
+   "1994-07-18",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Miles Robinson",
+   "1997-03-14",
+   "USA"
+  ],
+  [
+   "DF",
+   "Félix Samson",
+   "2007-10-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kyle Smith",
+   "1992-01-09",
+   "USA"
+  ],
+  [
+   "MF",
+   "Tah Anunga",
+   "1996-08-10",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Pavel Bucha",
+   "1998-03-11",
+   "Czech Republic"
+  ],
+  [
+   "MF",
+   "Ademar Chávez",
+   "2009-01-12",
+   "USA"
+  ],
+  [
+   "MF",
+   "David Douděra",
+   "1998-05-31",
+   "Czech Republic"
+  ],
+  [
+   "MF",
+   "Evander",
+   "1998-06-09",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Samuel Gidi",
+   "2004-04-15",
+   "Slovakia"
+  ],
+  [
+   "MF",
+   "Ayoub Lajhar",
+   "2004-07-10",
+   "USA"
+  ],
+  [
+   "MF",
+   "José Martínez",
+   "1994-08-07",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Obinna Nwobodo",
+   "1996-11-29",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Gerardo Valenzuela",
+   "2004-09-28",
+   "USA"
+  ],
+  [
+   "FW",
+   "Tom Barlow",
+   "1995-07-08",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ștefan Chirilă",
+   "2007-01-15",
+   "USA"
+  ],
+  [
+   "FW",
+   "Kévin Denkey",
+   "2000-11-30",
+   "Togo"
+  ],
+  [
+   "FW",
+   "Ender Echenique",
+   "2004-04-02",
+   "Venezuela"
+  ],
+  [
+   "FW",
+   "Kristian Fletcher",
+   "2005-08-06",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ayoub Jabbari",
+   "2000-01-30",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Kenji Mboma Dem",
+   "2002-01-22",
+   "France"
+  ],
+  [
+   "FW",
+   "Bryan Ramírez",
+   "2000-08-11",
+   "Ecuador"
+  ]
+ ],
+ "fc-dallas": [
+  [
+   "GK",
+   "Michael Collodi",
+   "2001-05-25",
+   "USA"
+  ],
+  [
+   "GK",
+   "Daniel",
+   "1994-05-06",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Eryk Dymora",
+   "2002-10-15",
+   "USA"
+  ],
+  [
+   "GK",
+   "Jonathan Sirois",
+   "2001-06-27",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Lalas Abubakar",
+   "1994-12-25",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Álvaro Augusto",
+   "2005-04-17",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Cauã",
+   "2007-01-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "Geovane Jesus",
+   "2001-07-31",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Sebastien Ibeagha",
+   "1992-01-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "Shaq Moore",
+   "1996-11-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Enzo Newman",
+   "2005-12-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nolan Norris",
+   "2005-02-17",
+   "USA"
+  ],
+  [
+   "DF",
+   "Slade Starnes",
+   "2003-10-10",
+   "USA"
+  ],
+  [
+   "DF",
+   "Joshua Torquato",
+   "2007-07-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Osaze Urhoghide",
+   "2000-07-04",
+   "England"
+  ],
+  [
+   "MF",
+   "Ran Binyamin",
+   "2004-02-06",
+   "Israel"
+  ],
+  [
+   "MF",
+   "Christian Cappis",
+   "1999-08-13",
+   "USA"
+  ],
+  [
+   "MF",
+   "Patrickson Delgado",
+   "2003-10-17",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Diego García",
+   "2006-10-17",
+   "USA"
+  ],
+  [
+   "MF",
+   "Clay Holstad",
+   "2000-01-12",
+   "USA"
+  ],
+  [
+   "MF",
+   "Herman Johansson",
+   "1997-10-16",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Kaick",
+   "2005-11-29",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Ramiro",
+   "1993-05-22",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Caleb Swann",
+   "2007-02-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Joaquin Valiente",
+   "2001-04-13",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Daniel Baran",
+   "2006-09-16",
+   "USA"
+  ],
+  [
+   "FW",
+   "Logan Farrington",
+   "2001-12-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Benji Flowers",
+   "2011-04-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Daniel Job",
+   "2005-08-26",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Anderson Julio",
+   "1996-05-31",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Bernard Kamungo",
+   "2002-01-01",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ricky Louis",
+   "2004-10-04",
+   "Haiti"
+  ],
+  [
+   "FW",
+   "Santiago Moreno",
+   "2000-04-21",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Petar Musa",
+   "1998-03-04",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Samuel Sarver",
+   "2003-03-03",
+   "USA"
+  ],
+  [
+   "FW",
+   "Nicholas Simmonds",
+   "2006-12-17",
+   "USA"
+  ]
+ ],
+ "houston-dynamo": [
+  [
+   "GK",
+   "Jonathan Bond",
+   "1993-05-19",
+   "England"
+  ],
+  [
+   "GK",
+   "Logan Erb",
+   "2004-01-07",
+   "USA"
+  ],
+  [
+   "GK",
+   "Blake Gillingham",
+   "2002-10-11",
+   "USA"
+  ],
+  [
+   "GK",
+   "Jimmy Maurer",
+   "1988-10-14",
+   "USA"
+  ],
+  [
+   "DF",
+   "Antônio Carlos",
+   "1993-03-07",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Felipe Andrade",
+   "2002-05-29",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Lucas Halter",
+   "2000-05-02",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Reese Miller",
+   "2004-01-17",
+   "USA"
+  ],
+  [
+   "DF",
+   "Franco Negri",
+   "1995-02-20",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Agustin Resch",
+   "2002-02-28",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Marcelo Saracchi",
+   "1998-04-23",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Chibuike Ukaegbu",
+   "2007-03-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Vinícius Rodrigues",
+   "2006-03-22",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Matthew Arana",
+   "2010-08-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Artur",
+   "1996-03-11",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Mateusz Bogusz",
+   "2001-08-22",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Agustín Bouzat",
+   "1994-03-28",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Héctor Herrera",
+   "1990-04-19",
+   "Mexico"
+  ],
+  [
+   "MF",
+   "Duane Holmes",
+   "1994-11-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Gilberto Rivera",
+   "2004-11-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Diadié Samassékou",
+   "1996-01-11",
+   "Mali"
+  ],
+  [
+   "FW",
+   "Ibrahim Aliyu",
+   "2002-01-16",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Lawrence Ennali",
+   "2002-03-07",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Lyle Foster",
+   "2000-09-03",
+   "South Africa"
+  ],
+  [
+   "FW",
+   "Guilherme Augusto",
+   "1995-04-13",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Nick Markanich",
+   "1999-12-26",
+   "USA"
+  ],
+  [
+   "FW",
+   "Duncan McGuire",
+   "2001-02-05",
+   "USA"
+  ]
+ ],
+ "inter-miami-cf": [
+  [
+   "GK",
+   "Luis Barraza",
+   "1996-11-08",
+   "USA"
+  ],
+  [
+   "GK",
+   "Rocco Ríos Novo",
+   "2002-06-04",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Dayne St. Clair",
+   "1997-05-09",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Ezequiel Abadia-Reda",
+   "2006-02-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "Israel Boatwright",
+   "2005-06-02",
+   "Dominican Republic"
+  ],
+  [
+   "DF",
+   "Fricio Caicedo",
+   "2008-04-17",
+   "Ecuador"
+  ],
+  [
+   "DF",
+   "Maximiliano Falcón",
+   "1997-05-01",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Ian Fray",
+   "2002-08-31",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Tyler Hall",
+   "2006-02-05",
+   "USA"
+  ],
+  [
+   "DF",
+   "Gonzalo Luján",
+   "2001-04-27",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Micael",
+   "2000-08-12",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Santiago Morales",
+   "2006-03-16",
+   "Mexico"
+  ],
+  [
+   "DF",
+   "Facundo Mura",
+   "1999-03-24",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Reguilón",
+   "1996-12-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Daniel Sumalla",
+   "2007-06-25",
+   "USA"
+  ],
+  [
+   "MF",
+   "David Ayala",
+   "2002-07-26",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Yannick Bright",
+   "2001-09-03",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Casemiro",
+   "1992-02-23",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Rodrigo De Paul",
+   "1994-05-24",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Matías Galarza Fonda",
+   "2002-02-11",
+   "Paraguay"
+  ],
+  [
+   "MF",
+   "Santiago Morales",
+   "2007-02-09",
+   "USA"
+  ],
+  [
+   "MF",
+   "Preston Plambeck",
+   "2005-12-20",
+   "USA"
+  ],
+  [
+   "MF",
+   "Telasco Segovia",
+   "2003-04-02",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Alexander Shaw",
+   "2008-03-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ian Urkidi",
+   "2007-02-21",
+   "USA"
+  ],
+  [
+   "FW",
+   "Tadeo Allende",
+   "1999-02-20",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Germán Berterame",
+   "1998-11-13",
+   "Mexico"
+  ],
+  [
+   "FW",
+   "Lovends Delinois",
+   "2004-10-05",
+   "Haiti"
+  ],
+  [
+   "FW",
+   "Lionel Messi",
+   "1987-06-24",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Dániel Pintér",
+   "2007-06-06",
+   "USA"
+  ],
+  [
+   "FW",
+   "Diego Rey",
+   "2006-04-18",
+   "Venezuela"
+  ],
+  [
+   "FW",
+   "Riquelme Marinho",
+   "2006-09-15",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Mateo Silvetti",
+   "2006-01-14",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Luis Suárez",
+   "1987-01-24",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Idoh Zeltzer-Zubida",
+   "2005-02-08",
+   "USA"
+  ]
+ ],
+ "los-angeles-fc": [
+  [
+   "GK",
+   "Cabral Carter",
+   "2004-07-05",
+   "USA"
+  ],
+  [
+   "GK",
+   "Thomas Hasal",
+   "1999-07-09",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Hugo Lloris",
+   "1986-12-26",
+   "France"
+  ],
+  [
+   "DF",
+   "Yevgen Cheberko",
+   "1998-01-23",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Christian Diaz",
+   "2006-03-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Ryan Hollingshead",
+   "1991-04-16",
+   "USA"
+  ],
+  [
+   "DF",
+   "Aaron Long",
+   "1992-10-12",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kenneth Nielsen",
+   "2002-02-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Ryan Porteous",
+   "1999-03-25",
+   "Scotland"
+  ],
+  [
+   "DF",
+   "Eddie Segura",
+   "1997-02-02",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Sergi Palencia",
+   "1996-03-23",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Nkosi Tafari",
+   "1997-03-23",
+   "USA"
+  ],
+  [
+   "MF",
+   "Mathieu Choinière",
+   "1999-02-07",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Mark Delgado",
+   "1995-05-16",
+   "USA"
+  ],
+  [
+   "MF",
+   "DeCarlo Guerra",
+   "2008-02-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Igor Jesus",
+   "2003-03-07",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Ryan Raposo",
+   "1999-03-05",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Jude Terry",
+   "2008-10-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Timothy Tillman",
+   "1999-01-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Sergio Vásquez",
+   "2004-01-04",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Leo Walta",
+   "2003-06-24",
+   "Finland"
+  ],
+  [
+   "FW",
+   "Marius Aiyenero",
+   "2008-05-23",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Denis Bouanga",
+   "1994-11-11",
+   "Gabon"
+  ],
+  [
+   "FW",
+   "Tyler Boyd",
+   "1994-12-30",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jeremy Ebobisse",
+   "1997-02-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Charlie Kosakoff",
+   "2004-08-10",
+   "USA"
+  ],
+  [
+   "FW",
+   "Tommy Mihalic",
+   "2002-11-09",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Sebastián Nava",
+   "2003-03-10",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jacob Shaffelburg",
+   "1999-11-26",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Armindo Sieb",
+   "2003-02-17",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Heung-min Son",
+   "1992-07-08",
+   "South Korea"
+  ],
+  [
+   "FW",
+   "Thayllon",
+   "2006-08-18",
+   "Brazil"
+  ]
+ ],
+ "los-angeles-galaxy": [
+  [
+   "GK",
+   "Sebastian Conlon",
+   "2003-06-02",
+   "USA"
+  ],
+  [
+   "GK",
+   "JT Marcinkowski",
+   "1997-05-09",
+   "USA"
+  ],
+  [
+   "GK",
+   "Novak Mićović",
+   "2001-10-25",
+   "Serbia"
+  ],
+  [
+   "GK",
+   "Brady Scott",
+   "1999-06-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Julián Aude",
+   "2003-03-24",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Calegari",
+   "2002-02-27",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Riley Dalgado",
+   "2006-08-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Carlos Garcés",
+   "2001-10-11",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Jacob Glesnes",
+   "1994-03-25",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Justin Haak",
+   "2001-09-12",
+   "USA"
+  ],
+  [
+   "DF",
+   "Sebastian Hernandez",
+   "2003-02-10",
+   "USA"
+  ],
+  [
+   "DF",
+   "Harbor Miller",
+   "2007-06-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "John Nelson",
+   "1998-07-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Christopher Rindov",
+   "2001-10-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Mason Vanney",
+   "2007-11-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Maya Yoshida",
+   "1988-08-24",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Isaiah Parente",
+   "2000-03-16",
+   "USA"
+  ],
+  [
+   "MF",
+   "Brett Phan",
+   "2008-08-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Marco Reus",
+   "1989-05-31",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Riqui Puig",
+   "1999-08-13",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pablo Ruiz",
+   "1998-12-20",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Lucas Sanabria",
+   "2003-12-26",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Sergi Roberto",
+   "1992-02-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Erik Thommy",
+   "1994-08-20",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Elijah Wynder",
+   "2003-03-10",
+   "USA"
+  ],
+  [
+   "FW",
+   "Troy Elgersma",
+   "2004-05-17",
+   "USA"
+  ],
+  [
+   "FW",
+   "Kyōgo Furuhashi",
+   "1995-01-20",
+   "Japan"
+  ],
+  [
+   "FW",
+   "João Klauss",
+   "1997-03-01",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Hirving Lozano",
+   "1995-07-30",
+   "Mexico"
+  ],
+  [
+   "FW",
+   "Joseph Paintsil",
+   "1998-02-01",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Julian Placias",
+   "2006-04-06",
+   "USA"
+  ],
+  [
+   "FW",
+   "Eric Preston",
+   "2008-01-31",
+   "USA"
+  ],
+  [
+   "FW",
+   "Robert Taylor",
+   "1994-10-21",
+   "Finland"
+  ]
+ ],
+ "minnesota-united-fc": [
+  [
+   "GK",
+   "Drake Callender",
+   "1997-10-07",
+   "USA"
+  ],
+  [
+   "GK",
+   "Kayne Rizvanovich",
+   "2007-10-26",
+   "USA"
+  ],
+  [
+   "GK",
+   "Alec Smir",
+   "1999-04-13",
+   "Jordan"
+  ],
+  [
+   "DF",
+   "Michael Boxall",
+   "1988-08-18",
+   "New Zealand"
+  ],
+  [
+   "DF",
+   "Kieran Chandler",
+   "2005-06-09",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jefferson Díaz",
+   "2000-12-05",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Morris Duggan",
+   "2000-10-24",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Kyle Duncan",
+   "1997-08-08",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Anthony Markanich",
+   "1999-12-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nicolás Romero",
+   "2003-11-28",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "D.J. Taylor",
+   "1997-08-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Cherrion Valerius",
+   "2005-09-22",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Owen Gene",
+   "2003-03-19",
+   "France"
+  ],
+  [
+   "MF",
+   "Julian Gressel",
+   "1993-12-16",
+   "USA"
+  ],
+  [
+   "MF",
+   "Carlos Harvey",
+   "2000-02-03",
+   "Panama"
+  ],
+  [
+   "MF",
+   "AZ Jackson",
+   "2001-10-25",
+   "USA"
+  ],
+  [
+   "MF",
+   "Joaquin Pereyra",
+   "1998-12-01",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Peter Stroud",
+   "2002-04-23",
+   "USA"
+  ],
+  [
+   "MF",
+   "Wil Trapp",
+   "1993-01-15",
+   "USA"
+  ],
+  [
+   "MF",
+   "Nectarios Triantis",
+   "2003-05-11",
+   "Greece"
+  ],
+  [
+   "FW",
+   "Jordan Adebayo-Smith",
+   "2001-01-11",
+   "USA"
+  ],
+  [
+   "FW",
+   "Marcus Caldeira",
+   "2004-10-14",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Tomás Chancalay",
+   "1999-01-01",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Mamadou Dieng",
+   "2004-02-04",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Mauricio Gonzalez",
+   "2004-09-15",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Bongokuhle Hlongwane",
+   "2000-06-20",
+   "South Africa"
+  ],
+  [
+   "FW",
+   "Maurice Malone",
+   "2000-08-17",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Troy Putt",
+   "2006-09-27",
+   "New Zealand"
+  ],
+  [
+   "FW",
+   "Darius Randell",
+   "2007-08-25",
+   "Liberia"
+  ],
+  [
+   "FW",
+   "Kelvin Yeboah",
+   "2000-05-06",
+   "Italy"
+  ]
+ ],
+ "nashville-sc": [
+  [
+   "GK",
+   "William Mackay",
+   "2008-03-21",
+   "USA"
+  ],
+  [
+   "GK",
+   "Brian Schwake",
+   "2001-08-24",
+   "USA"
+  ],
+  [
+   "GK",
+   "Xavier Valdez",
+   "2003-11-23",
+   "Dominican Republic"
+  ],
+  [
+   "GK",
+   "Joe Willis",
+   "1988-08-10",
+   "USA"
+  ],
+  [
+   "DF",
+   "Reed Baker-Whiting",
+   "2005-03-31",
+   "USA"
+  ],
+  [
+   "DF",
+   "Josh Bauer",
+   "1998-07-22",
+   "USA"
+  ],
+  [
+   "DF",
+   "Julian Gaines",
+   "2002-11-05",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jordan Knight",
+   "2002-06-13",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Isaiah LeFlore",
+   "2002-12-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Dan Lovitz",
+   "1991-08-27",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jack Maher",
+   "1999-10-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Malachi Molina",
+   "2006-10-11",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Andy Nájar",
+   "1993-03-16",
+   "Honduras"
+  ],
+  [
+   "DF",
+   "Jeison Palacios",
+   "1994-03-20",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Owen Presthus",
+   "2006-02-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "Thomas Williams",
+   "2004-08-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Maxwell Woledzi",
+   "2001-07-02",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Bryan Acosta",
+   "1993-11-24",
+   "Honduras"
+  ],
+  [
+   "MF",
+   "Famara Camara",
+   "2005-04-10",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Matthew Corcoran",
+   "2006-02-17",
+   "USA"
+  ],
+  [
+   "MF",
+   "Hany Mukhtar",
+   "1995-03-21",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Edvard Tagseth",
+   "2001-01-23",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Patrick Yazbek",
+   "2002-08-22",
+   "Australia"
+  ],
+  [
+   "FW",
+   "Cristian Espinoza",
+   "1995-04-03",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Warren Madrigal",
+   "2004-07-24",
+   "Costa Rica"
+  ],
+  [
+   "FW",
+   "Shak Mohammed",
+   "2003-08-27",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Alex Muyl",
+   "1995-09-30",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ahmed Qasem",
+   "2003-07-12",
+   "Iraq"
+  ],
+  [
+   "FW",
+   "Elias Saad",
+   "1999-12-27",
+   "Tunisia"
+  ],
+  [
+   "FW",
+   "Sam Surridge",
+   "1998-07-28",
+   "England"
+  ],
+  [
+   "FW",
+   "Zidane Yañez",
+   "2008-01-26",
+   "Chile"
+  ]
+ ],
+ "new-england-revolution": [
+  [
+   "GK",
+   "JD Gunn",
+   "2000-01-21",
+   "Panama"
+  ],
+  [
+   "GK",
+   "Donovan Parisian",
+   "2004-09-27",
+   "USA"
+  ],
+  [
+   "GK",
+   "Matt Turner",
+   "1994-06-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Cody Baker",
+   "2004-01-04",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tanner Beason",
+   "1997-03-23",
+   "USA"
+  ],
+  [
+   "DF",
+   "Gabe Dahlin",
+   "2003-08-18",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Andrew Farrell",
+   "1992-04-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Ilay Feingold",
+   "2004-08-23",
+   "Israel"
+  ],
+  [
+   "DF",
+   "Mamadou Fofana",
+   "1998-01-21",
+   "Mali"
+  ],
+  [
+   "DF",
+   "Ethan Kohler",
+   "2005-05-20",
+   "USA"
+  ],
+  [
+   "DF",
+   "Chris Mbaï Assem",
+   "2005-08-12",
+   "USA"
+  ],
+  [
+   "DF",
+   "Damario McIntosh",
+   "2007-08-17",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Peyton Miller",
+   "2007-11-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Schinieder Mimy",
+   "2001-01-12",
+   "Haiti"
+  ],
+  [
+   "DF",
+   "William Sands",
+   "2000-07-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tylon Smith",
+   "2005-05-09",
+   "South Africa"
+  ],
+  [
+   "DF",
+   "Joshua Wynder",
+   "2005-05-02",
+   "USA"
+  ],
+  [
+   "MF",
+   "Carles Gil",
+   "1992-11-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Dániel Gazdag",
+   "1996-03-02",
+   "Hungary"
+  ],
+  [
+   "MF",
+   "Javaun Mussenden",
+   "2007-09-05",
+   "USA"
+  ],
+  [
+   "MF",
+   "Cristiano Oliveira",
+   "2008-03-30",
+   "USA"
+  ],
+  [
+   "MF",
+   "Matt Polster",
+   "1993-06-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Brooklyn Raines",
+   "2005-03-11",
+   "USA"
+  ],
+  [
+   "MF",
+   "Judah Siqueira",
+   "2009-03-27",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jackson Yueill",
+   "1997-03-19",
+   "USA"
+  ],
+  [
+   "MF",
+   "Alhassan Yusuf",
+   "2000-07-18",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Carlos Zambrano",
+   "2004-09-10",
+   "Venezuela"
+  ],
+  [
+   "FW",
+   "Leonardo Campana",
+   "2000-07-24",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Diego Fagúndez",
+   "1995-02-14",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Wilson Harris",
+   "1999-11-28",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jack Harrison",
+   "1996-11-20",
+   "England"
+  ],
+  [
+   "FW",
+   "Luca Langoni",
+   "2002-02-09",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Shuma Sasaki",
+   "2003-02-17",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Dor Turgeman",
+   "2003-10-24",
+   "Israel"
+  ],
+  [
+   "FW",
+   "Makai Wells",
+   "2009-01-02",
+   "USA"
+  ],
+  [
+   "FW",
+   "Griffin Yow",
+   "2002-09-25",
+   "USA"
+  ],
+  [
+   "FW",
+   "Marcos Zambrano",
+   "2005-01-20",
+   "USA"
+  ]
+ ],
+ "new-york-city-fc": [
+  [
+   "GK",
+   "Matt Freese",
+   "1998-09-02",
+   "USA"
+  ],
+  [
+   "GK",
+   "Mac Learned",
+   "2002-08-05",
+   "USA"
+  ],
+  [
+   "GK",
+   "Greg Ranjitsingh",
+   "1993-07-18",
+   "Trinidad & Tobago"
+  ],
+  [
+   "GK",
+   "Tomás Romero",
+   "2000-12-19",
+   "El Salvador"
+  ],
+  [
+   "DF",
+   "Kamran Acito",
+   "2004-03-05",
+   "USA"
+  ],
+  [
+   "DF",
+   "Drew Baiera",
+   "2007-02-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nico Cavallo",
+   "2001-12-27",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tayvon Gray",
+   "2002-08-19",
+   "Jamaica"
+  ],
+  [
+   "DF",
+   "Mitja Ilenič",
+   "2004-12-26",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "João Loiola",
+   "2005-04-14",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Matt Miazga",
+   "1995-07-19",
+   "USA"
+  ],
+  [
+   "DF",
+   "Max Murray",
+   "2002-04-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kevin O’Toole",
+   "1998-12-14",
+   "USA"
+  ],
+  [
+   "DF",
+   "Raul Gustavo",
+   "1999-04-24",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Thiago Martins",
+   "1995-03-17",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Jacob Arroyave",
+   "2007-11-12",
+   "USA"
+  ],
+  [
+   "MF",
+   "Máximo Carrizo",
+   "2008-02-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Cooper Flax",
+   "2004-01-21",
+   "USA"
+  ],
+  [
+   "MF",
+   "Peter Molinari",
+   "2009-01-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Maxi Moralez",
+   "1987-02-27",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Aiden O’Neill",
+   "1998-07-04",
+   "Australia"
+  ],
+  [
+   "MF",
+   "Keaton Parks",
+   "1997-08-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Andrés Perea",
+   "2000-11-14",
+   "USA"
+  ],
+  [
+   "MF",
+   "Kevin Pierre Jr.",
+   "2003-06-21",
+   "USA"
+  ],
+  [
+   "MF",
+   "El Hadji Samb",
+   "2009-10-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "James Sands",
+   "2000-07-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jonathan Shore",
+   "2007-04-13",
+   "USA"
+  ],
+  [
+   "MF",
+   "Kai Trewin",
+   "2001-05-18",
+   "Australia"
+  ],
+  [
+   "FW",
+   "Arnau Farnós",
+   "2003-01-18",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Nicolás Fernández Mercau",
+   "2000-01-11",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Malachi Jones",
+   "2003-09-23",
+   "Sierra Leone"
+  ],
+  [
+   "FW",
+   "Luighi Sousa",
+   "2006-04-30",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Alonso Martinez",
+   "1998-10-15",
+   "Costa Rica"
+  ],
+  [
+   "FW",
+   "Agustín Ojeda",
+   "2004-06-19",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Talles Magno",
+   "2002-06-26",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Bénie Traoré",
+   "2002-11-30",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Hannes Wolf",
+   "1999-04-16",
+   "Austria"
+  ]
+ ],
+ "new-york-rb": [
+  [
+   "GK",
+   "Ethan Horvath",
+   "1995-06-09",
+   "USA"
+  ],
+  [
+   "GK",
+   "AJ Marcucci",
+   "1999-07-31",
+   "USA"
+  ],
+  [
+   "GK",
+   "John McCarthy",
+   "1992-07-04",
+   "USA"
+  ],
+  [
+   "GK",
+   "Tobias Szewczyk",
+   "2009-01-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Julian Bazan",
+   "2005-11-25",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Justin Che",
+   "2003-11-18",
+   "USA"
+  ],
+  [
+   "DF",
+   "Matthew Dos Santos",
+   "2008-06-05",
+   "USA"
+  ],
+  [
+   "DF",
+   "Connor Faello",
+   "2008-03-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Juan Mina",
+   "2004-07-27",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Jahkeele Marshall-Rutty",
+   "2004-06-16",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Dylan Nealis",
+   "1998-07-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Devin Padelford",
+   "2003-01-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "Tim Parker",
+   "1993-02-23",
+   "USA"
+  ],
+  [
+   "DF",
+   "Omar Valencia",
+   "2004-06-08",
+   "Panama"
+  ],
+  [
+   "DF",
+   "Robert Voloder",
+   "2001-05-09",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Nehuén Benedetti",
+   "2005-02-24",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Ronald Donkor",
+   "2004-11-20",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Sekou Kone",
+   "2007-02-09",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Adri Mehmeti",
+   "2009-04-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "David Ruíz",
+   "2004-02-08",
+   "Honduras"
+  ],
+  [
+   "MF",
+   "Nate Worth",
+   "2007-02-26",
+   "USA"
+  ],
+  [
+   "FW",
+   "Eric Maxim Choupo-Moting",
+   "1989-03-23",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Cade Cowell",
+   "2003-10-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Emil Forsberg",
+   "1991-10-23",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Julian Hall",
+   "2008-03-24",
+   "USA"
+  ],
+  [
+   "FW",
+   "Cameron Harper",
+   "2001-11-19",
+   "USA"
+  ],
+  [
+   "FW",
+   "Mijahir Jiménez",
+   "2007-03-28",
+   "Panama"
+  ],
+  [
+   "FW",
+   "Rafael Mosquera",
+   "2005-05-24",
+   "Panama"
+  ],
+  [
+   "FW",
+   "Dennis Nelich",
+   "2008-03-03",
+   "USA"
+  ],
+  [
+   "FW",
+   "Pedro Castro",
+   "2006-12-03",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Andy Rojas",
+   "2005-12-05",
+   "Costa Rica"
+  ],
+  [
+   "FW",
+   "Tanner Rosborough",
+   "2008-03-21",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jorge Ruvalcaba",
+   "2001-07-23",
+   "Mexico"
+  ],
+  [
+   "FW",
+   "Mohammed Sofo",
+   "2004-10-31",
+   "Ghana"
+  ]
+ ],
+ "orlando-city": [
+  [
+   "GK",
+   "Maxime Crépeau",
+   "1994-05-11",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Tristan Himes",
+   "2003-07-15",
+   "USA"
+  ],
+  [
+   "GK",
+   "Javier Otero",
+   "2002-11-18",
+   "Venezuela"
+  ],
+  [
+   "DF",
+   "Adrián Marín",
+   "1997-01-09",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Clovis Archange",
+   "2008-07-01",
+   "Canada"
+  ],
+  [
+   "DF",
+   "David Brekalo",
+   "1998-12-03",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "Griffin Dorsey",
+   "1999-03-05",
+   "USA"
+  ],
+  [
+   "DF",
+   "Iago Teodoro",
+   "2005-04-18",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Robin Jansson",
+   "1991-11-15",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Nolan Miller",
+   "2004-08-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "Bernardo Rhein",
+   "2007-09-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "Zakaria Taifi",
+   "2005-10-01",
+   "USA"
+  ],
+  [
+   "DF",
+   "Vinicius Nogueira",
+   "2001-12-11",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Eduard Atuesta",
+   "1997-06-18",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Wilder Cartagena",
+   "1994-09-23",
+   "Peru"
+  ],
+  [
+   "MF",
+   "Joran Gerbet",
+   "2001-06-30",
+   "France"
+  ],
+  [
+   "MF",
+   "Issah Haruna",
+   "2004-03-14",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Justin Hylton",
+   "2007-12-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Luis Otavio",
+   "2007-04-12",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Braian Ojeda",
+   "2000-06-27",
+   "Paraguay"
+  ],
+  [
+   "MF",
+   "Martín Ojeda",
+   "1998-11-27",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Iván Angulo",
+   "1999-03-22",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Gustavo Caraballo",
+   "2008-08-29",
+   "Venezuela"
+  ],
+  [
+   "FW",
+   "Daryl Dike",
+   "2000-06-03",
+   "USA"
+  ],
+  [
+   "FW",
+   "Justin Ellis",
+   "2007-05-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Antoine Griezmann",
+   "1991-03-21",
+   "France"
+  ],
+  [
+   "FW",
+   "Marco Pašalić",
+   "2000-09-14",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Harvey Sarajian",
+   "2005-01-26",
+   "USA"
+  ],
+  [
+   "FW",
+   "Tyrese Spicer",
+   "2000-12-04",
+   "Trinidad & Tobago"
+  ],
+  [
+   "FW",
+   "Tiago",
+   "2005-04-08",
+   "Brazil"
+  ]
+ ],
+ "philadelphia-union": [
+  [
+   "GK",
+   "Andre Blake",
+   "1990-11-21",
+   "Jamaica"
+  ],
+  [
+   "GK",
+   "Pierce Holbrook",
+   "2003-04-10",
+   "USA"
+  ],
+  [
+   "GK",
+   "George Marks",
+   "1999-11-10",
+   "USA"
+  ],
+  [
+   "GK",
+   "Andrew Rick",
+   "2006-01-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jordan Griffin",
+   "2008-10-25",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nathan Harriel",
+   "2001-04-23",
+   "USA"
+  ],
+  [
+   "DF",
+   "Geiner Martínez",
+   "2003-01-09",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Kaiden Moore",
+   "2007-05-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Philippe Ndinga",
+   "2005-06-03",
+   "Congo"
+  ],
+  [
+   "DF",
+   "Neil Pierre",
+   "2007-10-19",
+   "USA"
+  ],
+  [
+   "DF",
+   "Japhet Sery",
+   "2000-04-10",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Finn Sundstrom",
+   "2006-11-19",
+   "USA"
+  ],
+  [
+   "DF",
+   "Rafael Uzcátegui",
+   "2004-10-04",
+   "Venezuela"
+  ],
+  [
+   "DF",
+   "Kai Wagner",
+   "1997-02-15",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Frankie Westfield",
+   "2005-12-09",
+   "USA"
+  ],
+  [
+   "MF",
+   "Alejandro Bedoya",
+   "1987-04-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "Benjamin Bender",
+   "2001-03-07",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jesús Bueno",
+   "1999-04-15",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Danley Jean-Jacques",
+   "2000-05-20",
+   "Haiti"
+  ],
+  [
+   "MF",
+   "Kellan Leblanc",
+   "2008-03-17",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jovan Lukić",
+   "2002-01-20",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Jeremy Rafanello",
+   "2000-04-14",
+   "USA"
+  ],
+  [
+   "MF",
+   "Giovanny Sequera",
+   "2006-02-14",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Cavan Sullivan",
+   "2009-09-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Quinn Sullivan",
+   "2004-03-27",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ezekiel Alladoh",
+   "2005-09-13",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Agustin Anello",
+   "2002-04-22",
+   "USA"
+  ],
+  [
+   "FW",
+   "Bruno Damiani",
+   "2002-04-18",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Milan Iloski",
+   "1999-07-29",
+   "USA"
+  ],
+  [
+   "FW",
+   "Malik Jakupovic",
+   "2009-06-24",
+   "USA"
+  ],
+  [
+   "FW",
+   "Sal Olivas",
+   "2006-07-11",
+   "USA"
+  ],
+  [
+   "FW",
+   "Indiana Vassilev",
+   "2001-02-16",
+   "USA"
+  ]
+ ],
+ "portland-timbers": [
+  [
+   "GK",
+   "Trey Muse",
+   "1999-07-26",
+   "USA"
+  ],
+  [
+   "GK",
+   "James Pantemis",
+   "1997-02-21",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Hunter Sulte",
+   "2002-04-25",
+   "USA"
+  ],
+  [
+   "DF",
+   "Alex Bonetig",
+   "2002-08-20",
+   "Australia"
+  ],
+  [
+   "DF",
+   "Brandon Bye",
+   "1995-11-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jimer Fory",
+   "2002-05-24",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Ronald Hernández",
+   "1997-09-21",
+   "Venezuela"
+  ],
+  [
+   "DF",
+   "Sawyer Jura",
+   "2006-03-09",
+   "USA"
+  ],
+  [
+   "DF",
+   "Zac McGraw",
+   "1997-06-08",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Eric Miller",
+   "1993-01-15",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kamal Miller",
+   "1997-05-16",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Juan Mosquera",
+   "2002-09-05",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Ian Smith",
+   "2002-07-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Finn Surman",
+   "2003-09-23",
+   "New Zealand"
+  ],
+  [
+   "DF",
+   "Joel Waterman",
+   "1996-01-24",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Cole Bassett",
+   "2001-07-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "José Caicedo",
+   "2002-05-23",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Diego Chará",
+   "1986-04-05",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "David Costa",
+   "2001-01-05",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Eric Izoita",
+   "2007-09-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ariel Lassiter",
+   "1994-09-27",
+   "Costa Rica"
+  ],
+  [
+   "MF",
+   "Joao Ortiz",
+   "1996-05-01",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Antony",
+   "2001-09-08",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Alexander Aravena",
+   "2002-09-06",
+   "Chile"
+  ],
+  [
+   "FW",
+   "Omir Fernandez",
+   "1999-02-08",
+   "USA"
+  ],
+  [
+   "FW",
+   "Gage Guerra",
+   "2002-12-21",
+   "USA"
+  ],
+  [
+   "FW",
+   "Vincent Janssen",
+   "1994-06-15",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Noah Santos",
+   "2007-01-10",
+   "USA"
+  ],
+  [
+   "FW",
+   "Kristoffer Velde",
+   "1999-09-09",
+   "Norway"
+  ]
+ ],
+ "real-salt-lake": [
+  [
+   "GK",
+   "Max Kerkvliet",
+   "2005-10-01",
+   "USA"
+  ],
+  [
+   "GK",
+   "Rafael Cabral",
+   "1990-05-20",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Mason Stajduhar",
+   "1997-12-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Juan Arias",
+   "2004-01-08",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Luc De Fougerolles",
+   "2005-10-12",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Lukas Engel",
+   "1998-12-14",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Justen Glad",
+   "1997-02-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kobi Henry",
+   "2004-04-26",
+   "Trinidad & Tobago"
+  ],
+  [
+   "DF",
+   "Sam Junqua",
+   "1996-11-09",
+   "USA"
+  ],
+  [
+   "DF",
+   "Alexandros Katranis",
+   "1998-05-04",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Ruben Mesalles",
+   "2002-11-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Philip Quinton",
+   "1999-11-16",
+   "USA"
+  ],
+  [
+   "DF",
+   "Linkon Ream",
+   "2009-07-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Luis Rivera",
+   "2007-12-01",
+   "USA"
+  ],
+  [
+   "DF",
+   "Juan Sanabria",
+   "2000-03-29",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Gio Villa",
+   "2008-01-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "DeAndre Yedlin",
+   "1993-07-09",
+   "USA"
+  ],
+  [
+   "MF",
+   "Owen Anderson",
+   "2007-06-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Noel Çalışkan",
+   "2000-08-29",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Griffin Dillon",
+   "2003-04-25",
+   "USA"
+  ],
+  [
+   "MF",
+   "Emeka Eneli",
+   "1999-10-18",
+   "USA"
+  ],
+  [
+   "MF",
+   "Colin Guske",
+   "2007-01-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "Diego Luna",
+   "2003-09-07",
+   "USA"
+  ],
+  [
+   "MF",
+   "Luca Moisa",
+   "2008-04-20",
+   "USA"
+  ],
+  [
+   "MF",
+   "Liam O’Gara",
+   "2004-10-04",
+   "USA"
+  ],
+  [
+   "MF",
+   "Antonio Riquelme",
+   "2008-08-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Stijn Spierings",
+   "1996-03-12",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Taylor Booth",
+   "2001-05-31",
+   "USA"
+  ],
+  [
+   "FW",
+   "Zach Booth",
+   "2004-02-17",
+   "USA"
+  ],
+  [
+   "FW",
+   "Chance Cowell",
+   "2008-07-05",
+   "USA"
+  ],
+  [
+   "FW",
+   "Morgan Guilavogui",
+   "1998-03-10",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Aiden Hezarkhani",
+   "2007-06-28",
+   "USA"
+  ],
+  [
+   "FW",
+   "Lineker",
+   "2002-03-12",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Saba Lobzhanidze",
+   "1994-12-18",
+   "Georgia"
+  ],
+  [
+   "FW",
+   "Dominik Marczuk",
+   "2003-11-01",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Omar Marquez",
+   "2008-02-21",
+   "USA"
+  ],
+  [
+   "FW",
+   "Van Parker",
+   "2009-01-29",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Ariath Piol",
+   "2004-10-11",
+   "Australia"
+  ],
+  [
+   "FW",
+   "Diego Rocío",
+   "2007-09-05",
+   "USA"
+  ],
+  [
+   "FW",
+   "Sergi Solans",
+   "2003-02-26",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Jason Shokalook",
+   "2002-09-30",
+   "USA"
+  ],
+  [
+   "FW",
+   "Dušan Žagar",
+   "2006-10-28",
+   "Serbia"
+  ]
+ ],
+ "san-jose-earthquakes": [
+  [
+   "GK",
+   "Nathan Crockford",
+   "2002-09-06",
+   "USA"
+  ],
+  [
+   "GK",
+   "Earl Edwards Jr.",
+   "1992-01-24",
+   "USA"
+  ],
+  [
+   "GK",
+   "Angus Gunn",
+   "1996-01-22",
+   "Scotland"
+  ],
+  [
+   "GK",
+   "Francesco Montali",
+   "2000-09-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Max Floriani",
+   "2003-02-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jack Jasinski",
+   "2003-12-04",
+   "USA"
+  ],
+  [
+   "DF",
+   "DeJuan Jones",
+   "1997-06-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Benji Kikanović",
+   "2000-01-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Paul Marie",
+   "1995-03-24",
+   "France"
+  ],
+  [
+   "DF",
+   "Daniel Munie",
+   "2000-02-10",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jamar Ricketts",
+   "2001-10-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Reid Roberts",
+   "2003-12-09",
+   "USA"
+  ],
+  [
+   "DF",
+   "Dave Romney",
+   "1993-06-12",
+   "USA"
+  ],
+  [
+   "DF",
+   "Vítor Costa",
+   "1994-07-01",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Noel Buck",
+   "2005-04-05",
+   "USA"
+  ],
+  [
+   "MF",
+   "Nick Fernandez",
+   "2001-12-22",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jonathan González",
+   "1999-04-13",
+   "Mexico"
+  ],
+  [
+   "MF",
+   "Ian Harkes",
+   "1995-03-30",
+   "USA"
+  ],
+  [
+   "MF",
+   "Beau Leroux",
+   "2003-08-31",
+   "USA"
+  ],
+  [
+   "MF",
+   "Eduard Löwen",
+   "1997-01-28",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Edwyn Mendoza",
+   "2006-05-03",
+   "USA"
+  ],
+  [
+   "MF",
+   "Rohan Rajagopal",
+   "2007-06-12",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jack Skahan",
+   "1998-02-07",
+   "USA"
+  ],
+  [
+   "MF",
+   "Kaedren Spivey",
+   "2009-05-28",
+   "USA"
+  ],
+  [
+   "MF",
+   "Niko Tsakiris",
+   "2005-06-19",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ronaldo Vieira",
+   "1998-07-19",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Nonso Adimabua",
+   "2000-09-07",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Ousseni Bouda",
+   "2000-04-28",
+   "Burkina Faso"
+  ],
+  [
+   "FW",
+   "Darius Johnson",
+   "2000-03-15",
+   "Grenada"
+  ],
+  [
+   "FW",
+   "Luka Jovanović",
+   "2005-05-20",
+   "Australia"
+  ],
+  [
+   "FW",
+   "Preston Judd",
+   "1999-05-28",
+   "USA"
+  ],
+  [
+   "FW",
+   "Timo Werner",
+   "1996-03-06",
+   "Germany"
+  ]
+ ],
+ "seattle-sounders": [
+  [
+   "GK",
+   "Max Anchor",
+   "2004-07-21",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Stefan Frei",
+   "1986-04-20",
+   "Switzerland"
+  ],
+  [
+   "GK",
+   "Andrew Thomas",
+   "1998-09-01",
+   "USA"
+  ],
+  [
+   "DF",
+   "Charlie Gaffney",
+   "2003-07-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Yeimar Gómez Andrade",
+   "1992-06-30",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Stuart Hawkins",
+   "2006-09-18",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kee-hee Kim",
+   "1989-07-13",
+   "South Korea"
+  ],
+  [
+   "DF",
+   "Kalani Kossa-Rienzi",
+   "2002-06-27",
+   "USA"
+  ],
+  [
+   "DF",
+   "Antino Lopez",
+   "2002-05-21",
+   "USA"
+  ],
+  [
+   "DF",
+   "Mark O’Neill",
+   "2002-03-08",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jackson Ragen",
+   "1998-09-24",
+   "USA"
+  ],
+  [
+   "DF",
+   "Alex Roldán",
+   "1996-07-28",
+   "El Salvador"
+  ],
+  [
+   "DF",
+   "Ryan Sailor",
+   "1998-11-27",
+   "USA"
+  ],
+  [
+   "DF",
+   "Gallatin Sandnes",
+   "2008-06-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nouhou Tolo",
+   "1997-06-23",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Snyder Brunell",
+   "2007-03-27",
+   "USA"
+  ],
+  [
+   "MF",
+   "Edson Carli",
+   "2007-08-23",
+   "USA"
+  ],
+  [
+   "MF",
+   "Caden Clark",
+   "2003-05-27",
+   "USA"
+  ],
+  [
+   "MF",
+   "Hassani Dotson",
+   "1997-08-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Xavi Gnaulati",
+   "2005-01-22",
+   "USA"
+  ],
+  [
+   "MF",
+   "Sebastián Gómez",
+   "2006-05-21",
+   "USA"
+  ],
+  [
+   "MF",
+   "Peter Kingston",
+   "2001-07-14",
+   "USA"
+  ],
+  [
+   "MF",
+   "Nikola Petković",
+   "2003-02-23",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Cristian Roldán",
+   "1995-06-03",
+   "USA"
+  ],
+  [
+   "MF",
+   "Albert Rusnák",
+   "1994-07-07",
+   "Slovakia"
+  ],
+  [
+   "FW",
+   "Paul Arriola",
+   "1995-02-05",
+   "USA"
+  ],
+  [
+   "FW",
+   "Mark Bronnik",
+   "2006-11-08",
+   "USA"
+  ],
+  [
+   "FW",
+   "Pedro de la Vega",
+   "2001-02-07",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Jesús Ferreira",
+   "2000-12-24",
+   "USA"
+  ],
+  [
+   "FW",
+   "Rafael Jauregui",
+   "2004-12-20",
+   "USA"
+  ],
+  [
+   "FW",
+   "Dejan Joveljić",
+   "1999-08-07",
+   "Serbia"
+  ],
+  [
+   "FW",
+   "Jordan Morris",
+   "1994-10-26",
+   "USA"
+  ],
+  [
+   "FW",
+   "Danny Musovski",
+   "1995-11-30",
+   "USA"
+  ],
+  [
+   "FW",
+   "Paul Rothrock",
+   "1999-01-09",
+   "USA"
+  ]
+ ],
+ "sporting-kansas-city": [
+  [
+   "GK",
+   "Stefan Cleveland",
+   "1994-05-25",
+   "USA"
+  ],
+  [
+   "GK",
+   "Jack Kortkamp",
+   "2008-01-28",
+   "USA"
+  ],
+  [
+   "GK",
+   "John Pulskamp",
+   "2001-04-19",
+   "USA"
+  ],
+  [
+   "DF",
+   "Ethan Bartlow",
+   "2000-02-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Or Blorian",
+   "2000-03-07",
+   "Israel"
+  ],
+  [
+   "DF",
+   "Moisés Castillo",
+   "2001-05-24",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Alex Cunningham",
+   "2007-02-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jake Davis",
+   "2002-01-03",
+   "USA"
+  ],
+  [
+   "DF",
+   "Diego Borges",
+   "2004-12-15",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Ian James",
+   "2008-06-06",
+   "USA"
+  ],
+  [
+   "DF",
+   "Emir Karić",
+   "1997-06-09",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Pierre Lurot",
+   "2002-03-11",
+   "France"
+  ],
+  [
+   "DF",
+   "Wyatt Meyer",
+   "2001-01-11",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jansen Miller",
+   "2002-10-02",
+   "USA"
+  ],
+  [
+   "DF",
+   "Jayden Reid",
+   "2001-08-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Justin Reynolds",
+   "2004-04-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Kwaku Agyabeng",
+   "2006-06-27",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Jacob Bartlett",
+   "2005-10-07",
+   "USA"
+  ],
+  [
+   "MF",
+   "Zorhan Bassong",
+   "1999-05-07",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Lasse Berg Johnsen",
+   "1999-08-18",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Shane Donovan",
+   "2007-01-06",
+   "USA"
+  ],
+  [
+   "MF",
+   "Zamir Loyo Reynaga",
+   "2011-01-20",
+   "USA"
+  ],
+  [
+   "MF",
+   "Johann Ortiz",
+   "2007-01-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Rubén Ramos",
+   "2007-01-22",
+   "USA"
+  ],
+  [
+   "MF",
+   "Owen Wolff",
+   "2004-12-30",
+   "USA"
+  ],
+  [
+   "FW",
+   "Stephen Afrifa",
+   "2001-02-19",
+   "Canada"
+  ],
+  [
+   "FW",
+   "André Luiz",
+   "2002-02-23",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Taylor Calheira",
+   "2002-04-26",
+   "USA"
+  ],
+  [
+   "FW",
+   "Capita",
+   "2002-01-10",
+   "Angola"
+  ],
+  [
+   "FW",
+   "Calvin Harris",
+   "2000-03-20",
+   "England"
+  ],
+  [
+   "FW",
+   "Seymour Reid",
+   "2008-03-04",
+   "Jamaica"
+  ],
+  [
+   "FW",
+   "Shapi Suleymanov",
+   "1999-12-16",
+   "Russia"
+  ]
+ ],
+ "toronto-fc": [
+  [
+   "GK",
+   "Adisa De Rosario",
+   "2004-10-27",
+   "USA"
+  ],
+  [
+   "GK",
+   "Luka Gavran",
+   "2000-05-09",
+   "Canada"
+  ],
+  [
+   "GK",
+   "William Yarbrough",
+   "1989-03-20",
+   "USA"
+  ],
+  [
+   "DF",
+   "Micah Chisholm",
+   "2004-11-19",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Richard Chukwu",
+   "2008-02-25",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Luca Costabile",
+   "2002-07-10",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Raheem Edwards",
+   "1995-07-17",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Reid Fisher",
+   "2004-03-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kobe Franklin",
+   "2003-05-10",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Jackson Gilman",
+   "2004-04-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nicksoen Gomis",
+   "2002-03-15",
+   "France"
+  ],
+  [
+   "DF",
+   "Stefan Kapor",
+   "2009-04-04",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Benjamín Kuščević",
+   "1996-05-02",
+   "Chile"
+  ],
+  [
+   "DF",
+   "Richie Laryea",
+   "1995-01-07",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Matheus Pereira",
+   "2000-12-21",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Zane Monlouis",
+   "2003-10-16",
+   "England"
+  ],
+  [
+   "DF",
+   "Lazar Stefanović",
+   "2006-08-10",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Henry Wingo",
+   "1995-10-04",
+   "USA"
+  ],
+  [
+   "DF",
+   "Walker Zimmerman",
+   "1993-05-19",
+   "USA"
+  ],
+  [
+   "MF",
+   "Alonso Coello",
+   "1999-10-12",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Fletcher Bank",
+   "2003-05-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Antone Bossenberry",
+   "2008-08-14",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Markus Cimermančič",
+   "2004-10-01",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Niklas Dorsch",
+   "1998-01-15",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Malik Henry",
+   "2002-07-23",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Djordje Mihailovic",
+   "1998-11-10",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jonathan Osorio",
+   "1992-06-12",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Nelson Palacio",
+   "2001-06-16",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Emilio Aristizábal",
+   "2005-08-05",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Dékwon Barrow",
+   "2004-01-16",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Theo Corbeanu",
+   "2002-05-17",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Derrick Etienne",
+   "1996-11-25",
+   "Haiti"
+  ],
+  [
+   "FW",
+   "Lewis Morgan",
+   "1996-09-30",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Jahmarie Nolan",
+   "2009-11-11",
+   "Jamaica"
+  ],
+  [
+   "FW",
+   "Alejandro Piedrahita",
+   "2002-09-03",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Dániel Sallói",
+   "1996-07-19",
+   "Hungary"
+  ],
+  [
+   "FW",
+   "Josh Sargent",
+   "2000-02-20",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jules-Anthony Vilsaint",
+   "2003-01-06",
+   "Canada"
+  ]
+ ],
+ "vancouver-whitecaps": [
+  [
+   "GK",
+   "Isaac Boehmer",
+   "2001-11-20",
+   "Canada"
+  ],
+  [
+   "GK",
+   "Yohei Takaoka",
+   "1996-03-16",
+   "Japan"
+  ],
+  [
+   "GK",
+   "Adrián Zendejas",
+   "1995-08-30",
+   "USA"
+  ],
+  [
+   "DF",
+   "Sam Adekugbe",
+   "1995-01-16",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Tristan Blackmon",
+   "1996-08-12",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nikola Djordjevic",
+   "2002-11-14",
+   "USA"
+  ],
+  [
+   "DF",
+   "Micaah Garnette",
+   "2003-05-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Mihail Gherasimencov",
+   "2005-03-25",
+   "Moldova"
+  ],
+  [
+   "DF",
+   "Belal Halbouni",
+   "1999-12-29",
+   "Syria"
+  ],
+  [
+   "DF",
+   "Tate Johnson",
+   "2005-07-10",
+   "USA"
+  ],
+  [
+   "DF",
+   "Mathías Laborda",
+   "1999-09-15",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Édier Ocampo",
+   "2003-10-03",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Ranko Veselinović",
+   "1999-03-24",
+   "Serbia"
+  ],
+  [
+   "DF",
+   "Trevor Wright",
+   "2002-05-29",
+   "USA"
+  ],
+  [
+   "MF",
+   "Jeevan Badwal",
+   "2006-03-11",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Andrés Cubas",
+   "1996-05-22",
+   "Paraguay"
+  ],
+  [
+   "MF",
+   "Aleksa Cvetković",
+   "2005-05-13",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Ryan Gauld",
+   "1995-12-16",
+   "Scotland"
+  ],
+  [
+   "MF",
+   "Oliver Larraz",
+   "2001-09-16",
+   "USA"
+  ],
+  [
+   "MF",
+   "Ralph Priso",
+   "2002-08-02",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Sebastian Ramírez",
+   "2006-02-09",
+   "USA"
+  ],
+  [
+   "MF",
+   "Valter Sedin",
+   "2007-02-28",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Kenji Cabrera",
+   "2003-01-27",
+   "Peru"
+  ],
+  [
+   "FW",
+   "Bruno Caicedo",
+   "2005-01-15",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Yadaly Diaby",
+   "2000-08-09",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Rayan Elloumi",
+   "2007-09-17",
+   "Tunisia"
+  ],
+  [
+   "FW",
+   "Thomas Müller",
+   "1989-09-13",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Kwasi Poku",
+   "2003-02-06",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Rui Modesto",
+   "1999-10-07",
+   "Angola"
+  ],
+  [
+   "FW",
+   "Cheikh Sabaly",
+   "1999-03-04",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Emmanuel Sabbi",
+   "1997-12-24",
+   "USA"
+  ],
+  [
+   "FW",
+   "John Selemani",
+   "2008-03-16",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Brian White",
+   "1996-02-03",
+   "USA"
+  ]
+ ],
+ "dc-united": [
+  [
+   "GK",
+   "Alex Bono",
+   "1994-04-25",
+   "USA"
+  ],
+  [
+   "GK",
+   "Jordan Farr",
+   "1994-10-05",
+   "USA"
+  ],
+  [
+   "GK",
+   "Sean Johnson",
+   "1989-05-31",
+   "USA"
+  ],
+  [
+   "GK",
+   "Grant Leveillé",
+   "2008-07-03",
+   "Haiti"
+  ],
+  [
+   "DF",
+   "Connor Antley",
+   "1995-03-22",
+   "USA"
+  ],
+  [
+   "DF",
+   "Lucas Bartlett",
+   "1997-07-26",
+   "USA"
+  ],
+  [
+   "DF",
+   "Silvan Hefti",
+   "1997-10-25",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Keisuke Kurokawa",
+   "1997-04-13",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Nikola Marković",
+   "2004-07-22",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Sean Nealis",
+   "1997-01-13",
+   "USA"
+  ],
+  [
+   "DF",
+   "Kimito Nono",
+   "2002-03-26",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Kye Rowles",
+   "1998-06-24",
+   "Australia"
+  ],
+  [
+   "MF",
+   "Kamil Castillo",
+   "2010-01-03",
+   "Dominican Republic"
+  ],
+  [
+   "MF",
+   "Andre Dozzell",
+   "1999-05-02",
+   "England"
+  ],
+  [
+   "MF",
+   "Jackson Hopkins",
+   "2004-07-01",
+   "USA"
+  ],
+  [
+   "MF",
+   "Hosei Kijima",
+   "2002-07-01",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Matti Peltola",
+   "2002-07-03",
+   "Finland"
+  ],
+  [
+   "MF",
+   "Brandon Servania",
+   "1999-03-12",
+   "USA"
+  ],
+  [
+   "MF",
+   "Gavin Turner",
+   "2007-01-05",
+   "USA"
+  ],
+  [
+   "FW",
+   "Oscar Avilez",
+   "2010-03-16",
+   "USA"
+  ],
+  [
+   "FW",
+   "Tai Baribo",
+   "1998-01-15",
+   "Israel"
+  ],
+  [
+   "FW",
+   "Louis Munteanu",
+   "2002-06-16",
+   "Romania"
+  ],
+  [
+   "FW",
+   "Nathan Ordaz",
+   "2004-01-12",
+   "El Salvador"
+  ],
+  [
+   "FW",
+   "Peglow",
+   "2002-01-07",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Gabriel Segal",
+   "2001-05-17",
+   "USA"
+  ],
+  [
+   "FW",
+   "Jared Stroud",
+   "1996-07-10",
+   "USA"
+  ]
+ ]
+}

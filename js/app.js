@@ -21,8 +21,10 @@ export function navigate(screen) {
   const content = document.getElementById('content');
   const renderer = App.renderers[screen];
   if (!renderer || !content) return;
-  // fecha menus móveis
+  // fecha menus móveis (sidebar + backdrop — sem isso a tela fica escura
+  // e bloqueada após trocar de página no mobile)
   document.body.classList.remove('sidebar-open');
+  document.getElementById('sidebarBackdrop')?.classList.add('hidden');
   content.scrollTop = 0;
   try {
     content.innerHTML = renderer(App.state);

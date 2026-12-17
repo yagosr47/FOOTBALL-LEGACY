@@ -52,14 +52,14 @@ ok(body.innerHTML.includes('Quem comanda'), 'passo 1 renderiza');
 document.getElementById('wzName').value = 'Wizard Tester';
 document.getElementById('wzName').dispatchEvent(new window.Event('input'));
 document.getElementById('wzNext').click();
-ok(body.innerHTML.includes('Escolha ou crie'), 'passo 2 avançou');
+ok(body.innerHTML.includes('Assumir um gigante') || body.innerHTML.includes('Escolha ou crie'), 'passo 2 avançou');
 document.getElementById('wzNext').click();
-ok(body.innerHTML.includes('Escolha seu clube') || body.innerHTML.includes('Fundar'), 'passo 3 renderiza');
+ok(body.innerHTML.includes('Escolha o clube da sua história') || body.innerHTML.includes('Escolha seu clube') || body.innerHTML.includes('Fundar'), 'passo 3 renderiza');
 // escolhe primeiro clube se existente
 const firstClub = body.querySelector('[data-pick="clubId"]');
 if (firstClub) firstClub.click();
 document.getElementById('wzNext').click();
-ok(body.innerHTML.includes('Pronto para começar'), 'passo 4 revisão');
+ok(body.innerHTML.includes('A torcida já está cantando') || body.innerHTML.includes('Pronto para começar'), 'passo 4 revisão');
 const clubNameBefore = body.innerHTML.match(/Clube<\/span><b>([^<]+)/)?.[1];
 document.getElementById('wzNext').click();
 ok(App.state && App.state.career && document.getElementById('game').classList.contains('hidden') === false, 'carreira criada pelo assistente entrou no jogo');
