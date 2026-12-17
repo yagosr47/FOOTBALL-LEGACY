@@ -5,13 +5,16 @@ import { pushNews } from './news.js';
 import { checkAchievements } from './achievements.js';
 import { validatePurchase } from './security.js';
 
+// Pacotes (sem pacote grátis):
+// - Base: o mais barato, mas com chance bem menor de carta acima de 80 OVR
+//   (luck baixa + teto suave em openPack).
+// - Premium: meio-termo.
+// - Lenda: bem mais caro, focado nas raridades altas.
 export const PACK_TYPES = [
-  { id: 'standard', name: 'Pacote Padrão', cost: 250, luck: 1, desc: '1 carta aleatória. Chance de Épica+.' },
-  { id: 'premium', name: 'Pacote Premium', cost: 700, luck: 1.8, desc: '1 carta com sorte dobrada em raridades altas.' },
-  { id: 'legend', name: 'Pacote Lenda', cost: 1500, luck: 3.2, desc: 'Focado em Épica, Lendária e Ultimate.' },
+  { id: 'standard', name: 'Pacote Base', cost: 150, luck: 0.35, desc: 'O mais barato. Ideal pra completar a coleção — chance baixa de carta acima de 80 de overall.' },
+  { id: 'premium', name: 'Pacote Premium', cost: 700, luck: 1.8, desc: 'Sorte quase dobrada nas raridades altas.' },
+  { id: 'legend', name: 'Pacote Lenda', cost: 3000, luck: 3.2, desc: 'O pacote dos craques: foco total em Magia, Cristal, Elite e acima.' },
 ];
-
-export const FREE_PACK_EVERY = 7; // dias entre pacotes grátis
 
 /** Moedas ganhas por vitória/empate. */
 export function awardMatchCoins(state, result) {
@@ -23,19 +26,10 @@ export function awardMatchCoins(state, result) {
   return bonus;
 }
 
-export function canOpenFreePack(state) {
-  return state.season.day - (state.cards.lastFreeDay || -999) >= FREE_PACK_EVERY;
-}
-
-/** Abre um pacote: retorna a carta obtida. */
+/** Abre um pacote: retorna a carta obtida. Sem pacote grátis. */
 export function openPack(state, packId = 'standard') {
   const pack = PACK_TYPES.find((p) => p.id === packId) || PACK_TYPES[0];
-  let cost = pack.cost;
-  let free = false;
-  if (packId === 'standard' && canOpenFreePack(state)) {
-    cost = 0; free = true;
-    state.cards.lastFreeDay = state.season.day;
-  }
+  const cost = pack.cost;
   validatePurchase(state.cards, cost);
 
   const rng = mulberry32(hashStr(`pack_${state.season.day}_${state.cards.packsOpened}_${state.randState}`));
@@ -45,8 +39,12 @@ export function openPack(state, packId = 'standard') {
   // Escolhe um jogador compatível com a raridade
   const order = RARITIES.map((r) => r.id);
   const ri = order.indexOf(rarity);
+  // Pacote Base: além da luck baixa, 90% das aberturas excluem cartas
+  // acima de 80 de overall (chance reduzida, não zerada).
+  const baseCap = pack.id === 'standard' && rng() < 0.9;
   const candidates = Object.values(state.players).filter((p) => {
     if (p.retired) return false;
+    if (baseCap && p.overall > 80) return false;
     return Math.abs(order.indexOf(rarityFor(p)) - ri) <= 1;
   });
   const pool = candidates.length ? candidates : Object.values(state.players);
@@ -70,7 +68,7 @@ export function openPack(state, packId = 'standard') {
   // Coleções
   checkCollections(state);
 
-  return { player, rarity: card.rarity, count: card.count, isNew, level: card.level, free, cost };
+  return { player, rarity: card.rarity, count: card.count, isNew, level: card.level, cost };
 }
 
 function upgradeRarity(r) {

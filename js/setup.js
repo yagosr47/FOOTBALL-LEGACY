@@ -138,6 +138,15 @@ export function cancelWizard() {
   renderMenu();
 }
 
+/** Rótulo bonito do prestígio do clube na tela de escolha. */
+function reputationLabel(rep) {
+  if (rep >= 85) return '👑 Gigante — pressão por títulos';
+  if (rep >= 75) return '🔥 Força nacional — briga no topo';
+  if (rep >= 65) return '💪 Clube respeitado — mira a parte de cima';
+  if (rep >= 55) return '🌱 Projeto em construção — paciência e base';
+  return '🧱 Desafio raiz — cada ponto é uma final';
+}
+
 function progressHTML() {
   const total = 4;
   return Array.from({ length: total }, (_, i) => `<span class="${i <= wizard.step ? 'on' : ''}"></span>`).join('');
@@ -170,8 +179,8 @@ function renderWizard() {
 function stepManager() {
   const d = wizard.data;
   return `
-    <div class="step-title">Quem comanda o banco?</div>
-    <div class="step-desc">Defina o nome do treinador e a dificuldade da carreira.</div>
+    <div class="step-title">Quem comanda o banco? 🎙️</div>
+    <div class="step-desc">Toda lenda começa com um nome na prancheta. Defina como a torcida vai te chamar e o tamanho do desafio.</div>
     <div class="form-control" style="max-width:420px">
       <label>Nome do treinador</label>
       <input type="text" id="wzName" maxlength="40" placeholder="Ex.: Alexandre Power" value="${attr(d.managerName)}" />
@@ -189,8 +198,8 @@ function stepManager() {
 function stepMode() {
   const d = wizard.data;
   return `
-    <div class="step-title">Escolha ou crie seu clube</div>
-    <div class="step-desc">Você pode assumir um clube existente do mundo simulado ou fundar um novo (com elenco e tabela próprios).</div>
+    <div class="step-title">Assumir um gigante ou fundar o seu? 🏆</div>
+    <div class="step-desc">Pegue um dos <b>159 clubes reais</b> em 9 países, com elenco já formado — ou funde o clube dos seus sonhos, do nome ao estádio.</div>
     <div class="grid grid--2">
       <button class="choice ${d.mode === 'existing' ? 'selected' : ''}" data-pick="mode" data-val="existing">
         <div class="choice__title">🏆 Assumir clube existente</div>
@@ -233,19 +242,21 @@ function stepDetail() {
         .filter((c) => c.country === d.country && c.division === 1)
         .sort((a, b) => b.reputation - a.reputation);
     }
+    const country = COUNTRIES.find((x) => x.id === d.country);
     return `
-      <div class="step-title">Escolha seu clube</div>
-      <div class="step-desc">Prestígio, estádio e orçamento inicial variam conforme o clube.</div>
-      <div class="choice-grid">
+      <div class="step-title">Escolha o clube da sua história</div>
+      <div class="step-desc">Clubes de <b>${escapeHTML(country?.name || '')}</b>, do mais prestigiado ao mais desafiador. Prestígio, estádio e orçamento inicial mudam a dificuldade da carreira — gigante cobra título, clube modesto cobra paciência.</div>
+      <div class="choice-grid club-grid">
         ${clubs.map((c) => `
-          <button class="choice ${d.clubId === c.id ? 'selected' : ''}" data-pick="clubId" data-val="${attr(c.id)}">
-            <div class="row" style="gap:10px">
-              <span style="width:38px;height:42px;display:inline-block">${crestSVG(c)}</span>
-              <div>
-                <div class="choice__title">${escapeHTML(c.name)}</div>
-                <div class="choice__desc">Prestígio ${c.reputation} · ${escapeHTML(c.stadium.name)} (${c.stadium.capacity})</div>
-              </div>
-            </div>
+          <button class="choice club-choice ${d.clubId === c.id ? 'selected' : ''}" data-pick="clubId" data-val="${attr(c.id)}" aria-pressed="${d.clubId === c.id}">
+            <span class="club-choice__strip" style="background:linear-gradient(90deg, ${attr(c.colors?.primary || '#1e3a8a')} 55%, ${attr(c.colors?.secondary || '#f8fafc')} 55%)"></span>
+            <span class="club-choice__crest">${crestSVG(c)}</span>
+            <span class="club-choice__body">
+              <span class="choice__title">${escapeHTML(c.name)}</span>
+              <span class="club-choice__tag">${reputationLabel(c.reputation)}</span>
+              <span class="choice__desc">🏟️ ${escapeHTML(c.stadium.name)} · ${Number(c.stadium.capacity || 0).toLocaleString('pt-BR')} lugares</span>
+              <span class="club-choice__meta"><span>⭐ Prestígio ${c.reputation}</span>${d.clubId === c.id ? '<span class="club-choice__picked">✓ Seu clube</span>' : ''}</span>
+            </span>
           </button>`).join('')}
       </div>`;
   }
@@ -297,8 +308,8 @@ function stepReview() {
   const budgetMul = BUDGETS.find((b) => b.id === d.custom.budget)?.mul || 1;
 
   return `
-    <div class="step-title">Pronto para começar</div>
-    <div class="step-desc">Revise as informações da sua carreira.</div>
+    <div class="step-title">A torcida já está cantando… 📣</div>
+    <div class="step-desc">Confira os detalhes e aperte o apito inicial da sua carreira.</div>
     <div class="panel panel--gold">
       <div class="stat-line"><span>Treinador</span><b>${escapeHTML(d.managerName || 'Treinador')}</b></div>
       <div class="stat-line"><span>Clube</span><b>${escapeHTML(clubName)}</b></div>
