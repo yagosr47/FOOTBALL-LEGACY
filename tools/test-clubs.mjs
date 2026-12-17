@@ -1,8 +1,11 @@
 // tools/test-clubs.mjs — Sistema avançado de clubes e dados reais
 // Valida: vínculo clube↔estádio↔capacidade, fontes financeiras, cálculo de OVR,
 // moedas/anos, separação história-real × simulação e sharing de estádios.
+import { readFileSync } from 'node:fs';
 import { WORLD_DATA } from '../js/data/world.js';
 import { CLUB_FACTS, VENUES, CLUB_FINANCE, FACTS_META } from '../js/data/club_facts.js';
+
+const playable = WORLD_DATA.clubs.filter((c) => c.playable && !c.container);
 import { createCareer } from '../js/careerMode.js';
 import { clubStrength, clubFactsView, formatFactMoney, oaSrcLabel, sofifaPhotoChain } from '../js/clubProfile.js';
 
@@ -35,7 +38,9 @@ for (const id of factIds) {
   const v = VENUES[f.venue];
   if (!v) { ok(false, `${id}: venue ${f.venue} existe em VENUES`); continue; }
   venueLinks++;
-  if (c.stadium.venueQ !== f.venue) ok(false, `${id}: stadium.venueQ liga ao estádio correto`);
+  const isQ = /^Q\d+$/.test(String(f.venue));
+  if (isQ && c.stadium.venueQ !== f.venue) ok(false, `${id}: stadium.venueQ liga ao estádio correto`);
+  if (!isQ && c.stadium.venueQ != null) ok(false, `${id}: chave slug não pode virar venueQ`);
   if (c.stadium.name !== v.name) ok(false, `${id}: nome do estádio bate com a fonte`);
   if (c.stadium.sourced !== true) ok(false, `${id}: estádio marcado como fonteado`);
 }
@@ -60,47 +65,84 @@ ok(WORLD_DATA.clubs.filter((c) => c.playable !== false).every((c) => Number(c.st
 
 console.log('== 5. Compartilhamento de estádio (sem atribuir propriedade errada) ==');
 const byVenue = new Map();
-for (const c of WORLD_DATA.clubs) {
-  if (!c.stadium?.venueQ) continue;
-  if (!byVenue.has(c.stadium.venueQ)) byVenue.set(c.stadium.venueQ, []);
-  byVenue.get(c.stadium.venueQ).push(c.id);
+for (const [id, f] of Object.entries(CLUB_FACTS)) {
+  if (!f.venue) continue;
+  if (!byVenue.has(f.venue)) byVenue.set(f.venue, []);
+  byVenue.get(f.venue).push(id);
 }
-const sanSiro = (byVenue.get('Q133566') || []).sort();
-const maracana = (byVenue.get('Q155174') || []).sort();
-ok(JSON.stringify(sanSiro) === JSON.stringify(['cl_ac-milan', 'cl_fc-internazionale-milano']), 'San Siro: Milan + Inter (compartilhado)');
-ok(JSON.stringify(maracana) === JSON.stringify(['cl_cr-flamengo', 'cl_fluminense-fc']), 'Maracanã: Flamengo + Fluminense (compartilhado)');
-const multi = [...byVenue.entries()].filter(([, ids]) => ids.length > 1).map(([v]) => v).sort();
-ok(JSON.stringify(multi) === JSON.stringify(['Q133566', 'Q155174']), 'exatamente 2 estádios compartilhados entre clubes do jogo');
+const sharedGroups = [...byVenue.entries()].filter(([, ids]) => ids.length > 1);
+const sharedMap = Object.fromEntries(sharedGroups);
+const srt = (a) => [...(a || [])].sort();
+ok(sharedGroups.length === 3, `exatamente 3 estádios compartilhados (${sharedGroups.length})`);
+ok(JSON.stringify(srt(sharedMap.Q133566)) === JSON.stringify(['cl_ac-milan', 'cl_fc-internazionale-milano']), 'San Siro: Milan + Inter (compartilhado)');
+ok(JSON.stringify(srt(sharedMap.Q155174)) === JSON.stringify(['cl_cr-flamengo', 'cl_fluminense-fc']), 'Maracanã: Flamengo + Fluminense (compartilhado)');
+ok(JSON.stringify(srt(sharedMap.Q159884)) === JSON.stringify(['cl_as-roma', 'cl_ss-lazio']), 'Stadio Olimpico: Roma + Lazio (compartilhado)');
 const v1 = clubFactsView('cl_ac-milan');
 const v2 = clubFactsView('cl_cr-flamengo');
 ok(v1.sharedWith.includes('cl_fc-internazionale-milano'), 'visão do clube lista o sócio do estádio');
 ok(v2.sharedWith.includes('cl_fluminense-fc'), 'visão do Flamengo lista o Fluminense');
+const v3 = clubFactsView('cl_as-roma');
+ok(v3.sharedWith.includes('cl_ss-lazio'), 'visão da Roma lista a Lazio (Olimpico)');
 
-console.log('== 6. Dados financeiros com fonte, moeda e ano ==');
+console.log('== 6. Dados financeiros com fonte, moeda, ano fiscal e estimativa ==');
+const REV_SOURCES = new Set(['deloitte', 'deloitte2025', 'sportsvalue', 'club_reports', 'forbes_mls']);
+const VAL_SOURCES = new Set(['forbes', 'forbes_mls', 'sportsvalue', 'footballbenchmark']);
+const REV_UNITS = new Set(['EUR_M', 'USD_M']);
+const VAL_UNITS = new Set(['USD_B', 'EUR_M']);
 const finIds = Object.keys(CLUB_FINANCE);
-ok(finIds.length >= 20, `≥20 clubes com dados financeiros (${finIds.length})`);
-ok(finIds.every((id) => worldClubs.has(id)), 'clubes financeiros existem no mundo');
-let revN = 0, valN = 0;
-for (const id of finIds) {
-  const fin = CLUB_FINANCE[id];
-  if (fin.revenue) {
-    const r = fin.revenue;
-    ok(r.unit === 'EUR_M' && typeof r.value === 'number' && r.value > 0, `${id}: receita em € milhões`);
-    ok(/^\d{4}\/\d{2,4}$/.test(r.fiscalYear || ''), `${id}: ano fiscal da receita identificado (${r.fiscalYear})`);
-    ok(r.source === 'deloitte' && r.estimate === false, `${id}: receita com fonte Deloitte, não-estimada`);
-    revN++;
+ok(finIds.length === 159, `finance cobre os 159 jogáveis (tem ${finIds.length})`);
+ok(playable.every((c) => CLUB_FINANCE[c.id]), 'todo clube jogável com entrada financeira');
+ok(playable.every((c) => typeof CLUB_FINANCE[c.id].lists === 'string' && CLUB_FINANCE[c.id].lists.length > 10), 'participação em listas preenchida para os 159');
+let revCount = 0;
+let valCount = 0;
+for (const c of playable) {
+  const f = CLUB_FINANCE[c.id] || {};
+  const rev = f.revenue;
+  if (rev) {
+    revCount++;
+    ok(REV_UNITS.has(rev.unit), `${c.name}: receita em moeda conhecida (${rev.unit})`);
+    ok(typeof rev.value === 'number' && rev.value > 0, `${c.name}: receita com valor numérico`);
+    ok(/^\d{4}(\/\d{2,4})?$/.test(rev.fiscalYear), `${c.name}: ano fiscal da receita identificado (${rev.fiscalYear})`);
+    ok(REV_SOURCES.has(rev.source), `${c.name}: receita com fonte documentada (${rev.source})`);
+    ok(rev.estimate === true || rev.estimate === false, `${c.name}: receita marcada como estimativa ou não`);
+    if (rev.breakdown) {
+      const sum = rev.breakdown.broadcast + rev.breakdown.matchday + rev.breakdown.commercial;
+      ok(Math.abs(sum - rev.value) <= 0.6, `${c.name}: soma transmissão+bilheteria+comercial ≈ receita (Δ ${(Math.abs(sum - rev.value)).toFixed(2)})`);
+    }
+  } else {
+    ok(true, `${c.name}: sem receita — "Informação não disponível" (nada inventado)`);
   }
-  if (fin.valuation) {
-    const v = fin.valuation;
-    ok(v.unit === 'USD_B' && typeof v.value === 'number' && v.value > 0, `${id}: avaliação em US$ bilhões`);
-    ok(v.source === 'forbes' && v.estimate === true, `${id}: avaliação marcada como estimativa (Forbes)`);
-    ok(!!v.fiscalYear, `${id}: data de referência da avaliação`);
-    valN++;
+  const val = f.valuation;
+  if (val) {
+    valCount++;
+    ok(VAL_UNITS.has(val.unit), `${c.name}: avaliação em moeda conhecida (${val.unit})`);
+    ok(typeof val.value === 'number' && val.value > 0, `${c.name}: avaliação com valor numérico`);
+    ok(VAL_SOURCES.has(val.source), `${c.name}: avaliação com fonte documentada (${val.source})`);
+    ok(val.estimate === true, `${c.name}: avaliação marcada como estimativa`);
+    ok(typeof val.fiscalYear === 'string' && val.fiscalYear.length > 0, `${c.name}: avaliação com data de referência (${val.fiscalYear})`);
   }
 }
-ok(revN >= 20 && valN >= 15, `receitas:${revN} avaliações:${valN}`);
-ok(formatFactMoney(1161, 'EUR_M').includes('€'), 'formatação monetária EUR');
-ok(formatFactMoney(9.5, 'USD_B').includes('US$'), 'formatação monetária USD');
+ok(revCount >= 60, `receitas documentadas nos jogáveis: ${revCount}`);
+ok(valCount >= 40, `avaliações documentadas nos jogáveis: ${valCount}`);
+ok(!playable.some((c) => CLUB_FINANCE[c.id]?.profit != null || CLUB_FINANCE[c.id]?.debt != null), 'Receita ≠ lucro (nenhum lucro/dívida inventado)');
+// Spot-checks da lista do usuário (15/12/2026) — inclusive onde o jogo mantém edição mais recente
+const fRev = (id) => CLUB_FINANCE[id]?.revenue;
+const fVal = (id) => CLUB_FINANCE[id]?.valuation;
+ok(fRev('cl_real-madrid-cf')?.value === 1161 && fRev('cl_real-madrid-cf')?.fiscalYear === '2024/25' && fRev('cl_real-madrid-cf')?.source === 'deloitte', 'RM mantém Deloitte Money League 2026 (€1.161M, 2024/25) — edição mais recente');
+ok(fVal('cl_inter-miami')?.value === 1.35 && fVal('cl_inter-miami')?.fiscalYear === '2026-05', 'Inter Miami mantém Forbes mai/2026 (US$1,35 bi) — edição mais recente');
+ok(fRev('cl_cr-flamengo')?.value === 331.3 && fRev('cl_cr-flamengo')?.source === 'sportsvalue' && fRev('cl_cr-flamengo')?.fiscalYear === '2025', 'Flamengo: Sports Value exercício 2025 (€331,3M)');
+ok(fRev('cl_cr-flamengo')?.note?.includes('202,7'), 'nota do Flamengo preserva o valor da Deloitte (€202,7M)');
+ok(fRev('cl_olympique-lyonnais')?.value === 264.1 && fRev('cl_olympique-lyonnais')?.source === 'deloitte2025' && fRev('cl_olympique-lyonnais')?.fiscalYear === '2023/24', 'Lyon: Deloitte edição 2025 (€264,1M, 2023/24)');
+ok(fRev('cl_psv')?.value === 158 && fRev('cl_psv')?.source === 'club_reports' && fRev('cl_psv')?.fiscalYear === '2025/26', 'PSV: relatório oficial (superior a €158M, 2025/26)');
+ok(fRev('cl_vfb-stuttgart')?.breakdown?.broadcast === 120.5 && fRev('cl_vfb-stuttgart')?.breakdown?.commercial === 105.6, 'Stuttgart: receita por segmento (120,5/70,2/105,6)');
+ok(fVal('cl_brighton-hove-albion-fc')?.value === 0.91 && fVal('cl_brighton-hove-albion-fc')?.fiscalYear === '2026-05', 'Brighton: avaliação Forbes 2026 (US$0,91 bi)');
+ok(fVal('cl_botafogo-fr')?.value === 0.569 && fVal('cl_botafogo-fr')?.fiscalYear === '2026-12' && fVal('cl_botafogo-fr')?.source === 'sportsvalue', 'Botafogo: Sports Value dez/2026 (US$569M)');
+ok(fRev('cl_atlanta-united')?.unit === 'USD_M' && fRev('cl_atlanta-united')?.estimate === true && fRev('cl_atlanta-united')?.fiscalYear === '2024', 'Atlanta: receita Forbes em US$ milhões marcada como estimativa');
+ok(fRev('cl_chapecoense-af')?.value === 6.8 && fRev('cl_chapecoense-af')?.note?.includes('5,3'), 'Chapecoense: Sports Value + nota da receita operacional (€5,3M)');
+ok(CLUB_FINANCE['cl_sevilla-fc']?.lists?.includes('edição 2025'), 'Sevilla: histórico Deloitte registrado em listas');
+ok(CLUB_FINANCE['cl_afc-ajax']?.lists?.includes('31º'), 'Ajax: Football Benchmark 2026 (31º)');
+ok(CLUB_FINANCE['cl_sporting-clube-de-portugal']?.revenue?.note?.includes('2024/25'), 'Sporting: ressalva do balanço preservada na nota');
+console.log(`   finance: ${finIds.length} clubes, ${revCount} receitas, ${valCount} avaliações`);
 
 console.log('== 7. OVR médio calculado corretamente ==');
 const state = createCareer({
@@ -126,7 +168,11 @@ ok(typeof st.simValue === 'number' && st.simValue > 0, 'valor do elenco (simulad
 console.log('== 8. Valores na moeda certa (referência FIFA 22 em €) ==');
 const allPlayers = Object.values(state.players);
 const withEur = allPlayers.filter((p) => p.valueEur != null);
-ok(withEur.length > 3000, `jogadores com referência FIFA 22 (${withEur.length})`);
+// limiar recalibrado em2026-12-15: os216 da Primeira Liga passaram a vir do modelo
+// próprio wf26 (sem valueEur FIFA22 — nada inventado), reduzindo a base de referência.
+// recalibrado em2026-12-15 (2): a LaLiga migrou279 jogáveis p/ modelo wf26 e as remoções
+// de vínculos antigos tiraram ~250 fifa22 do mundo — base caiu de >2600 p/2495.
+ok(withEur.length > 2400, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -135,10 +181,10 @@ ok(oaSrcLabel('fifa22').includes('avaliação do jogo'), 'rótulo deixa claro qu
 ok(oaSrcLabel('inexistente').includes('avaliação do jogo'), 'fonte desconhecida continua rotulada como avaliação do jogo');
 
 console.log('== 9. Temporadas/anos identificados ==');
-ok(factIds.every((id) => { const f = CLUB_FACTS[id]; return f.founded == null || /^\d{4}-\d{2}-\d{2}$/.test(f.founded); }), 'datas de fundação em formato ISO (ou indisponível)');
+ok(factIds.every((id) => { const f = CLUB_FACTS[id]; return f.founded == null || /^\d{4}(-\d{2}-\d{2})?$/.test(String(f.founded)); }), 'datas de fundação em ISO ou ano (sem dia inventado)');
 
 console.log('== 10. História real não mistura com simulado ==');
-const allowedKeys = new Set(['wikidata', 'founded', 'president', 'coach', 'venue', 'coachNote', 'financeOnly']);
+const allowedKeys = new Set(['wikidata', 'founded', 'foundedNote', 'president', 'coach', 'venue', 'coachNote', 'financeOnly', 'officialName', 'country']);
 ok(Object.values(CLUB_FACTS).every((f) => Object.keys(f).every((k) => allowedKeys.has(k))), 'CLUB_FACTS só contém campos factuais (sem ovr/valores simulados)');
 ok(factIds.every((id) => { const c = worldClubs.get(id); return c && !('facts' in c) || true; }), 'mundo não embute simulação dentro dos fatos');
 const financeClub = CLUB_FINANCE[RM];
@@ -148,6 +194,236 @@ const cReal = worldClubs.get(RM);
 ok(cReal.stadium.name.includes('Bernabéu') && cReal.stadium.capacity === 83186, 'estádio do Real Madrid = Bernabéu 83.186 (fonte)');
 const cFla = worldClubs.get('cl_cr-flamengo');
 ok(cFla.stadium.capacity === 78838 && cFla.stadium.opened === 1950, 'Maracanã 78.838 inaugurado 1950 (fonte)');
+
+console.log('== 11. Cobertura dos 159 clubes jogáveis ==');
+ok(playable.length === 159, `159 clubes jogáveis (${playable.length})`);
+ok(playable.every((c) => CLUB_FACTS[c.id]?.venue), 'todo clube jogável tem estádio documentado');
+ok(playable.every((c) => c.stadium?.sourced === true && Number(c.stadium.capacity) > 0), 'todo clube jogável com estádio fonteado e capacidade numérica');
+const spotCap = [['cl_manchester-united-fc', 74310], ['cl_borussia-dortmund', 81365], ['cl_ca-mineiro', 44892], ['cl_fc-barcelona', 105000], ['cl_se-palmeiras', 43713], ['cl_as-monaco-fc', 16360], ['cl_sao-paulo-fc', 66795]];
+const byId = new Map(WORLD_DATA.clubs.map((c) => [c.id, c]));
+ok(spotCap.every(([id, cap]) => byId.get(id)?.stadium?.capacity === cap), 'capacidades spot-check (Old Trafford, Signal Iduna, MRV, Camp Nou, Allianz Parque, Louis II, MorumBIS)');
+const bn = CLUB_FACTS['cl_fc-barcelona']?.venue;
+ok(bn && VENUES[bn]?.capacityNote?.includes('reforma'), 'nota de capacidade parcial preservada (Camp Nou)');
+ok(byId.get('cl_manchester-united-fc').stadium.venueQ === 'Q83457', 'venueQ mantém QID Wikidata quando existe');
+ok(byId.get('cl_everton-fc').stadium.venueQ === null, 'venue slug do projeto não vira venueQ');
+ok(!!CLUB_FACTS['cl_as-monaco-fc'] && !CLUB_FACTS.cl_monaco, 'fatos do Monaco no clube jogável (não no contêiner)');
+ok(Object.values(CLUB_FACTS).filter((f) => f.venue).length === 159, '159 clubes com venue nos fatos');
+
+console.log('== 12. Identidade dos159 (nome oficial, país, cidade, fundação) ==');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.officialName), 'todo clube jogável tem nome oficial');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.country), 'todo clube jogável tem país de exibição');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.founded), 'todo clube jogável tem fundação');
+ok(playable.every((c) => VENUES[CLUB_FACTS[c.id].venue]?.city), 'todo estádio tem cidade');
+ok(CLUB_FACTS['cl_real-madrid-cf'].officialName === 'Real Madrid Club de Fútbol', 'nome oficial do Real Madrid');
+ok(String(CLUB_FACTS['cl_manchester-city-fc'].founded) === '1880' && CLUB_FACTS['cl_manchester-city-fc'].foundedNote?.includes("St. Mark's"), "Man City: 1880 como St. Mark's (estava 1894)");
+ok(String(CLUB_FACTS['cl_club-atletico-de-madrid'].founded) === '1903-04-26', 'Atlético: data cheia26/04/1903 (era placeholder01/01)');
+ok(String(CLUB_FACTS['cl_la-galaxy'].founded) === '1994-06-15', 'LA Galaxy:1994-06-15 (era1995-01-01)');
+ok(CLUB_FACTS['cl_toronto-fc'].country === 'Canadá' && CLUB_FACTS['cl_vancouver-whitecaps'].country === 'Canadá' && CLUB_FACTS['cl_cf-montreal'].country === 'Canadá', 'MLS canadense: país Canadá na exibição');
+ok(CLUB_FACTS['cl_as-monaco-fc'].country.startsWith('Mônaco'), 'Mônaco: país exibido como Mônaco (mecânica da liga francesa intacta)');
+ok(VENUES[CLUB_FACTS['cl_chelsea-fc'].venue].city === 'Londres', 'Chelsea: cidade Londres (era Fulham)');
+ok(VENUES[CLUB_FACTS['cl_club-atletico-de-madrid'].venue].city === 'Madri', 'Atlético: cidade Madri (era o nome do estádio)');
+ok(WORLD_DATA.clubs.find((c) => c.id === 'cl_as-monaco-fc').country === 'fra' && WORLD_DATA.clubs.find((c) => c.id === 'cl_toronto-fc').country === 'usa', 'country mecânico intacto (ligas não quebram)');
+
+console.log('== 13. Presidente e técnico dos 159 ==');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.president), 'todo clube jogável tem presidente/cargo equivalente');
+ok(playable.every((c) => CLUB_FACTS[c.id]?.coach), 'todo clube jogável tem técnico atual');
+ok(CLUB_FACTS['cl_fc-bayern-munchen'].president.includes('Herbert Hainer'), 'Bayern: Herbert Hainer (era Jan-Christian Dreesen)');
+ok(CLUB_FACTS['cl_olympique-lyonnais'].president === 'Michele Kang', 'Lyon: Michele Kang (era Jean-Michel Aulas)');
+ok(CLUB_FACTS['cl_olympique-lyonnais'].coach === 'Carlos Vicens' && !CLUB_FACTS['cl_olympique-lyonnais'].coachNote, 'Lyon: técnico preenchido e nota antiga removida');
+ok(CLUB_FACTS['cl_chelsea-fc'].president.includes('Clearlake'), 'Chelsea: comando Clearlake (era Todd Boehly)');
+ok(CLUB_FACTS['cl_cr-flamengo'].president.includes('Bap'), 'Flamengo: Luiz Eduardo Baptista (Bap) (era Rodolfo Landim)');
+ok(CLUB_FACTS['cl_sc-corinthians-paulista'].coach === 'Fernando Diniz', 'Corinthians: Fernando Diniz (era Clarence Seedorf)');
+ok(CLUB_FACTS['cl_botafogo-fr'].coach === 'Tite' && !CLUB_FACTS['cl_botafogo-fr'].coachNote, 'Botafogo: Tite (era sem técnico)');
+ok(CLUB_FACTS['cl_orlando-city'].coach.includes('Cargo vago'), 'Orlando: cargo vago registrado sem inventar');
+ok(CLUB_FACTS['cl_afc-ajax'].president.includes('Boekhorst'), 'Ajax: nova direção (era Hennie Henrichs)');
+ok(CLUB_FACTS['cl_real-madrid-cf'].president === 'Florentino Pérez', 'Real Florentino mantido (confere com a lista)');
+ok(CLUB_FACTS['cl_afc-ajax'].coach.includes('último registro confirmado'), 'Eredivisie: ressalva de registro exibida no valor');
+ok(!!FACTS_META.sources.people?.checked, 'fonte people registrada com data de consulta');
+
+console.log('== 14. Auditoria anti-alucinação: nomes reais nos elencos BR ==');
+// Fontes de identidade: wf_bra_13.json (13 clubes, worldfootball Squad 2026/27),
+// wf_bra.json (Vasco/Cruzeiro/Botafogo) e wc26_squads.csv (reservas wc26 nos clubes BR).
+const normNm = (s) => String(s || '').normalize('NFKD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z\s]/g, ' ')
+  .replace(/\s+/g, ' ').trim().toLowerCase();
+const wf13 = JSON.parse(readFileSync(new URL('./data/wf_bra_13.json', import.meta.url), 'utf8'));
+const wfTrio = JSON.parse(readFileSync(new URL('./data/wf_bra.json', import.meta.url), 'utf8'));
+const wc26Names = readFileSync(new URL('./data/wc26_squads.csv', import.meta.url), 'utf8')
+  .split('\n').slice(1).filter(Boolean).map((l) => l.split(',')[1]).filter(Boolean);
+const srcNames = new Set(wc26Names.map(normNm));
+for (const [k, rows] of Object.entries(wf13)) {
+  if (k.startsWith('_')) continue;
+  for (const r of rows) srcNames.add(normNm(r[1]));
+}
+for (const [k, rows] of Object.entries(wfTrio)) {
+  if (k.startsWith('_')) continue;
+  for (const r of rows) srcNames.add(normNm(r[1]));
+}
+const braClubs = playable.filter((c) => c.league === 'bra');
+ok(braClubs.length === 16, `16 clubes jogáveis na liga brasileira (${braClubs.length})`);
+const braPlayers = WORLD_DATA.players.filter((p) => p.club && braClubs.some((c) => c.id === p.club));
+ok(braPlayers.length >= 16 * 14, `elencos BR preenchidos (${braPlayers.length} jogadores)`);
+ok(braPlayers.every((p) => p.clubSrc !== 'fifa22'), 'nenhum registro FIFA22 (fictício) restante nos clubes BR');
+const notInSource = braPlayers.filter((p) => p.clubSrc === 'wf26' && !srcNames.has(normNm(p.name)));
+ok(notInSource.length === 0, `todo jogador BR vindo de wf26 vem das fontes de elenco (${notInSource.length} fora: ${notInSource.slice(0, 3).map((p) => p.name).join(', ')})`);
+// clubSrc=wc26 no BRA =7 jogadores reais confirmados (identidade de fifa22-real/wc26; só o clube foi atualizado)
+const wc26Bra = braPlayers.filter((p) => p.clubSrc === 'wc26').map((p) => p.name).sort();
+const wc26BraExpected = ['Alan Javier Franco', 'Fabián Balbuena', 'Francis Apelete Amuzu',
+  'Jhon Fredy Duque Arias', 'Lucas Paquetá', 'Memphis Depay', 'Neymar'].sort();
+ok(JSON.stringify(wc26Bra) === JSON.stringify(wc26BraExpected), `7 jogadores wc26 no BRA = lista confirmada (${wc26Bra.join('; ')})`);
+ok(braPlayers.every((p) => !/barria/i.test(p.name)), 'Kadir Barria (inventado) removido do Botafogo');
+ok(braPlayers.every((p) => !/milazar santoso|vimieiro madeira/i.test(p.name)), 'nomes sintéticos FIFA22 ausentes (amostra São Paulo)');
+const mm = WORLD_DATA.players.find((p) => p.id === 'x41615e0b');
+ok(!!mm && mm.name === 'Gabriel Martinelli' && mm.nat === 'BRA' && mm.club === 'cl_arsenal-fc', 'FPL: Martinelli → Gabriel Martinelli (nome completo + país)');
+ok(!WORLD_DATA.players.some((p) => ['xc3a637cc', 'x5c581443'].includes(p.id)), 'duplicados FPL (Raya/B.Fernandes) removidos');
+ok(!WORLD_DATA.players.some((p) => ['p246033', 'p244363', 'p187598', 'p198640'].includes(p.id)), 'registros stale (Sosa/Fuzato/Tolói/Labyad) removidos dos clubes antigos');
+const spGk = WORLD_DATA.players.find((p) => p.id === 'p230319');
+ok(!!spGk && spGk.name === 'Rafael Monteiro' && spGk.dob === '1989-06-23' && spGk.age === 37 && spGk.pos === 'GK' && spGk.oa === 72,
+  'fix aplicado: id/pos/OVR preservados, nome/nascimento/idade da fonte');
+ok(playable.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length >= 14),
+  'todo clube jogável mantém elenco ≥ 14 após correções');
+const rf = JSON.parse(readFileSync(new URL('./data/roster_fixes.json', import.meta.url), 'utf8'));
+const rfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+const fixBad = Object.entries(rf.fixes).filter(([id, f]) => !rfPlayerById.has(id) || rfPlayerById.get(id).name !== f.name || rfPlayerById.get(id).dob !== f.dob);
+ok(Object.keys(rf.fixes).length === 227 && fixBad.length === 0, `227 correções aplicadas íntegras (${fixBad.length} com divergência)`);
+ok((rf.removals || []).every((id) => !rfPlayerById.has(id)), 'todas as remoções do roster_fixes ausentes do mundo');
+
+console.log('== 15. Auditoria Primeira Liga: elencos = fonte worldfootball 2026/27 ==');
+const wfpt = JSON.parse(readFileSync(new URL('./data/wf_pt.json', import.meta.url), 'utf8'));
+const ptf = JSON.parse(readFileSync(new URL('./data/pt_fixes.json', import.meta.url), 'utf8'));
+const porClubs = playable.filter((c) => c.league === 'por');
+ok(porClubs.length === 12, `12 clubes jogáveis na Primeira Liga (${porClubs.length})`);
+const porPlayers = WORLD_DATA.players.filter((p) => porClubs.some((c) => c.id === p.club));
+ok(porPlayers.length === 216 && porClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos PT = 18 por clube,216 no total (${porPlayers.length})`);
+ok(porPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador PT com clube verificado pela fonte wf26');
+ok(porPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida no PT');
+// membership: name+dob do jogador ∈ fonte do PRÓPRIO clube
+const PT_KEY_BY_ID = {
+  'cl_fc-porto': 'porto', 'cl_sport-lisboa-e-benfica': 'benfica', 'cl_sporting-clube-de-portugal': 'sporting',
+  'cl_cd-santa-clara': 'santa-clara', 'cl_fc-arouca': 'arouca', 'cl_sporting-clube-de-braga': 'braga',
+  'cl_gil-vicente-fc': 'gil-vicente', 'cl_fc-famalicao': 'famalicao', 'cl_moreirense-fc': 'moreirense',
+  'cl_vitoria-guimaraes': 'vitoria', 'cl_cs-maritimo': 'maritimo', 'cl_gd-estoril-praia': 'estoril',
+};
+const ptSrc = {};
+for (const [k, rows] of Object.entries(wfpt)) {
+  if (k.startsWith('_')) continue;
+  ptSrc[k] = new Set(rows.map((r) => `${normNm(r[1])}|${r[2]}`));
+}
+const ptOutside = porPlayers.filter((p) => !(ptSrc[PT_KEY_BY_ID[p.club]] || new Set()).has(`${normNm(p.name)}|${p.dob}`));
+ok(ptOutside.length === 0, `todo jogador PT confere com a fonte do próprio clube (${ptOutside.length} fora: ${ptOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da Primeira Liga
+const ptfPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((ptf.removals || []).length === 211 && ptf.removals.every((id) => !ptfPlayerById.has(id)), '211 remoções PT (vínculo2021/22) ausentes do mundo');
+ok((ptf.moves || []).length === 5 && ptf.moves.every((m) => ptfPlayerById.get(m.id)?.club === m.club), '5 moves PT no clube correto da fonte');
+ok((ptf.keep || []).length === 5 && ptf.keep.every((k) => ptfPlayerById.get(k.id)?.clubSrc === 'wf26'), '5 keeps re-verificados com clubSrc wf26');
+ok((ptf.adds || []).length === 390, `390 atuais ausentes criados a partir da fonte (${(ptf.adds || []).length})`);
+// remoções não voltam por nome (ex.: vínculos stale)
+ok(!porPlayers.some((p) => /守田|villanueva|chindri/i.test(p.name)), 'nomes stale PT (ex.:守田英正) ausentes');
+// spot-checks da fonte
+const dc = porPlayers.find((p) => p.name === 'Diogo Costa' && p.club === 'cl_fc-porto');
+ok(!!dc && dc.dob === '1999-09-19' && dc.nat === 'POR', 'Diogo Costa@Porto: nascimento/país da fonte');
+ok(!!porPlayers.find((p) => p.name === 'Chris Smalling' && p.club === 'cl_fc-porto'), 'Smalling movido Roma→Porto (fonte)');
+ok(!!porPlayers.find((p) => /Lagerbielke/i.test(p.name) && p.club === 'cl_sporting-clube-de-braga'), 'Lagerbielke movido container→Braga (fonte)');
+
+console.log('\n== 16. Auditoria Serie A: elencos = fonte worldfootball 2026/27 ==');
+const wfita = JSON.parse(readFileSync(new URL('./data/wf_seriea.json', import.meta.url), 'utf8'));
+const itaf = JSON.parse(readFileSync(new URL('./data/ita_fixes.json', import.meta.url), 'utf8'));
+const itaClubs = playable.filter((c) => c.league === 'ita');
+ok(itaClubs.length === 18, `18 clubes jogáveis na Serie A (${itaClubs.length})`);
+const itaPlayers = WORLD_DATA.players.filter((p) => itaClubs.some((c) => c.id === p.club));
+ok(itaPlayers.length === 324 && itaClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Serie A = 18 por clube,324 no total (${itaPlayers.length})`);
+ok(itaPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Serie A com clube verificado pela fonte wf26');
+ok(itaPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Serie A');
+// membership tolerante: nomes longos da FIFA22 × curtos da fonte (tokens+dob) e
+// dob divergente no mesmo clube (nome exato) — mesma regra da comparação.
+const itaNmMatch = (a, b) => {
+  if (a === b) return true;
+  if (a.endsWith(b) || b.endsWith(a)) return true;
+  const ta = a.split(' ').filter(Boolean), tb = b.split(' ').filter(Boolean);
+  const [sh, lg] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
+  if (sh.length === 1) return sh[0].length >= 5 && lg.includes(sh[0]);
+  let i = 0;
+  for (const t of sh) { while (i < lg.length && lg[i] !== t) i++; if (i >= lg.length) return false; i++; }
+  return true;
+};
+const ITA_KEY_BY_ID = {
+  'cl_fc-internazionale-milano': 'inter', 'cl_juventus-fc': 'juventus', 'cl_ac-milan': 'ac-milan',
+  'cl_ssc-napoli': 'ssc-napoli', 'cl_as-roma': 'as-roma', 'cl_atalanta-bc': 'atalanta',
+  'cl_bologna-fc-1909': 'bologna-fc', 'cl_cagliari-calcio': 'cagliari-calcio', 'cl_genoa-cfc': 'genoa-cfc',
+  'cl_ss-lazio': 'lazio-roma', 'cl_parma-calcio-1913': 'parma-calcio-1913', 'cl_torino-fc': 'torino-fc',
+  'cl_udinese-calcio': 'udinese-calcio', 'cl_us-lecce': 'us-lecce', 'cl_us-sassuolo-calcio': 'us-sassuolo',
+  'cl_venezia-fc': 'venezia-fc', 'cl_ac-monza': 'ac-monza', 'cl_acf-fiorentina': 'acf-fiorentina',
+};
+const itaSrc = {};
+for (const [k, rows] of Object.entries(wfita)) {
+  if (k.startsWith('_')) continue;
+  itaSrc[k] = rows;
+}
+const itaOutside = itaPlayers.filter((p) => {
+  const rows = itaSrc[ITA_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(itaOutside.length === 0, `todo jogador da Serie A confere com a fonte do próprio clube (${itaOutside.length} fora: ${itaOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da Serie A
+const itaPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((itaf.removals || []).length === 235 && itaf.removals.every((id) => !itaPlayerById.has(id)), '235 remoções Serie A (vínculo antigo) ausentes do mundo');
+ok((itaf.moves || []).length === 63 && itaf.moves.every((m) => itaPlayerById.get(m.id)?.club === m.club), '63 moves Serie A no clube correto da fonte');
+ok((itaf.keep || []).length === 58 && itaf.keep.every((k) => itaPlayerById.get(k.id)?.clubSrc === 'wf26'), '58 keeps re-verificados com clubSrc wf26');
+ok((itaf.adds || []).length === 499, `499 atuais ausentes criados a partir da fonte (${(itaf.adds || []).length})`);
+// spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
+ok(!!itaPlayers.find((p) => p.id === 'p192883' && p.club === 'cl_fc-internazionale-milano' && p.oa === 83), 'Mkhitaryan movido Roma→Inter com OVR83 preservado');
+ok(!!itaPlayers.find((p) => p.name === 'Manuel Locatelli' && p.club === 'cl_juventus-fc' && p.oa === 82), 'Locatelli keep@Juventus com OVR82 preservado');
+ok(!!itaPlayers.find((p) => p.dob === '1990-11-07' && p.club === 'cl_acf-fiorentina' && p.nat === 'ESP'), 'De Gea@Fiorentina: nascimento/país da fonte');
+ok(!!itaPlayers.find((p) => p.name === 'John Yeboah' && p.club === 'cl_venezia-fc' && p.nat === 'ECU'), 'Yeboah add@Venezia: nat ECU da fonte');
+ok(!playable.some((c) => /como|frosinone/i.test(c.name)), 'Como1907 e Frosinone (fora do jogo) não criados');
+
+console.log('\n== 17. Auditoria LaLiga: elencos = fonte worldfootball 2026/27 ==');
+const wfesp = JSON.parse(readFileSync(new URL('./data/wf_laliga.json', import.meta.url), 'utf8'));
+const espf = JSON.parse(readFileSync(new URL('./data/esp_fixes.json', import.meta.url), 'utf8'));
+const espClubs = playable.filter((c) => c.league === 'esp');
+ok(espClubs.length === 18, `18 clubes jogáveis na LaLiga (${espClubs.length})`);
+const espPlayers = WORLD_DATA.players.filter((p) => espClubs.some((c) => c.id === p.club));
+ok(espPlayers.length === 324 && espClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos LaLiga = 18 por clube,324 no total (${espPlayers.length})`);
+ok(espPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da LaLiga com clube verificado pela fonte wf26');
+ok(espPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na LaLiga');
+// membership tolerante (mesma regra da §16): nomes longos × curtos e dob divergente no mesmo clube
+const ESP_KEY_BY_ID = {
+  'cl_fc-barcelona': 'fc-barcelona', 'cl_real-madrid-cf': 'real-madrid', 'cl_club-atletico-de-madrid': 'atletico-madrid',
+  'cl_athletic-club': 'athletic-club', 'cl_real-sociedad-de-futbol': 'real-sociedad', 'cl_real-betis-balompie': 'real-betis',
+  'cl_sevilla-fc': 'sevilla-fc', 'cl_villarreal-cf': 'villarreal-cf', 'cl_rc-celta-de-vigo': 'celta-de-vigo',
+  'cl_valencia-cf': 'valencia-cf', 'cl_getafe-cf': 'getafe-cf', 'cl_ca-osasuna': 'ca-osasuna',
+  'cl_rayo-vallecano-de-madrid': 'rayo-vallecano', 'cl_deportivo-alaves': 'deportivo-alaves',
+  'cl_rcd-espanyol-de-barcelona': 'rcd-espanyol-de-barcelona', 'cl_malaga-cf': 'malaga-cf',
+  'cl_levante-ud': 'levante-ud', 'cl_elche-cf': 'elche-cf',
+};
+const espSrc = {};
+for (const [k, rows] of Object.entries(wfesp)) {
+  if (k.startsWith('_')) continue;
+  espSrc[k] = rows;
+}
+const espOutside = espPlayers.filter((p) => {
+  const rows = espSrc[ESP_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(espOutside.length === 0, `todo jogador da LaLiga confere com a fonte do próprio clube (${espOutside.length} fora: ${espOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da LaLiga
+const espPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((espf.removals || []).length === 244 && espf.removals.every((id) => !espPlayerById.has(id)), '244 remoções LaLiga (vínculo antigo) ausentes do mundo');
+ok((espf.moves || []).length === 48 && espf.moves.every((m) => espPlayerById.get(m.id)?.club === m.club), '48 moves LaLiga no clube correto da fonte');
+ok((espf.keep || []).length === 54 && espf.keep.every((k) => espPlayerById.get(k.id)?.clubSrc === 'wf26'), '54 keeps re-verificados com clubSrc wf26');
+ok((espf.adds || []).length === 504, `504 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(espf.adds || []).length})`);
+// spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
+ok(!!espPlayers.find((p) => p.id === 'p213565' && p.club === 'cl_elche-cf' && p.nat === 'GLP'), 'Thomas Lemar movido→Elche: nat GLP (Guadeloupe) da fonte');
+ok(!!espPlayers.find((p) => p.id === 'p197948' && p.club === 'cl_rayo-vallecano-de-madrid' && p.oa === 77), 'Lejeune movido→Rayo com OVR77 preservado');
+ok(!!espPlayers.find((p) => p.id === 'p230869' && p.club === 'cl_athletic-club' && p.oa === 85), 'Unai Simón keep@Athletic com OVR85 preservado');
+ok(!!espPlayers.find((p) => p.name === 'Raphinha' && p.club === 'cl_fc-barcelona' && p.clubSrc === 'wf26'), 'Raphinha add@Barcelona pela fonte wf26');
+ok(!!espPlayers.find((p) => p.name === 'Borja Mayoral' && p.club === 'cl_getafe-cf' && p.dob === '1997-04-05'), 'Borja Mayoral add@Getafe: nascimento da fonte');
+ok(!playable.some((c) => c.league === 'esp' && /deportivo la coruña|racing club de santander/i.test(c.name)), 'Deportivo La Coruña e Racing Santander (fora do jogo) não criados');
+ok(!WORLD_DATA.players.some((p) => ['Mady', 'Jan Peries', 'Ibón Martínez', 'Mínguez'].includes(p.name)), 'jogadores sem dob completa na fonte ausentes (informação não disponível)');
+ok(!WORLD_DATA.players.some((p) => p.name === 'Gonzalo Segura'), 'Gonzalo Segura (2013) fora: age-gate <15');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

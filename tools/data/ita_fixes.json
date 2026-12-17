@@ -1,0 +1,4924 @@
+{
+ "_meta": {
+  "league": "ita",
+  "src": "worldfootball.net (tools/data/wf_seriea.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_seriea.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 235,
+   "moves": 63,
+   "keep": 58,
+   "adds": 499
+  }
+ },
+ "removals": [
+  "p201325",
+  "p179645",
+  "p210413",
+  "p236723",
+  "p203551",
+  "p219809",
+  "p210617",
+  "p178509",
+  "p245152",
+  "p220018",
+  "p226754",
+  "p228881",
+  "p190769",
+  "p235840",
+  "p199776",
+  "p165526",
+  "p194753",
+  "p197786",
+  "p219594",
+  "p173155",
+  "p230817",
+  "p192071",
+  "p230824",
+  "p201285",
+  "p258027",
+  "p205089",
+  "p206601",
+  "p184338",
+  "p173130",
+  "p215502",
+  "p205362",
+  "p241585",
+  "p252573",
+  "p234035",
+  "p223959",
+  "p189125",
+  "p225014",
+  "p201046",
+  "p185020",
+  "p246430",
+  "p192086",
+  "p213629",
+  "p178005",
+  "p247257",
+  "p245426",
+  "p201519",
+  "p244393",
+  "p222558",
+  "p187936",
+  "p194894",
+  "p208165",
+  "p217196",
+  "p223697",
+  "p220093",
+  "p220466",
+  "p200647",
+  "p199110",
+  "p231969",
+  "p214092",
+  "p193786",
+  "p200353",
+  "p235290",
+  "p245900",
+  "p208459",
+  "p193532",
+  "p202024",
+  "p237819",
+  "p193361",
+  "p257217",
+  "p201335",
+  "p193077",
+  "p242374",
+  "p201858",
+  "p240017",
+  "p205659",
+  "p182493",
+  "p182495",
+  "p205553",
+  "p210381",
+  "p230965",
+  "p189712",
+  "p229636",
+  "p189485",
+  "p255174",
+  "p199254",
+  "p205850",
+  "p235813",
+  "p236311",
+  "p220475",
+  "p177683",
+  "p234102",
+  "p232363",
+  "p198176",
+  "p185103",
+  "p233096",
+  "p216352",
+  "p215330",
+  "p190460",
+  "p181872",
+  "p229857",
+  "p168435",
+  "p173208",
+  "p215466",
+  "p241103",
+  "p201144",
+  "p202135",
+  "p239795",
+  "p175254",
+  "p193338",
+  "p225475",
+  "p244274",
+  "p186589",
+  "p169115",
+  "p161805",
+  "p186153",
+  "p198009",
+  "p184344",
+  "p191043",
+  "p193082",
+  "p230658",
+  "p186561",
+  "p201153",
+  "p236610",
+  "p199304",
+  "p243630",
+  "p227535",
+  "p189430",
+  "x0d5f242c",
+  "p237297",
+  "p232526",
+  "p252999",
+  "p245084",
+  "p207471",
+  "p188541",
+  "p248060",
+  "p239978",
+  "p199559",
+  "p220528",
+  "p235947",
+  "p178310",
+  "p253167",
+  "p212151",
+  "p233691",
+  "p199845",
+  "p236355",
+  "p165109",
+  "p210864",
+  "p176266",
+  "p223848",
+  "p198706",
+  "p201995",
+  "p215810",
+  "p192387",
+  "p189505",
+  "p222943",
+  "p246242",
+  "p176550",
+  "p192774",
+  "p204614",
+  "p228821",
+  "p198219",
+  "p221992",
+  "p175943",
+  "p215689",
+  "p202325",
+  "p189296",
+  "p216145",
+  "p203884",
+  "p199652",
+  "p173306",
+  "p234711",
+  "p208596",
+  "p205407",
+  "p202685",
+  "p229593",
+  "p196889",
+  "p201931",
+  "p204447",
+  "p193267",
+  "p230143",
+  "p229574",
+  "p222982",
+  "p220493",
+  "p224315",
+  "p235949",
+  "p185144",
+  "p220517",
+  "p211189",
+  "p188336",
+  "p244669",
+  "p238944",
+  "p163489",
+  "p224808",
+  "p205943",
+  "p223524",
+  "p241629",
+  "p214622",
+  "p200054",
+  "p224030",
+  "p254487",
+  "p202851",
+  "p193881",
+  "p241937",
+  "p190745",
+  "p244206",
+  "p238621",
+  "p193091",
+  "p258407",
+  "p222844",
+  "p193061",
+  "p178628",
+  "p202477",
+  "p193133",
+  "p251892",
+  "p219536",
+  "p215651",
+  "p190761",
+  "p192612",
+  "p182179",
+  "p135587",
+  "p220477",
+  "p209637",
+  "p219956",
+  "p224213",
+  "p250779",
+  "p206042",
+  "p240658",
+  "p219984",
+  "p237502",
+  "p231137",
+  "p231835",
+  "p238196",
+  "p213993",
+  "p233732",
+  "p240343"
+ ],
+ "moves": [
+  {
+   "id": "p240938",
+   "club": "cl_genoa-cfc",
+   "dob": "1991-05-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p258648",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "1999-01-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p201389",
+   "club": "cl_torino-fc",
+   "dob": "1992-09-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p208535",
+   "club": "cl_venezia-fc",
+   "dob": "1993-03-10",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "id": "p224490",
+   "club": "cl_juventus-fc",
+   "dob": "1997-02-17",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "id": "p202884",
+   "club": "cl_ssc-napoli",
+   "dob": "1993-03-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p190813",
+   "club": "cl_genoa-cfc",
+   "dob": "1992-10-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p192883",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "1989-01-21",
+   "nation": "Armenia",
+   "nat": "ARM"
+  },
+  {
+   "id": "p238067",
+   "club": "cl_udinese-calcio",
+   "dob": "1999-07-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p208461",
+   "club": "cl_as-roma",
+   "dob": "1991-03-29",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p239613",
+   "club": "cl_ac-monza",
+   "dob": "1997-04-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p215333",
+   "club": "cl_torino-fc",
+   "dob": "1991-04-01",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p247229",
+   "club": "cl_atalanta-bc",
+   "dob": "2000-05-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p215785",
+   "club": "cl_ac-monza",
+   "dob": "1995-03-08",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "id": "p255001",
+   "club": "cl_ss-lazio",
+   "dob": "2001-12-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p226356",
+   "club": "cl_ss-lazio",
+   "dob": "1996-02-15",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p212404",
+   "club": "cl_bologna-fc-1909",
+   "dob": "1994-02-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p244634",
+   "club": "cl_venezia-fc",
+   "dob": "2001-04-11",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p200752",
+   "club": "cl_venezia-fc",
+   "dob": "1991-06-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p210406",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "1994-05-20",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "id": "p224836",
+   "club": "cl_ssc-napoli",
+   "dob": "1997-02-20",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "id": "p243241",
+   "club": "cl_ssc-napoli",
+   "dob": "1999-06-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p228349",
+   "club": "cl_udinese-calcio",
+   "dob": "1995-02-01",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "id": "p248857",
+   "club": "cl_cagliari-calcio",
+   "dob": "2001-04-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p224422",
+   "club": "cl_juventus-fc",
+   "dob": "1997-01-03",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "id": "p253002",
+   "club": "cl_atalanta-bc",
+   "dob": "2000-02-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p226710",
+   "club": "cl_atalanta-bc",
+   "dob": "1999-01-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p233084",
+   "club": "cl_as-roma",
+   "dob": "1998-04-06",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p219584",
+   "club": "cl_acf-fiorentina",
+   "dob": "1995-03-24",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p226851",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "1996-03-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p203574",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "1994-05-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p256632",
+   "club": "cl_fc-internazionale-milano",
+   "dob": "2001-12-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p194404",
+   "club": "cl_juventus-fc",
+   "dob": "1989-07-19",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p259868",
+   "club": "cl_juventus-fc",
+   "dob": "2002-09-14",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "id": "p247246",
+   "club": "cl_juventus-fc",
+   "dob": "2001-03-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p237679",
+   "club": "cl_juventus-fc",
+   "dob": "1998-12-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p205175",
+   "club": "cl_juventus-fc",
+   "dob": "1994-02-28",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "id": "p237942",
+   "club": "cl_ac-milan",
+   "dob": "1998-01-21",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "id": "p246172",
+   "club": "cl_ac-milan",
+   "dob": "1999-05-22",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "id": "p242578",
+   "club": "cl_ssc-napoli",
+   "dob": "2001-03-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p240716",
+   "club": "cl_ssc-napoli",
+   "dob": "1997-10-31",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "id": "p236632",
+   "club": "cl_ssc-napoli",
+   "dob": "1997-03-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p239380",
+   "club": "cl_ssc-napoli",
+   "dob": "1999-06-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p211515",
+   "club": "cl_as-roma",
+   "dob": "1995-03-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p242835",
+   "club": "cl_as-roma",
+   "dob": "1999-01-26",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p230938",
+   "club": "cl_atalanta-bc",
+   "dob": "1996-12-19",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "id": "p240915",
+   "club": "cl_bologna-fc-1909",
+   "dob": "2000-01-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p220523",
+   "club": "cl_cagliari-calcio",
+   "dob": "1994-09-23",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p242916",
+   "club": "cl_cagliari-calcio",
+   "dob": "2000-06-28",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "id": "p225669",
+   "club": "cl_genoa-cfc",
+   "dob": "1995-05-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p251530",
+   "club": "cl_ss-lazio",
+   "dob": "2000-01-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "id": "p228302",
+   "club": "cl_ss-lazio",
+   "dob": "1996-04-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p255009",
+   "club": "cl_ss-lazio",
+   "dob": "2002-05-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p238004",
+   "club": "cl_ss-lazio",
+   "dob": "1997-06-15",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "id": "p219693",
+   "club": "cl_parma-calcio-1913",
+   "dob": "1993-03-15",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p248564",
+   "club": "cl_torino-fc",
+   "dob": "2000-02-18",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "id": "p257288",
+   "club": "cl_udinese-calcio",
+   "dob": "1999-08-28",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "id": "p197445",
+   "club": "cl_udinese-calcio",
+   "dob": "1992-06-24",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p220421",
+   "club": "cl_udinese-calcio",
+   "dob": "1994-03-05",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "id": "p214658",
+   "club": "cl_udinese-calcio",
+   "dob": "1995-06-21",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "id": "p225263",
+   "club": "cl_us-sassuolo-calcio",
+   "dob": "1996-09-17",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "id": "p243593",
+   "club": "cl_us-sassuolo-calcio",
+   "dob": "1998-12-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p246457",
+   "club": "cl_ac-monza",
+   "dob": "2000-05-26",
+   "nation": "Belgium",
+   "nat": "BEL"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p215698",
+   "club": "cl_ac-milan"
+  },
+  {
+   "id": "p232756",
+   "club": "cl_ac-milan"
+  },
+  {
+   "id": "p177003",
+   "club": "cl_ac-milan"
+  },
+  {
+   "id": "p210008",
+   "club": "cl_ac-milan"
+  },
+  {
+   "id": "p227796",
+   "club": "cl_ac-milan"
+  },
+  {
+   "id": "p193080",
+   "club": "cl_acf-fiorentina"
+  },
+  {
+   "id": "p238370",
+   "club": "cl_acf-fiorentina"
+  },
+  {
+   "id": "p246431",
+   "club": "cl_acf-fiorentina"
+  },
+  {
+   "id": "p229582",
+   "club": "cl_as-roma"
+  },
+  {
+   "id": "p228251",
+   "club": "cl_as-roma"
+  },
+  {
+   "id": "p211110",
+   "club": "cl_as-roma"
+  },
+  {
+   "id": "p231447",
+   "club": "cl_as-roma"
+  },
+  {
+   "id": "p208268",
+   "club": "cl_as-roma"
+  },
+  {
+   "id": "p216065",
+   "club": "cl_atalanta-bc"
+  },
+  {
+   "id": "p207993",
+   "club": "cl_atalanta-bc"
+  },
+  {
+   "id": "p251470",
+   "club": "cl_atalanta-bc"
+  },
+  {
+   "id": "p216150",
+   "club": "cl_atalanta-bc"
+  },
+  {
+   "id": "p189908",
+   "club": "cl_bologna-fc-1909"
+  },
+  {
+   "id": "p170320",
+   "club": "cl_bologna-fc-1909"
+  },
+  {
+   "id": "p233556",
+   "club": "cl_bologna-fc-1909"
+  },
+  {
+   "id": "p231073",
+   "club": "cl_cagliari-calcio"
+  },
+  {
+   "id": "p237383",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p224232",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p226268",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p208128",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p228093",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p231478",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p229237",
+   "club": "cl_fc-internazionale-milano"
+  },
+  {
+   "id": "p232229",
+   "club": "cl_genoa-cfc"
+  },
+  {
+   "id": "p206159",
+   "club": "cl_genoa-cfc"
+  },
+  {
+   "id": "p239580",
+   "club": "cl_juventus-fc"
+  },
+  {
+   "id": "p211320",
+   "club": "cl_juventus-fc"
+  },
+  {
+   "id": "p222077",
+   "club": "cl_juventus-fc"
+  },
+  {
+   "id": "p261050",
+   "club": "cl_juventus-fc"
+  },
+  {
+   "id": "p240679",
+   "club": "cl_juventus-fc"
+  },
+  {
+   "id": "p246164",
+   "club": "cl_parma-calcio-1913"
+  },
+  {
+   "id": "p252794",
+   "club": "cl_parma-calcio-1913"
+  },
+  {
+   "id": "p235374",
+   "club": "cl_ss-lazio"
+  },
+  {
+   "id": "p224031",
+   "club": "cl_ss-lazio"
+  },
+  {
+   "id": "p220502",
+   "club": "cl_ss-lazio"
+  },
+  {
+   "id": "p225116",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p244263",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p217870",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p237238",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p192985",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p216409",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p216435",
+   "club": "cl_ssc-napoli"
+  },
+  {
+   "id": "p193352",
+   "club": "cl_torino-fc"
+  },
+  {
+   "id": "p241095",
+   "club": "cl_torino-fc"
+  },
+  {
+   "id": "p226093",
+   "club": "cl_torino-fc"
+  },
+  {
+   "id": "p225439",
+   "club": "cl_torino-fc"
+  },
+  {
+   "id": "p239573",
+   "club": "cl_us-lecce"
+  },
+  {
+   "id": "p244717",
+   "club": "cl_us-lecce"
+  },
+  {
+   "id": "p235806",
+   "club": "cl_us-sassuolo-calcio"
+  },
+  {
+   "id": "p210935",
+   "club": "cl_us-sassuolo-calcio"
+  },
+  {
+   "id": "p242725",
+   "club": "cl_us-sassuolo-calcio"
+  },
+  {
+   "id": "p162297",
+   "club": "cl_udinese-calcio"
+  },
+  {
+   "id": "p210384",
+   "club": "cl_venezia-fc"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "GK",
+   "name": "Raffaele Di Gennaro",
+   "dob": "1993-10-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "GK",
+   "name": "Josep Martínez",
+   "dob": "1998-05-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "GK",
+   "name": "Ivan Provedel",
+   "dob": "1994-03-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "GK",
+   "name": "Alain Taho",
+   "dob": "2007-04-30",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Mike Aidoo",
+   "dob": "2005-05-30",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Yann Bisseck",
+   "dob": "2000-11-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Leonardo Bovio",
+   "dob": "2008-02-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Leon Jakirović",
+   "dob": "2008-01-16",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Gabriele Re Cecconi",
+   "dob": "2006-04-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Djed Spence",
+   "dob": "2000-08-09",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "DF",
+   "name": "Francesco Stante",
+   "dob": "2005-01-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "MF",
+   "name": "Leonardo Bovo",
+   "dob": "2005-05-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "MF",
+   "name": "Andy Diouf",
+   "dob": "2003-05-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "MF",
+   "name": "Curtis Jones",
+   "dob": "2001-01-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "MF",
+   "name": "Aleksandar Stanković",
+   "dob": "2005-08-03",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "MF",
+   "name": "Petar Sučić",
+   "dob": "2003-10-25",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "FW",
+   "name": "Ange-Yoan Bonny",
+   "dob": "2003-10-25",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "FW",
+   "name": "Francesco Esposito",
+   "dob": "2005-06-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "FW",
+   "name": "Jamal Iddrissou",
+   "dob": "2007-09-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "FW",
+   "name": "Matteo Lavelli",
+   "dob": "2006-12-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-internazionale-milano",
+   "sec": "FW",
+   "name": "Mattia Mosconi",
+   "dob": "2007-03-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "GK",
+   "name": "Kamil Grabara",
+   "dob": "1999-01-08",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "GK",
+   "name": "Carlo Pinsoglio",
+   "dob": "1990-03-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "GK",
+   "name": "Riccardo Radu",
+   "dob": "2007-08-07",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "GK",
+   "name": "Guglielmo Vicario",
+   "dob": "1996-10-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Juan Cabal",
+   "dob": "2001-01-08",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Andrea Cambiaso",
+   "dob": "2000-02-20",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Federico Gatti",
+   "dob": "1998-06-24",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Pierre Kalulu",
+   "dob": "2000-06-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Lloyd Kelly",
+   "dob": "1998-10-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "DF",
+   "name": "Jhon Lucumí",
+   "dob": "1998-06-26",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Douglas Luiz",
+   "dob": "1998-05-09",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Manuel Locatelli",
+   "dob": "1998-01-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Grady Makiobo",
+   "dob": "2007-05-11",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Weston McKennie",
+   "dob": "1998-08-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Augusto Owusu",
+   "dob": "2005-01-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Filippo Pagnucco",
+   "dob": "2006-02-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "MF",
+   "name": "Stefano Turco",
+   "dob": "2005-01-24",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Kerim Alajbegović",
+   "dob": "2007-09-21",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Arman Durmiši",
+   "dob": "2008-06-25",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Jeff Ekhator",
+   "dob": "2006-11-11",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Destiny Elimoghale",
+   "dob": "2009-04-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Nicolás González",
+   "dob": "1998-04-06",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Antonio Merola",
+   "dob": "2007-01-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Justin Oboavwoduo",
+   "dob": "2006-08-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Nick Woltemade",
+   "dob": "2002-02-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Kenan Yıldız",
+   "dob": "2005-05-04",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_juventus-fc",
+   "sec": "FW",
+   "name": "Edon Zhegrova",
+   "dob": "1999-03-31",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "GK",
+   "name": "Léo Paul Bouyer",
+   "dob": "2008-08-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "GK",
+   "name": "Matteo Pittarella",
+   "dob": "2008-05-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "GK",
+   "name": "Pietro Terracciano",
+   "dob": "1990-03-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "GK",
+   "name": "Lorenzo Torriani",
+   "dob": "2005-01-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Davide Bartesaghi",
+   "dob": "2005-12-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "El Hadji Cissé",
+   "dob": "2008-01-05",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Koni De Winter",
+   "dob": "2002-06-12",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Sankhoun Diawara",
+   "dob": "2006-01-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Matteo Gabbia",
+   "dob": "1999-10-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Gila",
+   "dob": "2000-08-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Strahinja Pavlović",
+   "dob": "2001-05-24",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Nirash Perera",
+   "dob": "2007-01-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Filippo Terracciano",
+   "dob": "2003-02-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "DF",
+   "name": "Valeri Vladimirov",
+   "dob": "2008-06-04",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Alphadjo Cissè",
+   "dob": "2006-10-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Christian Comotto",
+   "dob": "2008-04-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Omari Hutchinson",
+   "dob": "2003-10-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Ardon Jashari",
+   "dob": "2002-07-30",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Ruben Loftus-Cheek",
+   "dob": "1996-01-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Diego Moreira",
+   "dob": "2004-08-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Yunus Musah",
+   "dob": "2002-11-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Lorenzo Ossola",
+   "dob": "2007-02-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Fabio Pandolfi",
+   "dob": "2008-05-24",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Alexis Saelemaekers",
+   "dob": "1999-06-27",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "MF",
+   "name": "Silvano Vos",
+   "dob": "2005-03-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "FW",
+   "name": "Emanuele Borsani",
+   "dob": "2008-01-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "FW",
+   "name": "Francesco Camarda",
+   "dob": "2008-03-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "FW",
+   "name": "Gonçalo Ramos",
+   "dob": "2001-06-20",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ac-milan",
+   "sec": "FW",
+   "name": "Luca Menon",
+   "dob": "2009-03-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "GK",
+   "name": "Nikita Contini",
+   "dob": "1996-05-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "GK",
+   "name": "Claudio Pugliese",
+   "dob": "2008-04-15",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "GK",
+   "name": "David Spinelli",
+   "dob": "2008-04-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "DF",
+   "name": "Sam Beukema",
+   "dob": "1998-11-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "DF",
+   "name": "Claudio Lieto",
+   "dob": "2008-01-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "DF",
+   "name": "Luca Marianucci",
+   "dob": "2004-07-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "DF",
+   "name": "Mykyta Melnyk",
+   "dob": "2008-01-08",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "DF",
+   "name": "Rafa Marín",
+   "dob": "2002-05-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Frank Anguissa",
+   "dob": "1995-11-16",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Francisco Baridó",
+   "dob": "2008-01-01",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Andrea Chiummariello",
+   "dob": "2008-01-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Costantino Favasuli",
+   "dob": "2004-04-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Billy Gilmour",
+   "dob": "2001-06-11",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "MF",
+   "name": "Antonio Vergara",
+   "dob": "2003-01-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "FW",
+   "name": "Alisson Santos",
+   "dob": "2002-09-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "FW",
+   "name": "Giovane",
+   "dob": "2003-11-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "FW",
+   "name": "Rasmus Højlund",
+   "dob": "2003-02-04",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "FW",
+   "name": "Lorenzo Lucca",
+   "dob": "2000-09-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ssc-napoli",
+   "sec": "FW",
+   "name": "Milton Pereyra",
+   "dob": "2008-05-13",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "GK",
+   "name": "Giorgio De Marzi",
+   "dob": "2007-04-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "GK",
+   "name": "Levente Kilvinger",
+   "dob": "2009-03-20",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "GK",
+   "name": "Mile Svilar",
+   "dob": "1999-08-27",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "GK",
+   "name": "Devis Vásquez",
+   "dob": "1998-05-12",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Daniele Ghilardi",
+   "dob": "2003-01-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Konstantinos Koulierakis",
+   "dob": "2003-11-28",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Emanuele Lulli",
+   "dob": "2007-08-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Mario Hermoso",
+   "dob": "1995-06-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Evan Ndicka",
+   "dob": "1999-08-20",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Devyne Rensch",
+   "dob": "2003-01-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "DF",
+   "name": "Wesley",
+   "dob": "2003-09-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Muhammed Bah",
+   "dob": "2007-02-24",
+   "nation": "Gambia",
+   "nat": "GAM"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Alessandro Di Nunzio",
+   "dob": "2007-04-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Francesco Ferrara",
+   "dob": "2007-03-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Manu Koné",
+   "dob": "2001-05-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Niccolò Pisilli",
+   "dob": "2004-09-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "MF",
+   "name": "Rodrigo Mora",
+   "dob": "2007-05-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Antonio Arena",
+   "dob": "2009-02-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Mandjou Camara",
+   "dob": "2009-02-27",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Santiago Castro",
+   "dob": "2004-09-18",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Valerio Cinti",
+   "dob": "2007-06-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Valerio Maccaroni",
+   "dob": "2008-06-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Edoardo Morucci",
+   "dob": "2007-01-12",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Lorenzo Paratici",
+   "dob": "2008-10-21",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_as-roma",
+   "sec": "FW",
+   "name": "Matías Soulé",
+   "dob": "2003-04-15",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "GK",
+   "name": "Marco Carnesecchi",
+   "dob": "2000-07-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "GK",
+   "name": "Piotr Pardel",
+   "dob": "2005-01-31",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "GK",
+   "name": "Thomas Pompei",
+   "dob": "2006-04-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "GK",
+   "name": "Mattia Sonzogni",
+   "dob": "2009-07-30",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Albert Navarro",
+   "dob": "2007-05-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Isak Hien",
+   "dob": "1999-01-13",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Isaac Isoa",
+   "dob": "2008-03-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Odilon Kossounou",
+   "dob": "2001-01-04",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Thomas Kristensen",
+   "dob": "2002-01-17",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Jacopo Mirra",
+   "dob": "2006-07-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Relja Obrić",
+   "dob": "2006-04-11",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Matteo Plaia",
+   "dob": "2006-03-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "DF",
+   "name": "Giorgio Scalvini",
+   "dob": "2003-12-11",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Lorenzo Bernasconi",
+   "dob": "2003-11-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Andrea Bonanomi",
+   "dob": "2006-01-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Éderson",
+   "dob": "1999-07-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Eljif Elmas",
+   "dob": "1999-09-24",
+   "nation": "North Macedonia",
+   "nat": "MKD"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Gianluca Gaetano",
+   "dob": "2000-05-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Javison Idele",
+   "dob": "2007-01-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Sergej Levak",
+   "dob": "2006-05-03",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Alberto Manzoni",
+   "dob": "2005-06-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Mario Pašalić",
+   "dob": "1995-02-09",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Digne Pounga",
+   "dob": "2006-05-15",
+   "nation": "Congo",
+   "nat": "COG"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Lazar Samardžić",
+   "dob": "2002-02-24",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Federico Steffanoni",
+   "dob": "2008-09-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "MF",
+   "name": "Nicola Zalewski",
+   "dob": "2002-01-23",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "FW",
+   "name": "Tommaso De Nipoti",
+   "dob": "2003-07-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "FW",
+   "name": "Nikola Krstović",
+   "dob": "2000-04-05",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "FW",
+   "name": "Jonathan Rowe",
+   "dob": "2003-04-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_atalanta-bc",
+   "sec": "FW",
+   "name": "Kamaldeen Sulemana",
+   "dob": "2002-02-15",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "GK",
+   "name": "Matteo Franceschelli",
+   "dob": "2008-08-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "GK",
+   "name": "Davide Franzini",
+   "dob": "2005-02-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "GK",
+   "name": "Giacomo Giacomone",
+   "dob": "2008-06-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "GK",
+   "name": "Ukko Happonen",
+   "dob": "2007-03-13",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "GK",
+   "name": "Massimo Pessina",
+   "dob": "2007-12-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Rahim Alhassane",
+   "dob": "2002-01-01",
+   "nation": "Niger",
+   "nat": "NIG"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Nicolò Casale",
+   "dob": "1998-02-14",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Matteo Darmian",
+   "dob": "1989-12-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Torbjørn Heggem",
+   "dob": "1999-01-12",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Eivind Helland",
+   "dob": "2005-04-25",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Emil Holm",
+   "dob": "2000-05-13",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Arthur Theate",
+   "dob": "2000-05-25",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Martin Vitík",
+   "dob": "2003-01-21",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "DF",
+   "name": "Nadir Zortea",
+   "dob": "1999-06-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Mikel Amondarain",
+   "dob": "2005-01-06",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Kwesi Badori",
+   "dob": "2008-01-01",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Oussama El Azzouzi",
+   "dob": "2001-05-29",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Lewis Ferguson",
+   "dob": "1999-08-24",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Marco Libra",
+   "dob": "2008-03-21",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Luca Lo Monaco",
+   "dob": "2008-07-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Nikola Moro",
+   "dob": "1998-03-12",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Jens Odgaard",
+   "dob": "1999-03-31",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "MF",
+   "name": "Tommaso Pobega",
+   "dob": "1999-07-15",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Nicolò Cambiaghi",
+   "dob": "2000-12-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Artem Dovbyk",
+   "dob": "1997-06-21",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Jay Enem",
+   "dob": "2003-03-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Samuel Mbangula",
+   "dob": "2004-01-16",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Orji Okwonkwo",
+   "dob": "1998-01-19",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_bologna-fc-1909",
+   "sec": "FW",
+   "name": "Roberto Piccoli",
+   "dob": "2001-01-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "GK",
+   "name": "Elia Caprile",
+   "dob": "2001-08-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "GK",
+   "name": "Alen Sherri",
+   "dob": "1997-12-15",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Giuseppe Aurelio",
+   "dob": "2000-03-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Riyad Idrissi",
+   "dob": "2005-06-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Raphael Kofler",
+   "dob": "2005-04-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Adam Obert",
+   "dob": "2002-08-23",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Márton Prettenhoffer",
+   "dob": "2008-03-10",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Juan Rodriguez",
+   "dob": "2005-05-30",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "DF",
+   "name": "Zé Pedro",
+   "dob": "1997-06-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Michel Adopo",
+   "dob": "2000-07-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Ademide Akarakiri",
+   "dob": "2008-09-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Riccardo Ciervo",
+   "dob": "2002-04-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Alessandro Deiola",
+   "dob": "1995-08-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Jacopo Fazzini",
+   "dob": "2003-03-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Roberto Gagliardini",
+   "dob": "1994-04-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Joseph Liteta",
+   "dob": "2006-02-22",
+   "nation": "Zambia",
+   "nat": "ZAM"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Daniel Maldini",
+   "dob": "2001-10-11",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Yanis Massolin",
+   "dob": "2002-09-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Alessandro Romano",
+   "dob": "2006-06-17",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Ivan Sulev",
+   "dob": "2006-09-11",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "MF",
+   "name": "Harry Winks",
+   "dob": "1996-02-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Alieu Fadera",
+   "dob": "2001-11-03",
+   "nation": "Gambia",
+   "nat": "GAM"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Nicola Grandu",
+   "dob": "2006-07-15",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Kevin Carlos",
+   "dob": "2001-04-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Paul Mendy",
+   "dob": "2007-01-13",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "M'Bala Nzola",
+   "dob": "1996-08-18",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Alessandro Sugamele",
+   "dob": "2007-02-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_cagliari-calcio",
+   "sec": "FW",
+   "name": "Yael Trepy",
+   "dob": "2006-05-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "GK",
+   "name": "Simone Calvani",
+   "dob": "2005-05-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "GK",
+   "name": "Rendijs Mihelsons",
+   "dob": "2008-04-23",
+   "nation": "Latvia",
+   "nat": "LVA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "GK",
+   "name": "Daniele Sommariva",
+   "dob": "1997-07-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "GK",
+   "name": "Franz Stolz",
+   "dob": "2001-02-14",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Mamedi Doucouré",
+   "dob": "2007-01-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Cody Drameh",
+   "dob": "2001-12-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Lukas Klisys",
+   "dob": "2007-01-04",
+   "nation": "Lithuania",
+   "nat": "LTU"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Alessandro Marcandalli",
+   "dob": "2002-10-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Mario Mitaj",
+   "dob": "2003-08-06",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Sebastian Otoa",
+   "dob": "2004-05-13",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Leo Østigård",
+   "dob": "1999-11-28",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "David Puczka",
+   "dob": "2005-01-26",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Johan Vásquez",
+   "dob": "1998-10-22",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "DF",
+   "name": "Marcelo Vaz",
+   "dob": "2007-07-31",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Alexsandro Amorim",
+   "dob": "2005-05-18",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Tommaso Baldanzi",
+   "dob": "2003-03-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Mikael Ellertsson",
+   "dob": "2002-03-11",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Morten Frendrup",
+   "dob": "2001-04-07",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Gaël Lafont",
+   "dob": "2006-06-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Ethan Meichtry",
+   "dob": "2005-07-08",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Djibril Sow",
+   "dob": "1997-02-06",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "MF",
+   "name": "Samuel Wiafe",
+   "dob": "2008-06-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Lorenzo Colombo",
+   "dob": "2002-03-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Daniel Fossati",
+   "dob": "2003-07-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Elias Havel",
+   "dob": "2003-04-16",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Joi Nuredini",
+   "dob": "2007-08-05",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Milutin Osmajić",
+   "dob": "1999-07-25",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Robinho Junior",
+   "dob": "2007-12-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Elia Spicuglia",
+   "dob": "2007-06-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Hamed Traorè",
+   "dob": "2000-02-16",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Lorenzo Venturino",
+   "dob": "2006-06-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_genoa-cfc",
+   "sec": "FW",
+   "name": "Vitinha",
+   "dob": "2000-03-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "GK",
+   "name": "Alessio Furlanetto",
+   "dob": "2002-02-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "GK",
+   "name": "Christos Mandas",
+   "dob": "2001-09-17",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "GK",
+   "name": "Edoardo Motta",
+   "dob": "2005-01-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "GK",
+   "name": "Davide Renzetti",
+   "dob": "2006-06-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Diogo Leite",
+   "dob": "1999-01-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Danilho Doekhi",
+   "dob": "1998-06-30",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Filipe",
+   "dob": "2005-06-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Romano Floriani",
+   "dob": "2003-01-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Luca Pellegrini",
+   "dob": "1999-03-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Oliver Provstgaard",
+   "dob": "2003-06-04",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Ricardo Bordon",
+   "dob": "2006-11-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "DF",
+   "name": "Josip Šutalo",
+   "dob": "2000-02-28",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Reda Belahyane",
+   "dob": "2004-06-01",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Bruno Galassi",
+   "dob": "2007-02-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Danilo Cataldi",
+   "dob": "1994-08-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Fisayo Dele-Bashiru",
+   "dob": "2001-02-06",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Leonardo Di Tommaso",
+   "dob": "2005-02-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Valerio Farcomeni",
+   "dob": "2006-01-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Davide Frattesi",
+   "dob": "1999-09-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "MF",
+   "name": "Adrian Przyborek",
+   "dob": "2007-01-01",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "FW",
+   "name": "Matteo Cancellieri",
+   "dob": "2002-02-12",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "FW",
+   "name": "Gustav Isaksen",
+   "dob": "2001-04-19",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "FW",
+   "name": "Tijjani Noslin",
+   "dob": "1999-07-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "FW",
+   "name": "Andrea Pinamonti",
+   "dob": "1999-05-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ss-lazio",
+   "sec": "FW",
+   "name": "Federico Serra",
+   "dob": "2006-01-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "GK",
+   "name": "Edoardo Corvi",
+   "dob": "2001-03-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "GK",
+   "name": "Giovanni Daffara",
+   "dob": "2004-12-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "GK",
+   "name": "Simone Ghidotti",
+   "dob": "2000-03-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "GK",
+   "name": "Alessandro Mazzocchi",
+   "dob": "2008-04-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Sascha Britschgi",
+   "dob": "2006-08-27",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Franco Carboni",
+   "dob": "2003-04-04",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Enrico Del Prato",
+   "dob": "1999-11-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Djibril Diallo",
+   "dob": "2009-03-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Dominik Drobnič",
+   "dob": "2007-04-05",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Abdoulaye N'Diaye",
+   "dob": "2002-04-10",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Karlo Pajsar",
+   "dob": "2008-03-07",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Mariano Troilo",
+   "dob": "2003-06-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "DF",
+   "name": "Emanuele Valeri",
+   "dob": "1998-12-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Benja Cremaschi",
+   "dob": "2005-03-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Giovanni Fabbian",
+   "dob": "2003-01-14",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Mandela Keita",
+   "dob": "2002-05-10",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Abdou-Salam Konate",
+   "dob": "2006-11-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Simone Lontani",
+   "dob": "2008-01-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Thomas Musella",
+   "dob": "2012-04-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Hans Nicolussi Caviglia",
+   "dob": "2000-06-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Christian Ordóñez",
+   "dob": "2004-07-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "MF",
+   "name": "Vincent Sierro",
+   "dob": "1995-10-08",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "Pontus Almqvist",
+   "dob": "1999-07-10",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "Thomas de Martis",
+   "dob": "2008-06-26",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "Ousmane Diallo",
+   "dob": "2007-06-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "Nesta Elphege",
+   "dob": "2001-01-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "Matija Frigan",
+   "dob": "2003-02-11",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "David Romero",
+   "dob": "2003-03-25",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_parma-calcio-1913",
+   "sec": "FW",
+   "name": "El Bilal Touré",
+   "dob": "2001-10-03",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "GK",
+   "name": "Franco Israel",
+   "dob": "2000-04-22",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "GK",
+   "name": "Lucas Perri",
+   "dob": "1997-12-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "GK",
+   "name": "Diego Mascardi",
+   "dob": "2006-09-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "GK",
+   "name": "Lapo Siviero",
+   "dob": "2006-11-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Rafik Belghali",
+   "dob": "2002-06-07",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Côme Bianay",
+   "dob": "2005-05-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Manuel Carrascosa",
+   "dob": "2008-08-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Eray Cömert",
+   "dob": "1998-02-04",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Pietro Comuzzo",
+   "dob": "2005-02-20",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Niccolò Fortini",
+   "dob": "2006-02-13",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Ardian Ismajli",
+   "dob": "1996-09-30",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Nathan Patterson",
+   "dob": "2001-10-16",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "DF",
+   "name": "Saúl Coco",
+   "dob": "1999-02-09",
+   "nation": "Equatorial Guinea",
+   "nat": "EQG"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Cesare Casadei",
+   "dob": "2003-01-10",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Daniel Bragança",
+   "dob": "1999-05-27",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Kian Fitz-Jim",
+   "dob": "2003-07-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Gvidas Gineitis",
+   "dob": "2004-04-15",
+   "nation": "Lithuania",
+   "nat": "LTU"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Emirhan İlkhan",
+   "dob": "2004-06-01",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "MF",
+   "name": "Gaetano Oristanio",
+   "dob": "2002-09-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Alessio Cacciamani",
+   "dob": "2007-06-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Zalán Kugyela",
+   "dob": "2007-07-20",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Sandro Kulenović",
+   "dob": "1999-12-04",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Andrea Luongo",
+   "dob": "2008-02-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Pietro Pellegri",
+   "dob": "2001-03-17",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_torino-fc",
+   "sec": "FW",
+   "name": "Giovanni Simeone",
+   "dob": "1995-07-05",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "GK",
+   "name": "Bartosz Mrozek",
+   "dob": "2000-02-23",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "James Abankwah",
+   "dob": "2004-01-16",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Nicoló Bertola",
+   "dob": "2003-03-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Enzo Ebosse",
+   "dob": "1999-03-11",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Christian Kabasele",
+   "dob": "1991-02-24",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Matteo Palma",
+   "dob": "2008-03-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Oumar Solet",
+   "dob": "2000-02-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "DF",
+   "name": "Alessandro Zanoli",
+   "dob": "2000-10-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Juan Arizala",
+   "dob": "2005-10-10",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Giorgi Chakvetadze",
+   "dob": "1999-08-29",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Jurgen Ekkelenkamp",
+   "dob": "2000-04-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Sandi Lovrič",
+   "dob": "1998-03-28",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Lennon Miller",
+   "dob": "2006-08-25",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Jakub Piotrowski",
+   "dob": "1997-10-04",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Unai Gómez",
+   "dob": "2003-05-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "MF",
+   "name": "Zarraga",
+   "dob": "1999-01-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "FW",
+   "name": "Vakoun Bayo",
+   "dob": "1997-01-10",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "FW",
+   "name": "Keinan Davis",
+   "dob": "1998-02-13",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "FW",
+   "name": "Idrissa Guèye",
+   "dob": "2006-09-16",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "FW",
+   "name": "Lazar Jovanović",
+   "dob": "2006-11-30",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_udinese-calcio",
+   "sec": "FW",
+   "name": "Giulio Vinciati",
+   "dob": "2007-08-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "GK",
+   "name": "Alexandru Borbei",
+   "dob": "2003-06-27",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "GK",
+   "name": "Wladimiro Falcone",
+   "dob": "1995-04-12",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "GK",
+   "name": "Christian Früchtl",
+   "dob": "2000-01-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "GK",
+   "name": "Christian Lupo",
+   "dob": "2009-05-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "GK",
+   "name": "Plamen Penev",
+   "dob": "2008-04-22",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Vernon Addo",
+   "dob": "2005-05-24",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Danilo Veiga",
+   "dob": "2002-09-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Ali Dembélé",
+   "dob": "2004-01-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Sebastian Esposito",
+   "dob": "2005-04-21",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Kialonda Gaspar",
+   "dob": "1997-09-27",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Gaby Jean",
+   "dob": "2000-02-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Corrie Ndaba",
+   "dob": "1999-12-25",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Elijah Scott",
+   "dob": "2006-02-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Jamil Siebert",
+   "dob": "2002-04-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Tiago Gabriel",
+   "dob": "2004-12-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "DF",
+   "name": "Marlon Ubani",
+   "dob": "2005-03-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Medon Berisha",
+   "dob": "2003-10-21",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Lassana Coulibaly",
+   "dob": "1996-04-10",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Sadik Fofana",
+   "dob": "2003-05-16",
+   "nation": "Togo",
+   "nat": "TOG"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Omri Gandelman",
+   "dob": "2000-05-16",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Olaf Gorter",
+   "dob": "2005-01-31",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Ivan Ilić",
+   "dob": "2001-03-17",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Mohamed Kaba",
+   "dob": "2001-10-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Niko Kovač",
+   "dob": "2005-04-08",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Youssef Maleh",
+   "dob": "1998-08-22",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Joël Monteiro",
+   "dob": "1999-08-05",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "MF",
+   "name": "Oumar Ngom",
+   "dob": "2004-03-09",
+   "nation": "Mauritania",
+   "nat": "MTN"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Amar Fatah",
+   "dob": "2004-02-19",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Willem Geubbels",
+   "dob": "2001-08-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Hjalte Lærke",
+   "dob": "2007-04-23",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Konan N'Dri",
+   "dob": "2000-10-27",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Paco Esteban",
+   "dob": "2006-05-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Santiago Pierotti",
+   "dob": "2001-04-03",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_us-lecce",
+   "sec": "FW",
+   "name": "Nikola Štulić",
+   "dob": "2001-09-08",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "GK",
+   "name": "Aro Murić",
+   "dob": "1998-11-07",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "GK",
+   "name": "Lorenzo Nyarko",
+   "dob": "2007-10-20",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "GK",
+   "name": "Alessandro Russo",
+   "dob": "2001-03-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "GK",
+   "name": "Stefano Turati",
+   "dob": "2001-09-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Fali Candé",
+   "dob": "1998-01-24",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Josh Doig",
+   "dob": "2002-05-18",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Jay Idzes",
+   "dob": "2000-06-02",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Fedde Leysen",
+   "dob": "2003-07-09",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Cas Odenthal",
+   "dob": "2000-09-26",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Yeferson Paz",
+   "dob": "2002-06-13",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Edoardo Pieragnolo",
+   "dob": "2003-01-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Rafa Obrador",
+   "dob": "2004-02-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Ignace Van Der Brempt",
+   "dob": "2002-04-01",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Giorgio Vezzosi",
+   "dob": "2007-01-14",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "DF",
+   "name": "Sebastian Walukiewicz",
+   "dob": "2000-04-05",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Vasilije Adžić",
+   "dob": "2006-05-12",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Jeffrey Baffoh",
+   "dob": "2009-04-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Darryl Bakola",
+   "dob": "2007-11-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Daniel Boloca",
+   "dob": "1998-12-22",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Simone Cinquegrano",
+   "dob": "2004-06-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Christian Frangella",
+   "dob": "2006-11-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Andrea Ghion",
+   "dob": "2000-02-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Ismaël Koné",
+   "dob": "2002-06-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Luca Lipani",
+   "dob": "2005-05-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Nemanja Matić",
+   "dob": "1988-08-01",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Ibrahim Sulemana",
+   "dob": "2003-05-22",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "MF",
+   "name": "Cristian Volpato",
+   "dob": "2003-11-15",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Kieron Bowie",
+   "dob": "2002-09-21",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Benjamín Domínguez",
+   "dob": "2003-09-19",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Sebastiano Esposito",
+   "dob": "2002-07-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Gabriel Kulla",
+   "dob": "2008-02-20",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Nicholas Pierini",
+   "dob": "1998-08-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_us-sassuolo-calcio",
+   "sec": "FW",
+   "name": "Laurs Skjellerup",
+   "dob": "2002-08-12",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "GK",
+   "name": "Matteo Grandi",
+   "dob": "1992-10-12",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "GK",
+   "name": "Lorenzo Montipò",
+   "dob": "1996-02-20",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "GK",
+   "name": "Filippo Neri",
+   "dob": "2002-12-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "GK",
+   "name": "Alessio Pozzi",
+   "dob": "2000-12-14",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "GK",
+   "name": "Filip Stanković",
+   "dob": "2002-02-25",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Ale Gomes",
+   "dob": "2008-02-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Armel Bella-Kotchap",
+   "dob": "2001-12-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Bartol Franjić",
+   "dob": "2000-01-14",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Antoine Hainaut",
+   "dob": "2002-02-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Redouane Halhal",
+   "dob": "2003-03-05",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Pasquale Mazzocchi",
+   "dob": "1995-07-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Rufai Mohammed",
+   "dob": "2006-03-15",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Matías Moreno",
+   "dob": "2003-09-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Richie Sagrado",
+   "dob": "2004-01-30",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Joël Schingtienne",
+   "dob": "2002-08-14",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Marin Šverko",
+   "dob": "1998-02-04",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "DF",
+   "name": "Thierry Correia",
+   "dob": "1999-03-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Toma Bašić",
+   "dob": "1996-11-25",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Lorenzo Berardi",
+   "dob": "2006-04-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Gianluca Busio",
+   "dob": "2002-05-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Matteo Dagasso",
+   "dob": "2004-04-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Þórir Jóhann Helgason",
+   "dob": "2000-09-28",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Kike Pérez",
+   "dob": "1997-02-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Lamine Fanne",
+   "dob": "2004-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "MF",
+   "name": "Simone Panada",
+   "dob": "2002-06-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Akor Adams",
+   "dob": "2000-01-29",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Andrea Adorante",
+   "dob": "2000-02-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Lion Lauberbach",
+   "dob": "1998-02-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Kornel Lisman",
+   "dob": "2006-02-20",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Albion Rrahmani",
+   "dob": "2000-08-31",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Toni Fernández",
+   "dob": "2008-07-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "Mohamed Touré",
+   "dob": "2006-12-31",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_venezia-fc",
+   "sec": "FW",
+   "name": "John Yeboah",
+   "dob": "2000-06-23",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "GK",
+   "name": "Aljaž Strajnar",
+   "dob": "2007-08-16",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "GK",
+   "name": "Demba Thiam",
+   "dob": "1998-03-05",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "GK",
+   "name": "Noel Törnqvist",
+   "dob": "2002-02-01",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Valentin Antov",
+   "dob": "2000-11-09",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Adam Bakoune",
+   "dob": "2006-02-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Samuele Birindelli",
+   "dob": "1999-07-19",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Andrea Carboni",
+   "dob": "2001-02-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Saba Goglichidze",
+   "dob": "2004-06-25",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Eddy Kouadio",
+   "dob": "2006-05-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Lorenzo Lucchesi",
+   "dob": "2003-05-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Yvan Maye",
+   "dob": "2006-03-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Ricardo Mangas",
+   "dob": "1998-03-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "DF",
+   "name": "Jan Ziółkowski",
+   "dob": "2005-06-05",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Ebenezer Akinsanmiro",
+   "dob": "2004-11-25",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Nicolò Ballabio",
+   "dob": "2008-03-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Patrick Ciurria",
+   "dob": "1995-02-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Leonardo Colombo",
+   "dob": "2005-06-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Andrea Colpani",
+   "dob": "1999-05-11",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Manga Foe-Ondoa",
+   "dob": "2005-12-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Michael Folorunsho",
+   "dob": "1998-02-07",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "MF",
+   "name": "Idrissa Touré",
+   "dob": "1998-04-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Patrick Cutrone",
+   "dob": "1998-01-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Dany Mota",
+   "dob": "1998-05-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Omari Forson",
+   "dob": "2004-07-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Gustavo Varela",
+   "dob": "2005-01-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Kevin Martins",
+   "dob": "2005-01-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Mathis Mout",
+   "dob": "2007-08-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Jay Robinson",
+   "dob": "2007-03-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_ac-monza",
+   "sec": "FW",
+   "name": "Exequiel Zeballos",
+   "dob": "2002-04-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "GK",
+   "name": "Oliver Christensen",
+   "dob": "1999-03-22",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Arnis Ademi",
+   "dob": "2007-01-02",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Álex Jiménez",
+   "dob": "2005-05-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Dennis Beldenti",
+   "dob": "2010-05-18",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Robert-Daniel Corduneanu",
+   "dob": "2009-02-27",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Dodô",
+   "dob": "1998-11-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Radu Drăgușin",
+   "dob": "2002-02-03",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Fabiano Parisi",
+   "dob": "2000-11-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Luca Ranieri",
+   "dob": "1999-04-23",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Niccolo Turnone",
+   "dob": "2007-10-29",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Víctor Valdepeñas",
+   "dob": "2006-10-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "DF",
+   "name": "Viery",
+   "dob": "2005-01-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Arthur Atta",
+   "dob": "2003-01-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Marco Brescianini",
+   "dob": "2000-01-20",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Salvatore Cianciulli",
+   "dob": "2008-08-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Nicolò Fagioli",
+   "dob": "2001-02-12",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Christ Inao Oulaï",
+   "dob": "2006-04-06",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "João Mário",
+   "dob": "2000-01-03",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Franco Mastantuono",
+   "dob": "2007-08-14",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Cher Ndour",
+   "dob": "2004-07-27",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "MF",
+   "name": "Antonio Pirrò",
+   "dob": "2008-01-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Beto",
+   "dob": "1998-01-31",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Federico Croci",
+   "dob": "2010-07-01",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Wilfried Gnonto",
+   "dob": "2003-11-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Sulayman Jallow",
+   "dob": "2007-05-04",
+   "nation": "Gambia",
+   "nat": "GAM"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Brando Mazzeo",
+   "dob": "2007-10-04",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Alieu Njie",
+   "dob": "2005-05-14",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Pedro Gonçalves",
+   "dob": "1998-06-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Mateo Pellegrino",
+   "dob": "2001-10-22",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_acf-fiorentina",
+   "sec": "FW",
+   "name": "Riccardo Spaggiari",
+   "dob": "2005-01-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  }
+ ]
+}

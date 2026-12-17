@@ -1,0 +1,3389 @@
+{
+ "_meta": {
+  "src": "worldfootball.net (Primeira Liga Squad 2026/27, co123)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_pt.json",
+  "gerado_por": "tools/audit/gen_pt_fixes.mjs",
+  "nota": "removals = fora dos12 elencos atuais (vínculo FIFA22 2021/22 falso); moves = no fonte PT mas em outro clube no mundo; keep = confirmado no elenco atual; adds = atuais ausentes do mundo (OA modelo-wf26 na build). id/pos/OVR de existentes preservados.",
+  "league": "por"
+ },
+ "removals": [
+  "p176630",
+  "p239657",
+  "p233329",
+  "p223818",
+  "p248004",
+  "p215496",
+  "p224891",
+  "p242087",
+  "p213801",
+  "p251486",
+  "p233585",
+  "p229556",
+  "p211461",
+  "p230601",
+  "p239922",
+  "p262744",
+  "p237380",
+  "p229473",
+  "p193107",
+  "p231545",
+  "p217235",
+  "p225106",
+  "p262429",
+  "p234164",
+  "p216580",
+  "p223495",
+  "p246866",
+  "p264308",
+  "p237670",
+  "p243401",
+  "p194956",
+  "p225456",
+  "p263791",
+  "p243918",
+  "p262932",
+  "p263072",
+  "p229501",
+  "p262439",
+  "p236255",
+  "p196881",
+  "p220429",
+  "p262438",
+  "p262435",
+  "p233840",
+  "p251994",
+  "p209695",
+  "p263947",
+  "p229889",
+  "p213746",
+  "p230027",
+  "p242448",
+  "p264280",
+  "p235486",
+  "p235225",
+  "p258885",
+  "p252095",
+  "p264268",
+  "p264288",
+  "p224921",
+  "p204401",
+  "p239950",
+  "p192156",
+  "p247258",
+  "p246070",
+  "p255371",
+  "p226877",
+  "p236673",
+  "p256852",
+  "p241696",
+  "p243270",
+  "p243650",
+  "p201095",
+  "p198513",
+  "p210897",
+  "p173521",
+  "p238857",
+  "p198031",
+  "p214047",
+  "p256958",
+  "p210411",
+  "p193165",
+  "p234826",
+  "p256612",
+  "p238896",
+  "p244960",
+  "p222461",
+  "p232099",
+  "p262417",
+  "p234379",
+  "p246388",
+  "p244006",
+  "p252150",
+  "p204731",
+  "p262413",
+  "p228782",
+  "p228650",
+  "p226278",
+  "p252038",
+  "p231868",
+  "p183518",
+  "p237435",
+  "p242406",
+  "p248811",
+  "p262412",
+  "p262414",
+  "p251449",
+  "p263673",
+  "p18115",
+  "p226151",
+  "p241829",
+  "p235634",
+  "p229890",
+  "p236303",
+  "p255471",
+  "p232090",
+  "p235210",
+  "p237198",
+  "p225696",
+  "p251445",
+  "p263991",
+  "p234935",
+  "p251450",
+  "p220693",
+  "p251503",
+  "p213646",
+  "p239872",
+  "p236505",
+  "p235002",
+  "p247180",
+  "p211014",
+  "p184606",
+  "p252139",
+  "p234635",
+  "p258596",
+  "p226706",
+  "p234627",
+  "p200984",
+  "p246093",
+  "p236630",
+  "p257265",
+  "p251504",
+  "p211990",
+  "p213951",
+  "p192366",
+  "p172871",
+  "p235688",
+  "p210035",
+  "p194022",
+  "p197965",
+  "p212814",
+  "p260952",
+  "p222716",
+  "p216547",
+  "p193408",
+  "p240702",
+  "p222028",
+  "p234568",
+  "p211147",
+  "p208104",
+  "p241976",
+  "p210679",
+  "p246098",
+  "p221540",
+  "p217546",
+  "p259075",
+  "p252308",
+  "p226370",
+  "p184133",
+  "p243686",
+  "p239482",
+  "p203038",
+  "p213516",
+  "p239250",
+  "p224394",
+  "p235970",
+  "p251616",
+  "p210385",
+  "p178086",
+  "p197655",
+  "p205705",
+  "p204341",
+  "p230625",
+  "p229391",
+  "p243576",
+  "p212213",
+  "p227890",
+  "p240950",
+  "p216531",
+  "p257073",
+  "p198950",
+  "p257179",
+  "p244778",
+  "p235172",
+  "p252143",
+  "p219754",
+  "p257827",
+  "p242359",
+  "p235662",
+  "p218936",
+  "p230147",
+  "p239641",
+  "p199626",
+  "p247729",
+  "p257194",
+  "p225363",
+  "p228761",
+  "p252830",
+  "p212474",
+  "p209984",
+  "p189530",
+  "p252577"
+ ],
+ "moves": [
+  {
+   "id": "p189881",
+   "club": "cl_fc-porto"
+  },
+  {
+   "id": "p262473",
+   "club": "cl_sport-lisboa-e-benfica"
+  },
+  {
+   "id": "p229188",
+   "club": "cl_sport-lisboa-e-benfica"
+  },
+  {
+   "id": "p264191",
+   "club": "cl_sporting-clube-de-braga"
+  },
+  {
+   "id": "p243169",
+   "club": "cl_gd-estoril-praia"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p236046",
+   "club": "cl_fc-famalicao"
+  },
+  {
+   "id": "p216320",
+   "club": "cl_fc-porto"
+  },
+  {
+   "id": "p251528",
+   "club": "cl_fc-porto"
+  },
+  {
+   "id": "p231913",
+   "club": "cl_sport-lisboa-e-benfica"
+  },
+  {
+   "id": "p244377",
+   "club": "cl_vitoria-guimaraes"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_fc-porto",
+   "sec": "GK",
+   "name": "Cláudio Ramos",
+   "dob": "1991-11-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "GK",
+   "name": "Diogo Costa",
+   "dob": "1999-09-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "GK",
+   "name": "João Afonso",
+   "dob": "2007-04-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "GK",
+   "name": "João Costa",
+   "dob": "1996-02-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Alberto Costa",
+   "dob": "2003-09-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Jan Bednarek",
+   "dob": "1996-04-12",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Francisco Moura",
+   "dob": "1999-08-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "João Souza",
+   "dob": "2006-06-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Jakub Kiwior",
+   "dob": "2000-02-15",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Luís Gomes",
+   "dob": "2005-04-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Martim Fernandes",
+   "dob": "2006-01-18",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Nehuén Pérez",
+   "dob": "2000-06-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "DF",
+   "name": "Dominik Prpić",
+   "dob": "2004-05-19",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "André Oliveira",
+   "dob": "2005-10-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Victor Froholdt",
+   "dob": "2006-02-25",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Gabri Veiga",
+   "dob": "2002-05-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Gabriel Mec",
+   "dob": "2008-04-11",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "In-beom Hwang",
+   "dob": "1996-09-20",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "João Teixeira",
+   "dob": "2006-04-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Mateus Mide",
+   "dob": "2008-05-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Pablo Rosario",
+   "dob": "1997-01-07",
+   "nation": "Dominican Republic",
+   "nat": "DOM"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Tiago Silva",
+   "dob": "2007-07-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Alan Varela",
+   "dob": "2001-07-04",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "MF",
+   "name": "Vasco Sousa",
+   "dob": "2003-04-03",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "André Miranda",
+   "dob": "2007-09-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "André Silva",
+   "dob": "1995-11-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Borja Sainz",
+   "dob": "2001-02-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Duarte Cunha",
+   "dob": "2008-01-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Eduardo Ferreira",
+   "dob": "2008-05-07",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Santiago Giménez",
+   "dob": "2001-04-18",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Pepê",
+   "dob": "1997-02-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Oskar Pietuszewski",
+   "dob": "2008-05-20",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "Samu Aghehowa",
+   "dob": "2004-05-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-porto",
+   "sec": "FW",
+   "name": "William Gomes",
+   "dob": "2006-03-15",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "GK",
+   "name": "Diogo Ferreira",
+   "dob": "2007-02-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "GK",
+   "name": "Samuel Soares",
+   "dob": "2002-06-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "GK",
+   "name": "Anatoliy Trubin",
+   "dob": "2001-08-01",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "GK",
+   "name": "Arnas Voitinovičius",
+   "dob": "2006-08-30",
+   "nation": "Lithuania",
+   "nat": "LTU"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Alexander Bah",
+   "dob": "1997-12-09",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Alessandro Circati",
+   "dob": "2003-10-10",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Samuel Dahl",
+   "dob": "2003-03-04",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Daniel Banjaqui",
+   "dob": "2008-03-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Gabriel Índio",
+   "dob": "2008-07-26",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "João Fonseca",
+   "dob": "2006-08-31",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "José Neto",
+   "dob": "2008-04-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Clément Lenglet",
+   "dob": "1995-06-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Rui Silva",
+   "dob": "2007-03-18",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "DF",
+   "name": "Tomás Araújo",
+   "dob": "2002-05-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Leandro Barreiro",
+   "dob": "2000-01-03",
+   "nation": "Luxembourg",
+   "nat": "LUX"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Enzo Barrenechea",
+   "dob": "2001-05-22",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Claudio Echeverri",
+   "dob": "2006-01-02",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Gonçalo Moreira",
+   "dob": "2006-01-03",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "João Palhinha",
+   "dob": "1995-07-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Manu Silva",
+   "dob": "2001-06-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Miguel Figueiredo",
+   "dob": "2008-08-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Georgiy Sudakov",
+   "dob": "2002-09-01",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "MF",
+   "name": "Tiago Freitas",
+   "dob": "2006-08-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Anísio Cabral",
+   "dob": "2008-02-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Jhon Durán",
+   "dob": "2003-12-13",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Jakub Kamiński",
+   "dob": "2002-06-05",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Dodi Lukébakio",
+   "dob": "1997-09-24",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Gianluca Prestianni",
+   "dob": "2006-01-31",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Rafa Silva",
+   "dob": "1993-05-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sport-lisboa-e-benfica",
+   "sec": "FW",
+   "name": "Andreas Schjelderup",
+   "dob": "2004-06-01",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "GK",
+   "name": "Diego Callai",
+   "dob": "2004-07-18",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "GK",
+   "name": "Francisco Silva",
+   "dob": "2005-11-20",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "GK",
+   "name": "Kaique",
+   "dob": "2003-04-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "GK",
+   "name": "Rui Silva",
+   "dob": "1994-02-07",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Maxi Araújo",
+   "dob": "2000-02-15",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Ibrahima Ba",
+   "dob": "2005-05-26",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Zeno Debast",
+   "dob": "2003-10-24",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Eduardo Quaresma",
+   "dob": "2002-03-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Gonçalo Inácio",
+   "dob": "2001-08-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Iván Fresneda",
+   "dob": "2004-09-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Lucas Taibo",
+   "dob": "2006-03-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Nuno Santos",
+   "dob": "1995-02-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Salvador Blopa",
+   "dob": "2007-06-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Georgios Vagiannidis",
+   "dob": "2001-09-12",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "DF",
+   "name": "Moncef Zekri",
+   "dob": "2008-09-20",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Sotirios Alexandropoulos",
+   "dob": "2001-11-26",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Silas Andersen",
+   "dob": "2004-06-13",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Issa Doumbia",
+   "dob": "2003-10-16",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Eduardo Felicíssimo",
+   "dob": "2007-01-08",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Flávio Gonçalves",
+   "dob": "2007-05-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "João Simões",
+   "dob": "2007-01-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Pedro Lima",
+   "dob": "2003-03-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Rodrigo Dias",
+   "dob": "2005-07-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Samuel Justo",
+   "dob": "2004-04-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Sergi Altimira",
+   "dob": "2001-08-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Mateo Tanlongo",
+   "dob": "2003-08-12",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "MF",
+   "name": "Rodrigo Zalazar",
+   "dob": "1999-08-12",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Geny Catamo",
+   "dob": "2001-01-26",
+   "nation": "Mozambique",
+   "nat": "MOZ"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Jesse Derry",
+   "dob": "2007-06-30",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Fotis Ioannidis",
+   "dob": "2000-01-10",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Nestory Irankunda",
+   "dob": "2006-02-09",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Luis Guilherme",
+   "dob": "2006-02-09",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Mauro Couto",
+   "dob": "2005-11-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Paulo Cardoso",
+   "dob": "2006-07-03",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Rafael Nel",
+   "dob": "2005-04-03",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Rodrigo Rodrigues",
+   "dob": "2007-12-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-portugal",
+   "sec": "FW",
+   "name": "Luis Suárez",
+   "dob": "1997-12-02",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "GK",
+   "name": "Cristian",
+   "dob": "2002-02-25",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "GK",
+   "name": "Lucas França",
+   "dob": "1996-01-19",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "GK",
+   "name": "Neneca",
+   "dob": "2003-08-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "GK",
+   "name": "Tomé Sousa",
+   "dob": "2006-12-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Edgar Antunes",
+   "dob": "2007-01-11",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Emanuel Moreira",
+   "dob": "2003-03-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Guilherme Romão",
+   "dob": "1997-10-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Henrique Silva",
+   "dob": "2005-10-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Kamika",
+   "dob": "2004-06-04",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Lucas Soares",
+   "dob": "1998-05-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "MT",
+   "dob": "2001-03-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Pedro Pacheco",
+   "dob": "1997-01-27",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Rodrigo Dias",
+   "dob": "2006-04-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Rodrigo Mendes",
+   "dob": "2005-04-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "DF",
+   "name": "Ythallo",
+   "dob": "2004-07-22",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Afonso Duarte",
+   "dob": "2005-09-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Dani Borges",
+   "dob": "2003-04-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Djé",
+   "dob": "2003-06-02",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Seydou Fofana",
+   "dob": "2007-09-08",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Fredy",
+   "dob": "2006-05-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "João Vasconcelos",
+   "dob": "2005-02-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Pedro Ferreira",
+   "dob": "1998-01-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Pedro Jesus",
+   "dob": "2003-04-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Tiago Ribeiro",
+   "dob": "2002-03-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "MF",
+   "name": "Vitinho",
+   "dob": "2004-02-18",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Brenner",
+   "dob": "2002-01-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Fernando",
+   "dob": "2005-04-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Gonçalo Paciência",
+   "dob": "1994-08-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Léo Jacó",
+   "dob": "2005-04-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Sorriso",
+   "dob": "2006-04-15",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Tiago Duarte",
+   "dob": "2004-05-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Vinícius Lopes",
+   "dob": "1999-05-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cd-santa-clara",
+   "sec": "FW",
+   "name": "Welinton Torrão",
+   "dob": "1999-06-30",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "GK",
+   "name": "Ignacio De Arruabarrena",
+   "dob": "1997-01-16",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "GK",
+   "name": "Martim Duarte",
+   "dob": "2003-01-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "GK",
+   "name": "Jakub Vinarčík",
+   "dob": "2005-07-11",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Diogo Monteiro",
+   "dob": "2005-01-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Ferro",
+   "dob": "2008-11-02",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Javi Sánchez",
+   "dob": "1997-03-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "José Fontán",
+   "dob": "2000-02-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Orest Lebedenko",
+   "dob": "1998-09-23",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Mario Climent",
+   "dob": "2002-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Boris Popović",
+   "dob": "2000-02-26",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Leo Shahar",
+   "dob": "2007-03-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "DF",
+   "name": "Tiago Esgaio",
+   "dob": "1995-08-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Taichi Fukui",
+   "dob": "2004-07-15",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Hyun-ju Lee",
+   "dob": "2003-02-07",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Mateo Flores",
+   "dob": "2004-04-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Pablo Gozálbez",
+   "dob": "2001-04-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Pedro Santos",
+   "dob": "2000-10-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Rachid Gomes",
+   "dob": "2008-05-11",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "MF",
+   "name": "Espen van Ee",
+   "dob": "2003-07-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Naïs Djouahra",
+   "dob": "1999-11-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Francisco Costa",
+   "dob": "2008-08-04",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Iván Barbero",
+   "dob": "1998-08-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Brian Mansilla",
+   "dob": "2002-05-14",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Fally Mayulu",
+   "dob": "2002-07-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Miguel Puche",
+   "dob": "2001-04-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Dylan Nandin",
+   "dob": "2002-02-28",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Si-hoo Park",
+   "dob": "2007-08-18",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Gabriel Rukavina",
+   "dob": "2004-01-16",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-arouca",
+   "sec": "FW",
+   "name": "Alfonso Trezza",
+   "dob": "1999-06-22",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "GK",
+   "name": "Bernardo",
+   "dob": "2002-07-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "GK",
+   "name": "João Carvalho",
+   "dob": "2004-04-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "GK",
+   "name": "Romário Cunha",
+   "dob": "2008-03-21",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "GK",
+   "name": "Tiago Sá",
+   "dob": "1995-01-11",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Bright Arrey-Mbi",
+   "dob": "2003-03-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Adrian Bajrami",
+   "dob": "2002-04-05",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Adrian Barišić",
+   "dob": "2001-07-19",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Diogo Lobo",
+   "dob": "2006-11-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Diogo Travassos",
+   "dob": "2004-03-31",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Sikou Niakaté",
+   "dob": "1999-07-10",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Sergio Barcia",
+   "dob": "2000-12-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "DF",
+   "name": "Victor Gómez",
+   "dob": "2000-04-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Diego Rodrigues",
+   "dob": "2005-05-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Mario Dorgeles",
+   "dob": "2004-08-07",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Gorby",
+   "dob": "2002-07-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Denis Huseinbašić",
+   "dob": "2001-07-03",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "João Moutinho",
+   "dob": "1986-09-08",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "João Trovisco",
+   "dob": "2007-10-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Demir Tıknaz",
+   "dob": "2004-08-17",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Tomy Marqués",
+   "dob": "2006-10-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "MF",
+   "name": "Vitor Carvalho",
+   "dob": "1997-05-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Flinto Costa",
+   "dob": "2007-03-09",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Fran Navarro",
+   "dob": "1998-02-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Gabri Martínez",
+   "dob": "2003-01-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Gabriel Silva",
+   "dob": "2002-03-22",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "João Aragão",
+   "dob": "2008-03-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Jovan Milošević",
+   "dob": "2005-07-31",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Pau Víctor",
+   "dob": "2001-11-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Ricardo Horta",
+   "dob": "1994-09-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Rúben Furtado",
+   "dob": "2005-12-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sporting-clube-de-braga",
+   "sec": "FW",
+   "name": "Jonas Wind",
+   "dob": "1999-02-07",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "GK",
+   "name": "Lucão",
+   "dob": "2001-02-26",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "GK",
+   "name": "André Picornell",
+   "dob": "2004-04-03",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "GK",
+   "name": "Samuel Portugal",
+   "dob": "1994-03-29",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "GK",
+   "name": "Tiago Ferreira",
+   "dob": "2009-01-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Antonio Espigares",
+   "dob": "2004-09-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Jonathan Buatu",
+   "dob": "1993-09-27",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "David Moreira",
+   "dob": "2004-04-18",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Marvin Elimbi",
+   "dob": "2003-02-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Malick Gning",
+   "dob": "2007-01-27",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "José Silva",
+   "dob": "2005-08-20",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Manu Teixeira",
+   "dob": "2007-04-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Ricardo Esgaio",
+   "dob": "1993-05-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Arthur Tchaptchet",
+   "dob": "2006-05-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "DF",
+   "name": "Weverson",
+   "dob": "2000-07-05",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Mohamed Bamba",
+   "dob": "2004-10-08",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Diogo Prioste",
+   "dob": "2004-03-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Martín Fernández",
+   "dob": "2003-06-23",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Gil Martins",
+   "dob": "2006-05-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Gonçalo Maia",
+   "dob": "2005-11-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Gui Beleza",
+   "dob": "2006-12-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Andreas Lausen",
+   "dob": "2002-10-15",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Santi García",
+   "dob": "2001-08-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "MF",
+   "name": "Zé Carlos",
+   "dob": "2001-10-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Sergio Bermejo",
+   "dob": "1997-08-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Guilherme Henrique",
+   "dob": "2006-02-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Héctor Hernández",
+   "dob": "1995-09-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Joelson Fernandes",
+   "dob": "2003-02-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Mohamed Kaba",
+   "dob": "2002-09-07",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Agustín Moreira",
+   "dob": "2001-05-28",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Murilo",
+   "dob": "1994-10-31",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Bassco Soyer",
+   "dob": "2006-10-17",
+   "nation": "Peru",
+   "nat": "PER"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Tidjany Touré",
+   "dob": "2002-07-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gil-vicente-fc",
+   "sec": "FW",
+   "name": "Walace França",
+   "dob": "2005-08-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "GK",
+   "name": "Lazar Carević",
+   "dob": "1999-03-16",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "GK",
+   "name": "Gabriel Cabral",
+   "dob": "2003-04-19",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Garcia",
+   "dob": "2002-01-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Matheus Mattara",
+   "dob": "2006-09-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Leny Meyer",
+   "dob": "2004-07-01",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Pedro Bondo",
+   "dob": "2004-11-16",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Léo Realpe",
+   "dob": "2001-02-26",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Rodrigo Pinheiro",
+   "dob": "2002-08-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Vojin Serafimović",
+   "dob": "2005-10-14",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Finn van Breemen",
+   "dob": "2003-02-25",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "DF",
+   "name": "Víctor Rofino",
+   "dob": "2002-07-28",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Mathis Jangéal",
+   "dob": "2008-06-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Marcos Peña",
+   "dob": "2005-01-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Mathias De Amorim",
+   "dob": "2004-12-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Paulo Moreira",
+   "dob": "2000-02-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Tamás Szűcs",
+   "dob": "2005-01-16",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "MF",
+   "name": "Tom van de Looi",
+   "dob": "1999-07-02",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Umar Abubakar",
+   "dob": "2006-02-15",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Roméo Beney",
+   "dob": "2005-01-19",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Gil Dias",
+   "dob": "1996-09-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Gustavo Ferreira",
+   "dob": "2007-05-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Juvenal Correia",
+   "dob": "2007-01-17",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Georgios Koutsias",
+   "dob": "2004-02-08",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Óscar Aranda",
+   "dob": "2002-04-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Pedro Santos",
+   "dob": "2003-02-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Patricio Salas",
+   "dob": "2004-02-17",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_fc-famalicao",
+   "sec": "FW",
+   "name": "Sorriso",
+   "dob": "2001-02-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "GK",
+   "name": "André Ferreira",
+   "dob": "1996-05-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "GK",
+   "name": "Aranha",
+   "dob": "2005-02-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "GK",
+   "name": "Francisco Barbosa",
+   "dob": "2007-11-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Álvaro Martínez",
+   "dob": "2002-05-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Dinis Pinto",
+   "dob": "2000-08-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Gilberto Batista",
+   "dob": "2003-12-29",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Janderson",
+   "dob": "2005-08-31",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Kevyn Monteiro",
+   "dob": "2005-09-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Kiko",
+   "dob": "2002-04-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Leandro Santos",
+   "dob": "2005-09-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Maracás",
+   "dob": "1994-04-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "DF",
+   "name": "Pedro Jesus",
+   "dob": "2007-12-25",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Afonso Assis",
+   "dob": "2006-07-15",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Jimi Gower",
+   "dob": "2004-10-01",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Guilherme Liberato",
+   "dob": "2001-06-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "João Veloso",
+   "dob": "2005-06-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Nile John",
+   "dob": "2003-03-06",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Manuel Mendonça",
+   "dob": "2005-03-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Miguel Silva",
+   "dob": "2007-12-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Rafael da Silva",
+   "dob": "2006-03-16",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Rodri Alonso",
+   "dob": "2003-01-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Chipyoka Songa",
+   "dob": "2004-09-24",
+   "nation": "Zambia",
+   "nat": "ZAM"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "MF",
+   "name": "Mateja Stjepanović",
+   "dob": "2004-02-20",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Afonso Vieira",
+   "dob": "2007-01-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Dante",
+   "dob": "2008-04-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Kiko Bondoso",
+   "dob": "1995-11-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Landerson",
+   "dob": "2006-12-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Michael Gonzalez",
+   "dob": "2005-03-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Koby Mottoh",
+   "dob": "2006-08-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Alexandre Parsemain",
+   "dob": "2003-05-27",
+   "nation": "Martinique",
+   "nat": "MTQ"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Rodrigo Soares",
+   "dob": "2007-02-08",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Tiago Andrade",
+   "dob": "2005-10-21",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Leonardo Vonić",
+   "dob": "2003-07-10",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_moreirense-fc",
+   "sec": "FW",
+   "name": "Yan Maranhão",
+   "dob": "2002-09-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "GK",
+   "name": "Juan Castillo",
+   "dob": "2003-01-13",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "GK",
+   "name": "Charles",
+   "dob": "1994-02-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "GK",
+   "name": "Gui",
+   "dob": "2006-05-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "GK",
+   "name": "Lucas Furtado",
+   "dob": "2005-03-09",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "GK",
+   "name": "Oliwier Zych",
+   "dob": "2004-06-28",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Francisco Dias",
+   "dob": "2002-10-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "João Mendes",
+   "dob": "2000-04-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Mohammed Kebdani",
+   "dob": "2006-05-13",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Maga",
+   "dob": "2002-11-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Yeimar Mosquera",
+   "dob": "2005-02-06",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Óscar Rivas",
+   "dob": "2000-03-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Ahmed Sidibé",
+   "dob": "2002-02-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Tony Strata",
+   "dob": "2004-09-07",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Thiago Balieiro",
+   "dob": "2003-02-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "DF",
+   "name": "Tomás Rodrigues",
+   "dob": "2008-09-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Alanzinho",
+   "dob": "2000-03-08",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Beni Mukendi",
+   "dob": "2002-05-21",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Lohann Doucet",
+   "dob": "2002-09-14",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Gonçalo Nogueira",
+   "dob": "2003-12-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Marco Cruz",
+   "dob": "2004-02-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Miguel Nogueira",
+   "dob": "2005-02-27",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Matija Mitrović",
+   "dob": "2004-12-12",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Ricardo Rocha",
+   "dob": "2003-09-07",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Samu",
+   "dob": "1996-04-21",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Santiago Silva",
+   "dob": "2008-05-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "MF",
+   "name": "Zeega",
+   "dob": "2008-11-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Victor Andersson",
+   "dob": "2004-10-22",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Oumar Camara",
+   "dob": "2007-05-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Fabio Blanco",
+   "dob": "2004-02-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Gustavo Silva",
+   "dob": "1999-06-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Arnel Jakupović",
+   "dob": "1998-05-29",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Alioune Ndoye",
+   "dob": "2001-10-05",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Ejike Opara",
+   "dob": "2005-07-05",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Patrick Ouotro",
+   "dob": "2005-09-13",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Rodrigo Macedo",
+   "dob": "2003-07-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vitoria-guimaraes",
+   "sec": "FW",
+   "name": "Telmo Arcanjo",
+   "dob": "2001-06-21",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "GK",
+   "name": "Alfonso Pastor",
+   "dob": "2000-10-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "GK",
+   "name": "Fran Vieites",
+   "dob": "1999-05-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "GK",
+   "name": "Gonçalo Tabuaço",
+   "dob": "2001-03-11",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "GK",
+   "name": "Kimiss",
+   "dob": "2004-05-08",
+   "nation": "Mozambique",
+   "nat": "MOZ"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Igor Julião",
+   "dob": "1994-08-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Tyler Keating",
+   "dob": "2005-04-29",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Nilton Varela",
+   "dob": "2001-05-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Nathanael Ogbeta",
+   "dob": "2001-04-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Paulo Henrique",
+   "dob": "1996-10-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Rafael Fernandes",
+   "dob": "2002-06-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Romain Correia",
+   "dob": "1999-09-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "DF",
+   "name": "Gábor Szalai",
+   "dob": "2000-06-09",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Israel Ayuma",
+   "dob": "2005-08-08",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Vladan Danilović",
+   "dob": "1999-07-27",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Maxime Dominguez",
+   "dob": "1996-02-01",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Francisco Silva",
+   "dob": "2007-02-08",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Ibrahim Alani",
+   "dob": "2006-07-29",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Nélio Batista",
+   "dob": "2009-01-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Pedro Silva",
+   "dob": "2002-03-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Raphael Guzzo",
+   "dob": "1995-01-06",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Rodri Andrade",
+   "dob": "2001-11-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Tomás Tavares",
+   "dob": "2001-03-07",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "MF",
+   "name": "Yellu",
+   "dob": "2004-05-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Adrián Butzke",
+   "dob": "1999-03-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Samuel Bamba",
+   "dob": "2004-02-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Mons Bassouamina",
+   "dob": "1998-05-28",
+   "nation": "Congo",
+   "nat": "COG"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Maurice Boakye",
+   "dob": "2004-09-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "José Melro",
+   "dob": "2004-05-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Bryan Limbombe",
+   "dob": "2001-05-14",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Martín Tejón",
+   "dob": "2004-04-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Enrique Peña Zauner",
+   "dob": "2000-03-04",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Simo Bouzaidi",
+   "dob": "1999-11-16",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_cs-maritimo",
+   "sec": "FW",
+   "name": "Xixo Gomes",
+   "dob": "2004-04-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "GK",
+   "name": "Diogo Dias",
+   "dob": "2003-06-17",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "GK",
+   "name": "Joel Robles",
+   "dob": "1990-06-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "GK",
+   "name": "Fletcher Lowe",
+   "dob": "2007-02-02",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "GK",
+   "name": "Martin Turk",
+   "dob": "2003-08-21",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Sam Amissah",
+   "dob": "2007-03-07",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Stelios Andreou",
+   "dob": "2002-07-24",
+   "nation": "Cyprus",
+   "nat": "CYP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Fernando Medrano",
+   "dob": "2000-03-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Ferro",
+   "dob": "1997-03-26",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Ismael Sierra",
+   "dob": "2003-03-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Jan Montes",
+   "dob": "2006-05-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Jordan Arnolin",
+   "dob": "2008-04-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Roko Jurišić",
+   "dob": "2001-09-28",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Kazim",
+   "dob": "2005-03-28",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Pedro Carvalho",
+   "dob": "2003-02-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Ricard Sánchez",
+   "dob": "2000-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Tiago Parente",
+   "dob": "2004-01-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Antef Tsoungui",
+   "dob": "2002-12-30",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "DF",
+   "name": "Xavi Sintes",
+   "dob": "2001-08-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "Jordan Holsgrove",
+   "dob": "1999-09-10",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "João Carvalho",
+   "dob": "1997-03-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "Luís Gomes",
+   "dob": "2004-04-24",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "Milan Robin",
+   "dob": "1999-11-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "Tiago Brito",
+   "dob": "2004-04-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "MF",
+   "name": "Xeka",
+   "dob": "1994-11-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "André Lacximicant",
+   "dob": "2001-05-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Kelian Baruti",
+   "dob": "2005-11-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Axel Camblan",
+   "dob": "2003-08-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Khayon Edwards",
+   "dob": "2003-09-12",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Fabrício Garcia",
+   "dob": "2001-05-04",
+   "nation": "Cape Verde Islands",
+   "nat": "CPV"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Rafik Guitane",
+   "dob": "1999-05-26",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Israel Salazar",
+   "dob": "2003-05-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Nail Omerović",
+   "dob": "2002-10-20",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_gd-estoril-praia",
+   "sec": "FW",
+   "name": "Peixinho",
+   "dob": "2004-05-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  }
+ ]
+}

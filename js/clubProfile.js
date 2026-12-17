@@ -114,6 +114,7 @@ export function formatFactMoney(value, unit) {
   if (value == null) return null;
   if (unit === 'EUR_M') return `€ ${value.toLocaleString('pt-BR')} milhões`;
   if (unit === 'USD_B') return `US$ ${String(value).replace('.', ',')} bilhões`;
+  if (unit === 'USD_M') return `US$ ${value.toLocaleString('pt-BR')} milhões`;
   return `${value} ${unit || ''}`.trim();
 }
 

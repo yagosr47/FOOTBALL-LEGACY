@@ -32,8 +32,10 @@ function srcLine(key) {
 
 function fmtDateBR(iso) {
   if (!iso) return null;
-  const [y, m, d] = String(iso).split('-');
-  if (!y) return String(iso);
+  const str = String(iso);
+  if (/^\d{4}$/.test(str)) return str; // ano sem mês/dia (não inventa dia)
+  const [y, m, d] = str.split('-');
+  if (!y) return str;
   return `${d || '??'}/${m || '??'}/${y}`;
 }
 
@@ -126,8 +128,8 @@ function comparePanelHTML(state, cmp) {
     { label: 'Força de meio', sim: true, get: (r) => r.st?.lines.MF, fmt: (v) => (v != null ? v.toFixed(1) : 'n/d') },
     { label: 'Força defensiva', sim: true, get: (r) => r.st?.lines.DF, fmt: (v) => (v != null ? v.toFixed(1) : 'n/d') },
     { label: 'Capacidade do estádio', sim: false, get: (r) => r.cap, fmt: (v) => (v != null ? v.toLocaleString('pt-BR') : 'n/d') },
-    { label: 'Receita anual 2024/25 (€ milhões, Deloitte)', sim: false, get: (r) => r.finance?.revenue?.value, fmt: (v) => (v != null ? `${v} €M` : 'n/d') },
-    { label: 'Avaliação de clube mai/2026 (US$ bi, Forbes — estimativa)', sim: false, get: (r) => r.finance?.valuation?.value, fmt: (v) => (v != null ? `US$ ${String(v).replace('.', ',')} bi` : 'n/d') },
+    { label: 'Receita anual (moeda, exercício e fonte na célula)', sim: false, get: (r) => r.facts?.finance?.revenue ?? null, fmt: (v) => (v ? `${formatFactMoney(v.value, v.unit)} · ${v.fiscalYear} · ${SRC_SHORT[v.source] || v.source}` : 'n/d') },
+    { label: 'Avaliação do clube (estimativa de terceiros)', sim: false, get: (r) => r.facts?.finance?.valuation ?? null, fmt: (v) => (v ? `${formatFactMoney(v.value, v.unit)} · ${v.fiscalYear} · ${SRC_SHORT[v.source] || v.source}` : 'n/d') },
     { label: 'Desempenho recente (últimas 5, simulação)', sim: true, get: (r) => recentScore(r.id), fmt: (v) => (v ?? 'n/d') },
     { label: 'Títulos na simulação (liga+copa+continental)', sim: true, get: (r) => (r.c.titles.league + r.c.titles.cup + r.c.titles.continental), fmt: (v) => String(v ?? 0) },
   ];
@@ -221,6 +223,18 @@ registerScreen('club', (state) => {
 ${body}`;
 });
 
+// Rótulo curto de fontes financeiras para o painel de comparação
+const SRC_SHORT = {
+  deloitte: 'Deloitte 2026',
+  deloitte2025: 'Deloitte 2025',
+  sportsvalue: 'Sports Value Brasil',
+  club_reports: 'Relatório oficial do clube',
+  footballbenchmark: 'Football Benchmark 2026',
+  forbes: 'Forbes 2026',
+  forbes_mls: 'Forbes MLS 2025',
+  wikidata: 'Wikidata',
+};
+
 // ------------------------------------------------------------------ 1. visão geral
 function overviewTab(state, c, st, facts, league) {
   const row = (label, value) => `<div class="stat-line"><span>${label}</span><b>${value}</b></div>`;
@@ -233,12 +247,13 @@ function overviewTab(state, c, st, facts, league) {
   return `
 <div class="row" style="gap:14px;align-items:flex-start;flex-wrap:wrap">
   <div class="panel" style="flex:1;min-width:300px">
-    <div class="panel__title">Identidade e dados reais <small>fonte: Wikidata (consulta ${escapeHTML(FACTS_META?.consulted || '—')})</small></div>
-    ${row('País', escapeHTML((state.nations?.[c.country]?.name) || c.country || '—'))}
+    <div class="panel__title">Identidade e dados reais <small>fontes: Wikidata + lista do projeto (consulta ${escapeHTML(FACTS_META?.consulted || '—')})</small></div>
+    ${row('País', escapeHTML(facts?.f?.country || (state.nations?.[c.country]?.name) || c.country || '—'))}
+    ${row('Nome oficial', facts?.f?.officialName ? escapeHTML(facts.f.officialName) : na())}
     ${row('Cidade (estádio)', facts?.venue?.city ? escapeHTML(facts.venue.city) : na())}
-    ${row('Fundação', founded ? `${founded} <span class="tiny muted">(Wikidata P571)</span>` : na())}
-    ${row('Técnico atual', facts?.f?.coach ? `${escapeHTML(facts.f.coach)} <span class="tiny muted">(Wikidata P286)</span>` : na())}
-    ${row('Presidente', facts?.f?.president ? `${escapeHTML(facts.f.president)} <span class="tiny muted">(Wikidata P488)</span>` : na())}
+    ${row('Fundação', founded ? `${founded}${facts?.f?.foundedNote ? ` <span class="tiny muted">(${escapeHTML(facts.f.foundedNote)})</span>` : ''} <span class="tiny muted">(lista de identidade · ${escapeHTML(FACTS_META?.sources?.identity?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
+    ${row('Técnico atual', facts?.f?.coach ? `${escapeHTML(facts.f.coach)} <span class="tiny muted">(fonte: presidentes e técnicos · ${escapeHTML(FACTS_META?.sources?.people?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
+    ${row('Presidente', facts?.f?.president ? `${escapeHTML(facts.f.president)} <span class="tiny muted">(fonte: presidentes e técnicos · ${escapeHTML(FACTS_META?.sources?.people?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
     ${row('Liga', league ? `${escapeHTML(league.name)} · ${escapeHTML(league.season)}` : na())}
     ${row('Posição atual', pos ? `${pos.pos}º · ${pos.pts} pts (simulação)` : na())}
   </div>
@@ -402,10 +417,11 @@ function stadiumTab(c, facts) {
   <div class="panel" style="flex:1;min-width:300px">
     <div class="panel__title">${escapeHTML(v.name)}${v.commonName ? ` <small>(${escapeHTML(v.commonName)})</small>` : ''}</div>
     ${photo ? `<div style="margin-bottom:10px">${photo}</div>` : ''}
-    ${row('Relação com o clube', `utilizado como <b>mandante</b> pelo ${escapeHTML(c.name)} <span class="tiny muted">(Wikidata P115 do clube → ${escapeHTML(facts.f.venue)})</span>`)}
+    ${row('Relação com o clube', `utilizado como <b>mandante</b> pelo ${escapeHTML(c.name)}${/^Q\d+$/.test(String(facts.f.venue || '')) ? ` <span class="tiny muted">(Wikidata P115 do clube → ${escapeHTML(facts.f.venue)})</span>` : ''}`)}
     ${row('Capacidade oficial', capReal != null
-      ? `${Number(capReal).toLocaleString('pt-BR')} <span class="tiny muted">(Wikidata P1083 · consulta ${escapeHTML(FACTS_META?.consulted || '—')})</span>`
+      ? `${Number(capReal).toLocaleString('pt-BR')} <span class="tiny muted">(${v.capSrc === 'stadiums_list' ? 'lista de estádios do projeto' : 'Wikidata P1083'} · consulta ${escapeHTML(FACTS_META?.sources?.stadiums?.checked || FACTS_META?.consulted || '—')})</span>`
       : `${na()} <div class="tiny muted">No jogo, a simulação usa ${Number(c.stadium?.capacity || 0).toLocaleString('pt-BR')} (padrão do jogo — não é dado oficial)</div>`)}
+    ${v.capacityNote ? `<div class="tiny muted" style="margin-top:4px">Nota de capacidade: ${escapeHTML(v.capacityNote)}</div>` : ''}
     ${row('Cidade', v.city ? escapeHTML(v.city) : na())}
     ${row('Inauguração', v.opened ? `${v.opened} <span class="tiny muted">(Wikidata P571)${v.openedNote ? ' · ' + escapeHTML(v.openedNote) : ''}</span>` : na())}
     ${row('Tipo (cobertura/estrutura)', na())}
@@ -418,8 +434,9 @@ function stadiumTab(c, facts) {
       ? row('Compartilhado com', `${shared.map(escapeHTML).join(', ')} <span class="tiny muted">(mesmo item Wikidata ${escapeHTML(facts.f.venue)} — os clubes apontam para o mesmo estádio)</span>`)
       : row('Compartilhado', `nenhum outro clube do jogo aponta para este estádio <span class="tiny muted">(verificado entre os ${Object.keys(CLUB_FACTS_COUNT)} clubes com fatos)</span>`)}
     ${v.nameNote ? `<div class="tiny muted" style="margin-top:8px">Nota do nome: ${escapeHTML(v.nameNote)}</div>` : ''}
-    ${srcLine('wikidata')}
-    <div class="tiny muted" style="margin-top:8px">Fotos: Wikimedia Commons (arquivo P18 do estádio), exibidas por hotlink — licença livre no site de origem.</div>
+    ${/^Q\d+$/.test(String(facts.f.venue || '')) ? srcLine('wikidata') : ''}
+    ${srcLine('stadiums')}
+    ${v.photo ? `<div class="tiny muted" style="margin-top:8px">Fotos: Wikimedia Commons (arquivo P18 do estádio), exibidas por hotlink — licença livre no site de origem.</div>` : ''}
   </div>
 </div>`;
 }
@@ -431,6 +448,8 @@ function financeTab(c, facts) {
 
   const rev = fin?.revenue;
   const val = fin?.valuation;
+  const lists = fin?.lists;
+  const listsRow = lists ? row('Participação em listas', escapeHTML(lists)) : '';
   const realPanel = `
   <div class="panel" style="flex:1;min-width:320px">
     <div class="panel__title">Dados financeiros reais <span class="pill pill--ok">fonte documentada</span></div>
@@ -442,15 +461,16 @@ function financeTab(c, facts) {
         <div class="attr-row"><span>Comercial</span><div class="bar"><div class="bar__fill" style="width:${Math.round(rev.breakdown.commercial / rev.value * 100)}%"></div></div><span class="attr-row__val">${rev.breakdown.commercial}</span></div>
         <div class="tiny muted">Valores em € milhões; soma das partes = receita total. <b>Receita ≠ lucro</b> (lucro não consta na fonte consultada).</div>
       ` : ''}
+      ${rev.note ? `<div class="tiny muted" style="margin-top:4px">Nota: ${escapeHTML(rev.note)}</div>` : ''}
       ${srcLine(rev.source)}
     ` : `<div>${na()}<div class="tiny muted">Sem receita anual nesta fonte para o clube.</div></div>`}
     <div class="panel__title" style="margin-top:12px">Avaliação do clube</div>
     ${val ? `
       ${row('Valor do clube', `${formatFactMoney(val.value, val.unit)} <span class="pill pill--warn">estimativa</span> <span class="tiny muted">· ${escapeHTML(val.fiscalYear)}</span>`)}
-      ${row('Receita (Forbes, US$)', val.revenueUSD_M != null ? `US$ ${val.revenueUSD_M} milhões` : na())}
       ${srcLine(val.source)}
-      <div class="tiny muted" style="margin-top:6px">Avaliação empresarial (US$) ≠ valor de mercado do elenco (€) ≠ receita. Estimativa de terceiros.</div>
+      <div class="tiny muted" style="margin-top:6px">Avaliação empresarial (US$/€) ≠ valor de mercado do elenco (€) ≠ receita. Estimativa de terceiros.</div>
     ` : `<div>${na()}</div>`}
+    ${lists ? `<div class="attr-row" style="align-items:flex-start"><span style="min-width:150px">Participação em listas</span><div style="flex:1;text-align:right">${escapeHTML(lists)}</div></div>` : ''}
   </div>`;
 
   const simPanel = `
@@ -466,7 +486,7 @@ function financeTab(c, facts) {
   </div>`;
 
   if (!rev && !val) {
-    return `<div class="panel"><div class="panel__title">Finanças</div>${na()}<div class="tiny muted" style="margin-top:6px">Nenhum dado financeiro real documentado nas fontes consultadas (Deloitte Money League 2026 / Forbes 2026) para este clube.</div></div>
+    return `<div class="panel"><div class="panel__title">Finanças</div>${listsRow || na()}<div class="tiny muted" style="margin-top:6px">${lists ? 'Receita/avaliação: Informação não disponível nas fontes atuais; a participação em listas acima foi verificada.' : 'Nenhum dado financeiro real documentado nas fontes consultadas (Deloitte Money League 2026 / Forbes 2026) para este clube.'}</div></div>
 <div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start">${simPanel}</div>`;
   }
   return `<div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start">${realPanel}${simPanel}</div>`;
@@ -480,7 +500,7 @@ function historyTab(c, facts) {
 <div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start">
   <div class="panel" style="flex:1;min-width:300px">
     <div class="panel__title">História verificável <small>só o que está documentado</small></div>
-    ${row('Fundação', founded ? `${founded} <span class="tiny muted">(Wikidata P571 · consulta ${escapeHTML(FACTS_META?.consulted || '—')})</span>` : na())}
+    ${row('Fundação', founded ? `${founded}${facts?.f?.foundedNote ? ` <span class="tiny muted">(${escapeHTML(facts.f.foundedNote)})</span>` : ''} <span class="tiny muted">(lista de identidade · ${escapeHTML(FACTS_META?.sources?.identity?.checked || FACTS_META?.consulted || '—')})</span>` : na())}
     ${row('Identidade', facts?.wikidata ? `item Wikidata ${escapeHTML(facts.wikidata)}` : na())}
     ${row('Participação em listas financeiras', facts?.finance?.revenue ? `Deloitte Money League — temporada ${escapeHTML(facts.finance.revenue.fiscalYear)}` : na())}
     ${row('Títulos nacionais/internacionais', `${na()} <div class="tiny muted">Fonte de títulos não consultada nesta versão — nada foi inventado para preencher o campo.</div>`)}
