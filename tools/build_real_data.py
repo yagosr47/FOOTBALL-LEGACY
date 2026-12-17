@@ -587,6 +587,7 @@ NATIONS = {
  'GBR':('Grã-Bretanha','🇬🇧',0.90),
  'COD':('RDC','🇨🇩',0.80),'MLI':('Mali','🇲🇱',0.82),'BFA':('Burkina Faso','🇧🇫',0.79),
  'GUI':('Guiné','🇬🇳',0.79),'GNB':('Guiné-Bissau','🇬🇼',0.74),'CPV':('Cabo Verde','🇨🇻',0.76),
+ 'SLE':('Serra Leoa','🇸🇱',0.68),
  'DOM':('República Dominicana','🇩🇴',0.46),'LUX':('Luxemburgo','🇱🇺',0.34),
  'MTQ':('Martinique','🇲🇶',0.40),'COG':('Congo','🇨🇬',0.44),
  'GLP':('Guadeloupe','🇬🇱',0.44),'GAM':('Gâmbia','🇬🇲',0.72),

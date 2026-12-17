@@ -41,6 +41,15 @@ const CONFIG = {
     'rc-strasbourg-alsace':'cl_rc-strasbourg-alsace', 'stade-brestois-29':'cl_stade-brestois-29',
     'stade-rennais-fc-1901':'cl_stade-rennais-fc-1901', 'toulouse-fc':'cl_toulouse-fc',
   }},
+  ger: { src: 'tools/data/wf_ger.json', key2id: {
+    '1-fc-koeln':'cl_1-fc-koln', '1-fc-union-berlin':'cl_1-fc-union-berlin', '1-fsv-mainz-05':'cl_1-fsv-mainz-05',
+    'bayer-leverkusen':'cl_bayer-04-leverkusen', 'bayern-munich':'cl_fc-bayern-munchen',
+    'bor-moenchengladbach':'cl_borussia-monchengladbach', 'borussia-dortmund':'cl_borussia-dortmund',
+    'eintracht-frankfurt':'cl_eintracht-frankfurt', 'fc-augsburg':'cl_fc-augsburg', 'fc-schalke-04':'cl_fc-schalke-04',
+    'hamburger-sv':'cl_hamburger-sv', 'rb-leipzig':'cl_rb-leipzig', 'sc-freiburg':'cl_sc-freiburg',
+    'sc-paderborn-07':'cl_sc-paderborn-07', 'tsg-hoffenheim':'cl_tsg-1899-hoffenheim',
+    'vfb-stuttgart':'cl_vfb-stuttgart', 'werder-bremen':'cl_sv-werder-bremen',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }

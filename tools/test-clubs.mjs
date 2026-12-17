@@ -173,7 +173,9 @@ const withEur = allPlayers.filter((p) => p.valueEur != null);
 // recalibrado em2026-12-15 (2): a LaLiga migrou279 jogáveis p/ modelo wf26 e as remoções
 // Ligue 1 (fra): +253 remoções de vínculos antigos — base caiu de2495 p/ ~2269.
 // Recalibrado p/ 2026-12-15 (margem p/ próximas ligas da fila: Bundesliga/Eredivisie/PL/MLS).
-ok(withEur.length > 2200, `jogadores com referência FIFA 22 (${withEur.length})`);
+// >1900: recalibrado 2026-12-15 (era >2200) — passe da Bundesliga removeu ~210
+// referências fifa22 (2269→2060); próximas ligas (ned/eng/mls) devem rebaixar de novo.
+ok(withEur.length > 1900, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -472,6 +474,52 @@ ok(!!fraPlayers.find((p) => p.name === 'Igor Paixão' && p.club === 'cl_olympiqu
 ok(!!WORLD_DATA.players.find((p) => p.id === 'p242916' && p.club === 'cl_cagliari-calcio' && p.nat === 'JPN'), 'Sugawara (CJK) permanece em Cagliari/JPN: nameMatch não casa mais por norm vazio');
 ok(!!fraPlayers.find((p) => p.name === 'Kevin Trapp' && p.club === 'cl_paris-fc' && p.oa === 82), 'Kevin Trapp movido→Paris FC com OVR82 preservado');
 ok(!playable.some((c) => c.league === 'fra' && /le mans/i.test(c.name)) && !WORLD_DATA.players.some((p) => /le mans/i.test(p.name)), 'Le Mans FC (fora do jogo) não criado, só reportado');
+
+console.log('\n== 19. Auditoria Bundesliga: elencos = fonte worldfootball 2026/27 ==');
+const wfger = JSON.parse(readFileSync(new URL('./data/wf_ger.json', import.meta.url), 'utf8'));
+const gerf = JSON.parse(readFileSync(new URL('./data/ger_fixes.json', import.meta.url), 'utf8'));
+const gerClubs = playable.filter((c) => c.league === 'ger');
+ok(gerClubs.length === 17, `17 clubes jogáveis na Bundesliga (${gerClubs.length})`);
+const gerPlayers = WORLD_DATA.players.filter((p) => gerClubs.some((c) => c.id === p.club));
+ok(gerPlayers.length === 306 && gerClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Bundesliga = 18 por clube, 306 no total (${gerPlayers.length})`);
+ok(gerPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Bundesliga com clube verificado pela fonte wf26');
+ok(gerPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Bundesliga');
+const GER_KEY_BY_ID = {
+  'cl_1-fc-koln': '1-fc-koeln', 'cl_1-fc-union-berlin': '1-fc-union-berlin', 'cl_1-fsv-mainz-05': '1-fsv-mainz-05',
+  'cl_bayer-04-leverkusen': 'bayer-leverkusen', 'cl_fc-bayern-munchen': 'bayern-munich',
+  'cl_borussia-monchengladbach': 'bor-moenchengladbach', 'cl_borussia-dortmund': 'borussia-dortmund',
+  'cl_eintracht-frankfurt': 'eintracht-frankfurt', 'cl_fc-augsburg': 'fc-augsburg', 'cl_fc-schalke-04': 'fc-schalke-04',
+  'cl_hamburger-sv': 'hamburger-sv', 'cl_rb-leipzig': 'rb-leipzig', 'cl_sc-freiburg': 'sc-freiburg',
+  'cl_sc-paderborn-07': 'sc-paderborn-07', 'cl_tsg-1899-hoffenheim': 'tsg-hoffenheim',
+  'cl_vfb-stuttgart': 'vfb-stuttgart', 'cl_sv-werder-bremen': 'werder-bremen',
+};
+const gerSrc = {};
+for (const [k, rows] of Object.entries(wfger)) {
+  if (k.startsWith('_')) continue;
+  gerSrc[k] = rows;
+}
+const gerOutside = gerPlayers.filter((p) => {
+  const rows = gerSrc[GER_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(gerOutside.length === 0, `todo jogador da Bundesliga confere com a fonte do próprio clube (${gerOutside.length} fora: ${gerOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const gerPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((gerf.removals || []).length === 211 && gerf.removals.every((id) => !gerPlayerById.has(id)), '211 remoções Bundesliga (vínculo antigo) ausentes do mundo');
+ok((gerf.moves || []).length === 55 && gerf.moves.every((m) => gerPlayerById.get(m.id)?.club === m.club), '55 moves Bundesliga no clube correto da fonte');
+ok((gerf.keep || []).length === 67 && gerf.keep.every((k) => gerPlayerById.get(k.id)?.clubSrc === 'wf26'), '67 keeps re-verificados com clubSrc wf26');
+ok((gerf.adds || []).length === 412, `412 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(gerf.adds || []).length})`);
+ok(!(gerf._agegate || []).length && !(gerf._excluidos || []).length, 'nenhum excluído por age-gate/dob incompleta na Bundesliga');
+// spot-checks da fonte
+ok(!!gerPlayers.find((p) => p.name === 'Jamal Musiala' && p.club === 'cl_fc-bayern-munchen' && p.nat === 'GER'), 'Jamal Musiala no Bayern (fonte)');
+ok(!!gerPlayers.find((p) => p.name === 'Christopher Nkunku' && p.club === 'cl_rb-leipzig' && p.clubSrc === 'wf26'), 'Nkunku inbound→Leipzig (elenco atual)');
+ok(!!gerPlayers.find((p) => p.name === 'Edin Džeko' && p.club === 'cl_fc-schalke-04' && p.dob === '1986-03-17'), 'Džeko add@Schalke com nascimento da fonte');
+ok(!!gerPlayers.find((p) => p.name === 'Dejan Ljubičić' && p.club === 'cl_fc-schalke-04' && p.clubSrc === 'wf26'), 'Ljubičić movido→Schalke (fonte)');
+ok(!!gerPlayers.find((p) => p.name === 'Patson Daka' && p.club === 'cl_hamburger-sv' && p.nat === 'ZAM'), 'Daka@HSV nat ZAM (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Karl Hein' && p.club === 'cl_sv-werder-bremen' && p.nat === 'EST'), 'Karl Hein@Bremen nat EST (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Raphael Obermair' && p.club === 'cl_sc-paderborn-07' && p.nat === 'PHI'), 'Obermair@Paderborn nat PHI (nação nova resolvida)');
+ok(!!gerPlayers.find((p) => p.name === 'Kevin Diks' && p.club === 'cl_borussia-monchengladbach' && p.nat === 'INA'), 'Diks@Gladbach nat INA (nação nova resolvida)');
+ok(!playable.some((c) => c.league === 'ger' && /elversberg/i.test(c.name)) && !WORLD_DATA.players.some((p) => /elversberg/i.test(p.name)), 'SV07 Elversberg (fora do jogo) não criado, só reportado');
 ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate)');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);

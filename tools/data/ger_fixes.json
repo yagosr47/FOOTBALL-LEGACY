@@ -1,0 +1,4184 @@
+{
+ "_meta": {
+  "league": "ger",
+  "src": "worldfootball.net (tools/data/wf_ger.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_ger.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 211,
+   "moves": 55,
+   "keep": 67,
+   "adds": 412
+  }
+ },
+ "removals": [
+  "p200316",
+  "p223033",
+  "p211826",
+  "p231874",
+  "p222692",
+  "p208334",
+  "p234385",
+  "p222148",
+  "p195038",
+  "p207562",
+  "p182212",
+  "p200318",
+  "p210489",
+  "p246666",
+  "p192665",
+  "p203030",
+  "p223641",
+  "p189390",
+  "p211818",
+  "p217648",
+  "p211891",
+  "p213134",
+  "p183574",
+  "p244706",
+  "p203568",
+  "p233097",
+  "p242958",
+  "p226853",
+  "p231111",
+  "p236295",
+  "p221671",
+  "p205402",
+  "p229071",
+  "p245253",
+  "p189043",
+  "p233812",
+  "p215247",
+  "p184789",
+  "p229909",
+  "p234986",
+  "p256197",
+  "p216380",
+  "p232270",
+  "p199042",
+  "p211748",
+  "p231521",
+  "p239970",
+  "p202857",
+  "p215353",
+  "p189606",
+  "p239368",
+  "p189117",
+  "p178603",
+  "p209889",
+  "p248820",
+  "p188350",
+  "p254544",
+  "p212194",
+  "p218339",
+  "p190243",
+  "p200536",
+  "p221491",
+  "p190520",
+  "p223724",
+  "p204024",
+  "p187072",
+  "p257916",
+  "p198077",
+  "p206467",
+  "p239666",
+  "p245541",
+  "p236935",
+  "p234728",
+  "p242660",
+  "p248478",
+  "p201922",
+  "p236403",
+  "p194665",
+  "p212244",
+  "p227873",
+  "p232730",
+  "p208574",
+  "p220883",
+  "p216452",
+  "p205966",
+  "p200215",
+  "p236498",
+  "p207920",
+  "p194333",
+  "p200332",
+  "p225908",
+  "p251182",
+  "p233409",
+  "p231227",
+  "p237629",
+  "p183220",
+  "p234889",
+  "p263194",
+  "p197083",
+  "p211862",
+  "p211899",
+  "p207894",
+  "p257889",
+  "p195586",
+  "p229558",
+  "p212190",
+  "p204472",
+  "p209658",
+  "p239744",
+  "p189596",
+  "p183569",
+  "p213345",
+  "p179783",
+  "p227497",
+  "p201956",
+  "p233152",
+  "p199761",
+  "p229155",
+  "p262212",
+  "p190640",
+  "p189410",
+  "p251377",
+  "p198617",
+  "p215368",
+  "p183714",
+  "p228699",
+  "p107084",
+  "p226524",
+  "p214948",
+  "p238593",
+  "p242527",
+  "p221201",
+  "p212321",
+  "p212625",
+  "p263310",
+  "p199912",
+  "p243378",
+  "p236533",
+  "p216416",
+  "p158777",
+  "p243311",
+  "p204638",
+  "p210665",
+  "p240976",
+  "p233195",
+  "p220651",
+  "p226166",
+  "p208448",
+  "p261241",
+  "p228941",
+  "p195365",
+  "p243854",
+  "p259233",
+  "p206145",
+  "p206198",
+  "p190666",
+  "p201982",
+  "p199897",
+  "p234171",
+  "p183580",
+  "p244068",
+  "p157703",
+  "p193679",
+  "p211987",
+  "p241135",
+  "p234668",
+  "p254882",
+  "p192449",
+  "p252438",
+  "p246845",
+  "p239097",
+  "p256674",
+  "p239494",
+  "p243882",
+  "p223680",
+  "p236583",
+  "p227370",
+  "p185239",
+  "p221354",
+  "p227511",
+  "p203106",
+  "p257051",
+  "p197031",
+  "p226060",
+  "p239701",
+  "p193631",
+  "p241150",
+  "p243275",
+  "p156437",
+  "p192641",
+  "p189433",
+  "p235424",
+  "p203605",
+  "p189251",
+  "p218534",
+  "p215449",
+  "p216258",
+  "p208498",
+  "p201860",
+  "p211856",
+  "p223885",
+  "p210719",
+  "p229584",
+  "p246126",
+  "p232487",
+  "p193886",
+  "p221797",
+  "p251243",
+  "p237540",
+  "p251401",
+  "p205086"
+ ],
+ "moves": [
+  {
+   "id": "p240916",
+   "club": "cl_fc-schalke-04",
+   "dob": "1997-10-08",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p228595",
+   "club": "cl_vfb-stuttgart",
+   "dob": "1995-01-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p242818",
+   "club": "cl_fc-augsburg",
+   "dob": "1998-03-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p204497",
+   "club": "cl_borussia-monchengladbach",
+   "dob": "1993-08-27",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p244257",
+   "club": "cl_eintracht-frankfurt",
+   "dob": "2000-07-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p238476",
+   "club": "cl_vfb-stuttgart",
+   "dob": "1999-06-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p224425",
+   "club": "cl_fc-augsburg",
+   "dob": "1995-05-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p207862",
+   "club": "cl_sc-freiburg",
+   "dob": "1994-01-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p210324",
+   "club": "cl_bayer-04-leverkusen",
+   "dob": "1992-07-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p225126",
+   "club": "cl_1-fc-koln",
+   "dob": "1995-05-10",
+   "nation": "Tunisia",
+   "nat": "TUN"
+  },
+  {
+   "id": "p202429",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1993-07-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p232144",
+   "club": "cl_1-fc-union-berlin",
+   "dob": "1997-09-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p244390",
+   "club": "cl_1-fc-koln",
+   "dob": "1993-03-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p260290",
+   "club": "cl_sc-paderborn-07",
+   "dob": "1999-10-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p242602",
+   "club": "cl_vfb-stuttgart",
+   "dob": "2000-12-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p240683",
+   "club": "cl_sv-werder-bremen",
+   "dob": "2000-06-01",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "id": "p255036",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "2001-09-13",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "id": "p207791",
+   "club": "cl_hamburger-sv",
+   "dob": "1994-06-15",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "id": "p262659",
+   "club": "cl_eintracht-frankfurt",
+   "dob": "2002-05-25",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p211879",
+   "club": "cl_1-fc-union-berlin",
+   "dob": "1994-04-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p239138",
+   "club": "cl_1-fc-union-berlin",
+   "dob": "1999-09-20",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "id": "p256118",
+   "club": "cl_fc-augsburg",
+   "dob": "2000-02-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p222546",
+   "club": "cl_rb-leipzig",
+   "dob": "1994-04-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p229692",
+   "club": "cl_sc-freiburg",
+   "dob": "1994-04-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p239099",
+   "club": "cl_fc-schalke-04",
+   "dob": "1998-10-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p207897",
+   "club": "cl_sc-freiburg",
+   "dob": "1991-11-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p234833",
+   "club": "cl_sc-freiburg",
+   "dob": "1997-11-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p245940",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1998-10-06",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "id": "p241050",
+   "club": "cl_borussia-dortmund",
+   "dob": "1991-04-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p253109",
+   "club": "cl_borussia-dortmund",
+   "dob": "1998-11-19",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p236804",
+   "club": "cl_bayer-04-leverkusen",
+   "dob": "1999-05-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p236532",
+   "club": "cl_eintracht-frankfurt",
+   "dob": "1996-07-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p192318",
+   "club": "cl_eintracht-frankfurt",
+   "dob": "1992-06-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p251829",
+   "club": "cl_vfb-stuttgart",
+   "dob": "2001-07-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p262042",
+   "club": "cl_rb-leipzig",
+   "dob": "2002-05-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p232411",
+   "club": "cl_rb-leipzig",
+   "dob": "1997-11-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p247124",
+   "club": "cl_1-fc-koln",
+   "dob": "1998-07-18",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "id": "p243388",
+   "club": "cl_1-fc-koln",
+   "dob": "1998-01-21",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "id": "p236898",
+   "club": "cl_1-fc-union-berlin",
+   "dob": "1997-01-06",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p216275",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1994-01-29",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p223671",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1997-05-14",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p216158",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1993-03-05",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p225309",
+   "club": "cl_1-fsv-mainz-05",
+   "dob": "1996-10-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p254566",
+   "club": "cl_tsg-1899-hoffenheim",
+   "dob": "2001-05-30",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p254980",
+   "club": "cl_fc-augsburg",
+   "dob": "1998-12-05",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "id": "p242663",
+   "club": "cl_hamburger-sv",
+   "dob": "1999-03-22",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p262135",
+   "club": "cl_hamburger-sv",
+   "dob": "2002-04-23",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "id": "p262578",
+   "club": "cl_hamburger-sv",
+   "dob": "2001-11-16",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "id": "p241928",
+   "club": "cl_hamburger-sv",
+   "dob": "1999-10-22",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p215522",
+   "club": "cl_sv-werder-bremen",
+   "dob": "1996-02-01",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "id": "p205431",
+   "club": "cl_sv-werder-bremen",
+   "dob": "1993-02-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p233139",
+   "club": "cl_sv-werder-bremen",
+   "dob": "1996-12-27",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p244204",
+   "club": "cl_fc-schalke-04",
+   "dob": "1996-10-10",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "id": "p253102",
+   "club": "cl_fc-schalke-04",
+   "dob": "2002-07-15",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p180930",
+   "club": "cl_fc-schalke-04",
+   "dob": "1986-03-17",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p224041",
+   "club": "cl_1-fc-koln"
+  },
+  {
+   "id": "p234727",
+   "club": "cl_1-fc-koln"
+  },
+  {
+   "id": "p254660",
+   "club": "cl_1-fc-koln"
+  },
+  {
+   "id": "p201269",
+   "club": "cl_1-fc-union-berlin"
+  },
+  {
+   "id": "p222493",
+   "club": "cl_1-fc-union-berlin"
+  },
+  {
+   "id": "p211999",
+   "club": "cl_1-fc-union-berlin"
+  },
+  {
+   "id": "p193254",
+   "club": "cl_1-fc-union-berlin"
+  },
+  {
+   "id": "p224251",
+   "club": "cl_1-fsv-mainz-05"
+  },
+  {
+   "id": "p198352",
+   "club": "cl_1-fsv-mainz-05"
+  },
+  {
+   "id": "p212212",
+   "club": "cl_1-fsv-mainz-05"
+  },
+  {
+   "id": "p257075",
+   "club": "cl_1-fsv-mainz-05"
+  },
+  {
+   "id": "p211738",
+   "club": "cl_bayer-04-leverkusen"
+  },
+  {
+   "id": "p247263",
+   "club": "cl_bayer-04-leverkusen"
+  },
+  {
+   "id": "p241852",
+   "club": "cl_bayer-04-leverkusen"
+  },
+  {
+   "id": "p234236",
+   "club": "cl_bayer-04-leverkusen"
+  },
+  {
+   "id": "p212242",
+   "club": "cl_bayer-04-leverkusen"
+  },
+  {
+   "id": "p235073",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p247819",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p204923",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p208333",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p215441",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p224196",
+   "club": "cl_borussia-dortmund"
+  },
+  {
+   "id": "p177475",
+   "club": "cl_borussia-monchengladbach"
+  },
+  {
+   "id": "p257273",
+   "club": "cl_borussia-monchengladbach"
+  },
+  {
+   "id": "p234943",
+   "club": "cl_borussia-monchengladbach"
+  },
+  {
+   "id": "p183513",
+   "club": "cl_eintracht-frankfurt"
+  },
+  {
+   "id": "p202316",
+   "club": "cl_eintracht-frankfurt"
+  },
+  {
+   "id": "p202201",
+   "club": "cl_fc-augsburg"
+  },
+  {
+   "id": "p167495",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p186569",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p213331",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p234396",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p212622",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p241084",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p247827",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p202126",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p256790",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p206113",
+   "club": "cl_fc-bayern-munchen"
+  },
+  {
+   "id": "p254245",
+   "club": "cl_fc-schalke-04"
+  },
+  {
+   "id": "p212197",
+   "club": "cl_hamburger-sv"
+  },
+  {
+   "id": "p234640",
+   "club": "cl_hamburger-sv"
+  },
+  {
+   "id": "p232839",
+   "club": "cl_hamburger-sv"
+  },
+  {
+   "id": "p222331",
+   "club": "cl_rb-leipzig"
+  },
+  {
+   "id": "p228579",
+   "club": "cl_rb-leipzig"
+  },
+  {
+   "id": "p242187",
+   "club": "cl_rb-leipzig"
+  },
+  {
+   "id": "p231366",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p209846",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p226168",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p212096",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p234875",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p208335",
+   "club": "cl_sc-freiburg"
+  },
+  {
+   "id": "p212879",
+   "club": "cl_sc-paderborn-07"
+  },
+  {
+   "id": "p237595",
+   "club": "cl_sv-werder-bremen"
+  },
+  {
+   "id": "p243350",
+   "club": "cl_sv-werder-bremen"
+  },
+  {
+   "id": "p206591",
+   "club": "cl_sv-werder-bremen"
+  },
+  {
+   "id": "p258316",
+   "club": "cl_sv-werder-bremen"
+  },
+  {
+   "id": "p193698",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p239890",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p244470",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p263041",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p216354",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p246618",
+   "club": "cl_tsg-1899-hoffenheim"
+  },
+  {
+   "id": "p239096",
+   "club": "cl_vfb-stuttgart"
+  },
+  {
+   "id": "p238379",
+   "club": "cl_vfb-stuttgart"
+  },
+  {
+   "id": "x81a6c022",
+   "club": "cl_vfb-stuttgart"
+  },
+  {
+   "id": "p238900",
+   "club": "cl_vfb-stuttgart"
+  },
+  {
+   "id": "p241925",
+   "club": "cl_vfb-stuttgart"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "GK",
+   "name": "Jannis Bärtl",
+   "dob": "2006-06-24",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "GK",
+   "name": "Leon Klanac",
+   "dob": "2007-03-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "GK",
+   "name": "David Podar-Stiube",
+   "dob": "2010-05-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "GK",
+   "name": "Leonard Prescott",
+   "dob": "2009-09-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "GK",
+   "name": "Jonas Urbig",
+   "dob": "2003-08-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Sacha Boey",
+   "dob": "2000-09-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Nathaniel Brown",
+   "dob": "2003-06-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Tarek Buchmann",
+   "dob": "2005-02-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Hiroki Itō",
+   "dob": "1999-05-12",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Cassiano Kiala",
+   "dob": "2009-01-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Min-jae Kim",
+   "dob": "1996-11-15",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Konrad Laimer",
+   "dob": "1997-05-27",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Josip Stanišić",
+   "dob": "2000-04-02",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "DF",
+   "name": "Dayot Upamecano",
+   "dob": "1998-10-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Tom Bischof",
+   "dob": "2005-06-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "David Daiber",
+   "dob": "2007-01-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Lennart Karl",
+   "dob": "2008-02-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Maycon Cardozo",
+   "dob": "2008-10-10",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Bara Ndiaye",
+   "dob": "2007-12-31",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Aleksandar Pavlović",
+   "dob": "2004-05-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "MF",
+   "name": "Ismael Saibari",
+   "dob": "2001-01-28",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "FW",
+   "name": "Bastian Assomo",
+   "dob": "2010-01-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "FW",
+   "name": "Tim Binder",
+   "dob": "2007-01-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-bayern-munchen",
+   "sec": "FW",
+   "name": "Noah Codjo-Evora",
+   "dob": "2007-08-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "GK",
+   "name": "Patrick Drewes",
+   "dob": "1993-02-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "GK",
+   "name": "Silas Ostrzinski",
+   "dob": "2003-11-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Miguel Adje",
+   "dob": "2008-02-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Waldemar Anton",
+   "dob": "1996-07-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Joane Gadou",
+   "dob": "2007-01-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Kauã Prates",
+   "dob": "2008-08-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Filippo Mané",
+   "dob": "2005-03-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Luca Reggiani",
+   "dob": "2008-01-09",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Jan-Luca Riedl",
+   "dob": "2009-05-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Julian Ryerson",
+   "dob": "1997-11-17",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "DF",
+   "name": "Daniel Svensson",
+   "dob": "2002-02-12",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Jobe Bellingham",
+   "dob": "2005-09-23",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Carney Chukwuemeka",
+   "dob": "2003-10-20",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Enzo Duarte",
+   "dob": "2009-01-28",
+   "nation": "Luxembourg",
+   "nat": "LUX"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Mussa Kaba",
+   "dob": "2008-11-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Konstantinos Karetsas",
+   "dob": "2007-11-19",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Giannis Konstantelias",
+   "dob": "2003-03-05",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Justin Lerma",
+   "dob": "2008-05-05",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Felix Nmecha",
+   "dob": "2000-10-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Ethan Nwaneri",
+   "dob": "2007-03-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "MF",
+   "name": "Takato Yamamoto",
+   "dob": "2007-08-24",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "FW",
+   "name": "Mathis Albert",
+   "dob": "2009-05-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "FW",
+   "name": "Maximilian Beier",
+   "dob": "2002-10-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "FW",
+   "name": "Fábio Silva",
+   "dob": "2002-07-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_borussia-dortmund",
+   "sec": "FW",
+   "name": "Samuele Inácio",
+   "dob": "2008-04-02",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "GK",
+   "name": "Janis Blaswich",
+   "dob": "1991-05-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "GK",
+   "name": "Niklas Lomb",
+   "dob": "1993-07-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Loïc Badé",
+   "dob": "2000-04-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Guela Doué",
+   "dob": "2002-10-17",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Ben Hawighorst",
+   "dob": "2008-03-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Lucas Vázquez",
+   "dob": "1991-07-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Miguel Gutiérrez",
+   "dob": "2001-07-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Tim Oermann",
+   "dob": "2003-10-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "DF",
+   "name": "Jarell Quansah",
+   "dob": "2003-01-29",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Aleix García",
+   "dob": "1997-06-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Kenan Doğanay",
+   "dob": "2009-01-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Kennet Eichhorn",
+   "dob": "2009-07-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Ezequiel Fernández",
+   "dob": "2002-07-25",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Ibrahim Maza",
+   "dob": "2005-11-24",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Gabriel Minutillo",
+   "dob": "2010-01-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Nathan Tella",
+   "dob": "1999-07-05",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "MF",
+   "name": "Malik Tillman",
+   "dob": "2002-05-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Afonso Moreira",
+   "dob": "2005-03-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Eliesse Ben Seghir",
+   "dob": "2005-02-16",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Victor Boniface",
+   "dob": "2000-12-23",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Dustin Buck",
+   "dob": "2008-04-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Montrell Culbreath",
+   "dob": "2007-08-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Christian Kofane",
+   "dob": "2006-07-26",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_bayer-04-leverkusen",
+   "sec": "FW",
+   "name": "Martin Terrier",
+   "dob": "1997-03-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "GK",
+   "name": "Kauã Santos",
+   "dob": "2003-04-11",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "GK",
+   "name": "Amil Šiljević",
+   "dob": "2007-01-19",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Elias Baum",
+   "dob": "2005-10-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Lilian Brassier",
+   "dob": "1999-11-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Nnamdi Collins",
+   "dob": "2004-01-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Julian Etse",
+   "dob": "2006-03-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Keita Kosugi",
+   "dob": "2006-03-18",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Jeremiaha Maluze",
+   "dob": "2004-11-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "DF",
+   "name": "Otávio",
+   "dob": "2005-11-25",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Love Arrhov",
+   "dob": "2008-05-17",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Noël Aséko",
+   "dob": "2005-11-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Farès Chaïbi",
+   "dob": "2002-11-28",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Oscar Højlund",
+   "dob": "2005-01-04",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Niko Iličević",
+   "dob": "2010-10-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Raphael Onyedika",
+   "dob": "2001-04-19",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "MF",
+   "name": "Can Uzun",
+   "dob": "2005-11-11",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Ayoube Amaimouni-Echghouyab",
+   "dob": "2004-11-30",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Ritsu Dōan",
+   "dob": "1998-06-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Younes Ebnoutalib",
+   "dob": "2003-09-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Ansgar Knauff",
+   "dob": "2002-01-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Jessic Ngankam",
+   "dob": "2000-07-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_eintracht-frankfurt",
+   "sec": "FW",
+   "name": "Malik Pimpong",
+   "dob": "2008-01-01",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "GK",
+   "name": "Fabian Bredlow",
+   "dob": "1995-03-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "GK",
+   "name": "Stefan Drljača",
+   "dob": "1999-04-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "GK",
+   "name": "Marius Funk",
+   "dob": "1996-01-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "GK",
+   "name": "Dennis Seimen",
+   "dob": "2005-12-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Ameen Al-Dakhil",
+   "dob": "2002-03-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Lorenz Assignon",
+   "dob": "2000-06-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Jeff Chabot",
+   "dob": "1998-02-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Maximilian Herwerth",
+   "dob": "2006-02-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Luca Jaquez",
+   "dob": "2003-06-02",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Finn Jeltsch",
+   "dob": "2006-07-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Maximilian Mittelstädt",
+   "dob": "1997-03-18",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "DF",
+   "name": "Leonidas Stergiou",
+   "dob": "2002-03-03",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "MF",
+   "name": "Bilal El Khannouss",
+   "dob": "2004-05-10",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "MF",
+   "name": "Yanik Spalt",
+   "dob": "2007-09-03",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "MF",
+   "name": "Angelo Stiller",
+   "dob": "2001-04-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "MF",
+   "name": "Ertugrul Yigit",
+   "dob": "2009-01-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Justin Diehl",
+   "dob": "2004-11-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Jamie Leweling",
+   "dob": "2001-02-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Jarzinho Malanga",
+   "dob": "2006-07-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Jovan Milošević",
+   "dob": "2005-07-31",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Dženan Pejčinović",
+   "dob": "2005-02-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Leo Sauer",
+   "dob": "2005-12-16",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Tiago Tomás",
+   "dob": "2002-06-16",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_vfb-stuttgart",
+   "sec": "FW",
+   "name": "Deniz Undav",
+   "dob": "1996-07-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "GK",
+   "name": "Ørjan Nyland",
+   "dob": "1990-09-10",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "GK",
+   "name": "Maarten Vandevoordt",
+   "dob": "2002-02-26",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "Ridle Baku",
+   "dob": "1998-04-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "Max Finkgräfe",
+   "dob": "2004-03-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "Abdoul Koné",
+   "dob": "2005-04-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "Castello Lukeba",
+   "dob": "2002-12-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "Willi Orbán",
+   "dob": "1992-11-03",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "DF",
+   "name": "David Raum",
+   "dob": "1998-04-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Ezechiel Banzuzi",
+   "dob": "2005-02-16",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Neil El Aynaoui",
+   "dob": "2001-07-02",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Viggo Gebel",
+   "dob": "2007-11-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Benno Kaltefleiter",
+   "dob": "2008-02-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Toni Langsteiner",
+   "dob": "2008-08-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Andrija Maksimović",
+   "dob": "2007-06-05",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Assan Ouédraogo",
+   "dob": "2006-05-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Rocco Reitz",
+   "dob": "2002-05-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "MF",
+   "name": "Nicolas Seiwald",
+   "dob": "2001-05-04",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Johan Bakayoko",
+   "dob": "2003-04-20",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Tidiam Gomis",
+   "dob": "2006-08-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Brajan Gruda",
+   "dob": "2004-05-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Samba Konaté",
+   "dob": "2009-02-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Marc Guiu",
+   "dob": "2006-01-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Antonio Nusa",
+   "dob": "2005-04-17",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_rb-leipzig",
+   "sec": "FW",
+   "name": "Rômulo",
+   "dob": "2002-02-08",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "GK",
+   "name": "Martin James",
+   "dob": "2008-02-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "GK",
+   "name": "Matthias Köbbing",
+   "dob": "1997-05-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "GK",
+   "name": "Ron-Robert Zieler",
+   "dob": "1989-02-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Jonathan Friemel",
+   "dob": "2007-04-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Assad Kotya-Fofana",
+   "dob": "2008-08-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Luka Lochoshvili",
+   "dob": "1998-05-29",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Joël Schmied",
+   "dob": "1998-09-23",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Sebastian Sebulonsen",
+   "dob": "2000-01-27",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Jahmai Simpson-Pusey",
+   "dob": "2005-11-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Luis Stapelmann",
+   "dob": "2007-01-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "DF",
+   "name": "Rav van den Berg",
+   "dob": "2004-07-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "MF",
+   "name": "Alessio Castro-Montes",
+   "dob": "1997-05-17",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "MF",
+   "name": "Gil Neves",
+   "dob": "2008-02-09",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "MF",
+   "name": "Ísak Jóhannesson",
+   "dob": "2003-03-23",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "MF",
+   "name": "Tom Krauß",
+   "dob": "2001-06-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "MF",
+   "name": "Paul Okon-Engstler",
+   "dob": "2005-01-24",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Ragnar Ache",
+   "dob": "1998-07-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Thijs Dallinga",
+   "dob": "2000-08-03",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Malek El Mala",
+   "dob": "2005-04-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Saïd El Mala",
+   "dob": "2006-08-26",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Reigan Heskey",
+   "dob": "2008-01-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Linton Maina",
+   "dob": "1999-06-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Mikey Moore",
+   "dob": "2007-08-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Imad Rondić",
+   "dob": "1999-02-16",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Luca Waldschmidt",
+   "dob": "1996-05-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-koln",
+   "sec": "FW",
+   "name": "Nilas Yacobi",
+   "dob": "2006-12-24",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "GK",
+   "name": "Fritz Gagzow",
+   "dob": "2009-02-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "GK",
+   "name": "Carl Klaus",
+   "dob": "1994-01-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "GK",
+   "name": "Matheo Raab",
+   "dob": "1998-12-18",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Josip Juranović",
+   "dob": "1995-08-16",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Derrick Köhn",
+   "dob": "1999-02-04",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Andrik Markgraf",
+   "dob": "2006-09-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Stanley Nsoki",
+   "dob": "1999-04-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Leopold Querfeld",
+   "dob": "2003-12-20",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Tom Rothe",
+   "dob": "2004-10-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "DF",
+   "name": "Zeno Van Den Bosch",
+   "dob": "2003-07-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "MF",
+   "name": "Kastriot Imeri",
+   "dob": "2000-06-27",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "MF",
+   "name": "Aljoscha Kemlein",
+   "dob": "2004-08-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "MF",
+   "name": "András Schäfer",
+   "dob": "1999-04-13",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "MF",
+   "name": "Robert Skov",
+   "dob": "1996-05-20",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "MF",
+   "name": "Duje Slišković",
+   "dob": "2008-08-05",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Livan Burcu",
+   "dob": "2004-09-28",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Oliver Burke",
+   "dob": "1997-04-07",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Julien Friedrich",
+   "dob": "2006-11-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Mekhi Gray",
+   "dob": "2007-02-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Linus Güther",
+   "dob": "2010-04-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Andrej Ilić",
+   "dob": "2000-04-03",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Emmanuel Latte Lath",
+   "dob": "1999-01-01",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Marin Ljubičić",
+   "dob": "2002-02-28",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_1-fc-union-berlin",
+   "sec": "FW",
+   "name": "Tim Skarke",
+   "dob": "1996-09-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "GK",
+   "name": "Maximilian Kinzig",
+   "dob": "2003-12-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "GK",
+   "name": "Alexander Schwolow",
+   "dob": "1992-06-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "DF",
+   "name": "Anthony Caci",
+   "dob": "1997-07-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "DF",
+   "name": "Fabio Gruber",
+   "dob": "2002-09-03",
+   "nation": "Peru",
+   "nat": "PER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "DF",
+   "name": "Eric Martel",
+   "dob": "2002-04-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "DF",
+   "name": "Rael Nakuzola",
+   "dob": "2007-04-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "DF",
+   "name": "Kacper Potulski",
+   "dob": "2007-10-19",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "MF",
+   "name": "Sota Kawasaki",
+   "dob": "2001-07-30",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "MF",
+   "name": "Jae-sung Lee",
+   "dob": "1992-08-10",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "MF",
+   "name": "Lennard Maloney",
+   "dob": "1999-10-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "MF",
+   "name": "Otto Ruoppi",
+   "dob": "2006-01-31",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "MF",
+   "name": "Kaishu Sano",
+   "dob": "2000-12-30",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "FW",
+   "name": "Sheraldo Becker",
+   "dob": "1995-02-09",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "FW",
+   "name": "Alynho Haïdara",
+   "dob": "2008-07-26",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "FW",
+   "name": "Benedict Hollerbach",
+   "dob": "2001-05-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "FW",
+   "name": "Fabio Moreno Fell",
+   "dob": "2000-06-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_1-fsv-mainz-05",
+   "sec": "FW",
+   "name": "Phillip Tietz",
+   "dob": "1997-07-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "GK",
+   "name": "Lukas Petersson",
+   "dob": "2004-02-09",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "GK",
+   "name": "Luca Philipp",
+   "dob": "2000-11-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Natnael Abraha",
+   "dob": "2008-03-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Bernardo",
+   "dob": "1995-05-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Sean Dulic",
+   "dob": "2005-06-05",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Valentin Gendrey",
+   "dob": "2000-06-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Albian Hajdari",
+   "dob": "2003-05-18",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Robin Hranáč",
+   "dob": "2000-01-29",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Valentin Lässig",
+   "dob": "2003-03-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Kōki Machida",
+   "dob": "1997-08-25",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Mats Rots",
+   "dob": "2006-03-11",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "DF",
+   "name": "Tristan Spranger",
+   "dob": "2007-09-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Leon Avdullahu",
+   "dob": "2004-02-23",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Wouter Burger",
+   "dob": "2001-02-16",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Bambasé Conté",
+   "dob": "2003-07-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Nathan De Cat",
+   "dob": "2008-07-19",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Luis Engelns",
+   "dob": "2007-03-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Klaus Gjasula",
+   "dob": "1989-12-14",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Oskar Hencke",
+   "dob": "2007-10-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Cajetan Lenz",
+   "dob": "2006-06-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Tiago Poller",
+   "dob": "2007-02-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "MF",
+   "name": "Yasin Zor",
+   "dob": "2005-10-25",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Fisnik Asllani",
+   "dob": "2002-08-08",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Adam Daghim",
+   "dob": "2005-09-28",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Jykese Fields",
+   "dob": "2007-06-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Tim Lemperle",
+   "dob": "2002-02-05",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Max Moerstedt",
+   "dob": "2006-01-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_tsg-1899-hoffenheim",
+   "sec": "FW",
+   "name": "Lion Wagenbach",
+   "dob": "2007-04-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "GK",
+   "name": "Mio Backhaus",
+   "dob": "2004-04-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "DF",
+   "name": "Jordy Makengo",
+   "dob": "2001-08-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "DF",
+   "name": "Bruno Ogbus",
+   "dob": "2005-12-17",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "DF",
+   "name": "Max Rosenfelder",
+   "dob": "2003-02-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "DF",
+   "name": "Philipp Treu",
+   "dob": "2000-12-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "DF",
+   "name": "Berkay Yılmaz",
+   "dob": "2005-02-25",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "MF",
+   "name": "Yannik Engelhardt",
+   "dob": "2001-02-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "MF",
+   "name": "Patrick Osterhage",
+   "dob": "2000-02-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "MF",
+   "name": "Yuito Suzuki",
+   "dob": "2001-10-25",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "MF",
+   "name": "Rouven Tarnutzer",
+   "dob": "2007-07-24",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "MF",
+   "name": "Rihito Yamamoto",
+   "dob": "2001-12-12",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Jan-Niklas Beste",
+   "dob": "1999-01-04",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Keisuke Goto",
+   "dob": "2005-06-03",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Cyriaque Irié",
+   "dob": "2005-06-20",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Igor Matanović",
+   "dob": "2003-03-31",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Florent Muslija",
+   "dob": "1998-07-06",
+   "nation": "Kosovo",
+   "nat": "KOS"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Derry Scherhant",
+   "dob": "2002-11-10",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-freiburg",
+   "sec": "FW",
+   "name": "Mateo Zelic",
+   "dob": "2006-11-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "GK",
+   "name": "Nediljko Labrović",
+   "dob": "1999-10-10",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "GK",
+   "name": "Tom Wisbereit",
+   "dob": "2007-11-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "DF",
+   "name": "Juma Bah",
+   "dob": "2006-04-11",
+   "nation": "Sierra Leone",
+   "nat": "SLE"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "DF",
+   "name": "Noahkai Banks",
+   "dob": "2006-12-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "DF",
+   "name": "Hennes Behrens",
+   "dob": "2005-01-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "DF",
+   "name": "Calvin Brackelmann",
+   "dob": "1999-08-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "DF",
+   "name": "Chrislain Matsima",
+   "dob": "2002-05-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Tim Breithaupt",
+   "dob": "2002-02-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Alexis Claude-Maurice",
+   "dob": "1998-06-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Robin Fellhauer",
+   "dob": "1998-01-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Loris Husic",
+   "dob": "2008-01-17",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Mert Kömür",
+   "dob": "2005-07-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Mahmut Küçükşahin",
+   "dob": "2004-04-07",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Han-Noah Massengo",
+   "dob": "2001-07-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Fabian Rieder",
+   "dob": "2002-02-16",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Tim Schnitzer",
+   "dob": "2008-02-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "MF",
+   "name": "Sima Suso",
+   "dob": "2005-05-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Michael Gregoritsch",
+   "dob": "1994-04-18",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Arijon Ibrahimović",
+   "dob": "2005-12-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Anton Kade",
+   "dob": "2004-01-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Steve Mounié",
+   "dob": "1994-09-29",
+   "nation": "Benin",
+   "nat": "BEN"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Uchenna Ogundu",
+   "dob": "2006-05-12",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Rodrigo Ribeiro",
+   "dob": "2005-04-28",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-augsburg",
+   "sec": "FW",
+   "name": "Faik Sakar",
+   "dob": "2008-01-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "GK",
+   "name": "Daniel Batz",
+   "dob": "1991-01-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "GK",
+   "name": "Moritz Nicolas",
+   "dob": "1997-10-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Fabio Chiarodia",
+   "dob": "2005-06-05",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Kevin Diks",
+   "dob": "1996-10-06",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Daiki Hashioka",
+   "dob": "1999-05-17",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "David Herold",
+   "dob": "2003-02-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Kō Itakura",
+   "dob": "1997-01-27",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Yukhym Konoplya",
+   "dob": "1999-08-26",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Jan Leszczyński",
+   "dob": "2007-04-12",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Joe Scally",
+   "dob": "2002-12-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Lion Schweers",
+   "dob": "1996-04-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "DF",
+   "name": "Lukas Ullrich",
+   "dob": "2004-03-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Hugo Bolin",
+   "dob": "2003-07-24",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Jens Castrop",
+   "dob": "2003-07-29",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Fritz Fleck",
+   "dob": "2007-05-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Enzo Leopold",
+   "dob": "2000-07-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Wael Mohya",
+   "dob": "2008-12-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Mathieu Nguefack",
+   "dob": "2008-05-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Philipp Sander",
+   "dob": "1998-02-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "MF",
+   "name": "Zento Uno",
+   "dob": "2003-11-20",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Iaia Danfa",
+   "dob": "2007-04-06",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Robin Hack",
+   "dob": "1998-08-27",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Franck Honorat",
+   "dob": "1996-08-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Tim Kleindienst",
+   "dob": "1995-08-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Nicolas Kühn",
+   "dob": "2000-01-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Isac Lidberg",
+   "dob": "1998-09-08",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Shūto Machino",
+   "dob": "1999-09-30",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_borussia-monchengladbach",
+   "sec": "FW",
+   "name": "Josiah Uwakhonye",
+   "dob": "2007-12-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "GK",
+   "name": "Fernando Dickes",
+   "dob": "2007-10-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "GK",
+   "name": "Sander Tangvik",
+   "dob": "2002-11-29",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Joel Agyekum",
+   "dob": "2005-03-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Jason Bissi-Mouelle",
+   "dob": "2008-02-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Zakaria El Ouahdi",
+   "dob": "2001-12-31",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Louis Lemke",
+   "dob": "2009-10-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Shafiq Nandja",
+   "dob": "2007-01-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Warmed Omari",
+   "dob": "2000-04-23",
+   "nation": "Comoros",
+   "nat": "COM"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "DF",
+   "name": "Jordan Torunarigha",
+   "dob": "1997-08-07",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Martin Adeline",
+   "dob": "2003-12-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Kofi Amoako",
+   "dob": "2005-05-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Nicolás Capaldo",
+   "dob": "1998-09-14",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Fábio Vieira",
+   "dob": "2000-05-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Albert Grønbæk",
+   "dob": "2001-05-23",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Bilal Nadir",
+   "dob": "2003-11-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Immanuël Pherai",
+   "dob": "2001-04-25",
+   "nation": "Suriname",
+   "nat": "SUR"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "MF",
+   "name": "Nicolai Remberg",
+   "dob": "2000-06-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Patson Daka",
+   "dob": "1998-10-09",
+   "nation": "Zambia",
+   "nat": "ZAM"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Terem Moffi",
+   "dob": "1999-05-25",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Kelvin Ojo",
+   "dob": "2007-03-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Alexander Røssing-Lelesiit",
+   "dob": "2007-01-20",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Otto Stange",
+   "dob": "2007-02-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_hamburger-sv",
+   "sec": "FW",
+   "name": "Jannes von Diczelski",
+   "dob": "2009-01-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "GK",
+   "name": "Karl Hein",
+   "dob": "2002-04-13",
+   "nation": "Estonia",
+   "nat": "EST"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "GK",
+   "name": "Markus Kolke",
+   "dob": "1990-08-18",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "GK",
+   "name": "Stefan Smarkalev",
+   "dob": "2007-05-14",
+   "nation": "Bulgaria",
+   "nat": "BUL"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Arthur",
+   "dob": "2003-03-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Mats Heitmann",
+   "dob": "2006-02-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Luca Höcker",
+   "dob": "2007-06-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Moussa Ndiaye",
+   "dob": "2002-06-18",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Amos Pieper",
+   "dob": "1998-01-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Mick Schmetgens",
+   "dob": "2007-09-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Niklas Stark",
+   "dob": "1995-04-14",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "DF",
+   "name": "Oskar Wójcik",
+   "dob": "2003-07-21",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Skelly Alvero",
+   "dob": "2002-05-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Olivier Deman",
+   "dob": "2000-04-06",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Senne Lynen",
+   "dob": "1999-02-19",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Youri Regeer",
+   "dob": "2003-08-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Darwin Soylu",
+   "dob": "2007-03-26",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Jens Stage",
+   "dob": "1996-11-08",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "MF",
+   "name": "Dariusz Stalmach",
+   "dob": "2005-12-08",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Chuki",
+   "dob": "2004-04-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Paul Erevbenagie",
+   "dob": "2007-08-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Marco Grüll",
+   "dob": "1998-07-06",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Salim Musah",
+   "dob": "2006-02-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Justin Njinmah",
+   "dob": "2000-11-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Kenny Quetant",
+   "dob": "2006-07-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sv-werder-bremen",
+   "sec": "FW",
+   "name": "Keke Topp",
+   "dob": "2004-03-25",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "GK",
+   "name": "Loris Karius",
+   "dob": "1993-06-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "GK",
+   "name": "Kevin Müller",
+   "dob": "1991-03-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "GK",
+   "name": "Johannes Siebeking",
+   "dob": "2006-03-02",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Mertcan Ayhan",
+   "dob": "2006-09-08",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Vitalie Becker",
+   "dob": "2005-03-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Anton Donkor",
+   "dob": "1997-11-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Adrian Gantenbein",
+   "dob": "2001-04-18",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Robin Gosens",
+   "dob": "1994-07-05",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Mika Khadr",
+   "dob": "2006-02-21",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Hasan Kuruçay",
+   "dob": "1997-08-31",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "DF",
+   "name": "Max Wöber",
+   "dob": "1998-02-04",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Janik Bachmann",
+   "dob": "1996-05-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Éric Dina-Ebimbe",
+   "dob": "2000-11-21",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Soufiane El-Faouzi",
+   "dob": "2002-07-13",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Edion Gashi",
+   "dob": "2006-01-22",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Max Grüger",
+   "dob": "2005-05-24",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Finn Porath",
+   "dob": "1997-02-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Satoshi Tanaka",
+   "dob": "2002-08-13",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "MF",
+   "name": "Luca Vozar",
+   "dob": "2007-05-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Junior Adamu",
+   "dob": "2001-06-06",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Zaid Amoussou-Tchibara",
+   "dob": "2006-02-21",
+   "nation": "Togo",
+   "nat": "TOG"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Emil Højlund",
+   "dob": "2005-01-04",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Hee-chan Hwang",
+   "dob": "1996-01-26",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Kenan Karaman",
+   "dob": "1994-03-05",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Bryan Lasme",
+   "dob": "1998-11-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Jean-Paul Ndiaye",
+   "dob": "2006-08-24",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-schalke-04",
+   "sec": "FW",
+   "name": "Moussa Sylla",
+   "dob": "1999-11-25",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "GK",
+   "name": "Nahuel Noll",
+   "dob": "2003-03-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "GK",
+   "name": "Florian Pruhs",
+   "dob": "2006-02-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "GK",
+   "name": "Markus Schubert",
+   "dob": "1998-06-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Louis Awortwie-Grant",
+   "dob": "2000-08-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Laurin Curda",
+   "dob": "2001-10-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Felix Götze",
+   "dob": "1998-02-11",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Marcel Hoffmeier",
+   "dob": "1999-07-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Clemens Lippmann",
+   "dob": "2006-06-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Niklas Mohr",
+   "dob": "2004-07-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Tjark Scheller",
+   "dob": "2002-01-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Jonah Sticker",
+   "dob": "2004-05-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "DF",
+   "name": "Jano ter Horst",
+   "dob": "2002-06-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Tom Baack",
+   "dob": "1999-03-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Oliver Batista-Meier",
+   "dob": "2001-02-16",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Santiago Castaneda",
+   "dob": "2004-11-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Luka Đurić",
+   "dob": "2003-06-18",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Timur Gayret",
+   "dob": "1998-08-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Mattes Hansen",
+   "dob": "2004-05-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Sebastian Klaas",
+   "dob": "1998-06-30",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Ruben Müller",
+   "dob": "2005-08-24",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Raphael Obermair",
+   "dob": "1996-04-01",
+   "nation": "Philippines",
+   "nat": "PHI"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "MF",
+   "name": "Laurin Ulrich",
+   "dob": "2005-01-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Lasse Eickel",
+   "dob": "2008-02-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Stefano Marino",
+   "dob": "2004-03-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Albert Millgramm",
+   "dob": "2004-11-12",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Rayan Philippe",
+   "dob": "2000-10-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Steffen Tigges",
+   "dob": "1998-07-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Gabriel Vidović",
+   "dob": "2003-12-01",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_sc-paderborn-07",
+   "sec": "FW",
+   "name": "Deniz Zeitler",
+   "dob": "2006-12-13",
+   "nation": "Germany",
+   "nat": "GER"
+  }
+ ]
+}

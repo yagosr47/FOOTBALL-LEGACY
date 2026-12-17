@@ -1,0 +1,3234 @@
+{
+ "bayern-munich": [
+  [
+   "GK",
+   "Jannis Bärtl",
+   "2006-06-24",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Leon Klanac",
+   "2007-03-01",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Manuel Neuer",
+   "1986-03-27",
+   "Germany"
+  ],
+  [
+   "GK",
+   "David Podar-Stiube",
+   "2010-05-31",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Leonard Prescott",
+   "2009-09-23",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Sven Ulreich",
+   "1988-08-03",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Jonas Urbig",
+   "2003-08-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Sacha Boey",
+   "2000-09-13",
+   "France"
+  ],
+  [
+   "DF",
+   "Nathaniel Brown",
+   "2003-06-16",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Tarek Buchmann",
+   "2005-02-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Alphonso Davies",
+   "2000-11-02",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Hiroki Itō",
+   "1999-05-12",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Cassiano Kiala",
+   "2009-01-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Min-jae Kim",
+   "1996-11-15",
+   "South Korea"
+  ],
+  [
+   "DF",
+   "Konrad Laimer",
+   "1997-05-27",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Josip Stanišić",
+   "2000-04-02",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Jonathan Tah",
+   "1996-02-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Dayot Upamecano",
+   "1998-10-27",
+   "France"
+  ],
+  [
+   "MF",
+   "Tom Bischof",
+   "2005-06-28",
+   "Germany"
+  ],
+  [
+   "MF",
+   "David Daiber",
+   "2007-01-10",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Lennart Karl",
+   "2008-02-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Joshua Kimmich",
+   "1995-02-08",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Maycon Cardozo",
+   "2008-10-10",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Jamal Musiala",
+   "2003-02-26",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Bara Ndiaye",
+   "2007-12-31",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Aleksandar Pavlović",
+   "2004-05-03",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ismael Saibari",
+   "2001-01-28",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Bastian Assomo",
+   "2010-01-03",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Tim Binder",
+   "2007-01-30",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Noah Codjo-Evora",
+   "2007-08-16",
+   "France"
+  ],
+  [
+   "FW",
+   "Luis Díaz",
+   "1997-01-13",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Serge Gnabry",
+   "1995-07-14",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Harry Kane",
+   "1993-07-28",
+   "England"
+  ],
+  [
+   "FW",
+   "Michael Olise",
+   "2001-12-12",
+   "France"
+  ]
+ ],
+ "borussia-dortmund": [
+  [
+   "GK",
+   "Patrick Drewes",
+   "1993-02-04",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Gregor Kobel",
+   "1997-12-06",
+   "Switzerland"
+  ],
+  [
+   "GK",
+   "Alexander Meyer",
+   "1991-04-13",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Silas Ostrzinski",
+   "2003-11-19",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Miguel Adje",
+   "2008-02-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Waldemar Anton",
+   "1996-07-20",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Ramy Bensebaïni",
+   "1995-04-16",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Joane Gadou",
+   "2007-01-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Kauã Prates",
+   "2008-08-12",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Filippo Mané",
+   "2005-03-08",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Luca Reggiani",
+   "2008-01-09",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Jan-Luca Riedl",
+   "2009-05-29",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Julian Ryerson",
+   "1997-11-17",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Nico Schlotterbeck",
+   "1999-12-01",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Daniel Svensson",
+   "2002-02-12",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Jobe Bellingham",
+   "2005-09-23",
+   "England"
+  ],
+  [
+   "MF",
+   "Emre Can",
+   "1994-01-12",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Carney Chukwuemeka",
+   "2003-10-20",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Enzo Duarte",
+   "2009-01-28",
+   "Luxembourg"
+  ],
+  [
+   "MF",
+   "Mussa Kaba",
+   "2008-11-17",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Konstantinos Karetsas",
+   "2007-11-19",
+   "Greece"
+  ],
+  [
+   "MF",
+   "Giannis Konstantelias",
+   "2003-03-05",
+   "Greece"
+  ],
+  [
+   "MF",
+   "Justin Lerma",
+   "2008-05-05",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Felix Nmecha",
+   "2000-10-10",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ethan Nwaneri",
+   "2007-03-21",
+   "England"
+  ],
+  [
+   "MF",
+   "Marcel Sabitzer",
+   "1994-03-17",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Joey Veerman",
+   "1998-11-19",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Takato Yamamoto",
+   "2007-08-24",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Mathis Albert",
+   "2009-05-21",
+   "USA"
+  ],
+  [
+   "FW",
+   "Maximilian Beier",
+   "2002-10-17",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Fábio Silva",
+   "2002-07-19",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Serhou Guirassy",
+   "1996-03-12",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Samuele Inácio",
+   "2008-04-02",
+   "Italy"
+  ]
+ ],
+ "bayer-leverkusen": [
+  [
+   "GK",
+   "Janis Blaswich",
+   "1991-05-02",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Mark Flekken",
+   "1993-06-13",
+   "Netherlands"
+  ],
+  [
+   "GK",
+   "Niklas Lomb",
+   "1993-07-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Loïc Badé",
+   "2000-04-11",
+   "France"
+  ],
+  [
+   "DF",
+   "Guela Doué",
+   "2002-10-17",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Ben Hawighorst",
+   "2008-03-01",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Lucas Vázquez",
+   "1991-07-01",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Facundo Medina",
+   "1999-05-28",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Miguel Gutiérrez",
+   "2001-07-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Tim Oermann",
+   "2003-10-06",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jarell Quansah",
+   "2003-01-29",
+   "England"
+  ],
+  [
+   "DF",
+   "Edmond Tapsoba",
+   "1999-02-02",
+   "Burkina Faso"
+  ],
+  [
+   "MF",
+   "Aleix García",
+   "1997-06-28",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Robert Andrich",
+   "1994-09-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Kenan Doğanay",
+   "2009-01-22",
+   "France"
+  ],
+  [
+   "MF",
+   "Kennet Eichhorn",
+   "2009-07-27",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ezequiel Fernández",
+   "2002-07-25",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Jonas Hofmann",
+   "1992-07-14",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ibrahim Maza",
+   "2005-11-24",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Gabriel Minutillo",
+   "2010-01-13",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Nathan Tella",
+   "1999-07-05",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Malik Tillman",
+   "2002-05-28",
+   "USA"
+  ],
+  [
+   "FW",
+   "Afonso Moreira",
+   "2005-03-19",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Eliesse Ben Seghir",
+   "2005-02-16",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Victor Boniface",
+   "2000-12-23",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Dustin Buck",
+   "2008-04-23",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Montrell Culbreath",
+   "2007-08-29",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Moussa Diaby",
+   "1999-07-07",
+   "France"
+  ],
+  [
+   "FW",
+   "Christian Kofane",
+   "2006-07-26",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Patrik Schick",
+   "1996-01-24",
+   "Czech Republic"
+  ],
+  [
+   "FW",
+   "Martin Terrier",
+   "1997-03-04",
+   "France"
+  ]
+ ],
+ "eintracht-frankfurt": [
+  [
+   "GK",
+   "Noah Atubolu",
+   "2002-05-25",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Jens Grahl",
+   "1988-09-22",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Kauã Santos",
+   "2003-04-11",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Amil Šiljević",
+   "2007-01-19",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Elias Baum",
+   "2005-10-26",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Lilian Brassier",
+   "1999-11-02",
+   "France"
+  ],
+  [
+   "DF",
+   "Timothy Chandler",
+   "1990-03-29",
+   "USA"
+  ],
+  [
+   "DF",
+   "Nnamdi Collins",
+   "2004-01-10",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Julian Etse",
+   "2006-03-23",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Robin Koch",
+   "1996-07-17",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Keita Kosugi",
+   "2006-03-18",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Jeremiaha Maluze",
+   "2004-11-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Otávio",
+   "2005-11-25",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Love Arrhov",
+   "2008-05-17",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Noël Aséko",
+   "2005-11-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Farès Chaïbi",
+   "2002-11-28",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Mario Götze",
+   "1992-06-03",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Oscar Højlund",
+   "2005-01-04",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Niko Iličević",
+   "2010-10-30",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Raphael Onyedika",
+   "2001-04-19",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Can Uzun",
+   "2005-11-11",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Ayoube Amaimouni-Echghouyab",
+   "2004-11-30",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Jonathan Burkardt",
+   "2000-07-11",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Ritsu Dōan",
+   "1998-06-16",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Younes Ebnoutalib",
+   "2003-09-13",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Ansgar Knauff",
+   "2002-01-10",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Jessic Ngankam",
+   "2000-07-20",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Malik Pimpong",
+   "2008-01-01",
+   "Denmark"
+  ]
+ ],
+ "vfb-stuttgart": [
+  [
+   "GK",
+   "Fabian Bredlow",
+   "1995-03-02",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Stefan Drljača",
+   "1999-04-20",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Marius Funk",
+   "1996-01-01",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Dennis Seimen",
+   "2005-12-01",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Ameen Al-Dakhil",
+   "2002-03-06",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Lorenz Assignon",
+   "2000-06-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Jeff Chabot",
+   "1998-02-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Ramon Hendriks",
+   "2001-07-18",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Maximilian Herwerth",
+   "2006-02-09",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Luca Jaquez",
+   "2003-06-02",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Finn Jeltsch",
+   "2006-07-17",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Maximilian Mittelstädt",
+   "1997-03-18",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Leonidas Stergiou",
+   "2002-03-03",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Josha Vagnoman",
+   "2000-12-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Dan-Axel Zagadou",
+   "1999-06-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Bilal El Khannouss",
+   "2004-05-10",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Atakan Karazor",
+   "1996-10-13",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Nikolas Nartey",
+   "2000-02-22",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Grischa Prömel",
+   "1995-01-09",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Yanik Spalt",
+   "2007-09-03",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Angelo Stiller",
+   "2001-04-04",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ertugrul Yigit",
+   "2009-01-08",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Ermedin Demirović",
+   "1998-03-25",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "FW",
+   "Justin Diehl",
+   "2004-11-27",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Chris Führich",
+   "1998-01-09",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Jamie Leweling",
+   "2001-02-26",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Jarzinho Malanga",
+   "2006-07-10",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Jovan Milošević",
+   "2005-07-31",
+   "Serbia"
+  ],
+  [
+   "FW",
+   "Dženan Pejčinović",
+   "2005-02-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Leo Sauer",
+   "2005-12-16",
+   "Slovakia"
+  ],
+  [
+   "FW",
+   "Tiago Tomás",
+   "2002-06-16",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Deniz Undav",
+   "1996-07-19",
+   "Germany"
+  ]
+ ],
+ "rb-leipzig": [
+  [
+   "GK",
+   "Ørjan Nyland",
+   "1990-09-10",
+   "Norway"
+  ],
+  [
+   "GK",
+   "Maarten Vandevoordt",
+   "2002-02-26",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Leopold Zingerle",
+   "1994-04-10",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Ridle Baku",
+   "1998-04-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Maxime Estève",
+   "2002-05-26",
+   "France"
+  ],
+  [
+   "DF",
+   "Max Finkgräfe",
+   "2004-03-27",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Benjamin Henrichs",
+   "1997-02-23",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Lukas Klostermann",
+   "1996-06-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Abdoul Koné",
+   "2005-04-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Castello Lukeba",
+   "2002-12-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Willi Orbán",
+   "1992-11-03",
+   "Hungary"
+  ],
+  [
+   "DF",
+   "David Raum",
+   "1998-04-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ezechiel Banzuzi",
+   "2005-02-16",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Christoph Baumgartner",
+   "1999-08-01",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Neil El Aynaoui",
+   "2001-07-02",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Viggo Gebel",
+   "2007-11-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Benno Kaltefleiter",
+   "2008-02-14",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Toni Langsteiner",
+   "2008-08-04",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Andrija Maksimović",
+   "2007-06-05",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Assan Ouédraogo",
+   "2006-05-09",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Rocco Reitz",
+   "2002-05-29",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Nicolas Seiwald",
+   "2001-05-04",
+   "Austria"
+  ],
+  [
+   "FW",
+   "Johan Bakayoko",
+   "2003-04-20",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Tidiam Gomis",
+   "2006-08-08",
+   "France"
+  ],
+  [
+   "FW",
+   "Brajan Gruda",
+   "2004-05-31",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Samba Konaté",
+   "2009-02-27",
+   "France"
+  ],
+  [
+   "FW",
+   "Marc Guiu",
+   "2006-01-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Christopher Nkunku",
+   "1997-11-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Antonio Nusa",
+   "2005-04-17",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Rômulo",
+   "2002-02-08",
+   "Brazil"
+  ]
+ ],
+ "1-fc-koeln": [
+  [
+   "GK",
+   "Martin James",
+   "2008-02-14",
+   "France"
+  ],
+  [
+   "GK",
+   "Matthias Köbbing",
+   "1997-05-28",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Marvin Schwäbe",
+   "1995-04-25",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Ron-Robert Zieler",
+   "1989-02-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jonathan Friemel",
+   "2007-04-17",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Timo Hübers",
+   "1996-07-20",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Assad Kotya-Fofana",
+   "2008-08-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Luka Lochoshvili",
+   "1998-05-29",
+   "Georgia"
+  ],
+  [
+   "DF",
+   "Gideon Mensah",
+   "1998-07-18",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Joël Schmied",
+   "1998-09-23",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Sebastian Sebulonsen",
+   "2000-01-27",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Jahmai Simpson-Pusey",
+   "2005-11-04",
+   "England"
+  ],
+  [
+   "DF",
+   "Borna Sosa",
+   "1998-01-21",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Luis Stapelmann",
+   "2007-01-22",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Rav van den Berg",
+   "2004-07-07",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Alessio Castro-Montes",
+   "1997-05-17",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Gil Neves",
+   "2008-02-09",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Ísak Jóhannesson",
+   "2003-03-23",
+   "Iceland"
+  ],
+  [
+   "MF",
+   "Tom Krauß",
+   "2001-06-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Paul Okon-Engstler",
+   "2005-01-24",
+   "Australia"
+  ],
+  [
+   "MF",
+   "Ellyes Skhiri",
+   "1995-05-10",
+   "Tunisia"
+  ],
+  [
+   "MF",
+   "Jan Thielmann",
+   "2002-05-26",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Ragnar Ache",
+   "1998-07-28",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Marius Bülter",
+   "1993-03-29",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Thijs Dallinga",
+   "2000-08-03",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Malek El Mala",
+   "2005-04-02",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Saïd El Mala",
+   "2006-08-26",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Reigan Heskey",
+   "2008-01-18",
+   "England"
+  ],
+  [
+   "FW",
+   "Linton Maina",
+   "1999-06-23",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Mikey Moore",
+   "2007-08-11",
+   "England"
+  ],
+  [
+   "FW",
+   "Imad Rondić",
+   "1999-02-16",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "FW",
+   "Luca Waldschmidt",
+   "1996-05-19",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Nilas Yacobi",
+   "2006-12-24",
+   "Denmark"
+  ]
+ ],
+ "1-fc-union-berlin": [
+  [
+   "GK",
+   "Fritz Gagzow",
+   "2009-02-16",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Carl Klaus",
+   "1994-01-16",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Matheo Raab",
+   "1998-12-18",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Frederik Rønnow",
+   "1992-08-04",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Marvin Friedrich",
+   "1995-12-13",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Josip Juranović",
+   "1995-08-16",
+   "Croatia"
+  ],
+  [
+   "DF",
+   "Derrick Köhn",
+   "1999-02-04",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Andrik Markgraf",
+   "2006-09-07",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Stanley Nsoki",
+   "1999-04-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Leopold Querfeld",
+   "2003-12-20",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Tom Rothe",
+   "2004-10-29",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Christopher Trimmel",
+   "1987-02-24",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Felix Uduokhai",
+   "1997-09-09",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Zeno Van Den Bosch",
+   "2003-07-06",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Michel Aebischer",
+   "1997-01-06",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Janik Haberer",
+   "1994-04-02",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Kastriot Imeri",
+   "2000-06-27",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Woo-yeong Jeong",
+   "1999-09-20",
+   "South Korea"
+  ],
+  [
+   "MF",
+   "Aljoscha Kemlein",
+   "2004-08-02",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Rani Khedira",
+   "1994-01-27",
+   "Tunisia"
+  ],
+  [
+   "MF",
+   "András Schäfer",
+   "1999-04-13",
+   "Hungary"
+  ],
+  [
+   "MF",
+   "Robert Skov",
+   "1996-05-20",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Duje Slišković",
+   "2008-08-05",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Livan Burcu",
+   "2004-09-28",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Oliver Burke",
+   "1997-04-07",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Julien Friedrich",
+   "2006-11-12",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Mekhi Gray",
+   "2007-02-19",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Linus Güther",
+   "2010-04-08",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Andrej Ilić",
+   "2000-04-03",
+   "Serbia"
+  ],
+  [
+   "FW",
+   "Emmanuel Latte Lath",
+   "1999-01-01",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Marin Ljubičić",
+   "2002-02-28",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Tim Skarke",
+   "1996-09-07",
+   "Germany"
+  ]
+ ],
+ "1-fsv-mainz-05": [
+  [
+   "GK",
+   "Maximilian Kinzig",
+   "2003-12-04",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Alexander Schwolow",
+   "1992-06-02",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Robin Zentner",
+   "1994-10-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Stefan Bell",
+   "1991-08-24",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Anthony Caci",
+   "1997-07-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Danny da Costa",
+   "1993-07-13",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Fabio Gruber",
+   "2002-09-03",
+   "Peru"
+  ],
+  [
+   "DF",
+   "Eric Martel",
+   "2002-04-29",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Phillipp Mwene",
+   "1994-01-29",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Rael Nakuzola",
+   "2007-04-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Stefan Posch",
+   "1997-05-14",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Kacper Potulski",
+   "2007-10-19",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Silvan Widmer",
+   "1993-03-05",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Nadiem Amiri",
+   "1996-10-27",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Sota Kawasaki",
+   "2001-07-30",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Dominik Kohr",
+   "1994-01-31",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Jae-sung Lee",
+   "1992-08-10",
+   "South Korea"
+  ],
+  [
+   "MF",
+   "Lennard Maloney",
+   "1999-10-08",
+   "USA"
+  ],
+  [
+   "MF",
+   "Paul Nebel",
+   "2002-10-10",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Otto Ruoppi",
+   "2006-01-31",
+   "Finland"
+  ],
+  [
+   "MF",
+   "Kaishu Sano",
+   "2000-12-30",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Sheraldo Becker",
+   "1995-02-09",
+   "Suriname"
+  ],
+  [
+   "FW",
+   "Alynho Haïdara",
+   "2008-07-26",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Benedict Hollerbach",
+   "2001-05-17",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Silas Katompa Mvumpa",
+   "1998-10-06",
+   "DR Congo"
+  ],
+  [
+   "FW",
+   "Ransford Königsdörffer",
+   "2001-09-13",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Fabio Moreno Fell",
+   "2000-06-04",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Phillip Tietz",
+   "1997-07-09",
+   "Germany"
+  ]
+ ],
+ "tsg-hoffenheim": [
+  [
+   "GK",
+   "Oliver Baumann",
+   "1990-06-02",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Lukas Petersson",
+   "2004-02-09",
+   "Iceland"
+  ],
+  [
+   "GK",
+   "Luca Philipp",
+   "2000-11-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Natnael Abraha",
+   "2008-03-14",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Bernardo",
+   "1995-05-14",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Vladimír Coufal",
+   "1992-08-22",
+   "Czech Republic"
+  ],
+  [
+   "DF",
+   "Sean Dulic",
+   "2005-06-05",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Valentin Gendrey",
+   "2000-06-21",
+   "France"
+  ],
+  [
+   "DF",
+   "Albian Hajdari",
+   "2003-05-18",
+   "Kosovo"
+  ],
+  [
+   "DF",
+   "Robin Hranáč",
+   "2000-01-29",
+   "Czech Republic"
+  ],
+  [
+   "DF",
+   "Ozan Kabak",
+   "2000-03-25",
+   "Turkey"
+  ],
+  [
+   "DF",
+   "Valentin Lässig",
+   "2003-03-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Kōki Machida",
+   "1997-08-25",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Alexander Prass",
+   "2001-05-26",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Mats Rots",
+   "2006-03-11",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Tristan Spranger",
+   "2007-09-27",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Leon Avdullahu",
+   "2004-02-23",
+   "Kosovo"
+  ],
+  [
+   "MF",
+   "Wouter Burger",
+   "2001-02-16",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Bambasé Conté",
+   "2003-07-07",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Nathan De Cat",
+   "2008-07-19",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Luis Engelns",
+   "2007-03-11",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Klaus Gjasula",
+   "1989-12-14",
+   "Albania"
+  ],
+  [
+   "MF",
+   "Oskar Hencke",
+   "2007-10-02",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Andrej Kramarić",
+   "1991-06-19",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Cajetan Lenz",
+   "2006-06-16",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Tiago Poller",
+   "2007-02-27",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Yasin Zor",
+   "2005-10-25",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Fisnik Asllani",
+   "2002-08-08",
+   "Kosovo"
+  ],
+  [
+   "FW",
+   "Adam Daghim",
+   "2005-09-28",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Jykese Fields",
+   "2007-06-14",
+   "USA"
+  ],
+  [
+   "FW",
+   "Adam Hložek",
+   "2002-07-25",
+   "Czech Republic"
+  ],
+  [
+   "FW",
+   "Tim Lemperle",
+   "2002-02-05",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Max Moerstedt",
+   "2006-01-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Lion Wagenbach",
+   "2007-04-16",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Patrick Wimmer",
+   "2001-05-30",
+   "Austria"
+  ]
+ ],
+ "sc-freiburg": [
+  [
+   "GK",
+   "Mio Backhaus",
+   "2004-04-16",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Jannik Huth",
+   "1994-04-15",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Florian Müller",
+   "1997-11-13",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Matthias Ginter",
+   "1994-01-19",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Christian Günter",
+   "1993-02-28",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Anthony Jung",
+   "1991-11-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Lukas Kübler",
+   "1992-08-30",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Philipp Lienhart",
+   "1996-07-11",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Jordy Makengo",
+   "2001-08-03",
+   "France"
+  ],
+  [
+   "DF",
+   "Bruno Ogbus",
+   "2005-12-17",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Max Rosenfelder",
+   "2003-02-10",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Philipp Treu",
+   "2000-12-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Berkay Yılmaz",
+   "2005-02-25",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Maximilian Eggestein",
+   "1996-12-08",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Yannik Engelhardt",
+   "2001-02-07",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Vincenzo Grifo",
+   "1993-04-07",
+   "Italy"
+  ],
+  [
+   "MF",
+   "Patrick Osterhage",
+   "2000-02-01",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Yuito Suzuki",
+   "2001-10-25",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Rouven Tarnutzer",
+   "2007-07-24",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Rihito Yamamoto",
+   "2001-12-12",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Jan-Niklas Beste",
+   "1999-01-04",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Keisuke Goto",
+   "2005-06-03",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Lucas Höler",
+   "1994-07-10",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Cyriaque Irié",
+   "2005-06-20",
+   "Burkina Faso"
+  ],
+  [
+   "FW",
+   "Igor Matanović",
+   "2003-03-31",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Florent Muslija",
+   "1998-07-06",
+   "Kosovo"
+  ],
+  [
+   "FW",
+   "Derry Scherhant",
+   "2002-11-10",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Mateo Zelic",
+   "2006-11-11",
+   "Germany"
+  ]
+ ],
+ "fc-augsburg": [
+  [
+   "GK",
+   "Finn Dahmen",
+   "1998-03-27",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Nediljko Labrović",
+   "1999-10-10",
+   "Croatia"
+  ],
+  [
+   "GK",
+   "Tom Wisbereit",
+   "2007-11-17",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Juma Bah",
+   "2006-04-11",
+   "Sierra Leone"
+  ],
+  [
+   "DF",
+   "Noahkai Banks",
+   "2006-12-01",
+   "USA"
+  ],
+  [
+   "DF",
+   "Hennes Behrens",
+   "2005-01-19",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Calvin Brackelmann",
+   "1999-08-22",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jeffrey Gouweleeuw",
+   "1991-07-10",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Chrislain Matsima",
+   "2002-05-15",
+   "France"
+  ],
+  [
+   "DF",
+   "Young-woo Seol",
+   "1998-12-05",
+   "South Korea"
+  ],
+  [
+   "DF",
+   "Marius Wolf",
+   "1995-05-27",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Tim Breithaupt",
+   "2002-02-07",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Alexis Claude-Maurice",
+   "1998-06-06",
+   "France"
+  ],
+  [
+   "MF",
+   "Robin Fellhauer",
+   "1998-01-21",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Loris Husic",
+   "2008-01-17",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Yannik Keitel",
+   "2000-02-15",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Mert Kömür",
+   "2005-07-17",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Mahmut Küçükşahin",
+   "2004-04-07",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Han-Noah Massengo",
+   "2001-07-07",
+   "France"
+  ],
+  [
+   "MF",
+   "Fabian Rieder",
+   "2002-02-16",
+   "Switzerland"
+  ],
+  [
+   "MF",
+   "Tim Schnitzer",
+   "2008-02-07",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Sima Suso",
+   "2005-05-28",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Michael Gregoritsch",
+   "1994-04-18",
+   "Austria"
+  ],
+  [
+   "FW",
+   "Arijon Ibrahimović",
+   "2005-12-11",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Anton Kade",
+   "2004-01-17",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Steve Mounié",
+   "1994-09-29",
+   "Benin"
+  ],
+  [
+   "FW",
+   "Uchenna Ogundu",
+   "2006-05-12",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Rodrigo Ribeiro",
+   "2005-04-28",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Faik Sakar",
+   "2008-01-14",
+   "Germany"
+  ]
+ ],
+ "bor-moenchengladbach": [
+  [
+   "GK",
+   "Daniel Batz",
+   "1991-01-12",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Moritz Nicolas",
+   "1997-10-21",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Jan Olschowsky",
+   "2001-11-18",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Tobias Sippel",
+   "1988-03-22",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Fabio Chiarodia",
+   "2005-06-05",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Kevin Diks",
+   "1996-10-06",
+   "Indonesia"
+  ],
+  [
+   "DF",
+   "Daiki Hashioka",
+   "1999-05-17",
+   "Japan"
+  ],
+  [
+   "DF",
+   "David Herold",
+   "2003-02-20",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Kō Itakura",
+   "1997-01-27",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Yukhym Konoplya",
+   "1999-08-26",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Jan Leszczyński",
+   "2007-04-12",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Joe Scally",
+   "2002-12-31",
+   "USA"
+  ],
+  [
+   "DF",
+   "Lion Schweers",
+   "1996-04-01",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Lukas Ullrich",
+   "2004-03-16",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Hugo Bolin",
+   "2003-07-24",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Jens Castrop",
+   "2003-07-29",
+   "South Korea"
+  ],
+  [
+   "MF",
+   "Fritz Fleck",
+   "2007-05-30",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Enzo Leopold",
+   "2000-07-23",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Wael Mohya",
+   "2008-12-31",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Florian Neuhaus",
+   "1997-03-16",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Mathieu Nguefack",
+   "2008-05-14",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Philipp Sander",
+   "1998-02-21",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Kevin Stöger",
+   "1993-08-27",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Zento Uno",
+   "2003-11-20",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Iaia Danfa",
+   "2007-04-06",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Robin Hack",
+   "1998-08-27",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Franck Honorat",
+   "1996-08-11",
+   "France"
+  ],
+  [
+   "FW",
+   "Tim Kleindienst",
+   "1995-08-31",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Nicolas Kühn",
+   "2000-01-01",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Isac Lidberg",
+   "1998-09-08",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Shūto Machino",
+   "1999-09-30",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Josiah Uwakhonye",
+   "2007-12-09",
+   "Germany"
+  ]
+ ],
+ "hamburger-sv": [
+  [
+   "GK",
+   "Fernando Dickes",
+   "2007-10-13",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Daniel Heuer Fernandes",
+   "1992-11-13",
+   "Portugal"
+  ],
+  [
+   "GK",
+   "Sander Tangvik",
+   "2002-11-29",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Joel Agyekum",
+   "2005-03-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jason Bissi-Mouelle",
+   "2008-02-21",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Sebastiaan Bornauw",
+   "1999-03-22",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Zakaria El Ouahdi",
+   "2001-12-31",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Bakery Jatta",
+   "1998-06-06",
+   "Gambia"
+  ],
+  [
+   "DF",
+   "Louis Lemke",
+   "2009-10-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "David Møller Wolfe",
+   "2002-04-23",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Miro Muheim",
+   "1998-03-24",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Shafiq Nandja",
+   "2007-01-15",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Warmed Omari",
+   "2000-04-23",
+   "Comoros"
+  ],
+  [
+   "DF",
+   "Jordan Torunarigha",
+   "1997-08-07",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Mario Vušković",
+   "2001-11-16",
+   "Croatia"
+  ],
+  [
+   "MF",
+   "Martin Adeline",
+   "2003-12-02",
+   "France"
+  ],
+  [
+   "MF",
+   "Kofi Amoako",
+   "2005-05-06",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Nicolás Capaldo",
+   "1998-09-14",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Fábio Vieira",
+   "2000-05-30",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Albert Grønbæk",
+   "2001-05-23",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Albert Lokonga",
+   "1999-10-22",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Bilal Nadir",
+   "2003-11-28",
+   "France"
+  ],
+  [
+   "MF",
+   "Immanuël Pherai",
+   "2001-04-25",
+   "Suriname"
+  ],
+  [
+   "MF",
+   "Nicolai Remberg",
+   "2000-06-19",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Patson Daka",
+   "1998-10-09",
+   "Zambia"
+  ],
+  [
+   "FW",
+   "Terem Moffi",
+   "1999-05-25",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Kelvin Ojo",
+   "2007-03-19",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Yussuf Poulsen",
+   "1994-06-15",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Alexander Røssing-Lelesiit",
+   "2007-01-20",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Otto Stange",
+   "2007-02-09",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Jannes von Diczelski",
+   "2009-01-06",
+   "Germany"
+  ]
+ ],
+ "werder-bremen": [
+  [
+   "GK",
+   "Karl Hein",
+   "2002-04-13",
+   "Estonia"
+  ],
+  [
+   "GK",
+   "Markus Kolke",
+   "1990-08-18",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Alexander Schlager",
+   "1996-02-01",
+   "Austria"
+  ],
+  [
+   "GK",
+   "Stefan Smarkalev",
+   "2007-05-14",
+   "Bulgaria"
+  ],
+  [
+   "DF",
+   "Felix Agu",
+   "1999-09-27",
+   "Nigeria"
+  ],
+  [
+   "DF",
+   "Arthur",
+   "2003-03-17",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Marco Friedl",
+   "1998-03-16",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Mats Heitmann",
+   "2006-02-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Luca Höcker",
+   "2007-06-01",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Moussa Ndiaye",
+   "2002-06-18",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Amos Pieper",
+   "1998-01-17",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Mick Schmetgens",
+   "2007-09-09",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Niklas Stark",
+   "1995-04-14",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Mitchell Weiser",
+   "1994-04-21",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Oskar Wójcik",
+   "2003-07-21",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Skelly Alvero",
+   "2002-05-04",
+   "France"
+  ],
+  [
+   "MF",
+   "Olivier Deman",
+   "2000-04-06",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Senne Lynen",
+   "1999-02-19",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Youri Regeer",
+   "2003-08-18",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Ludovit Reis",
+   "2000-06-01",
+   "Slovakia"
+  ],
+  [
+   "MF",
+   "Darwin Soylu",
+   "2007-03-26",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Jens Stage",
+   "1996-11-08",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Dariusz Stalmach",
+   "2005-12-08",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Chuki",
+   "2004-04-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Eren Dinkçi",
+   "2001-12-13",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Paul Erevbenagie",
+   "2007-08-09",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Niclas Füllkrug",
+   "1993-02-09",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Marco Grüll",
+   "1998-07-06",
+   "Austria"
+  ],
+  [
+   "FW",
+   "Cedric Itten",
+   "1996-12-27",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Salim Musah",
+   "2006-02-22",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Justin Njinmah",
+   "2000-11-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Kenny Quetant",
+   "2006-07-17",
+   "France"
+  ],
+  [
+   "FW",
+   "Keke Topp",
+   "2004-03-25",
+   "Germany"
+  ]
+ ],
+ "fc-schalke-04": [
+  [
+   "GK",
+   "Loris Karius",
+   "1993-06-22",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Kevin Müller",
+   "1991-03-15",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Johannes Siebeking",
+   "2006-03-02",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Mertcan Ayhan",
+   "2006-09-08",
+   "Turkey"
+  ],
+  [
+   "DF",
+   "Timo Becker",
+   "1997-03-25",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Vitalie Becker",
+   "2005-03-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Anton Donkor",
+   "1997-11-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Adrian Gantenbein",
+   "2001-04-18",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Robin Gosens",
+   "1994-07-05",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Nikola Katić",
+   "1996-10-10",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Mika Khadr",
+   "2006-02-21",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Hasan Kuruçay",
+   "1997-08-31",
+   "Turkey"
+  ],
+  [
+   "DF",
+   "Max Wöber",
+   "1998-02-04",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Adil Aouchiche",
+   "2002-07-15",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Janik Bachmann",
+   "1996-05-06",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Éric Dina-Ebimbe",
+   "2000-11-21",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Soufiane El-Faouzi",
+   "2002-07-13",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Edion Gashi",
+   "2006-01-22",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Max Grüger",
+   "2005-05-24",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Dejan Ljubičić",
+   "1997-10-08",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Finn Porath",
+   "1997-02-23",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ron Schallenberg",
+   "1998-10-06",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Satoshi Tanaka",
+   "2002-08-13",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Luca Vozar",
+   "2007-05-06",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Junior Adamu",
+   "2001-06-06",
+   "Austria"
+  ],
+  [
+   "FW",
+   "Zaid Amoussou-Tchibara",
+   "2006-02-21",
+   "Togo"
+  ],
+  [
+   "FW",
+   "Edin Džeko",
+   "1986-03-17",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "FW",
+   "Emil Højlund",
+   "2005-01-04",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Hee-chan Hwang",
+   "1996-01-26",
+   "South Korea"
+  ],
+  [
+   "FW",
+   "Kenan Karaman",
+   "1994-03-05",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Bryan Lasme",
+   "1998-11-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Jean-Paul Ndiaye",
+   "2006-08-24",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Moussa Sylla",
+   "1999-11-25",
+   "Mali"
+  ]
+ ],
+ "sc-paderborn-07": [
+  [
+   "GK",
+   "Nahuel Noll",
+   "2003-03-17",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Florian Pruhs",
+   "2006-02-06",
+   "Germany"
+  ],
+  [
+   "GK",
+   "Markus Schubert",
+   "1998-06-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Louis Awortwie-Grant",
+   "2000-08-07",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Laurin Curda",
+   "2001-10-30",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Felix Götze",
+   "1998-02-11",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Marcel Hoffmeier",
+   "1999-07-15",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Clemens Lippmann",
+   "2006-06-29",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Niklas Mohr",
+   "2004-07-23",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Tjark Scheller",
+   "2002-01-12",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jonah Sticker",
+   "2004-05-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Jano ter Horst",
+   "2002-06-19",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Tom Baack",
+   "1999-03-13",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Oliver Batista-Meier",
+   "2001-02-16",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Santiago Castaneda",
+   "2004-11-13",
+   "USA"
+  ],
+  [
+   "MF",
+   "Luka Đurić",
+   "2003-06-18",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "MF",
+   "Timur Gayret",
+   "1998-08-08",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Mattes Hansen",
+   "2004-05-15",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Sebastian Klaas",
+   "1998-06-30",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Ruben Müller",
+   "2005-08-24",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Raphael Obermair",
+   "1996-04-01",
+   "Philippines"
+  ],
+  [
+   "MF",
+   "Laurin Ulrich",
+   "2005-01-31",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Lasse Eickel",
+   "2008-02-28",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Stefano Marino",
+   "2004-03-12",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Sven Michel",
+   "1990-07-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Albert Millgramm",
+   "2004-11-12",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Rayan Philippe",
+   "2000-10-23",
+   "France"
+  ],
+  [
+   "FW",
+   "Marvin Pieringer",
+   "1999-10-04",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Steffen Tigges",
+   "1998-07-31",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Gabriel Vidović",
+   "2003-12-01",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Deniz Zeitler",
+   "2006-12-13",
+   "Germany"
+  ]
+ ]
+}
