@@ -50,6 +50,14 @@ const CONFIG = {
     'sc-paderborn-07':'cl_sc-paderborn-07', 'tsg-hoffenheim':'cl_tsg-1899-hoffenheim',
     'vfb-stuttgart':'cl_vfb-stuttgart', 'werder-bremen':'cl_sv-werder-bremen',
   }},
+  ned: { src: 'tools/data/wf_ned.json', key2id: {
+    'afc-ajax':'cl_afc-ajax', 'az-alkmaar':'cl_az', 'fc-groningen':'cl_fc-groningen',
+    'fc-twente':'cl_fc-twente-65', 'fc-utrecht':'cl_fc-utrecht', 'feyenoord':'cl_feyenoord-rotterdam',
+    'fortuna-sittard':'cl_fortuna-sittard', 'go-ahead-eagles':'cl_go-ahead-eagles',
+    'pec-zwolle':'cl_pec-zwolle', 'psv-eindhoven':'cl_psv', 'sc-cambuur':'cl_sc-cambuur-leeuwarden',
+    'sc-heerenveen':'cl_sc-heerenveen', 'sparta-rotterdam':'cl_sparta-rotterdam',
+    'willem-ii':'cl_willem-ii-tilburg',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }

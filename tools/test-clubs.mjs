@@ -173,9 +173,9 @@ const withEur = allPlayers.filter((p) => p.valueEur != null);
 // recalibrado em2026-12-15 (2): a LaLiga migrou279 jogáveis p/ modelo wf26 e as remoções
 // Ligue 1 (fra): +253 remoções de vínculos antigos — base caiu de2495 p/ ~2269.
 // Recalibrado p/ 2026-12-15 (margem p/ próximas ligas da fila: Bundesliga/Eredivisie/PL/MLS).
-// >1900: recalibrado 2026-12-15 (era >2200) — passe da Bundesliga removeu ~210
-// referências fifa22 (2269→2060); próximas ligas (ned/eng/mls) devem rebaixar de novo.
-ok(withEur.length > 1900, `jogadores com referência FIFA 22 (${withEur.length})`);
+// >1800: recalibrado 2026-12-15 (era >1900) — passe da Eredivisie removeu ~200
+// referências fifa22 (2060→1858); próximas ligas (eng/mls) devem rebaixar de novo.
+ok(withEur.length > 1800, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -520,6 +520,55 @@ ok(!!gerPlayers.find((p) => p.name === 'Karl Hein' && p.club === 'cl_sv-werder-b
 ok(!!gerPlayers.find((p) => p.name === 'Raphael Obermair' && p.club === 'cl_sc-paderborn-07' && p.nat === 'PHI'), 'Obermair@Paderborn nat PHI (nação nova resolvida)');
 ok(!!gerPlayers.find((p) => p.name === 'Kevin Diks' && p.club === 'cl_borussia-monchengladbach' && p.nat === 'INA'), 'Diks@Gladbach nat INA (nação nova resolvida)');
 ok(!playable.some((c) => c.league === 'ger' && /elversberg/i.test(c.name)) && !WORLD_DATA.players.some((p) => /elversberg/i.test(p.name)), 'SV07 Elversberg (fora do jogo) não criado, só reportado');
+ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate)');
+
+console.log('\n== 20. Auditoria Eredivisie: elencos = fonte worldfootball 2026/27 ==');
+const wfned = JSON.parse(readFileSync(new URL('./data/wf_ned.json', import.meta.url), 'utf8'));
+const nedf = JSON.parse(readFileSync(new URL('./data/ned_fixes.json', import.meta.url), 'utf8'));
+const nedClubs = playable.filter((c) => c.league === 'ned');
+ok(nedClubs.length === 14, `14 clubes jogáveis na Eredivisie (${nedClubs.length})`);
+const nedPlayers = WORLD_DATA.players.filter((p) => nedClubs.some((c) => c.id === p.club));
+ok(nedPlayers.length === 252 && nedClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos Eredivisie = 18 por clube, 252 no total (${nedPlayers.length})`);
+ok(nedPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Eredivisie com clube verificado pela fonte wf26');
+ok(nedPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Eredivisie');
+const NED_KEY_BY_ID = {
+  'cl_afc-ajax': 'afc-ajax', 'cl_az': 'az-alkmaar', 'cl_fc-groningen': 'fc-groningen',
+  'cl_fc-twente-65': 'fc-twente', 'cl_fc-utrecht': 'fc-utrecht', 'cl_feyenoord-rotterdam': 'feyenoord',
+  'cl_fortuna-sittard': 'fortuna-sittard', 'cl_go-ahead-eagles': 'go-ahead-eagles',
+  'cl_pec-zwolle': 'pec-zwolle', 'cl_psv': 'psv-eindhoven', 'cl_sc-cambuur-leeuwarden': 'sc-cambuur',
+  'cl_sc-heerenveen': 'sc-heerenveen', 'cl_sparta-rotterdam': 'sparta-rotterdam',
+  'cl_willem-ii-tilburg': 'willem-ii',
+};
+const nedSrc = {};
+for (const [k, rows] of Object.entries(wfned)) {
+  if (k.startsWith('_')) continue;
+  nedSrc[k] = rows;
+}
+const nedOutside = nedPlayers.filter((p) => {
+  const rows = nedSrc[NED_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(nedOutside.length === 0, `todo jogador da Eredivisie confere com a fonte do próprio clube (${nedOutside.length} fora: ${nedOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+const nedPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((nedf.removals || []).length === 208 && nedf.removals.every((id) => !nedPlayerById.has(id)), '208 remoções Eredivisie (vínculo antigo) ausentes do mundo');
+ok((nedf.moves || []).length === 22 && nedf.moves.every((m) => nedPlayerById.get(m.id)?.club === m.club), '22 moves Eredivisie no clube correto da fonte');
+ok((nedf.keep || []).length === 27 && nedf.keep.every((k) => nedPlayerById.get(k.id)?.clubSrc === 'wf26'), '27 keeps re-verificados com clubSrc wf26');
+ok((nedf.adds || []).length === 396, `396 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(nedf.adds || []).length})`);
+ok(!(nedf._agegate || []).length && !(nedf._excluidos || []).length, 'nenhum excluído por age-gate no gerador ned');
+ok(((wfned._excluidos && Object.values(wfned._excluidos).flat().length) || 0) === 2,
+  '2 excluídos na fonte por dob indisponível (Stempher, van Keimpema)');
+// spot-checks da fonte
+ok(!!nedPlayers.find((p) => p.name === 'Ivan Perišić' && p.club === 'cl_psv' && p.dob === '1989-02-02'), 'Perišić add@PSV com nascimento da fonte');
+ok(!!nedPlayers.find((p) => p.name === 'Maarten Paes' && p.club === 'cl_afc-ajax' && p.nat === 'INA'), 'Paes@Ajax nat INA (nação resolvida)');
+ok(!!nedPlayers.find((p) => p.name === 'Viktor Tsygankov' && p.club === 'cl_afc-ajax' && p.clubSrc === 'wf26'), 'Tsygankov add@Ajax (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Wout Weghorst' && p.club === 'cl_fc-twente-65' && p.dob === '1992-08-07'), 'Weghorst@Twente (elenco atual)');
+ok(!!nedPlayers.find((p) => p.name === 'Dani de Wit' && p.club === 'cl_fc-utrecht' && p.clubSrc === 'wf26'), 'Dani de Wit movido AZ→Utrecht (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Jens Toornstra' && p.club === 'cl_sparta-rotterdam' && p.dob === '1989-04-04'), 'Toornstra movido Feyenoord→Sparta (fonte)');
+ok(!!nedPlayers.find((p) => p.name === 'Kirayno Schaken' && p.club === 'cl_sc-heerenveen' && p.dob === '2009-06-18'), 'Kirayno Schaken (2009)@Heerenveen — dentro do age-gate');
+ok(!!nedPlayers.find((p) => p.name === 'Chido Obi-Martin' && p.club === 'cl_willem-ii-tilburg' && p.nat === 'DEN'), 'Chido Obi-Martin@Willem II nat DEN (nação resolvida)');
+ok(!nedPlayers.some((p) => /stempher|keimpema/i.test(p.name)), 'excluídos da fonte (dob indisponível) não criados');
+ok(!playable.some((c) => c.league === 'ned' && /ADO Den Haag|N.E.C|Excelsior|Telstar/i.test(c.name)), '4 clubes da fonte fora do jogo (ADO/NEC/Excelsior/Telstar) não criados');
 ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate)');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
