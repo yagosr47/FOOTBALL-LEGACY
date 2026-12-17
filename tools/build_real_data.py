@@ -620,6 +620,7 @@ NATIONS = {
  'ARU':('Aruba','🇦🇼',0.62),'GUF':('Guiana Francesa','🇬🇫',0.64),'SUR':('Suriname','🇸🇷',0.64),
  'GUY':('Guiana','🇬🇾',0.64),'BLZ':('Belize','🇧🇿',0.62),
  'MLT2':('Malta','🇲🇹',0.62),
+ 'CAF':('República Centro-Africana','🇨🇫',0.62),'MTN':('Mauritânia','🇲🇷',0.66),
  'OUT':('Internacional','🌍',0.80),
 }
 

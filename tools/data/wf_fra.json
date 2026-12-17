@@ -1,0 +1,3156 @@
+{
+ "angers-sco": [
+  [
+   "GK",
+   "Anthony Lopes",
+   "1990-10-01",
+   "Portugal"
+  ],
+  [
+   "GK",
+   "Oumar Pona",
+   "2006-06-21",
+   "Mali"
+  ],
+  [
+   "GK",
+   "Ianis Sacko",
+   "2009-07-30",
+   "Mali"
+  ],
+  [
+   "GK",
+   "Melvin Zinga",
+   "2002-03-16",
+   "France"
+  ],
+  [
+   "DF",
+   "Carlens Arcus",
+   "1996-06-28",
+   "Haiti"
+  ],
+  [
+   "DF",
+   "Emmanuel Biumla",
+   "2005-05-08",
+   "France"
+  ],
+  [
+   "DF",
+   "Ousmane Camara",
+   "2003-03-06",
+   "Mali"
+  ],
+  [
+   "DF",
+   "Maël Gernigon",
+   "2009-10-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Joseph Kalulu",
+   "2004-11-29",
+   "France"
+  ],
+  [
+   "DF",
+   "Jordan Lefort",
+   "1993-08-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Marius Louër",
+   "2007-03-11",
+   "France"
+  ],
+  [
+   "DF",
+   "Lillian Rao-Lisoa",
+   "2000-06-16",
+   "France"
+  ],
+  [
+   "MF",
+   "Haris Belkebla",
+   "1994-01-28",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Yassin Belkhdim",
+   "2002-02-14",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Jules Bouffandeau",
+   "2009-07-25",
+   "France"
+  ],
+  [
+   "MF",
+   "Bané Diatta",
+   "2008-06-27",
+   "France"
+  ],
+  [
+   "MF",
+   "Louis Mouton",
+   "2002-06-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Branco van den Boomen",
+   "1995-07-21",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Jim Allevinah",
+   "1995-02-27",
+   "Gabon"
+  ],
+  [
+   "FW",
+   "Anthony Bermont",
+   "2005-02-10",
+   "France"
+  ],
+  [
+   "FW",
+   "Mamadou Diallo",
+   "2010-04-05",
+   "France"
+  ],
+  [
+   "FW",
+   "Harouna Djibirin",
+   "2006-11-05",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Amine El Ouazzani",
+   "2001-07-15",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Prosper Peter",
+   "2007-08-09",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Amine Sbaï",
+   "2000-11-05",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Usman Simbakoli",
+   "2001-12-12",
+   "Central African Republic"
+  ]
+ ],
+ "aj-auxerre": [
+  [
+   "GK",
+   "Mamadou Diop",
+   "2000-01-03",
+   "Mauritania"
+  ],
+  [
+   "GK",
+   "Louis Mezerette",
+   "2006-08-30",
+   "France"
+  ],
+  [
+   "GK",
+   "Paul Nardi",
+   "1994-05-18",
+   "France"
+  ],
+  [
+   "DF",
+   "Clément Akpa",
+   "2001-11-24",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Mohamed Coulibaly",
+   "2008-11-11",
+   "France"
+  ],
+  [
+   "DF",
+   "Salimou Danfakha",
+   "2008-09-21",
+   "France"
+  ],
+  [
+   "DF",
+   "Sinaly Diomandé",
+   "2001-04-09",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Sékou Fofana",
+   "2003-03-25",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Elikya Legros",
+   "2008-06-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Christ Makosso",
+   "2004-05-09",
+   "Congo"
+  ],
+  [
+   "DF",
+   "Rayan Mandengue",
+   "2006-01-06",
+   "Cameroon"
+  ],
+  [
+   "DF",
+   "Bryan Okoh",
+   "2003-05-16",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Fredrik Oppegård",
+   "2002-08-07",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Alvin Petit Dol",
+   "2006-11-07",
+   "France"
+  ],
+  [
+   "DF",
+   "Marvin Senaya",
+   "2001-01-28",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Telli Siwe",
+   "2004-12-14",
+   "France"
+  ],
+  [
+   "DF",
+   "Lamine Sy",
+   "2002-08-10",
+   "France"
+  ],
+  [
+   "DF",
+   "Axel Tuanzebe",
+   "1997-11-14",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Naouirou Ahamada",
+   "2002-03-29",
+   "France"
+  ],
+  [
+   "MF",
+   "Kévin Danois",
+   "2004-06-28",
+   "France"
+  ],
+  [
+   "MF",
+   "Tidiane Devernois",
+   "2007-10-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Lamfia Dioubaté",
+   "2007-07-20",
+   "France"
+  ],
+  [
+   "MF",
+   "Assane Dioussé",
+   "1997-09-20",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Pierre Ekwah",
+   "2002-01-15",
+   "France"
+  ],
+  [
+   "MF",
+   "Romain Faivre",
+   "1998-07-14",
+   "France"
+  ],
+  [
+   "MF",
+   "Arthur Piedfort",
+   "2005-02-01",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Yvan Zaddy",
+   "2006-05-01",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Cameron Archer",
+   "2001-12-09",
+   "England"
+  ],
+  [
+   "FW",
+   "Mamoudou Cissokho",
+   "2007-12-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Youssef Khoudda",
+   "2007-04-20",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Rémy Labeau Lascary",
+   "2003-03-03",
+   "Guadeloupe"
+  ],
+  [
+   "FW",
+   "Eros Maddy",
+   "2001-02-05",
+   "Netherlands"
+  ],
+  [
+   "FW",
+   "Danny Namaso",
+   "2000-08-28",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Ryan Rodin",
+   "2006-03-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Xiangxin Wei",
+   "2008-03-05",
+   "China"
+  ],
+  [
+   "FW",
+   "Aristide Zossou",
+   "2005-06-14",
+   "Ivory Coast"
+  ]
+ ],
+ "as-monaco-fc": [
+  [
+   "GK",
+   "Lukáš Hrádecký",
+   "1989-11-24",
+   "Finland"
+  ],
+  [
+   "GK",
+   "Philipp Köhn",
+   "1998-04-02",
+   "Switzerland"
+  ],
+  [
+   "GK",
+   "Jules Stawiecki",
+   "2007-04-10",
+   "France"
+  ],
+  [
+   "GK",
+   "Loïc Tiamuna",
+   "2007-03-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Eric Dier",
+   "1994-01-15",
+   "England"
+  ],
+  [
+   "DF",
+   "Melvin Gomes",
+   "2008-03-26",
+   "France"
+  ],
+  [
+   "DF",
+   "Christian Mawissa",
+   "2005-04-18",
+   "France"
+  ],
+  [
+   "DF",
+   "Nazinho",
+   "2003-07-20",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Mohammed Salisu",
+   "1999-04-17",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Sadibou Sané",
+   "2004-06-10",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Jordan Teze",
+   "1999-09-30",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Ilane Touré",
+   "2006-08-04",
+   "France"
+  ],
+  [
+   "DF",
+   "Vanderson",
+   "2001-06-21",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Aymen Assab",
+   "2008-07-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Safouane Benzahra",
+   "2008-08-18",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Pape Cabral",
+   "2007-01-20",
+   "France"
+  ],
+  [
+   "MF",
+   "Lamine Camara",
+   "2004-01-01",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Mamadou Coulibaly",
+   "2004-04-21",
+   "France"
+  ],
+  [
+   "MF",
+   "Edan Diop",
+   "2004-08-28",
+   "France"
+  ],
+  [
+   "MF",
+   "Aleksandr Golovin",
+   "1996-05-30",
+   "Russia"
+  ],
+  [
+   "MF",
+   "Stanis Idumbo",
+   "2005-06-29",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Samuel Nibombe",
+   "2007-08-15",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Anis Soubeir",
+   "2007-05-30",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Denis Zakaria",
+   "1996-11-20",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Matthis Abline",
+   "2003-03-28",
+   "France"
+  ],
+  [
+   "FW",
+   "Ansu Fati",
+   "2002-10-31",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Folarin Balogun",
+   "2001-07-03",
+   "USA"
+  ],
+  [
+   "FW",
+   "Ilies Belmokhtar",
+   "2008-05-12",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Mika Biereth",
+   "2003-02-08",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Paris Brunner",
+   "2006-02-15",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Mathys Detourbet",
+   "2007-04-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Takumi Minamino",
+   "1995-01-16",
+   "Japan"
+  ]
+ ],
+ "es-troyes-ac": [
+  [
+   "GK",
+   "Patrick Beach",
+   "2003-08-06",
+   "Australia"
+  ],
+  [
+   "GK",
+   "Zacharie Boucher",
+   "1992-03-07",
+   "France"
+  ],
+  [
+   "GK",
+   "Hillel Konaté",
+   "1994-12-28",
+   "Burkina Faso"
+  ],
+  [
+   "DF",
+   "Ismaël Boura",
+   "2000-08-14",
+   "Comoros"
+  ],
+  [
+   "DF",
+   "Enisio Carneiro",
+   "2007-07-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Michel Diaz",
+   "2003-07-23",
+   "France"
+  ],
+  [
+   "DF",
+   "Noah Donkor",
+   "2006-11-25",
+   "France"
+  ],
+  [
+   "DF",
+   "Paolo Gozzi",
+   "2001-04-25",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Lucas Maronnier",
+   "2000-03-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Adrien Monfray",
+   "1990-12-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Anis Ouzenadji",
+   "2006-11-04",
+   "France"
+  ],
+  [
+   "DF",
+   "Lassana Simakha",
+   "2007-04-12",
+   "France"
+  ],
+  [
+   "DF",
+   "Yvann Titi",
+   "2006-05-05",
+   "France"
+  ],
+  [
+   "MF",
+   "Karim Dermane",
+   "2003-12-26",
+   "Togo"
+  ],
+  [
+   "MF",
+   "Mouhamed Diop",
+   "2000-09-30",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Iron Gomis",
+   "1999-11-09",
+   "France"
+  ],
+  [
+   "MF",
+   "Antoine Mille",
+   "1997-08-14",
+   "France"
+  ],
+  [
+   "MF",
+   "Roman Murcy",
+   "2006-02-23",
+   "France"
+  ],
+  [
+   "MF",
+   "Alexandre Phliponeau",
+   "2000-01-26",
+   "France"
+  ],
+  [
+   "MF",
+   "Hugo Picard",
+   "2003-05-09",
+   "France"
+  ],
+  [
+   "MF",
+   "Idrissa Soukouna",
+   "2008-08-10",
+   "France"
+  ],
+  [
+   "FW",
+   "Christ Batola",
+   "2009-06-03",
+   "France"
+  ],
+  [
+   "FW",
+   "Kandet Diawara",
+   "2000-02-10",
+   "Guinea"
+  ],
+  [
+   "FW",
+   "Merwan Ifnaoui",
+   "1998-10-22",
+   "France"
+  ],
+  [
+   "FW",
+   "Yanis Kharbouch",
+   "2010-03-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Yacouba Koné",
+   "2007-06-21",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Jérémy Le Douaron",
+   "1998-04-21",
+   "France"
+  ],
+  [
+   "FW",
+   "Timothé Nkada",
+   "1999-07-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Renaud Ripart",
+   "1993-03-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Ibrahim Traoré",
+   "2006-03-12",
+   "France"
+  ]
+ ],
+ "fc-lorient": [
+  [
+   "GK",
+   "Bingourou Kamara",
+   "1996-10-21",
+   "Senegal"
+  ],
+  [
+   "GK",
+   "Benjamin Leroy",
+   "1989-04-07",
+   "France"
+  ],
+  [
+   "GK",
+   "Yvon Mvogo",
+   "1994-06-06",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Nathaniel Adjei",
+   "2002-08-21",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Alec Georgen",
+   "1998-09-17",
+   "France"
+  ],
+  [
+   "DF",
+   "Arsène Kouassi",
+   "2004-01-02",
+   "Burkina Faso"
+  ],
+  [
+   "DF",
+   "Srđan Kuzmić",
+   "2004-01-16",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "Formose Mendy",
+   "2001-01-02",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Nosa Obaretin",
+   "2003-01-26",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Dembo Sylla",
+   "2002-11-10",
+   "Guinea"
+  ],
+  [
+   "DF",
+   "Montassar Talbi",
+   "1998-05-26",
+   "Tunisia"
+  ],
+  [
+   "DF",
+   "Isaak Touré",
+   "2003-03-28",
+   "France"
+  ],
+  [
+   "MF",
+   "Arthur Avom Ebong",
+   "2004-12-15",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Gabin Bernardeau",
+   "2006-01-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Noah Cadiou",
+   "1998-10-26",
+   "France"
+  ],
+  [
+   "MF",
+   "Daniel Semedo",
+   "2003-10-25",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Bandiougou Fadiga",
+   "2001-01-15",
+   "France"
+  ],
+  [
+   "MF",
+   "Panos Katseris",
+   "2001-07-05",
+   "Greece"
+  ],
+  [
+   "MF",
+   "Théo Le Bris",
+   "2002-10-01",
+   "France"
+  ],
+  [
+   "MF",
+   "Jean-Victor Makengo",
+   "1998-06-12",
+   "France"
+  ],
+  [
+   "MF",
+   "Noah Mbamba",
+   "2005-01-05",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Ibrahima Baldé",
+   "2003-01-17",
+   "France"
+  ],
+  [
+   "FW",
+   "Mohamed Bamba",
+   "2001-12-10",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Souleymane Faye",
+   "2003-02-08",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Isak Jensen",
+   "2003-12-23",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Mamadou Koné",
+   "2006-11-20",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Aiyegun Tosin",
+   "1998-06-26",
+   "Benin"
+  ]
+ ],
+ "le-havre-ac": [
+  [
+   "GK",
+   "Arnaud Bodart",
+   "1998-03-11",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Gauthier Gallon",
+   "1993-04-23",
+   "France"
+  ],
+  [
+   "GK",
+   "Lionel Mpasi-Nzau",
+   "1994-08-01",
+   "DR Congo"
+  ],
+  [
+   "GK",
+   "Alex Teixeira",
+   "2007-02-25",
+   "France"
+  ],
+  [
+   "DF",
+   "Mathéo Bodmer",
+   "2004-05-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Elias Jelert",
+   "2003-06-12",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Enzo Koffi",
+   "2006-03-04",
+   "France"
+  ],
+  [
+   "DF",
+   "Lamine N'Diaye",
+   "2005-07-16",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Djibril Ouziad",
+   "2009-04-27",
+   "France"
+  ],
+  [
+   "DF",
+   "Timothée Pembélé",
+   "2002-09-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Vincent Sasso",
+   "1991-02-16",
+   "France"
+  ],
+  [
+   "DF",
+   "Ahmed Touba",
+   "1998-03-13",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Stephan Zagadou",
+   "2008-10-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Ismail Bouneb",
+   "2006-06-07",
+   "France"
+  ],
+  [
+   "MF",
+   "Simon Ebonog",
+   "2004-08-16",
+   "France"
+  ],
+  [
+   "MF",
+   "Ebroni Gnoan",
+   "2005-04-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Daren Mosengo",
+   "2006-08-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Junior Mwanga",
+   "2003-05-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Rassoul N'Diaye",
+   "2001-12-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Amir Richardson",
+   "2002-01-24",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Thomas Rousseau",
+   "2008-01-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Ayumu Seko",
+   "2000-06-07",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Abdoulaye Touré",
+   "1994-03-03",
+   "Guinea"
+  ],
+  [
+   "MF",
+   "Bocar Wade",
+   "2008-05-22",
+   "France"
+  ],
+  [
+   "MF",
+   "Guy-Noël Zohouri",
+   "2007-02-01",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Hakim Dongopandji",
+   "2007-02-21",
+   "France"
+  ],
+  [
+   "FW",
+   "Rayan Fofana",
+   "2006-02-12",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Andy Logbo",
+   "2004-05-06",
+   "France"
+  ],
+  [
+   "FW",
+   "Josh Maja",
+   "1998-12-27",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Felix Mambimbi",
+   "2001-01-18",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Kaito Mizuta",
+   "2000-04-08",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Louis Moussier",
+   "2006-04-05",
+   "France"
+  ],
+  [
+   "FW",
+   "Sota Nakamura",
+   "2002-10-15",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Ally Samatta",
+   "1992-12-23",
+   "Tanzania"
+  ],
+  [
+   "FW",
+   "Joan Tincres",
+   "2006-06-17",
+   "France"
+  ]
+ ],
+ "lille-osc": [
+  [
+   "GK",
+   "Orlando Gill",
+   "2000-06-11",
+   "Paraguay"
+  ],
+  [
+   "GK",
+   "Zadig Lanssade",
+   "2008-03-03",
+   "France"
+  ],
+  [
+   "GK",
+   "Berke Özer",
+   "2000-05-25",
+   "Turkey"
+  ],
+  [
+   "GK",
+   "Thomas Sajous",
+   "2008-05-15",
+   "France"
+  ],
+  [
+   "DF",
+   "Alexsandro Ribeiro",
+   "1999-08-09",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Isaac Cossier",
+   "2006-11-30",
+   "France"
+  ],
+  [
+   "DF",
+   "Maxima Goffi",
+   "2008-01-23",
+   "France"
+  ],
+  [
+   "DF",
+   "Nathan Ngoy",
+   "2003-06-10",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Tanguy Nianzou",
+   "2002-06-07",
+   "France"
+  ],
+  [
+   "DF",
+   "Romain Perraud",
+   "1997-09-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Loun Srdanovic",
+   "2006-08-04",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Tiago Santos",
+   "2002-07-23",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Calvin Verdonk",
+   "1997-04-26",
+   "Indonesia"
+  ],
+  [
+   "MF",
+   "Benjamin André",
+   "1990-08-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Nabil Bentaleb",
+   "1994-11-24",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Hákon Haraldsson",
+   "2003-04-10",
+   "Iceland"
+  ],
+  [
+   "MF",
+   "Maurits Kjærgaard",
+   "2003-06-26",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Ngal'ayel Mukau",
+   "2004-11-03",
+   "DR Congo"
+  ],
+  [
+   "FW",
+   "Dilane Bakwa",
+   "2002-08-26",
+   "France"
+  ],
+  [
+   "FW",
+   "Soriba Diaoune",
+   "2007-08-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Olivier Giroud",
+   "1986-09-30",
+   "France"
+  ],
+  [
+   "FW",
+   "Hamza Igamane",
+   "2002-11-02",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Ethan Mbappé",
+   "2006-12-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Başar Önal",
+   "2004-07-06",
+   "Turkey"
+  ],
+  [
+   "FW",
+   "Gaëtan Perrin",
+   "1996-06-07",
+   "France"
+  ],
+  [
+   "FW",
+   "Osame Sahraoui",
+   "2001-06-11",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Yéli Traoré",
+   "2007-06-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Ayase Ueda",
+   "1998-08-28",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Angel Yondjo",
+   "2007-02-10",
+   "Cameroon"
+  ]
+ ],
+ "ogc-nice": [
+  [
+   "GK",
+   "Teddy Boulhendi",
+   "2001-04-09",
+   "France"
+  ],
+  [
+   "GK",
+   "Yehvann Diouf",
+   "1999-11-16",
+   "Senegal"
+  ],
+  [
+   "GK",
+   "Martin Ponsot",
+   "2009-01-30",
+   "France"
+  ],
+  [
+   "DF",
+   "Mohamed Abdelmonem",
+   "1999-02-01",
+   "Egypt"
+  ],
+  [
+   "DF",
+   "Ali Abdi",
+   "1993-12-20",
+   "Tunisia"
+  ],
+  [
+   "DF",
+   "Moïse Bombito",
+   "2000-03-30",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Jonathan Clauss",
+   "1992-09-25",
+   "France"
+  ],
+  [
+   "DF",
+   "Hamza Koutoune",
+   "2006-09-17",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Junior Mandza",
+   "2009-04-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Brad-Hamilton Mantsounga",
+   "2007-09-06",
+   "Congo"
+  ],
+  [
+   "DF",
+   "Antoine Mendy",
+   "2004-05-27",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Youssouf Ndayishimiye",
+   "1998-10-27",
+   "Burundi"
+  ],
+  [
+   "DF",
+   "Niels Nkounkou",
+   "2000-11-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Alidu Seidu",
+   "2000-06-04",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Salis Abdul Samed",
+   "2000-03-26",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Laurent Abergel",
+   "1993-02-01",
+   "France"
+  ],
+  [
+   "MF",
+   "Hichem Boudaoui",
+   "1999-09-23",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Aboulaye Camara",
+   "2008-02-10",
+   "Mauritania"
+  ],
+  [
+   "MF",
+   "Issiaga Camara",
+   "2005-02-02",
+   "Guinea"
+  ],
+  [
+   "MF",
+   "Djibril Coulibaly",
+   "2008-11-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Everton",
+   "2007-04-12",
+   "France"
+  ],
+  [
+   "MF",
+   "Morgan Sanson",
+   "1994-08-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Axel Witsel",
+   "1989-01-12",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Mohamed Amoura",
+   "2000-05-09",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Zoumana Diallo",
+   "2005-02-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Sofiane Diop",
+   "2000-06-09",
+   "France"
+  ],
+  [
+   "FW",
+   "Gauthier Hein",
+   "1996-08-07",
+   "France"
+  ],
+  [
+   "FW",
+   "Isak Jansson",
+   "2002-01-31",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Djelan Morana",
+   "2008-08-05",
+   "France"
+  ],
+  [
+   "FW",
+   "Nathan Ngoumou",
+   "2000-03-14",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Elye Wahi",
+   "2003-01-02",
+   "Ivory Coast"
+  ]
+ ],
+ "olympique-de-marseille": [
+  [
+   "GK",
+   "Jeffrey de Lange",
+   "1998-04-01",
+   "Netherlands"
+  ],
+  [
+   "GK",
+   "Ibrahim Gomis",
+   "2005-03-20",
+   "Morocco"
+  ],
+  [
+   "GK",
+   "Jelle Van Neck",
+   "2004-03-07",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Théo Vermot",
+   "1997-01-27",
+   "France"
+  ],
+  [
+   "DF",
+   "Nayef Aguerd",
+   "1996-03-30",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Mohamed Baradji",
+   "2008-05-13",
+   "France"
+  ],
+  [
+   "DF",
+   "Kelyann Bezahaf",
+   "2006-05-16",
+   "France"
+  ],
+  [
+   "DF",
+   "Derek Cornelius",
+   "1997-11-25",
+   "Canada"
+  ],
+  [
+   "DF",
+   "CJ Egan-Riley",
+   "2003-01-02",
+   "England"
+  ],
+  [
+   "DF",
+   "Emerson",
+   "1994-08-03",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Ulisses Garcia",
+   "1996-01-11",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Alexi Koum Mbondo",
+   "2006-02-05",
+   "France"
+  ],
+  [
+   "DF",
+   "Bamo Meité",
+   "2001-12-03",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Pladi N'Zinga Pambani",
+   "2007-03-17",
+   "France"
+  ],
+  [
+   "MF",
+   "Himad Abdelli",
+   "1999-11-17",
+   "Algeria"
+  ],
+  [
+   "MF",
+   "Angel Gomes",
+   "2000-08-31",
+   "England"
+  ],
+  [
+   "MF",
+   "Amine Harit",
+   "1997-06-18",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Pierre-Emile Højbjerg",
+   "1995-08-05",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Nouhoum Kamissoko",
+   "2004-12-27",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Geoffrey Kondogbia",
+   "1993-02-15",
+   "Central African Republic"
+  ],
+  [
+   "MF",
+   "Tochukwu Nnadi",
+   "2003-06-30",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Timothy Weah",
+   "2000-02-22",
+   "USA"
+  ],
+  [
+   "FW",
+   "Keyliane Abdallah",
+   "2006-04-05",
+   "France"
+  ],
+  [
+   "FW",
+   "Amine Gouiri",
+   "2000-02-16",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Igor Paixão",
+   "2000-06-28",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Ugo Kadmiri",
+   "2007-06-25",
+   "France"
+  ],
+  [
+   "FW",
+   "Tadjidine M'Madi",
+   "2007-03-03",
+   "France"
+  ],
+  [
+   "FW",
+   "Neal Maupay",
+   "1996-08-14",
+   "France"
+  ],
+  [
+   "FW",
+   "Faris Moumbagna",
+   "2000-07-01",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Antoine Valero",
+   "2008-07-08",
+   "France"
+  ]
+ ],
+ "olympique-lyonnais": [
+  [
+   "GK",
+   "Justin Bengui Joao",
+   "2005-07-09",
+   "France"
+  ],
+  [
+   "GK",
+   "Rémy Descamps",
+   "1996-06-25",
+   "France"
+  ],
+  [
+   "GK",
+   "Lassine Diarra",
+   "2002-11-11",
+   "Mali"
+  ],
+  [
+   "GK",
+   "Dominik Greif",
+   "1997-04-06",
+   "Slovakia"
+  ],
+  [
+   "GK",
+   "Yvann Konan",
+   "2007-01-16",
+   "Ivory Coast"
+  ],
+  [
+   "DF",
+   "Abner Vinicius",
+   "2000-05-27",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Zachary Athekame",
+   "2004-12-13",
+   "Switzerland"
+  ],
+  [
+   "DF",
+   "Felix Bacher",
+   "2000-10-25",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Clinton Mata",
+   "1992-11-07",
+   "Angola"
+  ],
+  [
+   "DF",
+   "Ángel García",
+   "2008-02-03",
+   "France"
+  ],
+  [
+   "DF",
+   "Noham Kamara",
+   "2007-01-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Steeve Kango",
+   "2006-12-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Ruben Kluivert",
+   "2001-05-21",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Moussa Niakhaté",
+   "1996-03-08",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Mohamed Ouédraogo",
+   "2003-01-02",
+   "Burkina Faso"
+  ],
+  [
+   "DF",
+   "Nicolás Tagliafico",
+   "1992-08-31",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Paul Akouokou",
+   "1997-12-20",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Mads Bidstrup",
+   "2001-02-25",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Khalis Merah",
+   "2007-02-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Tyler Morton",
+   "2002-10-31",
+   "England"
+  ],
+  [
+   "MF",
+   "Noah Nartey",
+   "2005-10-05",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Cluver Sambi Mbungu",
+   "2008-11-08",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Pavel Šulc",
+   "2000-12-29",
+   "Czech Republic"
+  ],
+  [
+   "MF",
+   "Tanner Tessmann",
+   "2001-09-24",
+   "USA"
+  ],
+  [
+   "MF",
+   "Tiago Gonçalves",
+   "2007-02-18",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Corentin Tolisso",
+   "1994-08-03",
+   "France"
+  ],
+  [
+   "FW",
+   "Kaïl Boudache",
+   "2006-06-15",
+   "France"
+  ],
+  [
+   "FW",
+   "Julien Duranville",
+   "2006-05-05",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Adil Hamdani",
+   "2009-01-21",
+   "France"
+  ],
+  [
+   "FW",
+   "Rémi Himbert",
+   "2008-02-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Keito Nakamura",
+   "2000-07-28",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Ernest Nuamah",
+   "2003-11-01",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Loïs Openda",
+   "2000-02-16",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Alejandro Rodríguez",
+   "2008-03-11",
+   "England"
+  ]
+ ],
+ "paris-fc": [
+  [
+   "GK",
+   "Ibrahim Meïté",
+   "2004-07-26",
+   "France"
+  ],
+  [
+   "GK",
+   "Obed Nkambadio",
+   "2003-02-07",
+   "France"
+  ],
+  [
+   "GK",
+   "Kevin Trapp",
+   "1990-07-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Samir Chergui",
+   "1999-02-06",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Diego Coppola",
+   "2003-12-28",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Thibault De Smet",
+   "1998-06-05",
+   "Belgium"
+  ],
+  [
+   "DF",
+   "Yoan Koré",
+   "2004-11-16",
+   "France"
+  ],
+  [
+   "DF",
+   "Emmanuel Mbemba",
+   "2008-03-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Moustapha Mbow",
+   "2000-03-08",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Otávio",
+   "2002-04-21",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Nhoa Sangui",
+   "2006-02-27",
+   "France"
+  ],
+  [
+   "DF",
+   "Hamari Traoré",
+   "1992-01-27",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Adama Camara",
+   "1996-10-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Pierre Lees-Melou",
+   "1993-05-25",
+   "France"
+  ],
+  [
+   "MF",
+   "Maxime López",
+   "1997-12-04",
+   "France"
+  ],
+  [
+   "MF",
+   "Vincent Marchetti",
+   "1997-07-04",
+   "France"
+  ],
+  [
+   "MF",
+   "Rudy Matondo",
+   "2008-03-13",
+   "France"
+  ],
+  [
+   "MF",
+   "Patrick Zabi",
+   "2006-09-24",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Mohamed Dao",
+   "2007-02-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Jonathan Ikoné",
+   "1998-05-02",
+   "France"
+  ],
+  [
+   "FW",
+   "Ilan Kebbal",
+   "1998-07-10",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Luca Koleosho",
+   "2004-09-15",
+   "Italy"
+  ],
+  [
+   "FW",
+   "Jean-Philippe Krasso",
+   "1997-07-17",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Pablo Pagis",
+   "2002-12-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Moses Simon",
+   "1995-07-12",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Lassine Sinayoko",
+   "1999-12-08",
+   "Mali"
+  ],
+  [
+   "FW",
+   "Omar Sissoko",
+   "2006-08-18",
+   "France"
+  ]
+ ],
+ "paris-saint-germain-fc": [
+  [
+   "GK",
+   "Arthur Bar",
+   "2010-01-25",
+   "France"
+  ],
+  [
+   "GK",
+   "Lucas Chevalier",
+   "2001-11-06",
+   "France"
+  ],
+  [
+   "GK",
+   "Alessandro Longoni",
+   "2008-01-31",
+   "Italy"
+  ],
+  [
+   "GK",
+   "Adam Mouak",
+   "2009-06-01",
+   "Morocco"
+  ],
+  [
+   "GK",
+   "Matvey Safonov",
+   "1999-02-25",
+   "Russia"
+  ],
+  [
+   "GK",
+   "Arthur Vignaud",
+   "2008-01-21",
+   "France"
+  ],
+  [
+   "DF",
+   "David Boly",
+   "2009-01-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Lucas Digne",
+   "1993-07-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Achraf Hakimi",
+   "1998-11-04",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Lucas Hernández",
+   "1996-02-14",
+   "France"
+  ],
+  [
+   "DF",
+   "Lucas Beraldo",
+   "2003-11-24",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Dimitri Lucea",
+   "2007-01-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Marquinhos",
+   "1994-05-14",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Nuno Mendes",
+   "2002-06-19",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Willian Pacho",
+   "2001-10-16",
+   "Ecuador"
+  ],
+  [
+   "DF",
+   "Ilya Zabarnyi",
+   "2002-09-01",
+   "Ukraine"
+  ],
+  [
+   "MF",
+   "Dro Fernández",
+   "2008-01-12",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Fabián Ruiz",
+   "1996-04-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Younes Idder",
+   "2008-01-18",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "João Neves",
+   "2004-09-27",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Senny Mayulu",
+   "2006-05-17",
+   "France"
+  ],
+  [
+   "MF",
+   "Vitinha",
+   "2000-02-13",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Warren Zaïre-Emery",
+   "2006-03-08",
+   "France"
+  ],
+  [
+   "FW",
+   "Maghnes Akliouche",
+   "2002-02-25",
+   "France"
+  ],
+  [
+   "FW",
+   "Ousmane Dembélé",
+   "1997-05-15",
+   "France"
+  ],
+  [
+   "FW",
+   "Désiré Doué",
+   "2005-06-03",
+   "France"
+  ],
+  [
+   "FW",
+   "Ferran Torres",
+   "2000-02-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Mika Godts",
+   "2005-06-07",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Khvicha Kvaratskhelia",
+   "2001-02-12",
+   "Georgia"
+  ],
+  [
+   "FW",
+   "Quentin Ndjantou",
+   "2007-07-23",
+   "France"
+  ]
+ ],
+ "rc-strasbourg-alsace": [
+  [
+   "GK",
+   "Filip Jörgensen",
+   "2002-04-16",
+   "Denmark"
+  ],
+  [
+   "GK",
+   "Miłosz Piekutowski",
+   "2006-05-08",
+   "Poland"
+  ],
+  [
+   "GK",
+   "Timéo Raffourt",
+   "2008-03-26",
+   "France"
+  ],
+  [
+   "GK",
+   "Artur Smiechowski",
+   "2007-09-15",
+   "France"
+  ],
+  [
+   "DF",
+   "Genesis Antwi",
+   "2007-05-11",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Yoann Becker",
+   "2009-01-12",
+   "France"
+  ],
+  [
+   "DF",
+   "Karim Coulibaly",
+   "2007-05-23",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Ismaël Doukouré",
+   "2003-07-24",
+   "France"
+  ],
+  [
+   "DF",
+   "Lucas Høgsberg",
+   "2006-06-23",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Hermann Malonga",
+   "2008-01-08",
+   "France"
+  ],
+  [
+   "DF",
+   "Jeyland Mitchell",
+   "2004-09-29",
+   "Costa Rica"
+  ],
+  [
+   "DF",
+   "Oso",
+   "2003-07-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Benjamin Brantlind",
+   "2008-08-15",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Dário Essugo",
+   "2005-03-14",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Mateo Del Blanco",
+   "2003-10-31",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Diogo Sousa",
+   "2006-01-20",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Pape Demba Diop",
+   "2003-09-04",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Samir El Mourabet",
+   "2005-10-06",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Omari Kellyman",
+   "2005-09-15",
+   "England"
+  ],
+  [
+   "MF",
+   "Max Marechal",
+   "2007-05-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Sebastian Nanasi",
+   "2002-05-16",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Tyrese Noubissie",
+   "2009-05-13",
+   "France"
+  ],
+  [
+   "MF",
+   "Maximillian Oyedele",
+   "2004-11-07",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Gio Reyna",
+   "2002-11-13",
+   "USA"
+  ],
+  [
+   "FW",
+   "Sam Amo-Ameyaw",
+   "2006-07-18",
+   "England"
+  ],
+  [
+   "FW",
+   "Fabio Baldé",
+   "2005-07-20",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Deivid Washington",
+   "2005-06-05",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Yaya Diemé",
+   "2007-10-16",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Martial Godo",
+   "2003-03-14",
+   "England"
+  ],
+  [
+   "FW",
+   "Conrad Harder",
+   "2005-04-07",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Jacobo Ortega",
+   "2006-05-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ghianny Kodia",
+   "2007-09-03",
+   "France"
+  ],
+  [
+   "FW",
+   "Sékou Mara",
+   "2002-07-30",
+   "France"
+  ],
+  [
+   "FW",
+   "Joaquín Panichelli",
+   "2002-10-07",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Gessime Yassine",
+   "2005-11-22",
+   "Morocco"
+  ]
+ ],
+ "racing-club-de-lens": [
+  [
+   "GK",
+   "Mathieu Gorgelin",
+   "1990-08-05",
+   "France"
+  ],
+  [
+   "GK",
+   "Régis Gurtner",
+   "1986-12-08",
+   "France"
+  ],
+  [
+   "GK",
+   "Ilan Jourdren",
+   "2008-07-17",
+   "France"
+  ],
+  [
+   "GK",
+   "Robin Risser",
+   "2004-12-02",
+   "France"
+  ],
+  [
+   "DF",
+   "Saud Abdulhamid",
+   "1999-07-18",
+   "Saudi Arabia"
+  ],
+  [
+   "DF",
+   "Ruben Aguilar",
+   "1993-04-26",
+   "France"
+  ],
+  [
+   "DF",
+   "Kyllian Antonio",
+   "2008-01-04",
+   "France"
+  ],
+  [
+   "DF",
+   "Samson Baidoo",
+   "2004-03-31",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Nidal Čelik",
+   "2006-07-17",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "DF",
+   "Jhoanner Chávez",
+   "2002-04-25",
+   "Ecuador"
+  ],
+  [
+   "DF",
+   "Pierre-Ismaëlo Ganiou",
+   "2005-03-14",
+   "France"
+  ],
+  [
+   "DF",
+   "Jonathan Gradit",
+   "1992-11-24",
+   "France"
+  ],
+  [
+   "DF",
+   "Maik Nawrocki",
+   "2001-02-07",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Souleymane Sagnan",
+   "2006-05-06",
+   "Mali"
+  ],
+  [
+   "DF",
+   "Jean-Clair Todibo",
+   "1999-12-30",
+   "France"
+  ],
+  [
+   "DF",
+   "Matthieu Udol",
+   "1996-03-20",
+   "France"
+  ],
+  [
+   "MF",
+   "Andrija Bulatović",
+   "2006-12-27",
+   "Montenegro"
+  ],
+  [
+   "MF",
+   "Michaël Cuisance",
+   "1999-08-16",
+   "France"
+  ],
+  [
+   "MF",
+   "Amadou Haïdara",
+   "1998-01-31",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Thorgan Hazard",
+   "1993-03-29",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Léopold Joursky",
+   "2008-10-03",
+   "France"
+  ],
+  [
+   "MF",
+   "Mezian Soares",
+   "2009-11-08",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Yacine Titraoui",
+   "2003-07-26",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Moussa Diarra",
+   "2007-02-07",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Odsonne Édouard",
+   "1998-01-16",
+   "France"
+  ],
+  [
+   "FW",
+   "Franjo Ivanović",
+   "2003-10-01",
+   "Croatia"
+  ],
+  [
+   "FW",
+   "Junior Kadile",
+   "2002-12-16",
+   "France"
+  ],
+  [
+   "FW",
+   "Abdallah Sima",
+   "2001-06-17",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Michał Skóraś",
+   "2000-02-15",
+   "Poland"
+  ],
+  [
+   "FW",
+   "Florian Sotoca",
+   "1990-10-25",
+   "France"
+  ],
+  [
+   "FW",
+   "Florian Thauvin",
+   "1993-01-26",
+   "France"
+  ]
+ ],
+ "stade-rennais-fc-1901": [
+  [
+   "GK",
+   "Kilian Belazzoug",
+   "2006-07-18",
+   "France"
+  ],
+  [
+   "GK",
+   "Noé Le Page",
+   "2008-10-20",
+   "France"
+  ],
+  [
+   "GK",
+   "Nicolas Lemaître",
+   "1997-01-12",
+   "France"
+  ],
+  [
+   "GK",
+   "Brice Samba",
+   "1994-04-25",
+   "France"
+  ],
+  [
+   "DF",
+   "Abdelhamid Ait Boudlal",
+   "2006-04-16",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Charlie Cresswell",
+   "2002-08-17",
+   "England"
+  ],
+  [
+   "DF",
+   "Przemysław Frankowski",
+   "1995-04-12",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Gonçalo Oliveira",
+   "2006-07-04",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Quentin Merlin",
+   "2002-05-16",
+   "France"
+  ],
+  [
+   "DF",
+   "Mahamadou Nagida",
+   "2005-06-28",
+   "Cameroon"
+  ],
+  [
+   "DF",
+   "Bryan Reynolds",
+   "2001-06-28",
+   "USA"
+  ],
+  [
+   "DF",
+   "Anthony Rouault",
+   "2001-05-29",
+   "France"
+  ],
+  [
+   "MF",
+   "Ludovic Blas",
+   "1997-12-31",
+   "France"
+  ],
+  [
+   "MF",
+   "Mahdi Camara",
+   "1998-06-30",
+   "France"
+  ],
+  [
+   "MF",
+   "Djaoui Cissé",
+   "2004-01-31",
+   "France"
+  ],
+  [
+   "MF",
+   "Henrick Do Marcolino",
+   "2006-03-21",
+   "France"
+  ],
+  [
+   "MF",
+   "Ruben Lomet",
+   "2008-08-20",
+   "France"
+  ],
+  [
+   "MF",
+   "Steeve Mvodo Mvodo",
+   "2007-03-22",
+   "France"
+  ],
+  [
+   "MF",
+   "Valentin Rongier",
+   "1994-12-07",
+   "France"
+  ],
+  [
+   "MF",
+   "Ayanda Sishuba",
+   "2005-02-02",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Sebastian Szymański",
+   "1999-05-10",
+   "Poland"
+  ],
+  [
+   "MF",
+   "Adrien Thomasson",
+   "1993-12-10",
+   "France"
+  ],
+  [
+   "MF",
+   "Florian Truffert",
+   "2006-06-05",
+   "France"
+  ],
+  [
+   "MF",
+   "Chibuike Ugochukwu",
+   "2008-07-27",
+   "France"
+  ],
+  [
+   "FW",
+   "Mousa Al Tamari",
+   "1997-06-10",
+   "Jordan"
+  ],
+  [
+   "FW",
+   "Boulaye Dia",
+   "1996-11-16",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Elías Legendre",
+   "2008-04-22",
+   "Ecuador"
+  ],
+  [
+   "FW",
+   "Esteban Lepaul",
+   "2000-04-18",
+   "France"
+  ],
+  [
+   "FW",
+   "Eliezer Mayenda",
+   "2005-05-08",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Arnaud Nordin",
+   "1998-06-17",
+   "France"
+  ],
+  [
+   "FW",
+   "Issa Soumaré",
+   "2000-10-10",
+   "Senegal"
+  ]
+ ],
+ "stade-brestois-29": [
+  [
+   "GK",
+   "Romain Cagnon",
+   "1997-05-12",
+   "France"
+  ],
+  [
+   "GK",
+   "Mathieu Patouillet",
+   "2004-02-20",
+   "France"
+  ],
+  [
+   "GK",
+   "Noé Poillion",
+   "2007-07-22",
+   "France"
+  ],
+  [
+   "GK",
+   "Egil Selvik",
+   "1997-07-30",
+   "Norway"
+  ],
+  [
+   "DF",
+   "Justin Bourgault",
+   "2005-09-14",
+   "France"
+  ],
+  [
+   "DF",
+   "Brendan Chardonnet",
+   "1994-12-22",
+   "France"
+  ],
+  [
+   "DF",
+   "Kenny Lala",
+   "1991-10-03",
+   "France"
+  ],
+  [
+   "DF",
+   "Raphaël Le Guen",
+   "2006-09-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Gautier Lloris",
+   "1995-07-18",
+   "France"
+  ],
+  [
+   "DF",
+   "Bradley Locko",
+   "2002-05-06",
+   "France"
+  ],
+  [
+   "DF",
+   "Evan Mailly",
+   "2007-11-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Luck Zogbé",
+   "2005-03-24",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Joris Chotard",
+   "2001-09-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Mamady Diambou",
+   "2002-11-11",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Kamory Doumbia",
+   "2003-02-18",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Hugo Magnetti",
+   "1998-05-30",
+   "France"
+  ],
+  [
+   "MF",
+   "Enzo Monchatre",
+   "2008-02-02",
+   "France"
+  ],
+  [
+   "MF",
+   "Joseph Nonge",
+   "2005-05-15",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Lucas Tousart",
+   "1997-04-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Ludovic Ajorque",
+   "1994-02-25",
+   "France"
+  ],
+  [
+   "FW",
+   "Mama Baldé",
+   "1995-11-06",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Noah Edjouma",
+   "2005-10-04",
+   "France"
+  ],
+  [
+   "FW",
+   "Ibrahim Kanté",
+   "2007-03-18",
+   "France"
+  ],
+  [
+   "FW",
+   "Mathis Lainé",
+   "2007-03-30",
+   "France"
+  ],
+  [
+   "FW",
+   "Pathé Mboup",
+   "2003-10-19",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Djylian N'Guessan",
+   "2008-08-30",
+   "France"
+  ],
+  [
+   "FW",
+   "Giovani Versini",
+   "2004-03-18",
+   "France"
+  ]
+ ],
+ "toulouse-fc": [
+  [
+   "GK",
+   "Théo Collin",
+   "2006-06-16",
+   "France"
+  ],
+  [
+   "GK",
+   "Mathys Niflore",
+   "2007-03-02",
+   "France"
+  ],
+  [
+   "GK",
+   "Guillaume Restes",
+   "2005-03-11",
+   "France"
+  ],
+  [
+   "GK",
+   "Naime Said Mchindra",
+   "2005-05-28",
+   "France"
+  ],
+  [
+   "DF",
+   "Gaëtan Bakhouche Piernas",
+   "2005-02-14",
+   "France"
+  ],
+  [
+   "DF",
+   "Ismail Diallo",
+   "2003-08-23",
+   "France"
+  ],
+  [
+   "DF",
+   "Thibaud-Dorian Garondo",
+   "2006-01-12",
+   "France"
+  ],
+  [
+   "DF",
+   "Seny Koumbassa",
+   "2007-06-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Mark McKenzie",
+   "1999-02-25",
+   "USA"
+  ],
+  [
+   "DF",
+   "Rafik Messali",
+   "2003-04-28",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Rasmus Nicolaisen",
+   "1997-03-16",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "David Odogu",
+   "2006-06-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Christ Tapé",
+   "2006-03-02",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Aymen Amaaouch",
+   "2009-09-30",
+   "France"
+  ],
+  [
+   "MF",
+   "Mathis Amougou",
+   "2006-01-18",
+   "France"
+  ],
+  [
+   "MF",
+   "Cristian Cásseres Jr.",
+   "2000-01-20",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Aron Dønnum",
+   "1998-04-20",
+   "Norway"
+  ],
+  [
+   "MF",
+   "Abu Francis",
+   "2001-04-27",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Thomas Jørgensen",
+   "2005-09-30",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Niklas Schmidt",
+   "1998-03-01",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Niko Sigur",
+   "2003-09-09",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Alexis Vossah",
+   "2008-03-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Darris Zema",
+   "2007-05-20",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Ilyas Azizi",
+   "2008-04-13",
+   "France"
+  ],
+  [
+   "FW",
+   "Santiago Hidalgo",
+   "2005-02-17",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Sion Oppong",
+   "2007-09-25",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Jacen Russell-Rowe",
+   "2002-09-13",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Casper Tengstedt",
+   "2000-06-01",
+   "Denmark"
+  ],
+  [
+   "FW",
+   "Julián Vignolo",
+   "2006-12-07",
+   "Argentina"
+  ]
+ ]
+}

@@ -1,0 +1,4288 @@
+{
+ "_meta": {
+  "league": "fra",
+  "src": "worldfootball.net (tools/data/wf_fra.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_fra.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 253,
+   "moves": 57,
+   "keep": 27,
+   "adds": 438
+  }
+ },
+ "removals": [
+  "p205377",
+  "p240776",
+  "p217565",
+  "p188601",
+  "p208856",
+  "p209698",
+  "p216463",
+  "p242753",
+  "p198348",
+  "p216229",
+  "p263419",
+  "p192647",
+  "p221271",
+  "p231109",
+  "p235413",
+  "p179547",
+  "p219145",
+  "p242603",
+  "p258432",
+  "p232440",
+  "p194020",
+  "p251217",
+  "p227055",
+  "p199451",
+  "p200610",
+  "p201042",
+  "p239956",
+  "p258433",
+  "p254840",
+  "p223898",
+  "p240212",
+  "p184190",
+  "p184873",
+  "p258457",
+  "p236454",
+  "p189946",
+  "p244114",
+  "p178160",
+  "p263330",
+  "p226789",
+  "p233061",
+  "p209781",
+  "p203736",
+  "p256476",
+  "p211381",
+  "p226861",
+  "p199313",
+  "p172198",
+  "p235553",
+  "p234514",
+  "p183280",
+  "p222160",
+  "p253052",
+  "p193683",
+  "p206506",
+  "p239894",
+  "p245855",
+  "p246929",
+  "p221982",
+  "p209618",
+  "p203889",
+  "p208862",
+  "p184084",
+  "p228290",
+  "p190530",
+  "p241494",
+  "p193148",
+  "p222969",
+  "p231848",
+  "p264059",
+  "p233373",
+  "p255000",
+  "p239432",
+  "p183287",
+  "p203128",
+  "p261084",
+  "p234856",
+  "p242054",
+  "p220820",
+  "p232136",
+  "p176849",
+  "p211600",
+  "p263250",
+  "p213841",
+  "p185018",
+  "p224095",
+  "p173040",
+  "p225584",
+  "p212790",
+  "p257414",
+  "p210439",
+  "p245364",
+  "p226085",
+  "p258390",
+  "p251809",
+  "p252339",
+  "p251751",
+  "p236045",
+  "p202371",
+  "p236639",
+  "p230767",
+  "p260990",
+  "p254344",
+  "p225085",
+  "p124375",
+  "p231887",
+  "p252000",
+  "p183497",
+  "p183916",
+  "p215223",
+  "p252017",
+  "p256343",
+  "p254548",
+  "p240754",
+  "p235134",
+  "p253157",
+  "p212811",
+  "p236477",
+  "p259117",
+  "p236593",
+  "p193983",
+  "p228687",
+  "p177358",
+  "p234686",
+  "p224440",
+  "p220182",
+  "p180334",
+  "p179789",
+  "p216643",
+  "p213874",
+  "p233927",
+  "p246646",
+  "p224069",
+  "p193348",
+  "p211591",
+  "p217699",
+  "p230717",
+  "p163705",
+  "p221087",
+  "p202935",
+  "p234791",
+  "p256801",
+  "p219681",
+  "p236496",
+  "p229927",
+  "p260778",
+  "p177388",
+  "p235889",
+  "p256884",
+  "p235875",
+  "p257025",
+  "p255151",
+  "p263398",
+  "p264424",
+  "p243867",
+  "p241858",
+  "p257021",
+  "p194846",
+  "p189003",
+  "p256692",
+  "p244488",
+  "p211240",
+  "p257020",
+  "p244161",
+  "p234158",
+  "p240057",
+  "p235558",
+  "p234799",
+  "p244762",
+  "p228431",
+  "p193041",
+  "p206652",
+  "p256196",
+  "p155862",
+  "p207865",
+  "p200888",
+  "p255253",
+  "p202166",
+  "p190871",
+  "p264652",
+  "p199556",
+  "x1800df1d",
+  "p192725",
+  "p239575",
+  "p243449",
+  "p236636",
+  "p227222",
+  "p220905",
+  "p235042",
+  "p231089",
+  "p176600",
+  "p237631",
+  "p198420",
+  "p206167",
+  "p261771",
+  "p239635",
+  "p153275",
+  "p228736",
+  "p260658",
+  "p220837",
+  "p167933",
+  "p212491",
+  "p244753",
+  "p241130",
+  "p242619",
+  "p253444",
+  "p201955",
+  "p211239",
+  "p212613",
+  "p230727",
+  "p242242",
+  "p208449",
+  "p208019",
+  "p207593",
+  "p183921",
+  "p251974",
+  "p264512",
+  "p220876",
+  "p224883",
+  "p235888",
+  "p251380",
+  "p254849",
+  "p257112",
+  "p201976",
+  "p255106",
+  "p231263",
+  "p256854",
+  "p219466",
+  "p260574",
+  "p219792",
+  "p214097",
+  "p197813",
+  "p244261",
+  "p213388",
+  "p209519",
+  "p222357",
+  "p236786",
+  "p204077",
+  "p245822",
+  "p204513",
+  "p236823",
+  "p212170",
+  "p261332",
+  "p201043",
+  "p236890",
+  "p220581",
+  "p237453",
+  "p212994",
+  "p212282",
+  "p227622",
+  "p250725",
+  "p263349",
+  "p263343"
+ ],
+ "moves": [
+  {
+   "id": "p222286",
+   "club": "cl_stade-brestois-29",
+   "dob": "1995-07-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p229194",
+   "club": "cl_fc-lorient",
+   "dob": "1998-09-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p251170",
+   "club": "cl_paris-fc",
+   "dob": "1999-12-08",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "id": "p232360",
+   "club": "cl_lille-osc",
+   "dob": "1996-06-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p223597",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1993-04-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p244892",
+   "club": "cl_ogc-nice",
+   "dob": "2000-06-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p214680",
+   "club": "cl_le-havre-ac",
+   "dob": "1993-04-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p237960",
+   "club": "cl_stade-brestois-29",
+   "dob": "1995-11-06",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "id": "p206218",
+   "club": "cl_aj-auxerre",
+   "dob": "1994-05-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p213367",
+   "club": "cl_ogc-nice",
+   "dob": "1993-02-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p258972",
+   "club": "cl_fc-lorient",
+   "dob": "2003-03-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p199721",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1990-08-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p246297",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1999-11-17",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p234612",
+   "club": "cl_paris-fc",
+   "dob": "1998-05-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p199482",
+   "club": "cl_angers-sco",
+   "dob": "1990-10-01",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "id": "p210736",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1994-08-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "id": "p223874",
+   "club": "cl_stade-rennais-fc-1901",
+   "dob": "1994-12-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p224442",
+   "club": "cl_fc-lorient",
+   "dob": "1996-10-21",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "id": "p208787",
+   "club": "cl_stade-rennais-fc-1901",
+   "dob": "1993-12-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p219733",
+   "club": "cl_stade-brestois-29",
+   "dob": "1994-02-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p239093",
+   "club": "cl_ogc-nice",
+   "dob": "1992-09-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p212138",
+   "club": "cl_stade-rennais-fc-1901",
+   "dob": "1995-04-12",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "id": "p224444",
+   "club": "cl_angers-sco",
+   "dob": "1994-01-28",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p257111",
+   "club": "cl_es-troyes-ac",
+   "dob": "1998-04-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p252512",
+   "club": "cl_stade-rennais-fc-1901",
+   "dob": "2001-05-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p229158",
+   "club": "cl_angers-sco",
+   "dob": "1995-07-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p263112",
+   "club": "cl_aj-auxerre",
+   "dob": "2001-01-28",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "id": "p231485",
+   "club": "cl_aj-auxerre",
+   "dob": "1997-11-14",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "id": "p242577",
+   "club": "cl_aj-auxerre",
+   "dob": "1998-07-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p190941",
+   "club": "cl_as-monaco-fc",
+   "dob": "1989-11-24",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "id": "p202335",
+   "club": "cl_as-monaco-fc",
+   "dob": "1994-01-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p245211",
+   "club": "cl_as-monaco-fc",
+   "dob": "1999-09-30",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p229261",
+   "club": "cl_as-monaco-fc",
+   "dob": "1996-11-20",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p247463",
+   "club": "cl_as-monaco-fc",
+   "dob": "2001-07-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p206003",
+   "club": "cl_fc-lorient",
+   "dob": "1994-06-06",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p190674",
+   "club": "cl_lille-osc",
+   "dob": "1990-08-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p177413",
+   "club": "cl_ogc-nice",
+   "dob": "1989-01-12",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p239559",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1998-04-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "id": "p244749",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1996-03-30",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "id": "p243009",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1997-11-25",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "id": "p213648",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1995-08-05",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "id": "p241496",
+   "club": "cl_olympique-de-marseille",
+   "dob": "2000-02-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p240753",
+   "club": "cl_olympique-de-marseille",
+   "dob": "2000-02-16",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "id": "p211784",
+   "club": "cl_olympique-de-marseille",
+   "dob": "1996-08-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p219683",
+   "club": "cl_olympique-lyonnais",
+   "dob": "1994-08-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p188943",
+   "club": "cl_paris-fc",
+   "dob": "1990-07-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p219789",
+   "club": "cl_paris-fc",
+   "dob": "1992-01-27",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "id": "p200458",
+   "club": "cl_paris-saint-germain-fc",
+   "dob": "1993-07-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p220814",
+   "club": "cl_paris-saint-germain-fc",
+   "dob": "1996-02-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p241461",
+   "club": "cl_paris-saint-germain-fc",
+   "dob": "2000-02-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p258485",
+   "club": "cl_rc-strasbourg-alsace",
+   "dob": "2002-04-16",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "id": "p245388",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1999-12-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p238463",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1998-01-31",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "id": "p203486",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1993-03-29",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p233866",
+   "club": "cl_racing-club-de-lens",
+   "dob": "1998-01-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p259816",
+   "club": "cl_racing-club-de-lens",
+   "dob": "2001-06-17",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "id": "p247611",
+   "club": "cl_stade-brestois-29",
+   "dob": "1997-07-30",
+   "nation": "Norway",
+   "nat": "NOR"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p225663",
+   "club": "cl_as-monaco-fc"
+  },
+  {
+   "id": "p209430",
+   "club": "cl_es-troyes-ac"
+  },
+  {
+   "id": "p223150",
+   "club": "cl_le-havre-ac"
+  },
+  {
+   "id": "p235633",
+   "club": "cl_ogc-nice"
+  },
+  {
+   "id": "xf43e5279",
+   "club": "cl_ogc-nice"
+  },
+  {
+   "id": "p260407",
+   "club": "cl_ogc-nice"
+  },
+  {
+   "id": "p211256",
+   "club": "cl_olympique-lyonnais"
+  },
+  {
+   "id": "p247050",
+   "club": "cl_olympique-lyonnais"
+  },
+  {
+   "id": "p225859",
+   "club": "cl_olympique-lyonnais"
+  },
+  {
+   "id": "p232097",
+   "club": "cl_olympique-de-marseille"
+  },
+  {
+   "id": "p248477",
+   "club": "cl_paris-fc"
+  },
+  {
+   "id": "p252145",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p235212",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p272834",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p271421",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p231443",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p247635",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p226271",
+   "club": "cl_paris-saint-germain-fc"
+  },
+  {
+   "id": "p221284",
+   "club": "cl_racing-club-de-lens"
+  },
+  {
+   "id": "xcd9ef16c",
+   "club": "cl_racing-club-de-lens"
+  },
+  {
+   "id": "p227232",
+   "club": "cl_racing-club-de-lens"
+  },
+  {
+   "id": "p215410",
+   "club": "cl_stade-brestois-29"
+  },
+  {
+   "id": "p244480",
+   "club": "cl_stade-brestois-29"
+  },
+  {
+   "id": "p204883",
+   "club": "cl_stade-rennais-fc-1901"
+  },
+  {
+   "id": "p259191",
+   "club": "cl_stade-rennais-fc-1901"
+  },
+  {
+   "id": "p242195",
+   "club": "cl_toulouse-fc"
+  },
+  {
+   "id": "p235244",
+   "club": "cl_toulouse-fc"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_angers-sco",
+   "sec": "GK",
+   "name": "Oumar Pona",
+   "dob": "2006-06-21",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "GK",
+   "name": "Ianis Sacko",
+   "dob": "2009-07-30",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "GK",
+   "name": "Melvin Zinga",
+   "dob": "2002-03-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Carlens Arcus",
+   "dob": "1996-06-28",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Emmanuel Biumla",
+   "dob": "2005-05-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Ousmane Camara",
+   "dob": "2003-03-06",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Maël Gernigon",
+   "dob": "2009-10-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Joseph Kalulu",
+   "dob": "2004-11-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Jordan Lefort",
+   "dob": "1993-08-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Marius Louër",
+   "dob": "2007-03-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "DF",
+   "name": "Lillian Rao-Lisoa",
+   "dob": "2000-06-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "MF",
+   "name": "Yassin Belkhdim",
+   "dob": "2002-02-14",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "MF",
+   "name": "Jules Bouffandeau",
+   "dob": "2009-07-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "MF",
+   "name": "Bané Diatta",
+   "dob": "2008-06-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "MF",
+   "name": "Louis Mouton",
+   "dob": "2002-06-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Jim Allevinah",
+   "dob": "1995-02-27",
+   "nation": "Gabon",
+   "nat": "GAB"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Anthony Bermont",
+   "dob": "2005-02-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Mamadou Diallo",
+   "dob": "2010-04-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Harouna Djibirin",
+   "dob": "2006-11-05",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Amine El Ouazzani",
+   "dob": "2001-07-15",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Prosper Peter",
+   "dob": "2007-08-09",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Amine Sbaï",
+   "dob": "2000-11-05",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_angers-sco",
+   "sec": "FW",
+   "name": "Usman Simbakoli",
+   "dob": "2001-12-12",
+   "nation": "Central African Republic",
+   "nat": "CAF"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "GK",
+   "name": "Mamadou Diop",
+   "dob": "2000-01-03",
+   "nation": "Mauritania",
+   "nat": "MTN"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "GK",
+   "name": "Louis Mezerette",
+   "dob": "2006-08-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Clément Akpa",
+   "dob": "2001-11-24",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Mohamed Coulibaly",
+   "dob": "2008-11-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Salimou Danfakha",
+   "dob": "2008-09-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Sinaly Diomandé",
+   "dob": "2001-04-09",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Sékou Fofana",
+   "dob": "2003-03-25",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Elikya Legros",
+   "dob": "2008-06-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Christ Makosso",
+   "dob": "2004-05-09",
+   "nation": "Congo",
+   "nat": "COG"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Rayan Mandengue",
+   "dob": "2006-01-06",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Bryan Okoh",
+   "dob": "2003-05-16",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Fredrik Oppegård",
+   "dob": "2002-08-07",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Alvin Petit Dol",
+   "dob": "2006-11-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Telli Siwe",
+   "dob": "2004-12-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "DF",
+   "name": "Lamine Sy",
+   "dob": "2002-08-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Naouirou Ahamada",
+   "dob": "2002-03-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Kévin Danois",
+   "dob": "2004-06-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Tidiane Devernois",
+   "dob": "2007-10-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Lamfia Dioubaté",
+   "dob": "2007-07-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Assane Dioussé",
+   "dob": "1997-09-20",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Pierre Ekwah",
+   "dob": "2002-01-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Arthur Piedfort",
+   "dob": "2005-02-01",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "MF",
+   "name": "Yvan Zaddy",
+   "dob": "2006-05-01",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Cameron Archer",
+   "dob": "2001-12-09",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Mamoudou Cissokho",
+   "dob": "2007-12-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Youssef Khoudda",
+   "dob": "2007-04-20",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Rémy Labeau Lascary",
+   "dob": "2003-03-03",
+   "nation": "Guadeloupe",
+   "nat": "GLP"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Eros Maddy",
+   "dob": "2001-02-05",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Danny Namaso",
+   "dob": "2000-08-28",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Ryan Rodin",
+   "dob": "2006-03-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Xiangxin Wei",
+   "dob": "2008-03-05",
+   "nation": "China",
+   "nat": "CHN"
+  },
+  {
+   "club": "cl_aj-auxerre",
+   "sec": "FW",
+   "name": "Aristide Zossou",
+   "dob": "2005-06-14",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "GK",
+   "name": "Philipp Köhn",
+   "dob": "1998-04-02",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "GK",
+   "name": "Jules Stawiecki",
+   "dob": "2007-04-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "GK",
+   "name": "Loïc Tiamuna",
+   "dob": "2007-03-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Melvin Gomes",
+   "dob": "2008-03-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Christian Mawissa",
+   "dob": "2005-04-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Nazinho",
+   "dob": "2003-07-20",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Mohammed Salisu",
+   "dob": "1999-04-17",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Sadibou Sané",
+   "dob": "2004-06-10",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Ilane Touré",
+   "dob": "2006-08-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "DF",
+   "name": "Vanderson",
+   "dob": "2001-06-21",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Aymen Assab",
+   "dob": "2008-07-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Safouane Benzahra",
+   "dob": "2008-08-18",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Pape Cabral",
+   "dob": "2007-01-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Lamine Camara",
+   "dob": "2004-01-01",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Mamadou Coulibaly",
+   "dob": "2004-04-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Edan Diop",
+   "dob": "2004-08-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Stanis Idumbo",
+   "dob": "2005-06-29",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Samuel Nibombe",
+   "dob": "2007-08-15",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "MF",
+   "name": "Anis Soubeir",
+   "dob": "2007-05-30",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Matthis Abline",
+   "dob": "2003-03-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Ansu Fati",
+   "dob": "2002-10-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Ilies Belmokhtar",
+   "dob": "2008-05-12",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Mika Biereth",
+   "dob": "2003-02-08",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Paris Brunner",
+   "dob": "2006-02-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Mathys Detourbet",
+   "dob": "2007-04-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_as-monaco-fc",
+   "sec": "FW",
+   "name": "Takumi Minamino",
+   "dob": "1995-01-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "GK",
+   "name": "Patrick Beach",
+   "dob": "2003-08-06",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "GK",
+   "name": "Zacharie Boucher",
+   "dob": "1992-03-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "GK",
+   "name": "Hillel Konaté",
+   "dob": "1994-12-28",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Ismaël Boura",
+   "dob": "2000-08-14",
+   "nation": "Comoros",
+   "nat": "COM"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Enisio Carneiro",
+   "dob": "2007-07-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Michel Diaz",
+   "dob": "2003-07-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Noah Donkor",
+   "dob": "2006-11-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Paolo Gozzi",
+   "dob": "2001-04-25",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Lucas Maronnier",
+   "dob": "2000-03-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Adrien Monfray",
+   "dob": "1990-12-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Anis Ouzenadji",
+   "dob": "2006-11-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Lassana Simakha",
+   "dob": "2007-04-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "DF",
+   "name": "Yvann Titi",
+   "dob": "2006-05-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Karim Dermane",
+   "dob": "2003-12-26",
+   "nation": "Togo",
+   "nat": "TOG"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Mouhamed Diop",
+   "dob": "2000-09-30",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Iron Gomis",
+   "dob": "1999-11-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Antoine Mille",
+   "dob": "1997-08-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Roman Murcy",
+   "dob": "2006-02-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Alexandre Phliponeau",
+   "dob": "2000-01-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Hugo Picard",
+   "dob": "2003-05-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "MF",
+   "name": "Idrissa Soukouna",
+   "dob": "2008-08-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Christ Batola",
+   "dob": "2009-06-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Kandet Diawara",
+   "dob": "2000-02-10",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Merwan Ifnaoui",
+   "dob": "1998-10-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Yanis Kharbouch",
+   "dob": "2010-03-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Yacouba Koné",
+   "dob": "2007-06-21",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Timothé Nkada",
+   "dob": "1999-07-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_es-troyes-ac",
+   "sec": "FW",
+   "name": "Ibrahim Traoré",
+   "dob": "2006-03-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "GK",
+   "name": "Benjamin Leroy",
+   "dob": "1989-04-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Nathaniel Adjei",
+   "dob": "2002-08-21",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Arsène Kouassi",
+   "dob": "2004-01-02",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Srđan Kuzmić",
+   "dob": "2004-01-16",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Formose Mendy",
+   "dob": "2001-01-02",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Nosa Obaretin",
+   "dob": "2003-01-26",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Dembo Sylla",
+   "dob": "2002-11-10",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "DF",
+   "name": "Montassar Talbi",
+   "dob": "1998-05-26",
+   "nation": "Tunisia",
+   "nat": "TUN"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Arthur Avom Ebong",
+   "dob": "2004-12-15",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Gabin Bernardeau",
+   "dob": "2006-01-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Noah Cadiou",
+   "dob": "1998-10-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Daniel Semedo",
+   "dob": "2003-10-25",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Bandiougou Fadiga",
+   "dob": "2001-01-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Panos Katseris",
+   "dob": "2001-07-05",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Théo Le Bris",
+   "dob": "2002-10-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Jean-Victor Makengo",
+   "dob": "1998-06-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "MF",
+   "name": "Noah Mbamba",
+   "dob": "2005-01-05",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Ibrahima Baldé",
+   "dob": "2003-01-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Mohamed Bamba",
+   "dob": "2001-12-10",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Souleymane Faye",
+   "dob": "2003-02-08",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Isak Jensen",
+   "dob": "2003-12-23",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Mamadou Koné",
+   "dob": "2006-11-20",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_fc-lorient",
+   "sec": "FW",
+   "name": "Aiyegun Tosin",
+   "dob": "1998-06-26",
+   "nation": "Benin",
+   "nat": "BEN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "GK",
+   "name": "Arnaud Bodart",
+   "dob": "1998-03-11",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "GK",
+   "name": "Alex Teixeira",
+   "dob": "2007-02-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Mathéo Bodmer",
+   "dob": "2004-05-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Elias Jelert",
+   "dob": "2003-06-12",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Enzo Koffi",
+   "dob": "2006-03-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Lamine N'Diaye",
+   "dob": "2005-07-16",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Djibril Ouziad",
+   "dob": "2009-04-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Timothée Pembélé",
+   "dob": "2002-09-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Vincent Sasso",
+   "dob": "1991-02-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Ahmed Touba",
+   "dob": "1998-03-13",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "DF",
+   "name": "Stephan Zagadou",
+   "dob": "2008-10-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Ismail Bouneb",
+   "dob": "2006-06-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Simon Ebonog",
+   "dob": "2004-08-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Ebroni Gnoan",
+   "dob": "2005-04-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Daren Mosengo",
+   "dob": "2006-08-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Junior Mwanga",
+   "dob": "2003-05-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Rassoul N'Diaye",
+   "dob": "2001-12-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Amir Richardson",
+   "dob": "2002-01-24",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Thomas Rousseau",
+   "dob": "2008-01-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Ayumu Seko",
+   "dob": "2000-06-07",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Abdoulaye Touré",
+   "dob": "1994-03-03",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Bocar Wade",
+   "dob": "2008-05-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "MF",
+   "name": "Guy-Noël Zohouri",
+   "dob": "2007-02-01",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Hakim Dongopandji",
+   "dob": "2007-02-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Rayan Fofana",
+   "dob": "2006-02-12",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Andy Logbo",
+   "dob": "2004-05-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Josh Maja",
+   "dob": "1998-12-27",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Felix Mambimbi",
+   "dob": "2001-01-18",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Kaito Mizuta",
+   "dob": "2000-04-08",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Louis Moussier",
+   "dob": "2006-04-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Sota Nakamura",
+   "dob": "2002-10-15",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Ally Samatta",
+   "dob": "1992-12-23",
+   "nation": "Tanzania",
+   "nat": "TAN"
+  },
+  {
+   "club": "cl_le-havre-ac",
+   "sec": "FW",
+   "name": "Joan Tincres",
+   "dob": "2006-06-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "GK",
+   "name": "Orlando Gill",
+   "dob": "2000-06-11",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "GK",
+   "name": "Zadig Lanssade",
+   "dob": "2008-03-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "GK",
+   "name": "Berke Özer",
+   "dob": "2000-05-25",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "GK",
+   "name": "Thomas Sajous",
+   "dob": "2008-05-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Alexsandro Ribeiro",
+   "dob": "1999-08-09",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Isaac Cossier",
+   "dob": "2006-11-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Maxima Goffi",
+   "dob": "2008-01-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Nathan Ngoy",
+   "dob": "2003-06-10",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Tanguy Nianzou",
+   "dob": "2002-06-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Romain Perraud",
+   "dob": "1997-09-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Loun Srdanovic",
+   "dob": "2006-08-04",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Tiago Santos",
+   "dob": "2002-07-23",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "DF",
+   "name": "Calvin Verdonk",
+   "dob": "1997-04-26",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "MF",
+   "name": "Nabil Bentaleb",
+   "dob": "1994-11-24",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "MF",
+   "name": "Hákon Haraldsson",
+   "dob": "2003-04-10",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "MF",
+   "name": "Maurits Kjærgaard",
+   "dob": "2003-06-26",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "MF",
+   "name": "Ngal'ayel Mukau",
+   "dob": "2004-11-03",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Dilane Bakwa",
+   "dob": "2002-08-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Soriba Diaoune",
+   "dob": "2007-08-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Olivier Giroud",
+   "dob": "1986-09-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Hamza Igamane",
+   "dob": "2002-11-02",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Ethan Mbappé",
+   "dob": "2006-12-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Başar Önal",
+   "dob": "2004-07-06",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Osame Sahraoui",
+   "dob": "2001-06-11",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Yéli Traoré",
+   "dob": "2007-06-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Ayase Ueda",
+   "dob": "1998-08-28",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_lille-osc",
+   "sec": "FW",
+   "name": "Angel Yondjo",
+   "dob": "2007-02-10",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "GK",
+   "name": "Teddy Boulhendi",
+   "dob": "2001-04-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "GK",
+   "name": "Martin Ponsot",
+   "dob": "2009-01-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Mohamed Abdelmonem",
+   "dob": "1999-02-01",
+   "nation": "Egypt",
+   "nat": "EGY"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Ali Abdi",
+   "dob": "1993-12-20",
+   "nation": "Tunisia",
+   "nat": "TUN"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Moïse Bombito",
+   "dob": "2000-03-30",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Hamza Koutoune",
+   "dob": "2006-09-17",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Junior Mandza",
+   "dob": "2009-04-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Brad-Hamilton Mantsounga",
+   "dob": "2007-09-06",
+   "nation": "Congo",
+   "nat": "COG"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Antoine Mendy",
+   "dob": "2004-05-27",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Youssouf Ndayishimiye",
+   "dob": "1998-10-27",
+   "nation": "Burundi",
+   "nat": "BDI"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Niels Nkounkou",
+   "dob": "2000-11-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "DF",
+   "name": "Alidu Seidu",
+   "dob": "2000-06-04",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Salis Abdul Samed",
+   "dob": "2000-03-26",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Hichem Boudaoui",
+   "dob": "1999-09-23",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Aboulaye Camara",
+   "dob": "2008-02-10",
+   "nation": "Mauritania",
+   "nat": "MTN"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Issiaga Camara",
+   "dob": "2005-02-02",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Djibril Coulibaly",
+   "dob": "2008-11-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Everton",
+   "dob": "2007-04-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "MF",
+   "name": "Morgan Sanson",
+   "dob": "1994-08-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Mohamed Amoura",
+   "dob": "2000-05-09",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Zoumana Diallo",
+   "dob": "2005-02-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Gauthier Hein",
+   "dob": "1996-08-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Isak Jansson",
+   "dob": "2002-01-31",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Djelan Morana",
+   "dob": "2008-08-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ogc-nice",
+   "sec": "FW",
+   "name": "Nathan Ngoumou",
+   "dob": "2000-03-14",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "GK",
+   "name": "Ibrahim Gomis",
+   "dob": "2005-03-20",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "GK",
+   "name": "Jelle Van Neck",
+   "dob": "2004-03-07",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "GK",
+   "name": "Théo Vermot",
+   "dob": "1997-01-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Mohamed Baradji",
+   "dob": "2008-05-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Kelyann Bezahaf",
+   "dob": "2006-05-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "CJ Egan-Riley",
+   "dob": "2003-01-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Ulisses Garcia",
+   "dob": "1996-01-11",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Alexi Koum Mbondo",
+   "dob": "2006-02-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Bamo Meité",
+   "dob": "2001-12-03",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "DF",
+   "name": "Pladi N'Zinga Pambani",
+   "dob": "2007-03-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "MF",
+   "name": "Angel Gomes",
+   "dob": "2000-08-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "MF",
+   "name": "Nouhoum Kamissoko",
+   "dob": "2004-12-27",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "MF",
+   "name": "Geoffrey Kondogbia",
+   "dob": "1993-02-15",
+   "nation": "Central African Republic",
+   "nat": "CAF"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "MF",
+   "name": "Tochukwu Nnadi",
+   "dob": "2003-06-30",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Keyliane Abdallah",
+   "dob": "2006-04-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Igor Paixão",
+   "dob": "2000-06-28",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Ugo Kadmiri",
+   "dob": "2007-06-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Tadjidine M'Madi",
+   "dob": "2007-03-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Faris Moumbagna",
+   "dob": "2000-07-01",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_olympique-de-marseille",
+   "sec": "FW",
+   "name": "Antoine Valero",
+   "dob": "2008-07-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "GK",
+   "name": "Justin Bengui Joao",
+   "dob": "2005-07-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "GK",
+   "name": "Rémy Descamps",
+   "dob": "1996-06-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "GK",
+   "name": "Lassine Diarra",
+   "dob": "2002-11-11",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "GK",
+   "name": "Dominik Greif",
+   "dob": "1997-04-06",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "GK",
+   "name": "Yvann Konan",
+   "dob": "2007-01-16",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Abner Vinicius",
+   "dob": "2000-05-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Zachary Athekame",
+   "dob": "2004-12-13",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Felix Bacher",
+   "dob": "2000-10-25",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Clinton Mata",
+   "dob": "1992-11-07",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Ángel García",
+   "dob": "2008-02-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Noham Kamara",
+   "dob": "2007-01-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Steeve Kango",
+   "dob": "2006-12-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Ruben Kluivert",
+   "dob": "2001-05-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "DF",
+   "name": "Mohamed Ouédraogo",
+   "dob": "2003-01-02",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Paul Akouokou",
+   "dob": "1997-12-20",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Mads Bidstrup",
+   "dob": "2001-02-25",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Khalis Merah",
+   "dob": "2007-02-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Tyler Morton",
+   "dob": "2002-10-31",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Noah Nartey",
+   "dob": "2005-10-05",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Cluver Sambi Mbungu",
+   "dob": "2008-11-08",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Tanner Tessmann",
+   "dob": "2001-09-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "MF",
+   "name": "Tiago Gonçalves",
+   "dob": "2007-02-18",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Kaïl Boudache",
+   "dob": "2006-06-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Julien Duranville",
+   "dob": "2006-05-05",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Adil Hamdani",
+   "dob": "2009-01-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Rémi Himbert",
+   "dob": "2008-02-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Keito Nakamura",
+   "dob": "2000-07-28",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Ernest Nuamah",
+   "dob": "2003-11-01",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Loïs Openda",
+   "dob": "2000-02-16",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_olympique-lyonnais",
+   "sec": "FW",
+   "name": "Alejandro Rodríguez",
+   "dob": "2008-03-11",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "GK",
+   "name": "Ibrahim Meïté",
+   "dob": "2004-07-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "GK",
+   "name": "Obed Nkambadio",
+   "dob": "2003-02-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Diego Coppola",
+   "dob": "2003-12-28",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Thibault De Smet",
+   "dob": "1998-06-05",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Yoan Koré",
+   "dob": "2004-11-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Emmanuel Mbemba",
+   "dob": "2008-03-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Moustapha Mbow",
+   "dob": "2000-03-08",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Otávio",
+   "dob": "2002-04-21",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "DF",
+   "name": "Nhoa Sangui",
+   "dob": "2006-02-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Adama Camara",
+   "dob": "1996-10-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Pierre Lees-Melou",
+   "dob": "1993-05-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Maxime López",
+   "dob": "1997-12-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Vincent Marchetti",
+   "dob": "1997-07-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Rudy Matondo",
+   "dob": "2008-03-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "MF",
+   "name": "Patrick Zabi",
+   "dob": "2006-09-24",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Mohamed Dao",
+   "dob": "2007-02-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Ilan Kebbal",
+   "dob": "1998-07-10",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Luca Koleosho",
+   "dob": "2004-09-15",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Jean-Philippe Krasso",
+   "dob": "1997-07-17",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Pablo Pagis",
+   "dob": "2002-12-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Moses Simon",
+   "dob": "1995-07-12",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_paris-fc",
+   "sec": "FW",
+   "name": "Omar Sissoko",
+   "dob": "2006-08-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Arthur Bar",
+   "dob": "2010-01-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Lucas Chevalier",
+   "dob": "2001-11-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Alessandro Longoni",
+   "dob": "2008-01-31",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Adam Mouak",
+   "dob": "2009-06-01",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Matvey Safonov",
+   "dob": "1999-02-25",
+   "nation": "Russia",
+   "nat": "RUS"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "GK",
+   "name": "Arthur Vignaud",
+   "dob": "2008-01-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "David Boly",
+   "dob": "2009-01-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "Lucas Beraldo",
+   "dob": "2003-11-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "Dimitri Lucea",
+   "dob": "2007-01-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "Marquinhos",
+   "dob": "1994-05-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "Willian Pacho",
+   "dob": "2001-10-16",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "DF",
+   "name": "Ilya Zabarnyi",
+   "dob": "2002-09-01",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "MF",
+   "name": "Dro Fernández",
+   "dob": "2008-01-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "MF",
+   "name": "Younes Idder",
+   "dob": "2008-01-18",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "MF",
+   "name": "Senny Mayulu",
+   "dob": "2006-05-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "MF",
+   "name": "Vitinha",
+   "dob": "2000-02-13",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "MF",
+   "name": "Warren Zaïre-Emery",
+   "dob": "2006-03-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "FW",
+   "name": "Maghnes Akliouche",
+   "dob": "2002-02-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "FW",
+   "name": "Mika Godts",
+   "dob": "2005-06-07",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_paris-saint-germain-fc",
+   "sec": "FW",
+   "name": "Quentin Ndjantou",
+   "dob": "2007-07-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "GK",
+   "name": "Miłosz Piekutowski",
+   "dob": "2006-05-08",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "GK",
+   "name": "Timéo Raffourt",
+   "dob": "2008-03-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "GK",
+   "name": "Artur Smiechowski",
+   "dob": "2007-09-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Genesis Antwi",
+   "dob": "2007-05-11",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Yoann Becker",
+   "dob": "2009-01-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Karim Coulibaly",
+   "dob": "2007-05-23",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Ismaël Doukouré",
+   "dob": "2003-07-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Lucas Høgsberg",
+   "dob": "2006-06-23",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Hermann Malonga",
+   "dob": "2008-01-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Jeyland Mitchell",
+   "dob": "2004-09-29",
+   "nation": "Costa Rica",
+   "nat": "CRC"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "DF",
+   "name": "Oso",
+   "dob": "2003-07-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Benjamin Brantlind",
+   "dob": "2008-08-15",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Dário Essugo",
+   "dob": "2005-03-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Mateo Del Blanco",
+   "dob": "2003-10-31",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Diogo Sousa",
+   "dob": "2006-01-20",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Pape Demba Diop",
+   "dob": "2003-09-04",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Samir El Mourabet",
+   "dob": "2005-10-06",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Omari Kellyman",
+   "dob": "2005-09-15",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Max Marechal",
+   "dob": "2007-05-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Sebastian Nanasi",
+   "dob": "2002-05-16",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Tyrese Noubissie",
+   "dob": "2009-05-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Maximillian Oyedele",
+   "dob": "2004-11-07",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "MF",
+   "name": "Gio Reyna",
+   "dob": "2002-11-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Sam Amo-Ameyaw",
+   "dob": "2006-07-18",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Fabio Baldé",
+   "dob": "2005-07-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Deivid Washington",
+   "dob": "2005-06-05",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Yaya Diemé",
+   "dob": "2007-10-16",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Martial Godo",
+   "dob": "2003-03-14",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Conrad Harder",
+   "dob": "2005-04-07",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Jacobo Ortega",
+   "dob": "2006-05-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Ghianny Kodia",
+   "dob": "2007-09-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Sékou Mara",
+   "dob": "2002-07-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Joaquín Panichelli",
+   "dob": "2002-10-07",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_rc-strasbourg-alsace",
+   "sec": "FW",
+   "name": "Gessime Yassine",
+   "dob": "2005-11-22",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "GK",
+   "name": "Régis Gurtner",
+   "dob": "1986-12-08",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "GK",
+   "name": "Ilan Jourdren",
+   "dob": "2008-07-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "GK",
+   "name": "Robin Risser",
+   "dob": "2004-12-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Saud Abdulhamid",
+   "dob": "1999-07-18",
+   "nation": "Saudi Arabia",
+   "nat": "KSA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Kyllian Antonio",
+   "dob": "2008-01-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Samson Baidoo",
+   "dob": "2004-03-31",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Nidal Čelik",
+   "dob": "2006-07-17",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Jhoanner Chávez",
+   "dob": "2002-04-25",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Pierre-Ismaëlo Ganiou",
+   "dob": "2005-03-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Maik Nawrocki",
+   "dob": "2001-02-07",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Souleymane Sagnan",
+   "dob": "2006-05-06",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "DF",
+   "name": "Matthieu Udol",
+   "dob": "1996-03-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "MF",
+   "name": "Andrija Bulatović",
+   "dob": "2006-12-27",
+   "nation": "Montenegro",
+   "nat": "MNE"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "MF",
+   "name": "Michaël Cuisance",
+   "dob": "1999-08-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "MF",
+   "name": "Léopold Joursky",
+   "dob": "2008-10-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "MF",
+   "name": "Mezian Soares",
+   "dob": "2009-11-08",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "MF",
+   "name": "Yacine Titraoui",
+   "dob": "2003-07-26",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "FW",
+   "name": "Moussa Diarra",
+   "dob": "2007-02-07",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "FW",
+   "name": "Franjo Ivanović",
+   "dob": "2003-10-01",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "FW",
+   "name": "Junior Kadile",
+   "dob": "2002-12-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "FW",
+   "name": "Michał Skóraś",
+   "dob": "2000-02-15",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_racing-club-de-lens",
+   "sec": "FW",
+   "name": "Florian Thauvin",
+   "dob": "1993-01-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "GK",
+   "name": "Kilian Belazzoug",
+   "dob": "2006-07-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "GK",
+   "name": "Noé Le Page",
+   "dob": "2008-10-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "GK",
+   "name": "Nicolas Lemaître",
+   "dob": "1997-01-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Abdelhamid Ait Boudlal",
+   "dob": "2006-04-16",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Charlie Cresswell",
+   "dob": "2002-08-17",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Gonçalo Oliveira",
+   "dob": "2006-07-04",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Quentin Merlin",
+   "dob": "2002-05-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Mahamadou Nagida",
+   "dob": "2005-06-28",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "DF",
+   "name": "Bryan Reynolds",
+   "dob": "2001-06-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Ludovic Blas",
+   "dob": "1997-12-31",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Mahdi Camara",
+   "dob": "1998-06-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Djaoui Cissé",
+   "dob": "2004-01-31",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Henrick Do Marcolino",
+   "dob": "2006-03-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Ruben Lomet",
+   "dob": "2008-08-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Steeve Mvodo Mvodo",
+   "dob": "2007-03-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Ayanda Sishuba",
+   "dob": "2005-02-02",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Sebastian Szymański",
+   "dob": "1999-05-10",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Florian Truffert",
+   "dob": "2006-06-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "MF",
+   "name": "Chibuike Ugochukwu",
+   "dob": "2008-07-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Boulaye Dia",
+   "dob": "1996-11-16",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Elías Legendre",
+   "dob": "2008-04-22",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Esteban Lepaul",
+   "dob": "2000-04-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Eliezer Mayenda",
+   "dob": "2005-05-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Arnaud Nordin",
+   "dob": "1998-06-17",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-rennais-fc-1901",
+   "sec": "FW",
+   "name": "Issa Soumaré",
+   "dob": "2000-10-10",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "GK",
+   "name": "Romain Cagnon",
+   "dob": "1997-05-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "GK",
+   "name": "Mathieu Patouillet",
+   "dob": "2004-02-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "GK",
+   "name": "Noé Poillion",
+   "dob": "2007-07-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Justin Bourgault",
+   "dob": "2005-09-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Kenny Lala",
+   "dob": "1991-10-03",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Raphaël Le Guen",
+   "dob": "2006-09-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Bradley Locko",
+   "dob": "2002-05-06",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Evan Mailly",
+   "dob": "2007-11-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "DF",
+   "name": "Luck Zogbé",
+   "dob": "2005-03-24",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Joris Chotard",
+   "dob": "2001-09-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Mamady Diambou",
+   "dob": "2002-11-11",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Kamory Doumbia",
+   "dob": "2003-02-18",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Enzo Monchatre",
+   "dob": "2008-02-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Joseph Nonge",
+   "dob": "2005-05-15",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "MF",
+   "name": "Lucas Tousart",
+   "dob": "1997-04-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Noah Edjouma",
+   "dob": "2005-10-04",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Ibrahim Kanté",
+   "dob": "2007-03-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Mathis Lainé",
+   "dob": "2007-03-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Pathé Mboup",
+   "dob": "2003-10-19",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Djylian N'Guessan",
+   "dob": "2008-08-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_stade-brestois-29",
+   "sec": "FW",
+   "name": "Giovani Versini",
+   "dob": "2004-03-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "GK",
+   "name": "Théo Collin",
+   "dob": "2006-06-16",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "GK",
+   "name": "Mathys Niflore",
+   "dob": "2007-03-02",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "GK",
+   "name": "Guillaume Restes",
+   "dob": "2005-03-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "GK",
+   "name": "Naime Said Mchindra",
+   "dob": "2005-05-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Gaëtan Bakhouche Piernas",
+   "dob": "2005-02-14",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Ismail Diallo",
+   "dob": "2003-08-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Thibaud-Dorian Garondo",
+   "dob": "2006-01-12",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Seny Koumbassa",
+   "dob": "2007-06-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Rafik Messali",
+   "dob": "2003-04-28",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "David Odogu",
+   "dob": "2006-06-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "DF",
+   "name": "Christ Tapé",
+   "dob": "2006-03-02",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Aymen Amaaouch",
+   "dob": "2009-09-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Mathis Amougou",
+   "dob": "2006-01-18",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Cristian Cásseres Jr.",
+   "dob": "2000-01-20",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Aron Dønnum",
+   "dob": "1998-04-20",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Abu Francis",
+   "dob": "2001-04-27",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Thomas Jørgensen",
+   "dob": "2005-09-30",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Niklas Schmidt",
+   "dob": "1998-03-01",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Niko Sigur",
+   "dob": "2003-09-09",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Alexis Vossah",
+   "dob": "2008-03-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "MF",
+   "name": "Darris Zema",
+   "dob": "2007-05-20",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Ilyas Azizi",
+   "dob": "2008-04-13",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Santiago Hidalgo",
+   "dob": "2005-02-17",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Sion Oppong",
+   "dob": "2007-09-25",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Jacen Russell-Rowe",
+   "dob": "2002-09-13",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Casper Tengstedt",
+   "dob": "2000-06-01",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_toulouse-fc",
+   "sec": "FW",
+   "name": "Julián Vignolo",
+   "dob": "2006-12-07",
+   "nation": "Argentina",
+   "nat": "ARG"
+  }
+ ]
+}

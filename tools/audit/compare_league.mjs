@@ -32,6 +32,15 @@ const CONFIG = {
     'rcd-espanyol-de-barcelona':'cl_rcd-espanyol-de-barcelona', 'malaga-cf':'cl_malaga-cf',
     'levante-ud':'cl_levante-ud', 'elche-cf':'cl_elche-cf',
   }},
+  fra: { src: 'tools/data/wf_fra.json', key2id: {
+    'angers-sco':'cl_angers-sco', 'aj-auxerre':'cl_aj-auxerre', 'as-monaco-fc':'cl_as-monaco-fc',
+    'es-troyes-ac':'cl_es-troyes-ac', 'fc-lorient':'cl_fc-lorient', 'le-havre-ac':'cl_le-havre-ac',
+    'lille-osc':'cl_lille-osc', 'ogc-nice':'cl_ogc-nice', 'olympique-de-marseille':'cl_olympique-de-marseille',
+    'olympique-lyonnais':'cl_olympique-lyonnais', 'paris-fc':'cl_paris-fc',
+    'paris-saint-germain-fc':'cl_paris-saint-germain-fc', 'racing-club-de-lens':'cl_racing-club-de-lens',
+    'rc-strasbourg-alsace':'cl_rc-strasbourg-alsace', 'stade-brestois-29':'cl_stade-brestois-29',
+    'stade-rennais-fc-1901':'cl_stade-rennais-fc-1901', 'toulouse-fc':'cl_toulouse-fc',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }
@@ -68,6 +77,8 @@ for (const [key, rows] of Object.entries(SRC)) {
 // se dob coincide e os tokens do nome curto aparecem na ordem no longo (ou sufixo/exato).
 const nameMatch = (a, b) => {
   if (a === b) return true;
+  // nomes CJK normalizam para '' — nunca casar string vazia (endsWith('') casa tudo)
+  if (!a || !b) return false;
   if (a.endsWith(b) || b.endsWith(a)) return true;
   const ta = a.split(' ').filter(Boolean), tb = b.split(' ').filter(Boolean);
   const [sh, lg] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
