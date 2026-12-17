@@ -71,6 +71,20 @@ const CONFIG = {
     'newcastle-united':'cl_newcastle-united-fc', 'nottingham-forest':'cl_nottingham-forest-fc',
     'sunderland-afc':'cl_sunderland-afc', 'tottenham-hotspur':'cl_tottenham-hotspur-fc',
   }},
+  mls: { src: 'tools/data/wf_mls.json', out: 'tools/data/mls_fixes.json', key2id: {
+    'atlanta-united-fc':'cl_atlanta-united', 'austin-fc':'cl_austin-fc', 'cf-montreal':'cl_cf-montreal',
+    'chicago-fire':'cl_chicago-fire', 'colorado-rapids':'cl_colorado-rapids', 'columbus-crew':'cl_columbus-crew',
+    'dc-united':'cl_d-c-united', 'fc-cincinnati':'cl_fc-cincinnati', 'fc-dallas':'cl_fc-dallas',
+    'houston-dynamo':'cl_houston-dynamo', 'inter-miami-cf':'cl_inter-miami',
+    'los-angeles-fc':'cl_lafc', 'los-angeles-galaxy':'cl_la-galaxy',
+    'minnesota-united-fc':'cl_minnesota-united', 'nashville-sc':'cl_nashville-sc',
+    'new-england-revolution':'cl_new-england-revolution', 'new-york-city-fc':'cl_nycfc',
+    'new-york-rb':'cl_red-bull-new-york', 'orlando-city':'cl_orlando-city',
+    'philadelphia-union':'cl_philadelphia-union', 'portland-timbers':'cl_portland-timbers',
+    'real-salt-lake':'cl_real-salt-lake', 'san-jose-earthquakes':'cl_sj-earthquakes',
+    'seattle-sounders':'cl_seattle-sounders', 'sporting-kansas-city':'cl_sporting-kansas-city',
+    'toronto-fc':'cl_toronto-fc', 'vancouver-whitecaps':'cl_vancouver-whitecaps',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }
@@ -160,6 +174,12 @@ for (const r of srcRows) {
     }
   }
   // sem fallback por nome: dobs divergentes = pessoas diferentes (ex.: dois Mohamed Kaba)
+  if (!exact) {
+    // mesmo nome no MESMO clube com dob divergente = mesma pessoa (dado da fonte mais novo);
+    // Loop A já marcou keep — não recriar duplicata
+    const sameClub = (worldIdx[norm(name)] || []).find(p => p.club === key2club[clubKey].id);
+    if (sameClub) exact = sameClub;
+  }
   if (exact) {
     if (exact.club === key2club[clubKey].id) {
       if (!keepSet.has(exact.id)) { keep.push({id:exact.id, club:key2club[clubKey].id}); keepSet.add(exact.id); }

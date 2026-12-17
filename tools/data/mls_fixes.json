@@ -1,0 +1,7158 @@
+{
+ "_meta": {
+  "league": "mls",
+  "src": "worldfootball.net (tools/data/wf_mls.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_mls.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 383,
+   "moves": 57,
+   "keep": 48,
+   "adds": 770
+  }
+ },
+ "removals": [
+  "p202244",
+  "p229879",
+  "p202162",
+  "p221713",
+  "p217047",
+  "p259177",
+  "p227911",
+  "p229319",
+  "p246732",
+  "p176071",
+  "p202220",
+  "p260971",
+  "p242684",
+  "p199669",
+  "p219841",
+  "p209758",
+  "p186115",
+  "p193561",
+  "p170890",
+  "p226775",
+  "p186536",
+  "p167664",
+  "p240969",
+  "p210761",
+  "p251410",
+  "p226203",
+  "p200671",
+  "p169596",
+  "p233267",
+  "p181001",
+  "p255110",
+  "p261565",
+  "p226793",
+  "p223357",
+  "p221696",
+  "p210930",
+  "p211177",
+  "p188955",
+  "p224438",
+  "p219527",
+  "p217606",
+  "p197716",
+  "p190883",
+  "p186781",
+  "p193244",
+  "p213064",
+  "p200105",
+  "p254211",
+  "p227772",
+  "p212476",
+  "p260983",
+  "p220772",
+  "p246145",
+  "p252740",
+  "p212023",
+  "p259626",
+  "p246335",
+  "p247503",
+  "p201873",
+  "p238008",
+  "p233400",
+  "p227945",
+  "p243235",
+  "p231150",
+  "p177138",
+  "p208120",
+  "p241984",
+  "p240026",
+  "p184664",
+  "p189084",
+  "p198970",
+  "p189899",
+  "p202171",
+  "p232708",
+  "p189514",
+  "p202078",
+  "p215270",
+  "p211119",
+  "p251387",
+  "p212478",
+  "p164464",
+  "p217852",
+  "p248113",
+  "p221620",
+  "p221050",
+  "p225701",
+  "p237875",
+  "p214955",
+  "p247027",
+  "p206171",
+  "p204691",
+  "p254206",
+  "p243716",
+  "p180175",
+  "p242629",
+  "p242714",
+  "p204677",
+  "p246057",
+  "p176094",
+  "p169181",
+  "p186672",
+  "p189938",
+  "p232230",
+  "p221711",
+  "p177390",
+  "p217242",
+  "p199169",
+  "p221634",
+  "p263679",
+  "p207892",
+  "p240332",
+  "p203265",
+  "p242651",
+  "p245691",
+  "p242084",
+  "p207610",
+  "p246048",
+  "p238269",
+  "p242534",
+  "p226273",
+  "p247582",
+  "p259249",
+  "p199729",
+  "p260965",
+  "p236757",
+  "p238319",
+  "p244438",
+  "p261656",
+  "p212607",
+  "p211522",
+  "p261973",
+  "p213512",
+  "p199131",
+  "p202107",
+  "p216699",
+  "p183895",
+  "p213302",
+  "p237712",
+  "p203276",
+  "p242052",
+  "p226786",
+  "p157888",
+  "p193278",
+  "p190560",
+  "p202073",
+  "p220209",
+  "p208592",
+  "p203895",
+  "p233531",
+  "p176237",
+  "p241394",
+  "p222881",
+  "p198000",
+  "p251630",
+  "p231979",
+  "p213719",
+  "p242804",
+  "p232252",
+  "p228267",
+  "p242628",
+  "p235467",
+  "p215818",
+  "p234892",
+  "p236007",
+  "p234128",
+  "p199569",
+  "p207444",
+  "p229249",
+  "p242708",
+  "p194904",
+  "p179685",
+  "p221621",
+  "p247031",
+  "p208521",
+  "p242995",
+  "p233314",
+  "p262233",
+  "p210951",
+  "p222644",
+  "p226378",
+  "p179551",
+  "p240982",
+  "p214000",
+  "p207465",
+  "p210879",
+  "p262845",
+  "p188942",
+  "p243574",
+  "p260953",
+  "p234300",
+  "p210321",
+  "p233090",
+  "p242253",
+  "p235320",
+  "p252188",
+  "p246336",
+  "p258240",
+  "p202583",
+  "p215178",
+  "p208549",
+  "p229650",
+  "p225402",
+  "p258563",
+  "p201869",
+  "p242573",
+  "p229658",
+  "p213095",
+  "p219979",
+  "p237252",
+  "p189397",
+  "p258362",
+  "p206662",
+  "p213332",
+  "p234781",
+  "p202331",
+  "p261583",
+  "p214497",
+  "p260040",
+  "p227594",
+  "p198347",
+  "p238049",
+  "p239377",
+  "p242703",
+  "p238076",
+  "p187013",
+  "p225529",
+  "p246014",
+  "p205630",
+  "p228838",
+  "p237257",
+  "p213445",
+  "p192110",
+  "p237256",
+  "p181989",
+  "p232358",
+  "p221709",
+  "p186715",
+  "p212973",
+  "p243299",
+  "p242722",
+  "p220600",
+  "p202076",
+  "p198749",
+  "p243544",
+  "p260424",
+  "p190607",
+  "p230991",
+  "p259209",
+  "p215083",
+  "p242716",
+  "p217217",
+  "p228375",
+  "p235425",
+  "p204846",
+  "p235590",
+  "p219546",
+  "p245065",
+  "p242380",
+  "p237153",
+  "p200104",
+  "p169416",
+  "p217998",
+  "p255137",
+  "p253061",
+  "p236587",
+  "p198355",
+  "p201875",
+  "p181404",
+  "p215823",
+  "p232646",
+  "p208502",
+  "p172114",
+  "p190577",
+  "p214132",
+  "p213620",
+  "p232094",
+  "p237203",
+  "p242503",
+  "p220886",
+  "p223637",
+  "p236989",
+  "p246406",
+  "p219871",
+  "p205953",
+  "p210389",
+  "p242648",
+  "p204538",
+  "p190919",
+  "p202035",
+  "p202077",
+  "p263790",
+  "p211581",
+  "p206631",
+  "p247428",
+  "p201940",
+  "p200395",
+  "p253147",
+  "p203781",
+  "p242542",
+  "p209737",
+  "p235047",
+  "p215886",
+  "p224149",
+  "p202223",
+  "p202428",
+  "p226785",
+  "p254464",
+  "p231878",
+  "p255336",
+  "p234624",
+  "p194163",
+  "p247474",
+  "p199781",
+  "p194063",
+  "xb86dc722",
+  "p234468",
+  "p207440",
+  "p207669",
+  "p215245",
+  "p197166",
+  "p190971",
+  "p239742",
+  "p203398",
+  "p231872",
+  "p209761",
+  "p184643",
+  "p228216",
+  "p170370",
+  "p201447",
+  "p189508",
+  "p233550",
+  "p242856",
+  "p178224",
+  "p225853",
+  "p176062",
+  "p246450",
+  "p230055",
+  "p213428",
+  "p237214",
+  "p193716",
+  "p237116",
+  "p263956",
+  "p205585",
+  "p238922",
+  "p256217",
+  "p229707",
+  "p221306",
+  "p204709",
+  "p227998",
+  "p213209",
+  "p198288",
+  "p247391",
+  "p232082",
+  "p190772",
+  "p242533",
+  "p233814",
+  "p221684",
+  "p236993",
+  "p205895",
+  "p231524",
+  "p261245",
+  "p225878",
+  "p253250",
+  "p221125",
+  "p244042",
+  "p241743",
+  "p190497",
+  "p202231",
+  "p200463",
+  "p198868",
+  "p192476",
+  "p208488",
+  "p205669",
+  "p190557",
+  "p213313",
+  "p255353",
+  "p260912",
+  "p185068",
+  "p192930",
+  "p226781",
+  "p186674",
+  "p219998",
+  "p242334"
+ ],
+ "moves": [
+  {
+   "id": "p212591",
+   "club": "cl_toronto-fc",
+   "dob": "1993-05-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p221656",
+   "club": "cl_portland-timbers",
+   "dob": "1993-01-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p227909",
+   "club": "cl_red-bull-new-york",
+   "dob": "1992-07-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p246803",
+   "club": "cl_sj-earthquakes",
+   "dob": "1997-06-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p242554",
+   "club": "cl_portland-timbers",
+   "dob": "1995-11-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p255457",
+   "club": "cl_colorado-rapids",
+   "dob": "1999-02-26",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "id": "p232166",
+   "club": "cl_cf-montreal",
+   "dob": "1993-08-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "id": "p254891",
+   "club": "cl_fc-cincinnati",
+   "dob": "1994-08-07",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "id": "p238277",
+   "club": "cl_new-england-revolution",
+   "dob": "1996-03-02",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "id": "p226495",
+   "club": "cl_atlanta-united",
+   "dob": "1994-09-04",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p234122",
+   "club": "cl_houston-dynamo",
+   "dob": "1996-03-11",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p209597",
+   "club": "cl_houston-dynamo",
+   "dob": "1993-03-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p236885",
+   "club": "cl_austin-fc",
+   "dob": "1998-10-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p222123",
+   "club": "cl_lafc",
+   "dob": "1992-10-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p247459",
+   "club": "cl_d-c-united",
+   "dob": "1997-01-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p236038",
+   "club": "cl_minnesota-united",
+   "dob": "1997-08-08",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "id": "p247278",
+   "club": "cl_chicago-fire",
+   "dob": "1996-10-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p247121",
+   "club": "cl_inter-miami",
+   "dob": "1996-11-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p255862",
+   "club": "cl_columbus-crew",
+   "dob": "2000-01-08",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "id": "p261874",
+   "club": "cl_nashville-sc",
+   "dob": "1998-07-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p237662",
+   "club": "cl_columbus-crew",
+   "dob": "1997-09-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p207877",
+   "club": "cl_columbus-crew",
+   "dob": "1993-05-19",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "id": "p198705",
+   "club": "cl_nashville-sc",
+   "dob": "1993-03-16",
+   "nation": "Honduras",
+   "nat": "HON"
+  },
+  {
+   "id": "p217714",
+   "club": "cl_seattle-sounders",
+   "dob": "1995-02-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p237223",
+   "club": "cl_minnesota-united",
+   "dob": "1993-12-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p238919",
+   "club": "cl_portland-timbers",
+   "dob": "1997-02-21",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "id": "p206485",
+   "club": "cl_columbus-crew",
+   "dob": "1991-03-05",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p237496",
+   "club": "cl_toronto-fc",
+   "dob": "1998-11-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p248216",
+   "club": "cl_lafc",
+   "dob": "1999-07-09",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "id": "p202570",
+   "club": "cl_houston-dynamo",
+   "dob": "1988-10-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p247308",
+   "club": "cl_la-galaxy",
+   "dob": "1998-07-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p259159",
+   "club": "cl_red-bull-new-york",
+   "dob": "2003-11-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p239782",
+   "club": "cl_nashville-sc",
+   "dob": "1993-11-24",
+   "nation": "Honduras",
+   "nat": "HON"
+  },
+  {
+   "id": "p241487",
+   "club": "cl_seattle-sounders",
+   "dob": "2000-12-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p255136",
+   "club": "cl_new-england-revolution",
+   "dob": "1997-03-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p226385",
+   "club": "cl_nashville-sc",
+   "dob": "1995-04-03",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p239438",
+   "club": "cl_fc-cincinnati",
+   "dob": "1995-09-17",
+   "nation": "Zimbabwe",
+   "nat": "ZIM"
+  },
+  {
+   "id": "p226803",
+   "club": "cl_red-bull-new-york",
+   "dob": "1993-02-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p232332",
+   "club": "cl_fc-dallas",
+   "dob": "1992-01-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p242596",
+   "club": "cl_vancouver-whitecaps",
+   "dob": "1996-08-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p243302",
+   "club": "cl_seattle-sounders",
+   "dob": "1995-11-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p236298",
+   "club": "cl_orlando-city",
+   "dob": "1997-06-18",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p247933",
+   "club": "cl_fc-dallas",
+   "dob": "2000-04-21",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p210423",
+   "club": "cl_seattle-sounders",
+   "dob": "1994-07-07",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "id": "p254067",
+   "club": "cl_fc-dallas",
+   "dob": "1996-05-31",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "id": "p240448",
+   "club": "cl_la-galaxy",
+   "dob": "1998-12-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p228312",
+   "club": "cl_chicago-fire",
+   "dob": "1993-04-17",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "id": "p197928",
+   "club": "cl_houston-dynamo",
+   "dob": "1993-05-19",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "id": "p251105",
+   "club": "cl_seattle-sounders",
+   "dob": "1999-08-07",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "id": "p186998",
+   "club": "cl_toronto-fc",
+   "dob": "1989-03-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p245341",
+   "club": "cl_portland-timbers",
+   "dob": "2001-07-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "id": "p201895",
+   "club": "cl_new-england-revolution",
+   "dob": "1995-02-14",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "id": "p199562",
+   "club": "cl_austin-fc",
+   "dob": "1990-11-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p232148",
+   "club": "cl_toronto-fc",
+   "dob": "1996-07-19",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "id": "p230888",
+   "club": "cl_nycfc",
+   "dob": "1998-07-04",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "id": "p252700",
+   "club": "cl_nycfc",
+   "dob": "2001-05-18",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "id": "p255335",
+   "club": "cl_red-bull-new-york",
+   "dob": "2004-06-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p202215",
+   "club": "cl_nashville-sc"
+  },
+  {
+   "id": "p210021",
+   "club": "cl_nashville-sc"
+  },
+  {
+   "id": "p231886",
+   "club": "cl_nashville-sc"
+  },
+  {
+   "id": "p247228",
+   "club": "cl_inter-miami"
+  },
+  {
+   "id": "p158023",
+   "club": "cl_inter-miami"
+  },
+  {
+   "id": "p212592",
+   "club": "cl_new-england-revolution"
+  },
+  {
+   "id": "p255273",
+   "club": "cl_chicago-fire"
+  },
+  {
+   "id": "p216939",
+   "club": "cl_philadelphia-union"
+  },
+  {
+   "id": "p239704",
+   "club": "cl_philadelphia-union"
+  },
+  {
+   "id": "p191173",
+   "club": "cl_philadelphia-union"
+  },
+  {
+   "id": "p259978",
+   "club": "cl_philadelphia-union"
+  },
+  {
+   "id": "p206549",
+   "club": "cl_columbus-crew"
+  },
+  {
+   "id": "p213536",
+   "club": "cl_orlando-city"
+  },
+  {
+   "id": "p203137",
+   "club": "cl_orlando-city"
+  },
+  {
+   "id": "xb82e8f0d",
+   "club": "cl_orlando-city"
+  },
+  {
+   "id": "p255043",
+   "club": "cl_orlando-city"
+  },
+  {
+   "id": "p237255",
+   "club": "cl_fc-cincinnati"
+  },
+  {
+   "id": "p256426",
+   "club": "cl_red-bull-new-york"
+  },
+  {
+   "id": "p241783",
+   "club": "cl_nycfc"
+  },
+  {
+   "id": "p253755",
+   "club": "cl_nycfc"
+  },
+  {
+   "id": "p242214",
+   "club": "cl_nycfc"
+  },
+  {
+   "id": "p232081",
+   "club": "cl_toronto-fc"
+  },
+  {
+   "id": "p213439",
+   "club": "cl_toronto-fc"
+  },
+  {
+   "id": "p166539",
+   "club": "cl_toronto-fc"
+  },
+  {
+   "id": "p261687",
+   "club": "cl_cf-montreal"
+  },
+  {
+   "id": "p213092",
+   "club": "cl_cf-montreal"
+  },
+  {
+   "id": "p255827",
+   "club": "cl_vancouver-whitecaps"
+  },
+  {
+   "id": "p222429",
+   "club": "cl_vancouver-whitecaps"
+  },
+  {
+   "id": "p208919",
+   "club": "cl_vancouver-whitecaps"
+  },
+  {
+   "id": "p243456",
+   "club": "cl_vancouver-whitecaps"
+  },
+  {
+   "id": "p244797",
+   "club": "cl_fc-dallas"
+  },
+  {
+   "id": "p256110",
+   "club": "cl_sj-earthquakes"
+  },
+  {
+   "id": "p237245",
+   "club": "cl_lafc"
+  },
+  {
+   "id": "p244680",
+   "club": "cl_lafc"
+  },
+  {
+   "id": "p247648",
+   "club": "cl_portland-timbers"
+  },
+  {
+   "id": "p203067",
+   "club": "cl_portland-timbers"
+  },
+  {
+   "id": "p190569",
+   "club": "cl_seattle-sounders"
+  },
+  {
+   "id": "p224396",
+   "club": "cl_seattle-sounders"
+  },
+  {
+   "id": "p237469",
+   "club": "cl_seattle-sounders"
+  },
+  {
+   "id": "p226807",
+   "club": "cl_seattle-sounders"
+  },
+  {
+   "id": "p226035",
+   "club": "cl_seattle-sounders"
+  },
+  {
+   "id": "p222557",
+   "club": "cl_real-salt-lake"
+  },
+  {
+   "id": "p202170",
+   "club": "cl_minnesota-united"
+  },
+  {
+   "id": "x16068604",
+   "club": "cl_minnesota-united"
+  },
+  {
+   "id": "p212424",
+   "club": "cl_minnesota-united"
+  },
+  {
+   "id": "p231985",
+   "club": "cl_colorado-rapids"
+  },
+  {
+   "id": "p213206",
+   "club": "cl_austin-fc"
+  },
+  {
+   "id": "p256053",
+   "club": "cl_sporting-kansas-city"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_atlanta-united",
+   "sec": "GK",
+   "name": "Jayden Hibbert",
+   "dob": "2004-08-05",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "GK",
+   "name": "Lucas Hoyos",
+   "dob": "1989-05-29",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Junior Alonso",
+   "dob": "1993-02-09",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Elías Báez",
+   "dob": "2004-10-18",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Daniel Chica",
+   "dob": "2002-02-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Dominik Chong-Qui",
+   "dob": "2007-12-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Paulo Díaz",
+   "dob": "1994-08-25",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Matt Edwards",
+   "dob": "2003-02-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Tomás Jacob",
+   "dob": "2004-04-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Toto Majub",
+   "dob": "2006-06-03",
+   "nation": "Uganda",
+   "nat": "UGA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "DF",
+   "name": "Enea Mihaj",
+   "dob": "1998-07-05",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Steven Alzate",
+   "dob": "1998-09-08",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Mauricio Amaro",
+   "dob": "2005-07-19",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Luke Brennan",
+   "dob": "2005-02-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Enzo Dovlo",
+   "dob": "2003-07-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Jay Fortune",
+   "dob": "2002-12-30",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Giuliano Galoppo",
+   "dob": "1999-06-18",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Adrian Gill",
+   "dob": "2006-01-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Andrew Jardines",
+   "dob": "2006-02-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Aleksey Miranchuk",
+   "dob": "1995-10-17",
+   "nation": "Russia",
+   "nat": "RUS"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Tristan Muyumba",
+   "dob": "1997-03-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Santiago Pita",
+   "dob": "2007-06-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Will Reilly",
+   "dob": "2002-12-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Cooper Sanchez",
+   "dob": "2008-03-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "MF",
+   "name": "Ignacio Suarez",
+   "dob": "2009-04-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Miguel Almirón",
+   "dob": "1994-02-10",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Cameron Dunbar",
+   "dob": "2002-10-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Breel Embolo",
+   "dob": "1997-02-14",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Arif Kovač",
+   "dob": "2006-09-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Fafà Picault",
+   "dob": "1991-02-23",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_atlanta-united",
+   "sec": "FW",
+   "name": "Cayman Togashi",
+   "dob": "1993-08-10",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "GK",
+   "name": "Charlie Farrar",
+   "dob": "2003-08-08",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "GK",
+   "name": "Damian Las",
+   "dob": "2002-04-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "GK",
+   "name": "Erik Lauta",
+   "dob": "2003-07-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Chris Applewhite",
+   "dob": "2007-08-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Jon Bell",
+   "dob": "1997-08-26",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Patrick Cayelli",
+   "dob": "2004-01-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Mikkel Desler",
+   "dob": "1995-02-19",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Mateja Đorđević",
+   "dob": "2003-01-17",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Jon Gallagher",
+   "dob": "1996-02-23",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Guilherme Biro",
+   "dob": "2000-05-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Brendan Hines-Ike",
+   "dob": "1994-11-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Žan Kolmanič",
+   "dob": "2000-03-03",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Joseph Rosales",
+   "dob": "2000-11-06",
+   "nation": "Honduras",
+   "nat": "HON"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Oleksandr Svatok",
+   "dob": "1994-09-27",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "DF",
+   "name": "Riley Thomas",
+   "dob": "2002-03-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "MF",
+   "name": "Micah Burton",
+   "dob": "2006-03-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "MF",
+   "name": "Jorge Alastuey",
+   "dob": "2003-05-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "MF",
+   "name": "Besard Šabović",
+   "dob": "1998-01-05",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "MF",
+   "name": "Ervin Torres",
+   "dob": "2007-11-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "FW",
+   "name": "Stefan Dobrijević",
+   "dob": "2003-10-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "FW",
+   "name": "Przemysław Płacheta",
+   "dob": "1998-03-23",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "FW",
+   "name": "Christian Ramírez",
+   "dob": "1991-04-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "FW",
+   "name": "Facundo Torres",
+   "dob": "2000-04-13",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_austin-fc",
+   "sec": "FW",
+   "name": "Myrto Uzuni",
+   "dob": "1995-05-31",
+   "nation": "Albania",
+   "nat": "ALB"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "GK",
+   "name": "Emil Gazdov",
+   "dob": "2003-09-11",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "GK",
+   "name": "Thomas Gillier",
+   "dob": "2004-05-28",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "GK",
+   "name": "Samsy Keita",
+   "dob": "2009-07-27",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Dawid Bugaj",
+   "dob": "2004-07-09",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Brayan Ceballos",
+   "dob": "2001-05-24",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Brandan Craig",
+   "dob": "2004-04-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Bode Hidalgo",
+   "dob": "2002-02-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Efraín Morales",
+   "dob": "2004-03-04",
+   "nation": "Bolivia",
+   "nat": "BOL"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Jalen Neal",
+   "dob": "2003-08-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Luca Petrasso",
+   "dob": "2000-06-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Viktor Radojević",
+   "dob": "2004-07-14",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "DF",
+   "name": "Brayan Vera",
+   "dob": "1999-01-15",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Franuel Amaya",
+   "dob": "2000-09-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Wiki Carmona",
+   "dob": "2003-02-24",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Olger Escobar",
+   "dob": "2006-09-11",
+   "nation": "Guatemala",
+   "nat": "GUA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Matthew Longstaff",
+   "dob": "2000-03-21",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Ivan Losenko",
+   "dob": "2004-07-24",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Victor Loturi",
+   "dob": "2001-05-21",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Josh Nteziryayo",
+   "dob": "2008-11-15",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "MF",
+   "name": "Dani Pereira",
+   "dob": "2000-07-14",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Prince Owusu",
+   "dob": "1997-01-07",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Daniel Ríos",
+   "dob": "1995-02-22",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Alexis Sánchez",
+   "dob": "1988-12-19",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Dante Sealy",
+   "dob": "2003-04-17",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Noah Streit",
+   "dob": "2005-10-11",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_cf-montreal",
+   "sec": "FW",
+   "name": "Hennadiy Synchuk",
+   "dob": "2006-07-10",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "GK",
+   "name": "Chris Brady",
+   "dob": "2004-03-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "GK",
+   "name": "Josh Cohen",
+   "dob": "1992-08-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "GK",
+   "name": "Jeffrey Gal",
+   "dob": "1993-04-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Noah Allen",
+   "dob": "2004-04-28",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Jonathan Dean",
+   "dob": "1997-05-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Jack Elliott",
+   "dob": "1995-08-25",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Andreas Hanche-Olsen",
+   "dob": "1997-01-17",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Leonardo Barroso",
+   "dob": "2005-06-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Mbekezeli Mbokazi",
+   "dob": "2005-09-19",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Sam Rogers",
+   "dob": "1999-05-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "DF",
+   "name": "Jack Sandmeyer",
+   "dob": "2002-10-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "André Franco",
+   "dob": "1998-04-12",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Dje D’Avilla",
+   "dob": "2003-05-05",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Johan Gómez",
+   "dob": "2001-07-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Maren Haile-Selassie",
+   "dob": "1999-03-13",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Anzor Mekvabishvili",
+   "dob": "2001-06-05",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Sergio Oregel",
+   "dob": "2005-05-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Oscar Pineda",
+   "dob": "2008-07-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "David Poręba",
+   "dob": "2002-12-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Anton Salétros",
+   "dob": "1996-04-12",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Robert Turdean",
+   "dob": "2010-01-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "MF",
+   "name": "Brody Williams",
+   "dob": "2010-03-14",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "FW",
+   "name": "Jonathan Bamba",
+   "dob": "1996-03-26",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "FW",
+   "name": "Dean Boltz",
+   "dob": "2006-06-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "FW",
+   "name": "Puso Dithejane",
+   "dob": "2004-07-24",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "FW",
+   "name": "Robert Lewandowski",
+   "dob": "1988-08-21",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_chicago-fire",
+   "sec": "FW",
+   "name": "Philip Zinckernagel",
+   "dob": "1994-12-16",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "GK",
+   "name": "Adam Beaudry",
+   "dob": "2006-04-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "GK",
+   "name": "Nick Defreitas-Hansen",
+   "dob": "2001-07-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "GK",
+   "name": "Bryan Dowd",
+   "dob": "2002-03-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "GK",
+   "name": "Zack Steffen",
+   "dob": "1995-04-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Reggie Cannon",
+   "dob": "1998-06-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Noah Cobb",
+   "dob": "2005-07-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Jonathan De La Fuente",
+   "dob": "2009-06-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Grant Gilmore",
+   "dob": "2008-06-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Rob Holding",
+   "dob": "1995-09-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Loïc Williams",
+   "dob": "2002-01-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Vincent Rinaldi",
+   "dob": "2007-01-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Nathan Tchoumba",
+   "dob": "2010-11-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Kosi Thompson",
+   "dob": "2003-01-27",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "DF",
+   "name": "Jackson Travis",
+   "dob": "2004-02-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Paxten Aaronson",
+   "dob": "2003-08-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Christopher Aquino",
+   "dob": "2006-03-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Josh Atencio",
+   "dob": "2002-01-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Ali Fadal",
+   "dob": "2004-01-14",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Wayne Frederick",
+   "dob": "2004-06-13",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Ted Ku-DiPietro",
+   "dob": "2002-01-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Youssef Maziz",
+   "dob": "1998-06-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "MF",
+   "name": "Hamzat Ojediran",
+   "dob": "2003-11-14",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Sayed Abu Farkhi",
+   "dob": "2006-05-11",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Mamadou Billo Diop",
+   "dob": "2006-09-14",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Alex Harris",
+   "dob": "2005-02-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Bryce Jamison",
+   "dob": "2006-01-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Georgi Minoungou",
+   "dob": "2002-07-25",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Donavan Phillip",
+   "dob": "2005-01-04",
+   "nation": "Saint Lucia",
+   "nat": "LCA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Ibrahim Sadiq",
+   "dob": "2000-05-07",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Kimani Stewart-Baynes",
+   "dob": "2005-01-17",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Morgan Whittaker",
+   "dob": "2001-01-07",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_colorado-rapids",
+   "sec": "FW",
+   "name": "Darren Yapi",
+   "dob": "2004-11-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "GK",
+   "name": "Nicholas Hagen",
+   "dob": "1996-08-02",
+   "nation": "Guatemala",
+   "nat": "GUA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "GK",
+   "name": "Stanislav Lapkes",
+   "dob": "2006-03-03",
+   "nation": "Belarus",
+   "nat": "BLR"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "GK",
+   "name": "Luke Pruter",
+   "dob": "2001-09-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "GK",
+   "name": "Patrick Schulte",
+   "dob": "2001-03-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Malte Amundsen",
+   "dob": "1998-02-11",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Eric Bailly",
+   "dob": "1994-04-12",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Tristan Brown",
+   "dob": "2007-10-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Andrés Herrera",
+   "dob": "1998-11-03",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Steven Moreira",
+   "dob": "1994-08-13",
+   "nation": "Cape Verde Islands",
+   "nat": "CPN"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Cesar Ruvalcaba",
+   "dob": "2007-07-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "DF",
+   "name": "Sean Zawadzki",
+   "dob": "2000-04-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "André Gomes",
+   "dob": "1993-07-30",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Sekou Bangoura",
+   "dob": "2002-04-05",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Brais Méndez",
+   "dob": "1997-01-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Dylan Chambost",
+   "dob": "1997-08-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Johann Chirinos",
+   "dob": "2005-06-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Mohamed Farsi",
+   "dob": "1999-12-16",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Taha Habroune",
+   "dob": "2006-02-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Tarun Karumanchi",
+   "dob": "2003-04-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "MF",
+   "name": "Amar Sejdič",
+   "dob": "1996-11-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Wessam Abou Ali",
+   "dob": "1999-01-04",
+   "nation": "Palestine",
+   "nat": "PLE"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Chase Adams",
+   "dob": "2008-04-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Kevin Gbamblé",
+   "dob": "2006-12-31",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Lautaro Giaccone",
+   "dob": "2001-02-01",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Gonzalo Tapia",
+   "dob": "2002-02-18",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Jamal Thiaré",
+   "dob": "1993-03-31",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_columbus-crew",
+   "sec": "FW",
+   "name": "Anass Zaroury",
+   "dob": "2000-11-07",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "GK",
+   "name": "Roman Celentano",
+   "dob": "2000-09-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "GK",
+   "name": "Connor Dale",
+   "dob": "2010-06-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "GK",
+   "name": "Evan Louro",
+   "dob": "1996-01-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "GK",
+   "name": "Fabian Mrozek",
+   "dob": "2003-09-28",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Andrei Chirilă",
+   "dob": "2008-08-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Nick Hagglund",
+   "dob": "1992-09-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Tyrell Malacia",
+   "dob": "1999-08-17",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Julián Malatini",
+   "dob": "2001-05-31",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Alvas Powell",
+   "dob": "1994-07-18",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Félix Samson",
+   "dob": "2007-10-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "DF",
+   "name": "Kyle Smith",
+   "dob": "1992-01-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Tah Anunga",
+   "dob": "1996-08-10",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Pavel Bucha",
+   "dob": "1998-03-11",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Ademar Chávez",
+   "dob": "2009-01-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "David Douděra",
+   "dob": "1998-05-31",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Evander",
+   "dob": "1998-06-09",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Samuel Gidi",
+   "dob": "2004-04-15",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Ayoub Lajhar",
+   "dob": "2004-07-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Obinna Nwobodo",
+   "dob": "1996-11-29",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "MF",
+   "name": "Gerardo Valenzuela",
+   "dob": "2004-09-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Tom Barlow",
+   "dob": "1995-07-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Ștefan Chirilă",
+   "dob": "2007-01-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Kévin Denkey",
+   "dob": "2000-11-30",
+   "nation": "Togo",
+   "nat": "TOG"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Ender Echenique",
+   "dob": "2004-04-02",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Kristian Fletcher",
+   "dob": "2005-08-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Ayoub Jabbari",
+   "dob": "2000-01-30",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Kenji Mboma Dem",
+   "dob": "2002-01-22",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_fc-cincinnati",
+   "sec": "FW",
+   "name": "Bryan Ramírez",
+   "dob": "2000-08-11",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "GK",
+   "name": "Michael Collodi",
+   "dob": "2001-05-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "GK",
+   "name": "Daniel",
+   "dob": "1994-05-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "GK",
+   "name": "Eryk Dymora",
+   "dob": "2002-10-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "GK",
+   "name": "Jonathan Sirois",
+   "dob": "2001-06-27",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Lalas Abubakar",
+   "dob": "1994-12-25",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Álvaro Augusto",
+   "dob": "2005-04-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Cauã",
+   "dob": "2007-01-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Geovane Jesus",
+   "dob": "2001-07-31",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Shaq Moore",
+   "dob": "1996-11-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Enzo Newman",
+   "dob": "2005-12-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Nolan Norris",
+   "dob": "2005-02-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Slade Starnes",
+   "dob": "2003-10-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Joshua Torquato",
+   "dob": "2007-07-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "DF",
+   "name": "Osaze Urhoghide",
+   "dob": "2000-07-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Ran Binyamin",
+   "dob": "2004-02-06",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Christian Cappis",
+   "dob": "1999-08-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Patrickson Delgado",
+   "dob": "2003-10-17",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Diego García",
+   "dob": "2006-10-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Clay Holstad",
+   "dob": "2000-01-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Herman Johansson",
+   "dob": "1997-10-16",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Kaick",
+   "dob": "2005-11-29",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Ramiro",
+   "dob": "1993-05-22",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Caleb Swann",
+   "dob": "2007-02-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "MF",
+   "name": "Joaquin Valiente",
+   "dob": "2001-04-13",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Daniel Baran",
+   "dob": "2006-09-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Logan Farrington",
+   "dob": "2001-12-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Benji Flowers",
+   "dob": "2011-04-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Daniel Job",
+   "dob": "2005-08-26",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Bernard Kamungo",
+   "dob": "2002-01-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Ricky Louis",
+   "dob": "2004-10-04",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Samuel Sarver",
+   "dob": "2003-03-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_fc-dallas",
+   "sec": "FW",
+   "name": "Nicholas Simmonds",
+   "dob": "2006-12-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "GK",
+   "name": "Logan Erb",
+   "dob": "2004-01-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "GK",
+   "name": "Blake Gillingham",
+   "dob": "2002-10-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Felipe Andrade",
+   "dob": "2002-05-29",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Lucas Halter",
+   "dob": "2000-05-02",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Reese Miller",
+   "dob": "2004-01-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Franco Negri",
+   "dob": "1995-02-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Agustin Resch",
+   "dob": "2002-02-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Marcelo Saracchi",
+   "dob": "1998-04-23",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Chibuike Ukaegbu",
+   "dob": "2007-03-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "DF",
+   "name": "Vinícius Rodrigues",
+   "dob": "2006-03-22",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Matthew Arana",
+   "dob": "2010-08-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Mateusz Bogusz",
+   "dob": "2001-08-22",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Agustín Bouzat",
+   "dob": "1994-03-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Héctor Herrera",
+   "dob": "1990-04-19",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Duane Holmes",
+   "dob": "1994-11-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Gilberto Rivera",
+   "dob": "2004-11-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "MF",
+   "name": "Diadié Samassékou",
+   "dob": "1996-01-11",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Ibrahim Aliyu",
+   "dob": "2002-01-16",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Lawrence Ennali",
+   "dob": "2002-03-07",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Lyle Foster",
+   "dob": "2000-09-03",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Guilherme Augusto",
+   "dob": "1995-04-13",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Nick Markanich",
+   "dob": "1999-12-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_houston-dynamo",
+   "sec": "FW",
+   "name": "Duncan McGuire",
+   "dob": "2001-02-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "GK",
+   "name": "Rocco Ríos Novo",
+   "dob": "2002-06-04",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Ezequiel Abadia-Reda",
+   "dob": "2006-02-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Israel Boatwright",
+   "dob": "2005-06-02",
+   "nation": "Dominican Republic",
+   "nat": "DOM"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Fricio Caicedo",
+   "dob": "2008-04-17",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Maximiliano Falcón",
+   "dob": "1997-05-01",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Ian Fray",
+   "dob": "2002-08-31",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Tyler Hall",
+   "dob": "2006-02-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Gonzalo Luján",
+   "dob": "2001-04-27",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Micael",
+   "dob": "2000-08-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Santiago Morales",
+   "dob": "2006-03-16",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Facundo Mura",
+   "dob": "1999-03-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Reguilón",
+   "dob": "1996-12-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "DF",
+   "name": "Daniel Sumalla",
+   "dob": "2007-06-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "David Ayala",
+   "dob": "2002-07-26",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Yannick Bright",
+   "dob": "2001-09-03",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Casemiro",
+   "dob": "1992-02-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Rodrigo De Paul",
+   "dob": "1994-05-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Matías Galarza Fonda",
+   "dob": "2002-02-11",
+   "nation": "Paraguay",
+   "nat": "PAR"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Santiago Morales",
+   "dob": "2007-02-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Preston Plambeck",
+   "dob": "2005-12-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Telasco Segovia",
+   "dob": "2003-04-02",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Alexander Shaw",
+   "dob": "2008-03-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "MF",
+   "name": "Ian Urkidi",
+   "dob": "2007-02-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Tadeo Allende",
+   "dob": "1999-02-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Germán Berterame",
+   "dob": "1998-11-13",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Lovends Delinois",
+   "dob": "2004-10-05",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Dániel Pintér",
+   "dob": "2007-06-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Diego Rey",
+   "dob": "2006-04-18",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Riquelme Marinho",
+   "dob": "2006-09-15",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Mateo Silvetti",
+   "dob": "2006-01-14",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Luis Suárez",
+   "dob": "1987-01-24",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_inter-miami",
+   "sec": "FW",
+   "name": "Idoh Zeltzer-Zubida",
+   "dob": "2005-02-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "GK",
+   "name": "Cabral Carter",
+   "dob": "2004-07-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "GK",
+   "name": "Hugo Lloris",
+   "dob": "1986-12-26",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Yevgen Cheberko",
+   "dob": "1998-01-23",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Christian Diaz",
+   "dob": "2006-03-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Ryan Hollingshead",
+   "dob": "1991-04-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Kenneth Nielsen",
+   "dob": "2002-02-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Ryan Porteous",
+   "dob": "1999-03-25",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Sergi Palencia",
+   "dob": "1996-03-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "DF",
+   "name": "Nkosi Tafari",
+   "dob": "1997-03-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Mark Delgado",
+   "dob": "1995-05-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "DeCarlo Guerra",
+   "dob": "2008-02-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Igor Jesus",
+   "dob": "2003-03-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Ryan Raposo",
+   "dob": "1999-03-05",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Jude Terry",
+   "dob": "2008-10-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Timothy Tillman",
+   "dob": "1999-01-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Sergio Vásquez",
+   "dob": "2004-01-04",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "MF",
+   "name": "Leo Walta",
+   "dob": "2003-06-24",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Marius Aiyenero",
+   "dob": "2008-05-23",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Denis Bouanga",
+   "dob": "1994-11-11",
+   "nation": "Gabon",
+   "nat": "GAB"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Tyler Boyd",
+   "dob": "1994-12-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Jeremy Ebobisse",
+   "dob": "1997-02-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Charlie Kosakoff",
+   "dob": "2004-08-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Tommy Mihalic",
+   "dob": "2002-11-09",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Sebastián Nava",
+   "dob": "2003-03-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Jacob Shaffelburg",
+   "dob": "1999-11-26",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Armindo Sieb",
+   "dob": "2003-02-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Heung-min Son",
+   "dob": "1992-07-08",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_lafc",
+   "sec": "FW",
+   "name": "Thayllon",
+   "dob": "2006-08-18",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "GK",
+   "name": "Sebastian Conlon",
+   "dob": "2003-06-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "GK",
+   "name": "JT Marcinkowski",
+   "dob": "1997-05-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "GK",
+   "name": "Novak Mićović",
+   "dob": "2001-10-25",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "GK",
+   "name": "Brady Scott",
+   "dob": "1999-06-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Julián Aude",
+   "dob": "2003-03-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Calegari",
+   "dob": "2002-02-27",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Riley Dalgado",
+   "dob": "2006-08-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Carlos Garcés",
+   "dob": "2001-10-11",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Jacob Glesnes",
+   "dob": "1994-03-25",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Justin Haak",
+   "dob": "2001-09-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Sebastian Hernandez",
+   "dob": "2003-02-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Harbor Miller",
+   "dob": "2007-06-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Christopher Rindov",
+   "dob": "2001-10-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Mason Vanney",
+   "dob": "2007-11-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "DF",
+   "name": "Maya Yoshida",
+   "dob": "1988-08-24",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Isaiah Parente",
+   "dob": "2000-03-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Brett Phan",
+   "dob": "2008-08-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Marco Reus",
+   "dob": "1989-05-31",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Riqui Puig",
+   "dob": "1999-08-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Lucas Sanabria",
+   "dob": "2003-12-26",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Sergi Roberto",
+   "dob": "1992-02-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Erik Thommy",
+   "dob": "1994-08-20",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "MF",
+   "name": "Elijah Wynder",
+   "dob": "2003-03-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Troy Elgersma",
+   "dob": "2004-05-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Kyōgo Furuhashi",
+   "dob": "1995-01-20",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "João Klauss",
+   "dob": "1997-03-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Hirving Lozano",
+   "dob": "1995-07-30",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Joseph Paintsil",
+   "dob": "1998-02-01",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Julian Placias",
+   "dob": "2006-04-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Eric Preston",
+   "dob": "2008-01-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_la-galaxy",
+   "sec": "FW",
+   "name": "Robert Taylor",
+   "dob": "1994-10-21",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "GK",
+   "name": "Drake Callender",
+   "dob": "1997-10-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "GK",
+   "name": "Kayne Rizvanovich",
+   "dob": "2007-10-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "GK",
+   "name": "Alec Smir",
+   "dob": "1999-04-13",
+   "nation": "Jordan",
+   "nat": "JOR"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Kieran Chandler",
+   "dob": "2005-06-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Jefferson Díaz",
+   "dob": "2000-12-05",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Morris Duggan",
+   "dob": "2000-10-24",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Anthony Markanich",
+   "dob": "1999-12-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Nicolás Romero",
+   "dob": "2003-11-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "D.J. Taylor",
+   "dob": "1997-08-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "DF",
+   "name": "Cherrion Valerius",
+   "dob": "2005-09-22",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "MF",
+   "name": "Owen Gene",
+   "dob": "2003-03-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "MF",
+   "name": "AZ Jackson",
+   "dob": "2001-10-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "MF",
+   "name": "Joaquin Pereyra",
+   "dob": "1998-12-01",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "MF",
+   "name": "Peter Stroud",
+   "dob": "2002-04-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "MF",
+   "name": "Nectarios Triantis",
+   "dob": "2003-05-11",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Jordan Adebayo-Smith",
+   "dob": "2001-01-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Marcus Caldeira",
+   "dob": "2004-10-14",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Tomás Chancalay",
+   "dob": "1999-01-01",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Mamadou Dieng",
+   "dob": "2004-02-04",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Mauricio Gonzalez",
+   "dob": "2004-09-15",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Bongokuhle Hlongwane",
+   "dob": "2000-06-20",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Maurice Malone",
+   "dob": "2000-08-17",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Troy Putt",
+   "dob": "2006-09-27",
+   "nation": "New Zealand",
+   "nat": "NZL"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Darius Randell",
+   "dob": "2007-08-25",
+   "nation": "Liberia",
+   "nat": "LBR"
+  },
+  {
+   "club": "cl_minnesota-united",
+   "sec": "FW",
+   "name": "Kelvin Yeboah",
+   "dob": "2000-05-06",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "GK",
+   "name": "William Mackay",
+   "dob": "2008-03-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "GK",
+   "name": "Brian Schwake",
+   "dob": "2001-08-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "GK",
+   "name": "Xavier Valdez",
+   "dob": "2003-11-23",
+   "nation": "Dominican Republic",
+   "nat": "DOM"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Reed Baker-Whiting",
+   "dob": "2005-03-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Julian Gaines",
+   "dob": "2002-11-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Jordan Knight",
+   "dob": "2002-06-13",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Isaiah LeFlore",
+   "dob": "2002-12-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Dan Lovitz",
+   "dob": "1991-08-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Jack Maher",
+   "dob": "1999-10-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Malachi Molina",
+   "dob": "2006-10-11",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Jeison Palacios",
+   "dob": "1994-03-20",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Owen Presthus",
+   "dob": "2006-02-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Thomas Williams",
+   "dob": "2004-08-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "DF",
+   "name": "Maxwell Woledzi",
+   "dob": "2001-07-02",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "MF",
+   "name": "Famara Camara",
+   "dob": "2005-04-10",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "MF",
+   "name": "Matthew Corcoran",
+   "dob": "2006-02-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "MF",
+   "name": "Edvard Tagseth",
+   "dob": "2001-01-23",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "MF",
+   "name": "Patrick Yazbek",
+   "dob": "2002-08-22",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Warren Madrigal",
+   "dob": "2004-07-24",
+   "nation": "Costa Rica",
+   "nat": "CRC"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Shak Mohammed",
+   "dob": "2003-08-27",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Ahmed Qasem",
+   "dob": "2003-07-12",
+   "nation": "Iraq",
+   "nat": "IRQ"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Elias Saad",
+   "dob": "1999-12-27",
+   "nation": "Tunisia",
+   "nat": "TUN"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Sam Surridge",
+   "dob": "1998-07-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_nashville-sc",
+   "sec": "FW",
+   "name": "Zidane Yañez",
+   "dob": "2008-01-26",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "GK",
+   "name": "JD Gunn",
+   "dob": "2000-01-21",
+   "nation": "Panama",
+   "nat": "PAN"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "GK",
+   "name": "Donovan Parisian",
+   "dob": "2004-09-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "GK",
+   "name": "Matt Turner",
+   "dob": "1994-06-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Cody Baker",
+   "dob": "2004-01-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Gabe Dahlin",
+   "dob": "2003-08-18",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Ilay Feingold",
+   "dob": "2004-08-23",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Mamadou Fofana",
+   "dob": "1998-01-21",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Ethan Kohler",
+   "dob": "2005-05-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Chris Mbaï Assem",
+   "dob": "2005-08-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Damario McIntosh",
+   "dob": "2007-08-17",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Peyton Miller",
+   "dob": "2007-11-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Schinieder Mimy",
+   "dob": "2001-01-12",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "William Sands",
+   "dob": "2000-07-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Tylon Smith",
+   "dob": "2005-05-09",
+   "nation": "South Africa",
+   "nat": "RSA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "DF",
+   "name": "Joshua Wynder",
+   "dob": "2005-05-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Carles Gil",
+   "dob": "1992-11-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Javaun Mussenden",
+   "dob": "2007-09-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Cristiano Oliveira",
+   "dob": "2008-03-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Matt Polster",
+   "dob": "1993-06-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Brooklyn Raines",
+   "dob": "2005-03-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Judah Siqueira",
+   "dob": "2009-03-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Jackson Yueill",
+   "dob": "1997-03-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Alhassan Yusuf",
+   "dob": "2000-07-18",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "MF",
+   "name": "Carlos Zambrano",
+   "dob": "2004-09-10",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Leonardo Campana",
+   "dob": "2000-07-24",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Wilson Harris",
+   "dob": "1999-11-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Jack Harrison",
+   "dob": "1996-11-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Luca Langoni",
+   "dob": "2002-02-09",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Shuma Sasaki",
+   "dob": "2003-02-17",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Dor Turgeman",
+   "dob": "2003-10-24",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Makai Wells",
+   "dob": "2009-01-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Griffin Yow",
+   "dob": "2002-09-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_new-england-revolution",
+   "sec": "FW",
+   "name": "Marcos Zambrano",
+   "dob": "2005-01-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "GK",
+   "name": "Matt Freese",
+   "dob": "1998-09-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "GK",
+   "name": "Mac Learned",
+   "dob": "2002-08-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "GK",
+   "name": "Greg Ranjitsingh",
+   "dob": "1993-07-18",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "GK",
+   "name": "Tomás Romero",
+   "dob": "2000-12-19",
+   "nation": "El Salvador",
+   "nat": "SLV"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Kamran Acito",
+   "dob": "2004-03-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Drew Baiera",
+   "dob": "2007-02-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Nico Cavallo",
+   "dob": "2001-12-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Tayvon Gray",
+   "dob": "2002-08-19",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Mitja Ilenič",
+   "dob": "2004-12-26",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "João Loiola",
+   "dob": "2005-04-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Matt Miazga",
+   "dob": "1995-07-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Max Murray",
+   "dob": "2002-04-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Kevin O’Toole",
+   "dob": "1998-12-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Raul Gustavo",
+   "dob": "1999-04-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "DF",
+   "name": "Thiago Martins",
+   "dob": "1995-03-17",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Jacob Arroyave",
+   "dob": "2007-11-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Máximo Carrizo",
+   "dob": "2008-02-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Cooper Flax",
+   "dob": "2004-01-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Peter Molinari",
+   "dob": "2009-01-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Maxi Moralez",
+   "dob": "1987-02-27",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Andrés Perea",
+   "dob": "2000-11-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Kevin Pierre Jr.",
+   "dob": "2003-06-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "El Hadji Samb",
+   "dob": "2009-10-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "MF",
+   "name": "Jonathan Shore",
+   "dob": "2007-04-13",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Arnau Farnós",
+   "dob": "2003-01-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Nicolás Fernández Mercau",
+   "dob": "2000-01-11",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Malachi Jones",
+   "dob": "2003-09-23",
+   "nation": "Sierra Leone",
+   "nat": "SLE"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Luighi Sousa",
+   "dob": "2006-04-30",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Alonso Martinez",
+   "dob": "1998-10-15",
+   "nation": "Costa Rica",
+   "nat": "CRC"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Agustín Ojeda",
+   "dob": "2004-06-19",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Bénie Traoré",
+   "dob": "2002-11-30",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_nycfc",
+   "sec": "FW",
+   "name": "Hannes Wolf",
+   "dob": "1999-04-16",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "GK",
+   "name": "Ethan Horvath",
+   "dob": "1995-06-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "GK",
+   "name": "AJ Marcucci",
+   "dob": "1999-07-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "GK",
+   "name": "Tobias Szewczyk",
+   "dob": "2009-01-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Julian Bazan",
+   "dob": "2005-11-25",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Matthew Dos Santos",
+   "dob": "2008-06-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Connor Faello",
+   "dob": "2008-03-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Juan Mina",
+   "dob": "2004-07-27",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Dylan Nealis",
+   "dob": "1998-07-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Devin Padelford",
+   "dob": "2003-01-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Omar Valencia",
+   "dob": "2004-06-08",
+   "nation": "Panama",
+   "nat": "PAN"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "DF",
+   "name": "Robert Voloder",
+   "dob": "2001-05-09",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "Nehuén Benedetti",
+   "dob": "2005-02-24",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "Ronald Donkor",
+   "dob": "2004-11-20",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "Sekou Kone",
+   "dob": "2007-02-09",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "Adri Mehmeti",
+   "dob": "2009-04-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "David Ruíz",
+   "dob": "2004-02-08",
+   "nation": "Honduras",
+   "nat": "HON"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "MF",
+   "name": "Nate Worth",
+   "dob": "2007-02-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Eric Maxim Choupo-Moting",
+   "dob": "1989-03-23",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Cade Cowell",
+   "dob": "2003-10-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Emil Forsberg",
+   "dob": "1991-10-23",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Julian Hall",
+   "dob": "2008-03-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Mijahir Jiménez",
+   "dob": "2007-03-28",
+   "nation": "Panama",
+   "nat": "PAN"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Rafael Mosquera",
+   "dob": "2005-05-24",
+   "nation": "Panama",
+   "nat": "PAN"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Dennis Nelich",
+   "dob": "2008-03-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Pedro Castro",
+   "dob": "2006-12-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Andy Rojas",
+   "dob": "2005-12-05",
+   "nation": "Costa Rica",
+   "nat": "CRC"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Tanner Rosborough",
+   "dob": "2008-03-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Jorge Ruvalcaba",
+   "dob": "2001-07-23",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_red-bull-new-york",
+   "sec": "FW",
+   "name": "Mohammed Sofo",
+   "dob": "2004-10-31",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "GK",
+   "name": "Tristan Himes",
+   "dob": "2003-07-15",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "GK",
+   "name": "Javier Otero",
+   "dob": "2002-11-18",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Adrián Marín",
+   "dob": "1997-01-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Clovis Archange",
+   "dob": "2008-07-01",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "David Brekalo",
+   "dob": "1998-12-03",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Griffin Dorsey",
+   "dob": "1999-03-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Iago Teodoro",
+   "dob": "2005-04-18",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Nolan Miller",
+   "dob": "2004-08-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Bernardo Rhein",
+   "dob": "2007-09-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Zakaria Taifi",
+   "dob": "2005-10-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "DF",
+   "name": "Vinicius Nogueira",
+   "dob": "2001-12-11",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Wilder Cartagena",
+   "dob": "1994-09-23",
+   "nation": "Peru",
+   "nat": "PER"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Joran Gerbet",
+   "dob": "2001-06-30",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Issah Haruna",
+   "dob": "2004-03-14",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Justin Hylton",
+   "dob": "2007-12-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Luis Otavio",
+   "dob": "2007-04-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "MF",
+   "name": "Martín Ojeda",
+   "dob": "1998-11-27",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Iván Angulo",
+   "dob": "1999-03-22",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Gustavo Caraballo",
+   "dob": "2008-08-29",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Justin Ellis",
+   "dob": "2007-05-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Antoine Griezmann",
+   "dob": "1991-03-21",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Marco Pašalić",
+   "dob": "2000-09-14",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Harvey Sarajian",
+   "dob": "2005-01-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Tyrese Spicer",
+   "dob": "2000-12-04",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_orlando-city",
+   "sec": "FW",
+   "name": "Tiago",
+   "dob": "2005-04-08",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "GK",
+   "name": "Pierce Holbrook",
+   "dob": "2003-04-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "GK",
+   "name": "George Marks",
+   "dob": "1999-11-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "GK",
+   "name": "Andrew Rick",
+   "dob": "2006-01-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Jordan Griffin",
+   "dob": "2008-10-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Nathan Harriel",
+   "dob": "2001-04-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Geiner Martínez",
+   "dob": "2003-01-09",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Kaiden Moore",
+   "dob": "2007-05-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Philippe Ndinga",
+   "dob": "2005-06-03",
+   "nation": "Congo",
+   "nat": "COG"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Neil Pierre",
+   "dob": "2007-10-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Japhet Sery",
+   "dob": "2000-04-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Finn Sundstrom",
+   "dob": "2006-11-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Rafael Uzcátegui",
+   "dob": "2004-10-04",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "DF",
+   "name": "Frankie Westfield",
+   "dob": "2005-12-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Benjamin Bender",
+   "dob": "2001-03-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Danley Jean-Jacques",
+   "dob": "2000-05-20",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Kellan Leblanc",
+   "dob": "2008-03-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Jovan Lukić",
+   "dob": "2002-01-20",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Jeremy Rafanello",
+   "dob": "2000-04-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Giovanny Sequera",
+   "dob": "2006-02-14",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Cavan Sullivan",
+   "dob": "2009-09-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "MF",
+   "name": "Quinn Sullivan",
+   "dob": "2004-03-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Ezekiel Alladoh",
+   "dob": "2005-09-13",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Agustin Anello",
+   "dob": "2002-04-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Bruno Damiani",
+   "dob": "2002-04-18",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Milan Iloski",
+   "dob": "1999-07-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Malik Jakupovic",
+   "dob": "2009-06-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Sal Olivas",
+   "dob": "2006-07-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_philadelphia-union",
+   "sec": "FW",
+   "name": "Indiana Vassilev",
+   "dob": "2001-02-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "GK",
+   "name": "Trey Muse",
+   "dob": "1999-07-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "GK",
+   "name": "Hunter Sulte",
+   "dob": "2002-04-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Alex Bonetig",
+   "dob": "2002-08-20",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Jimer Fory",
+   "dob": "2002-05-24",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Ronald Hernández",
+   "dob": "1997-09-21",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Sawyer Jura",
+   "dob": "2006-03-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Zac McGraw",
+   "dob": "1997-06-08",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Juan Mosquera",
+   "dob": "2002-09-05",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Ian Smith",
+   "dob": "2002-07-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Finn Surman",
+   "dob": "2003-09-23",
+   "nation": "New Zealand",
+   "nat": "NZL"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "DF",
+   "name": "Joel Waterman",
+   "dob": "1996-01-24",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "MF",
+   "name": "José Caicedo",
+   "dob": "2002-05-23",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "MF",
+   "name": "David Costa",
+   "dob": "2001-01-05",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "MF",
+   "name": "Eric Izoita",
+   "dob": "2007-09-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "MF",
+   "name": "Ariel Lassiter",
+   "dob": "1994-09-27",
+   "nation": "Costa Rica",
+   "nat": "CRC"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "MF",
+   "name": "Joao Ortiz",
+   "dob": "1996-05-01",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Antony",
+   "dob": "2001-09-08",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Alexander Aravena",
+   "dob": "2002-09-06",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Omir Fernandez",
+   "dob": "1999-02-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Gage Guerra",
+   "dob": "2002-12-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Vincent Janssen",
+   "dob": "1994-06-15",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Noah Santos",
+   "dob": "2007-01-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_portland-timbers",
+   "sec": "FW",
+   "name": "Kristoffer Velde",
+   "dob": "1999-09-09",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "GK",
+   "name": "Max Kerkvliet",
+   "dob": "2005-10-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "GK",
+   "name": "Rafael Cabral",
+   "dob": "1990-05-20",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "GK",
+   "name": "Mason Stajduhar",
+   "dob": "1997-12-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Juan Arias",
+   "dob": "2004-01-08",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Luc De Fougerolles",
+   "dob": "2005-10-12",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Lukas Engel",
+   "dob": "1998-12-14",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Kobi Henry",
+   "dob": "2004-04-26",
+   "nation": "Trinidad & Tobago",
+   "nat": "TRI"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Sam Junqua",
+   "dob": "1996-11-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Alexandros Katranis",
+   "dob": "1998-05-04",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Ruben Mesalles",
+   "dob": "2002-11-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Philip Quinton",
+   "dob": "1999-11-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Linkon Ream",
+   "dob": "2009-07-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Luis Rivera",
+   "dob": "2007-12-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Juan Sanabria",
+   "dob": "2000-03-29",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "Gio Villa",
+   "dob": "2008-01-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "DF",
+   "name": "DeAndre Yedlin",
+   "dob": "1993-07-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Owen Anderson",
+   "dob": "2007-06-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Noel Çalışkan",
+   "dob": "2000-08-29",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Griffin Dillon",
+   "dob": "2003-04-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Emeka Eneli",
+   "dob": "1999-10-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Colin Guske",
+   "dob": "2007-01-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Diego Luna",
+   "dob": "2003-09-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Luca Moisa",
+   "dob": "2008-04-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Liam O’Gara",
+   "dob": "2004-10-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Antonio Riquelme",
+   "dob": "2008-08-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "MF",
+   "name": "Stijn Spierings",
+   "dob": "1996-03-12",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Taylor Booth",
+   "dob": "2001-05-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Zach Booth",
+   "dob": "2004-02-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Chance Cowell",
+   "dob": "2008-07-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Morgan Guilavogui",
+   "dob": "1998-03-10",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Aiden Hezarkhani",
+   "dob": "2007-06-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Lineker",
+   "dob": "2002-03-12",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Saba Lobzhanidze",
+   "dob": "1994-12-18",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Dominik Marczuk",
+   "dob": "2003-11-01",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Omar Marquez",
+   "dob": "2008-02-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Van Parker",
+   "dob": "2009-01-29",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Ariath Piol",
+   "dob": "2004-10-11",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Diego Rocío",
+   "dob": "2007-09-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Sergi Solans",
+   "dob": "2003-02-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Jason Shokalook",
+   "dob": "2002-09-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_real-salt-lake",
+   "sec": "FW",
+   "name": "Dušan Žagar",
+   "dob": "2006-10-28",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "GK",
+   "name": "Nathan Crockford",
+   "dob": "2002-09-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "GK",
+   "name": "Earl Edwards Jr.",
+   "dob": "1992-01-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "GK",
+   "name": "Angus Gunn",
+   "dob": "1996-01-22",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "GK",
+   "name": "Francesco Montali",
+   "dob": "2000-09-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Max Floriani",
+   "dob": "2003-02-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Jack Jasinski",
+   "dob": "2003-12-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Benji Kikanović",
+   "dob": "2000-01-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Paul Marie",
+   "dob": "1995-03-24",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Daniel Munie",
+   "dob": "2000-02-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Jamar Ricketts",
+   "dob": "2001-10-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Reid Roberts",
+   "dob": "2003-12-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Dave Romney",
+   "dob": "1993-06-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "DF",
+   "name": "Vítor Costa",
+   "dob": "1994-07-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Noel Buck",
+   "dob": "2005-04-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Nick Fernandez",
+   "dob": "2001-12-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Jonathan González",
+   "dob": "1999-04-13",
+   "nation": "Mexico",
+   "nat": "MEX"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Ian Harkes",
+   "dob": "1995-03-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Beau Leroux",
+   "dob": "2003-08-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Eduard Löwen",
+   "dob": "1997-01-28",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Edwyn Mendoza",
+   "dob": "2006-05-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Rohan Rajagopal",
+   "dob": "2007-06-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Kaedren Spivey",
+   "dob": "2009-05-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Niko Tsakiris",
+   "dob": "2005-06-19",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "MF",
+   "name": "Ronaldo Vieira",
+   "dob": "1998-07-19",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Nonso Adimabua",
+   "dob": "2000-09-07",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Ousseni Bouda",
+   "dob": "2000-04-28",
+   "nation": "Burkina Faso",
+   "nat": "BFA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Darius Johnson",
+   "dob": "2000-03-15",
+   "nation": "Grenada",
+   "nat": "GRD"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Luka Jovanović",
+   "dob": "2005-05-20",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Preston Judd",
+   "dob": "1999-05-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sj-earthquakes",
+   "sec": "FW",
+   "name": "Timo Werner",
+   "dob": "1996-03-06",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "GK",
+   "name": "Max Anchor",
+   "dob": "2004-07-21",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "GK",
+   "name": "Andrew Thomas",
+   "dob": "1998-09-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Charlie Gaffney",
+   "dob": "2003-07-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Stuart Hawkins",
+   "dob": "2006-09-18",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Kee-hee Kim",
+   "dob": "1989-07-13",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Kalani Kossa-Rienzi",
+   "dob": "2002-06-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Antino Lopez",
+   "dob": "2002-05-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Mark O’Neill",
+   "dob": "2002-03-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Jackson Ragen",
+   "dob": "1998-09-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Alex Roldán",
+   "dob": "1996-07-28",
+   "nation": "El Salvador",
+   "nat": "SLV"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Ryan Sailor",
+   "dob": "1998-11-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "DF",
+   "name": "Gallatin Sandnes",
+   "dob": "2008-06-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Snyder Brunell",
+   "dob": "2007-03-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Edson Carli",
+   "dob": "2007-08-23",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Caden Clark",
+   "dob": "2003-05-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Hassani Dotson",
+   "dob": "1997-08-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Xavi Gnaulati",
+   "dob": "2005-01-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Sebastián Gómez",
+   "dob": "2006-05-21",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Peter Kingston",
+   "dob": "2001-07-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "MF",
+   "name": "Nikola Petković",
+   "dob": "2003-02-23",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "FW",
+   "name": "Mark Bronnik",
+   "dob": "2006-11-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "FW",
+   "name": "Pedro de la Vega",
+   "dob": "2001-02-07",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "FW",
+   "name": "Rafael Jauregui",
+   "dob": "2004-12-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_seattle-sounders",
+   "sec": "FW",
+   "name": "Paul Rothrock",
+   "dob": "1999-01-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "GK",
+   "name": "Stefan Cleveland",
+   "dob": "1994-05-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "GK",
+   "name": "Jack Kortkamp",
+   "dob": "2008-01-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Ethan Bartlow",
+   "dob": "2000-02-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Or Blorian",
+   "dob": "2000-03-07",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Moisés Castillo",
+   "dob": "2001-05-24",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Alex Cunningham",
+   "dob": "2007-02-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Jake Davis",
+   "dob": "2002-01-03",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Diego Borges",
+   "dob": "2004-12-15",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Ian James",
+   "dob": "2008-06-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Emir Karić",
+   "dob": "1997-06-09",
+   "nation": "Bosnia-Herzegovina",
+   "nat": "BIH"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Pierre Lurot",
+   "dob": "2002-03-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Wyatt Meyer",
+   "dob": "2001-01-11",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Jansen Miller",
+   "dob": "2002-10-02",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Jayden Reid",
+   "dob": "2001-08-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "DF",
+   "name": "Justin Reynolds",
+   "dob": "2004-04-08",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Kwaku Agyabeng",
+   "dob": "2006-06-27",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Jacob Bartlett",
+   "dob": "2005-10-07",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Zorhan Bassong",
+   "dob": "1999-05-07",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Lasse Berg Johnsen",
+   "dob": "1999-08-18",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Shane Donovan",
+   "dob": "2007-01-06",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Zamir Loyo Reynaga",
+   "dob": "2011-01-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Johann Ortiz",
+   "dob": "2007-01-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Rubén Ramos",
+   "dob": "2007-01-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "MF",
+   "name": "Owen Wolff",
+   "dob": "2004-12-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Stephen Afrifa",
+   "dob": "2001-02-19",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "André Luiz",
+   "dob": "2002-02-23",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Taylor Calheira",
+   "dob": "2002-04-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Capita",
+   "dob": "2002-01-10",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Calvin Harris",
+   "dob": "2000-03-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Seymour Reid",
+   "dob": "2008-03-04",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_sporting-kansas-city",
+   "sec": "FW",
+   "name": "Shapi Suleymanov",
+   "dob": "1999-12-16",
+   "nation": "Russia",
+   "nat": "RUS"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "GK",
+   "name": "Adisa De Rosario",
+   "dob": "2004-10-27",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "GK",
+   "name": "Luka Gavran",
+   "dob": "2000-05-09",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Micah Chisholm",
+   "dob": "2004-11-19",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Richard Chukwu",
+   "dob": "2008-02-25",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Luca Costabile",
+   "dob": "2002-07-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Raheem Edwards",
+   "dob": "1995-07-17",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Reid Fisher",
+   "dob": "2004-03-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Kobe Franklin",
+   "dob": "2003-05-10",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Jackson Gilman",
+   "dob": "2004-04-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Nicksoen Gomis",
+   "dob": "2002-03-15",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Stefan Kapor",
+   "dob": "2009-04-04",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Benjamín Kuščević",
+   "dob": "1996-05-02",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Matheus Pereira",
+   "dob": "2000-12-21",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Zane Monlouis",
+   "dob": "2003-10-16",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Lazar Stefanović",
+   "dob": "2006-08-10",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "DF",
+   "name": "Henry Wingo",
+   "dob": "1995-10-04",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Alonso Coello",
+   "dob": "1999-10-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Fletcher Bank",
+   "dob": "2003-05-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Antone Bossenberry",
+   "dob": "2008-08-14",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Markus Cimermančič",
+   "dob": "2004-10-01",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Niklas Dorsch",
+   "dob": "1998-01-15",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Malik Henry",
+   "dob": "2002-07-23",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "MF",
+   "name": "Nelson Palacio",
+   "dob": "2001-06-16",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Emilio Aristizábal",
+   "dob": "2005-08-05",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Dékwon Barrow",
+   "dob": "2004-01-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Theo Corbeanu",
+   "dob": "2002-05-17",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Lewis Morgan",
+   "dob": "1996-09-30",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Jahmarie Nolan",
+   "dob": "2009-11-11",
+   "nation": "Jamaica",
+   "nat": "JAM"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Alejandro Piedrahita",
+   "dob": "2002-09-03",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Josh Sargent",
+   "dob": "2000-02-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_toronto-fc",
+   "sec": "FW",
+   "name": "Jules-Anthony Vilsaint",
+   "dob": "2003-01-06",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "GK",
+   "name": "Isaac Boehmer",
+   "dob": "2001-11-20",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "GK",
+   "name": "Yohei Takaoka",
+   "dob": "1996-03-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "GK",
+   "name": "Adrián Zendejas",
+   "dob": "1995-08-30",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Sam Adekugbe",
+   "dob": "1995-01-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Nikola Djordjevic",
+   "dob": "2002-11-14",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Micaah Garnette",
+   "dob": "2003-05-28",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Mihail Gherasimencov",
+   "dob": "2005-03-25",
+   "nation": "Moldova",
+   "nat": "MDA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Belal Halbouni",
+   "dob": "1999-12-29",
+   "nation": "Syria",
+   "nat": "SYR"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Tate Johnson",
+   "dob": "2005-07-10",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Mathías Laborda",
+   "dob": "1999-09-15",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Édier Ocampo",
+   "dob": "2003-10-03",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "DF",
+   "name": "Trevor Wright",
+   "dob": "2002-05-29",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Jeevan Badwal",
+   "dob": "2006-03-11",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Aleksa Cvetković",
+   "dob": "2005-05-13",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Oliver Larraz",
+   "dob": "2001-09-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Ralph Priso",
+   "dob": "2002-08-02",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Sebastian Ramírez",
+   "dob": "2006-02-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "MF",
+   "name": "Valter Sedin",
+   "dob": "2007-02-28",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Kenji Cabrera",
+   "dob": "2003-01-27",
+   "nation": "Peru",
+   "nat": "PER"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Bruno Caicedo",
+   "dob": "2005-01-15",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Yadaly Diaby",
+   "dob": "2000-08-09",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Rayan Elloumi",
+   "dob": "2007-09-17",
+   "nation": "Tunisia",
+   "nat": "TUN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Thomas Müller",
+   "dob": "1989-09-13",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Kwasi Poku",
+   "dob": "2003-02-06",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Rui Modesto",
+   "dob": "1999-10-07",
+   "nation": "Angola",
+   "nat": "ANG"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Cheikh Sabaly",
+   "dob": "1999-03-04",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "Emmanuel Sabbi",
+   "dob": "1997-12-24",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_vancouver-whitecaps",
+   "sec": "FW",
+   "name": "John Selemani",
+   "dob": "2008-03-16",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "GK",
+   "name": "Alex Bono",
+   "dob": "1994-04-25",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "GK",
+   "name": "Jordan Farr",
+   "dob": "1994-10-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "GK",
+   "name": "Sean Johnson",
+   "dob": "1989-05-31",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "GK",
+   "name": "Grant Leveillé",
+   "dob": "2008-07-03",
+   "nation": "Haiti",
+   "nat": "HAI"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Connor Antley",
+   "dob": "1995-03-22",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Lucas Bartlett",
+   "dob": "1997-07-26",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Silvan Hefti",
+   "dob": "1997-10-25",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Keisuke Kurokawa",
+   "dob": "1997-04-13",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Nikola Marković",
+   "dob": "2004-07-22",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Kimito Nono",
+   "dob": "2002-03-26",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "DF",
+   "name": "Kye Rowles",
+   "dob": "1998-06-24",
+   "nation": "Australia",
+   "nat": "AUS"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Kamil Castillo",
+   "dob": "2010-01-03",
+   "nation": "Dominican Republic",
+   "nat": "DOM"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Andre Dozzell",
+   "dob": "1999-05-02",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Jackson Hopkins",
+   "dob": "2004-07-01",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Hosei Kijima",
+   "dob": "2002-07-01",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Matti Peltola",
+   "dob": "2002-07-03",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Brandon Servania",
+   "dob": "1999-03-12",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "MF",
+   "name": "Gavin Turner",
+   "dob": "2007-01-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Oscar Avilez",
+   "dob": "2010-03-16",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Tai Baribo",
+   "dob": "1998-01-15",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Louis Munteanu",
+   "dob": "2002-06-16",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Nathan Ordaz",
+   "dob": "2004-01-12",
+   "nation": "El Salvador",
+   "nat": "SLV"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Peglow",
+   "dob": "2002-01-07",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Gabriel Segal",
+   "dob": "2001-05-17",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_d-c-united",
+   "sec": "FW",
+   "name": "Jared Stroud",
+   "dob": "1996-07-10",
+   "nation": "USA",
+   "nat": "USA"
+  }
+ ]
+}

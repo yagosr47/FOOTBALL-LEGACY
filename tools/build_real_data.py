@@ -1574,7 +1574,7 @@ def main():
         'china pr':'CHN','korea north':'PRK','saudi':'KSA','usa ii':'USA','united states ii':'USA',
         'new south wales':'AUS','victoria':'AUS','queensland':'AUS','scotland ii':'SCO',
         'england ii':'ENG','rep. of ireland':'IRL','trinidad & tobago':'TRI','st. kitts and nevis':'SKN',
-        'sao tome and principe':'STP','st. lucia':'LCA','st. vincent and the grenadines':'VCT',
+        'sao tome and principe':'STP','st. lucia':'LCA','saint lucia':'LCA','st. vincent and the grenadines':'VCT',
         'antigua and barbuda':'ATG','dominica':'DMA','grenada':'GRD','barbados':'BRB',
         'bermuda':'BER','puerto rico':'PUR','cayman islands':'CYM','curacao':'CUW','aruba':'ARU',
         'french guiana':'GUF','suriname':'SUR','guyana':'GUY','belize':'BLZ','bahamas':'BAH',
