@@ -589,6 +589,7 @@ NATIONS = {
  'GUI':('Guiné','🇬🇳',0.79),'GNB':('Guiné-Bissau','🇬🇼',0.74),'CPV':('Cabo Verde','🇨🇻',0.76),
  'DOM':('República Dominicana','🇩🇴',0.46),'LUX':('Luxemburgo','🇱🇺',0.34),
  'MTQ':('Martinique','🇲🇶',0.40),'COG':('Congo','🇨🇬',0.44),
+ 'GLP':('Guadeloupe','🇬🇱',0.44),'GAM':('Gâmbia','🇬🇲',0.72),
  'MOZ':('Moçambique','🇲🇿',0.74),'ZAM':('Zâmbia','🇿🇲',0.76),'ZIM':('Zimbábue','🇿🇼',0.74),
  'UGA':('Uganda','🇺🇬',0.72),'KEN':('Quênia','🇰🇪',0.73),'ETH':('Etiópia','🇪🇹',0.70),
  'BDI':('Burundi','🇧🇮',0.68),'RWA':('Ruanda','🇷🇼',0.68),'TAN':('Tanzânia','🇹🇿',0.71),
@@ -621,6 +622,12 @@ NATIONS = {
  'MLT2':('Malta','🇲🇹',0.62),
  'OUT':('Internacional','🌍',0.80),
 }
+
+# Códigos alternativos de nacionalidade usados pelas fontes fc27/wc26 → código NATIONS
+# (ex.: fc27 manda URY/NLD/PRT/DEU/CHE; wc26 manda DZA/HTI/PRY/ZAF — sem o alias o
+#  jogador caía em nat=OUT mesmo sendo nacionalidade real resolvível)
+ALT3 = {'CHE':'SUI','DEU':'GER','NLD':'NED','PRT':'POR','URY':'URU',
+        'DZA':'ALG','HTI':'HAI','PRY':'PAR','ZAF':'RSA'}
 
 # Fallback de cores por clube (cosmético para emblema original — cores reais quando conhecidas)
 CLUB_COLORS = {
@@ -1009,8 +1016,9 @@ def main():
         p['pot'] = int(r['pot'])
         p['positions'] = primary_positions(r['positions'])
         p['clubKey'] = club_canon(r['club']); p['clubSrc'] = 'fc27'
-        p['nation'] = r['nation']
-        p['nationCode'] = r['nation'] if r['nation'] in NATIONS else None
+        _nc = ALT3.get(r['nation'], r['nation'])
+        p['nation'] = _nc
+        p['nationCode'] = _nc if _nc in NATIONS else None
         if sid in eligible_fifa:
             p['height'] = p.get('height') or (int(eligible_fifa[sid]['height_cm']) if eligible_fifa[sid].get('height_cm') else None)
             p['weight'] = p.get('weight') or (int(eligible_fifa[sid]['weight_kg']) if eligible_fifa[sid].get('weight_kg') else None)
@@ -1083,7 +1091,7 @@ def main():
         if p.get('age') is None and str(r.get('age') or '').strip().isdigit():
             p['age'] = int(r['age'])
         if p.get('nation') is None:
-            cc = r['country_code']
+            cc = ALT3.get(r['country_code'], r['country_code'])
             p['nation'] = CODE3_TO_PT.get(cc, cc)
             p['nationCode'] = cc
         if not p.get('clubKey'):
@@ -1578,6 +1586,7 @@ def main():
         'ivorycoast':'CIV','cotedivoire':'CIV','ivory coast':'CIV',"côte d'ivoire":'CIV',
         'bosnia and herzegovina':'BIH','bosnia-herzegovina':'BIH','dominican republic':'DOM',
         'luxembourg':'LUX','martinique':'MTQ','congo':'COG','republic of the congo':'COG',
+        'guadeloupe':'GLP',
         'korea':'KOR','ir iran':'IRN',
         'brunei darussalam':'BRU','macao':'HKG','china pr ii':'CHN','pfk':'TAH',
         'st kitts and nevis':'SKN','st lucia':'LCA','st vincent and the grenadines':'VCT',
@@ -1601,8 +1610,9 @@ def main():
             continue
         used_ids.add(pid)
         nat_code = 'OUT'
-        if p.get('nationCode') and p['nationCode'] in NATIONS:
-            nat_code = p['nationCode']
+        _nc = ALT3.get(p.get('nationCode'), p.get('nationCode'))
+        if _nc and _nc in NATIONS:
+            nat_code = _nc
         elif p.get('nation'):
             k = norm(p['nation'])
             if k in EN_PT_N: nat_code = EN_PT_N[k]

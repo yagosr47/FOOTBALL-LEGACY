@@ -24,6 +24,15 @@ const CONFIG = {
     'udinese-calcio':'cl_udinese-calcio', 'us-lecce':'cl_us-lecce', 'us-sassuolo':'cl_us-sassuolo-calcio',
     'venezia-fc':'cl_venezia-fc', 'ac-monza':'cl_ac-monza', 'acf-fiorentina':'cl_acf-fiorentina',
   }},
+  esp: { src: 'tools/data/wf_laliga.json', out: 'tools/data/esp_fixes.json', key2id: {
+    'fc-barcelona':'cl_fc-barcelona', 'real-madrid':'cl_real-madrid-cf', 'atletico-madrid':'cl_club-atletico-de-madrid',
+    'athletic-club':'cl_athletic-club', 'real-sociedad':'cl_real-sociedad-de-futbol', 'real-betis':'cl_real-betis-balompie',
+    'sevilla-fc':'cl_sevilla-fc', 'villarreal-cf':'cl_villarreal-cf', 'celta-de-vigo':'cl_rc-celta-de-vigo',
+    'valencia-cf':'cl_valencia-cf', 'getafe-cf':'cl_getafe-cf', 'ca-osasuna':'cl_ca-osasuna',
+    'rayo-vallecano':'cl_rayo-vallecano-de-madrid', 'deportivo-alaves':'cl_deportivo-alaves',
+    'rcd-espanyol-de-barcelona':'cl_rcd-espanyol-de-barcelona', 'malaga-cf':'cl_malaga-cf',
+    'levante-ud':'cl_levante-ud', 'elche-cf':'cl_elche-cf',
+  }},
 };
 const cfg = CONFIG[LEAGUE];
 if (!cfg) { console.error('liga não configurada:', LEAGUE); process.exit(1); }

@@ -1,0 +1,3692 @@
+{
+ "fc-barcelona": [
+  [
+   "GK",
+   "Eder Aller",
+   "2007-04-04",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Iker Rodríguez",
+   "2008-02-22",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Joan García",
+   "2001-05-04",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Dominik Livaković",
+   "1995-01-09",
+   "Croatia"
+  ],
+  [
+   "GK",
+   "Wojciech Szczęsny",
+   "1990-04-18",
+   "Poland"
+  ],
+  [
+   "DF",
+   "Alejandro Balde",
+   "2003-10-18",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Álex Campos",
+   "2008-02-02",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Andreas Christensen",
+   "1996-04-10",
+   "Denmark"
+  ],
+  [
+   "DF",
+   "Eric García",
+   "2001-01-09",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Gerard Martín",
+   "2002-02-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Guillem",
+   "2007-05-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "João Cancelo",
+   "1994-05-27",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Jordi Pesquer",
+   "2009-01-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jules Koundé",
+   "1998-11-12",
+   "France"
+  ],
+  [
+   "DF",
+   "Pau Cubarsí",
+   "2007-01-22",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Xavi Espart",
+   "2007-05-21",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Brian Fariñas",
+   "2006-02-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Dani Olmo",
+   "1998-05-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Frenkie de Jong",
+   "1997-05-12",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Fermín López",
+   "2003-05-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Gavi",
+   "2004-08-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Orian Goren",
+   "2009-03-15",
+   "Israel"
+  ],
+  [
+   "MF",
+   "Marc Bernal",
+   "2007-05-26",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pedri",
+   "2002-11-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Rodri",
+   "1996-06-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ebrima Tunkara",
+   "2010-03-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Hamza Abdelkarim",
+   "2008-01-01",
+   "Egypt"
+  ],
+  [
+   "FW",
+   "Karim Adeyemi",
+   "2002-01-18",
+   "Germany"
+  ],
+  [
+   "FW",
+   "Roony Bardghji",
+   "2005-11-15",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Jesse Bisiwu",
+   "2008-01-22",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Gabriel Jesus",
+   "1997-04-03",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Anthony Gordon",
+   "2001-02-24",
+   "England"
+  ],
+  [
+   "FW",
+   "Lamine Yamal",
+   "2007-07-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Òscar Gistau",
+   "2008-03-08",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Raphinha",
+   "1996-12-14",
+   "Brazil"
+  ]
+ ],
+ "real-madrid": [
+  [
+   "GK",
+   "Thibaut Courtois",
+   "1992-05-11",
+   "Belgium"
+  ],
+  [
+   "GK",
+   "Javi Navarro",
+   "2007-01-25",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Andriy Lunin",
+   "1999-02-11",
+   "Ukraine"
+  ],
+  [
+   "GK",
+   "Sergio Mestre",
+   "2005-02-13",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Ilya Voloshyn",
+   "2007-01-15",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Trent Alexander-Arnold",
+   "1998-10-07",
+   "England"
+  ],
+  [
+   "DF",
+   "Álvaro Carreras",
+   "2003-03-23",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Denzel Dumfries",
+   "1996-04-18",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Eder Militão",
+   "1998-01-18",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Dean Huijsen",
+   "2005-04-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ibrahima Konaté",
+   "1999-05-25",
+   "France"
+  ],
+  [
+   "DF",
+   "Marc Cucurella",
+   "1998-07-22",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Mario Rivas",
+   "2007-03-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ferland Mendy",
+   "1995-06-08",
+   "France"
+  ],
+  [
+   "DF",
+   "Raúl Asencio",
+   "2003-02-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Antonio Rüdiger",
+   "1993-03-03",
+   "Germany"
+  ],
+  [
+   "MF",
+   "Jude Bellingham",
+   "2003-06-29",
+   "England"
+  ],
+  [
+   "MF",
+   "Bernardo Silva",
+   "1994-08-10",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Brahim Díaz",
+   "1999-08-03",
+   "Morocco"
+  ],
+  [
+   "MF",
+   "Eduardo Camavinga",
+   "2002-11-10",
+   "France"
+  ],
+  [
+   "MF",
+   "Arda Güler",
+   "2005-02-25",
+   "Turkey"
+  ],
+  [
+   "MF",
+   "Jorge Cestero",
+   "2006-03-24",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Sergio Martínez",
+   "2007-05-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Aurélien Tchouaméni",
+   "2000-01-27",
+   "France"
+  ],
+  [
+   "MF",
+   "Thiago Pitarch",
+   "2007-08-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Federico Valverde",
+   "1998-07-22",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Alexis Ciria",
+   "2008-01-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Carlos Espí",
+   "2005-07-24",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Yan Diomande",
+   "2006-11-14",
+   "Ivory Coast"
+  ],
+  [
+   "FW",
+   "Endrick",
+   "2006-07-21",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Kylian Mbappé",
+   "1998-12-20",
+   "France"
+  ],
+  [
+   "FW",
+   "Rodrygo",
+   "2001-01-09",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Vinícius Junior",
+   "2000-07-12",
+   "Brazil"
+  ]
+ ],
+ "atletico-madrid": [
+  [
+   "GK",
+   "Mario de Luis",
+   "2002-05-06",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Juan Musso",
+   "1994-05-06",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Jan Oblak",
+   "1993-01-07",
+   "Slovenia"
+  ],
+  [
+   "GK",
+   "Salvi Esquivel",
+   "2005-09-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Álex Grimaldo",
+   "1995-09-20",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Daniel Martínez",
+   "2004-05-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Dávid Hancko",
+   "1997-12-13",
+   "Slovakia"
+  ],
+  [
+   "DF",
+   "Javier Gil",
+   "2006-05-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jorge Domínguez",
+   "2009-12-21",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Robin Le Normand",
+   "1996-11-11",
+   "France"
+  ],
+  [
+   "DF",
+   "Marc Pubill",
+   "2003-06-20",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marcos Llorente",
+   "1995-01-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Romeo Hueso",
+   "2007-04-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Cristian Romero",
+   "1998-04-27",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Johnny Cardoso",
+   "2001-09-20",
+   "USA"
+  ],
+  [
+   "MF",
+   "Morten Hjulmand",
+   "1999-06-25",
+   "Denmark"
+  ],
+  [
+   "MF",
+   "Jorge Castillo",
+   "2006-05-23",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Koke",
+   "1992-01-08",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Kang-in Lee",
+   "2001-02-19",
+   "South Korea"
+  ],
+  [
+   "MF",
+   "Pablo Barrios",
+   "2003-06-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Rodrigo Mendoza",
+   "2005-03-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Taufik",
+   "2008-01-20",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Obed Vargas",
+   "2005-08-05",
+   "USA"
+  ],
+  [
+   "FW",
+   "Álex Baena",
+   "2001-07-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Julián Alvarez",
+   "2000-01-31",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Arnau Ortiz",
+   "2001-10-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Jonathan David",
+   "2000-01-14",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Ademola Lookman",
+   "1997-10-20",
+   "England"
+  ],
+  [
+   "FW",
+   "Marc Domènech",
+   "2006-12-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Miguel Cubo",
+   "2008-02-08",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Giuliano Simeone",
+   "2002-12-18",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Alexander Sørloth",
+   "1995-12-05",
+   "Norway"
+  ]
+ ],
+ "athletic-club": [
+  [
+   "GK",
+   "Álex Padilla",
+   "2003-09-01",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Mikel Santos",
+   "2004-11-01",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Unai Simón",
+   "1997-06-11",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Aitor Paredes",
+   "2000-04-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Areso",
+   "1999-07-02",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Beñat Larrea",
+   "2006-02-12",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Daniel Vivian",
+   "1999-07-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Hugo Rincón",
+   "2003-01-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iker Monreal",
+   "2005-07-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Aymeric Laporte",
+   "1994-05-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Johaneko Louis-Jean",
+   "2004-06-28",
+   "France"
+  ],
+  [
+   "DF",
+   "Yeray",
+   "1995-01-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Yuri",
+   "1990-02-10",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Alejandro Rego",
+   "2003-06-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Beñat Gerenabarrena",
+   "2003-03-29",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Beñat Prados",
+   "2001-02-08",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Mikel Jauregizar",
+   "2003-11-13",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Oihan Sancet",
+   "2000-04-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Peio Canales",
+   "2005-01-17",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ruiz de Galarreta",
+   "1993-08-06",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Selton Sánchez",
+   "2007-02-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Álex Berenguer",
+   "1995-07-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Álvaro Djaló",
+   "1999-08-16",
+   "Guinea-Bissau"
+  ],
+  [
+   "FW",
+   "Aritz Conde",
+   "2005-10-14",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Christian Imga",
+   "2009-02-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Guruzeta",
+   "1996-09-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Iñaki Williams",
+   "1994-06-15",
+   "Ghana"
+  ],
+  [
+   "FW",
+   "Nico Serrano",
+   "2003-03-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Nico Williams",
+   "2002-07-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Robert Navarro",
+   "2002-04-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Sannadi",
+   "2001-02-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Txus Vizcay",
+   "2005-08-05",
+   "Spain"
+  ]
+ ],
+ "real-sociedad": [
+  [
+   "GK",
+   "Aitor Fraga",
+   "2003-03-09",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Remiro",
+   "1995-03-24",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Unai Marrero",
+   "2001-10-09",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Aihen Muñoz",
+   "1997-08-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Álvaro Odriozola",
+   "1995-12-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jon Aramburu",
+   "2002-07-23",
+   "Venezuela"
+  ],
+  [
+   "DF",
+   "Héctor Fort",
+   "2006-08-02",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iñaki Rupérez",
+   "2003-01-07",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jon Martín",
+   "2006-04-23",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jon Pacheco",
+   "2001-01-08",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Kazunari Kita",
+   "2005-09-16",
+   "Japan"
+  ],
+  [
+   "DF",
+   "Luken Beitia",
+   "2004-06-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Mamadou Sarr",
+   "2005-08-29",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Sergio Gómez",
+   "2000-09-04",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Zubeldia",
+   "1997-03-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Astiazarán",
+   "2006-04-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Beñat Turrientes",
+   "2002-01-31",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Carlos Soler",
+   "1997-01-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Yangel Herrera",
+   "1998-01-07",
+   "Venezuela"
+  ],
+  [
+   "MF",
+   "Ibai Aguirre",
+   "2007-01-10",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jon Gorrotxategi",
+   "2002-02-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Alex Lebarbier",
+   "2004-08-23",
+   "France"
+  ],
+  [
+   "MF",
+   "Pablo Marín",
+   "2003-07-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Luka Sučić",
+   "2002-09-08",
+   "Austria"
+  ],
+  [
+   "MF",
+   "Tomy Carbonell",
+   "2005-02-23",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Arsen Zakharyan",
+   "2003-05-26",
+   "Russia"
+  ],
+  [
+   "FW",
+   "Alex Marchal",
+   "2007-09-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ander Barrenetxea",
+   "2001-12-27",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Dani Díaz",
+   "2006-06-22",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Gonçalo Guedes",
+   "1996-11-29",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Gorka Carrera",
+   "2005-05-15",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Takefusa Kubo",
+   "2001-06-04",
+   "Japan"
+  ],
+  [
+   "FW",
+   "Mikel Oyarzabal",
+   "1997-04-21",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ochieng",
+   "2003-01-17",
+   "Kenya"
+  ],
+  [
+   "FW",
+   "Orri Óskarsson",
+   "2004-08-29",
+   "Iceland"
+  ]
+ ],
+ "real-betis": [
+  [
+   "GK",
+   "Alejandro Postigo",
+   "2006-08-25",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Álvaro De Pablo",
+   "2002-08-07",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Álvaro Valles",
+   "1997-07-25",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Diego Conde",
+   "1998-10-28",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Manu González",
+   "2007-04-18",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Yan Zhuravskyi",
+   "2009-07-28",
+   "Ukraine"
+  ],
+  [
+   "DF",
+   "Ángel Ortiz",
+   "2004-07-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Carlos De Roa",
+   "2007-07-10",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Junior Firpo",
+   "1996-08-22",
+   "Dominican Republic"
+  ],
+  [
+   "DF",
+   "Fran García",
+   "1999-08-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Valentín Gómez",
+   "2003-06-26",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Héctor Bellerín",
+   "1995-03-19",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Llorente",
+   "1993-08-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marc Bartra",
+   "1991-01-15",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Natan",
+   "2001-02-06",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Pablo Busto",
+   "2005-09-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Álvaro Fidalgo",
+   "1997-04-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Facundo Bernal",
+   "2003-08-21",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Dani Ceballos",
+   "1996-08-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Nelson Deossa",
+   "2000-02-06",
+   "Colombia"
+  ],
+  [
+   "MF",
+   "Iker Losada",
+   "2001-08-01",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Isco",
+   "1992-04-21",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Iván Corralejo",
+   "2007-05-01",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Giovani Lo Celso",
+   "1996-04-09",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Marc Roca",
+   "1996-11-26",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pablo Fornals",
+   "1996-02-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ricardo Fúnez",
+   "2007-02-02",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Aitor Ruibal",
+   "1996-03-22",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Antony",
+   "2000-02-24",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Borja",
+   "2004-04-22",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Abde Ezzalzouli",
+   "2001-12-17",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Cucho Hernández",
+   "1999-04-20",
+   "Colombia"
+  ],
+  [
+   "FW",
+   "Morante",
+   "2007-06-28",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Troy Parrott",
+   "2002-02-04",
+   "Ireland"
+  ],
+  [
+   "FW",
+   "Rodrigo Marina",
+   "2006-07-28",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Rodrigo Riquelme",
+   "2000-04-02",
+   "Spain"
+  ]
+ ],
+ "sevilla-fc": [
+  [
+   "GK",
+   "Fran",
+   "2005-06-24",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Loren Luchino",
+   "2006-03-20",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Rafa Romero",
+   "2003-08-07",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Odisseas Vlachodimos",
+   "1994-04-26",
+   "Greece"
+  ],
+  [
+   "DF",
+   "Castrín",
+   "2003-05-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Fábio Cardoso",
+   "1994-04-19",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Iglesias",
+   "1998-07-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iker Ortín",
+   "2004-01-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "José Ángel",
+   "2002-01-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Julio Díaz",
+   "2005-01-10",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Kike Salas",
+   "2002-04-23",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Tamiou Kpebane",
+   "2006-05-03",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Marcão",
+   "1996-06-05",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Arouna Sangante",
+   "2002-04-12",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Gabriel Suazo",
+   "1997-08-09",
+   "Chile"
+  ],
+  [
+   "MF",
+   "Lucien Agoumé",
+   "2002-02-09",
+   "Cameroon"
+  ],
+  [
+   "MF",
+   "Eduardo Altozano",
+   "2006-10-17",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Youssouf Fofana",
+   "1999-01-10",
+   "France"
+  ],
+  [
+   "MF",
+   "Jesuly",
+   "2006-07-06",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jesús Morales",
+   "2007-06-24",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jon Guridi",
+   "1995-02-28",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Giorgi Kochorashvili",
+   "1999-06-29",
+   "Georgia"
+  ],
+  [
+   "MF",
+   "Manuel Bueno",
+   "2004-07-27",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Patrik Mercado",
+   "2003-07-31",
+   "Ecuador"
+  ],
+  [
+   "MF",
+   "Nicolás Guillén",
+   "2008-01-30",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Adrián Pérez",
+   "2007-09-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Alfon González",
+   "1999-05-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Chidera Ejuke",
+   "1998-01-02",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Félix Correia",
+   "2001-01-22",
+   "Portugal"
+  ],
+  [
+   "FW",
+   "Isaac Romero",
+   "2000-05-18",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Manuel Castillo",
+   "2008-06-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Marc Scuri",
+   "2005-08-21",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Miguel Ángel Sierra",
+   "2004-07-14",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Peque",
+   "2002-10-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ibrahima Sow",
+   "2007-01-26",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Lucas Stassin",
+   "2004-11-29",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Robbie Ure",
+   "2004-02-26",
+   "Scotland"
+  ],
+  [
+   "FW",
+   "Rubén Vargas",
+   "1998-08-05",
+   "Switzerland"
+  ]
+ ],
+ "villarreal-cf": [
+  [
+   "GK",
+   "Alex Quevedo",
+   "2004-04-28",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Péter Gulácsi",
+   "1990-05-06",
+   "Hungary"
+  ],
+  [
+   "GK",
+   "Júnior Reis",
+   "2001-01-14",
+   "Brazil"
+  ],
+  [
+   "GK",
+   "Rubén Gómez",
+   "2002-01-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Carlos Romero",
+   "2001-10-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "César Bonafé",
+   "2006-07-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Logan Costa",
+   "2001-04-01",
+   "France"
+  ],
+  [
+   "DF",
+   "Juan Foyth",
+   "1998-01-12",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Alex Freeman",
+   "2004-08-09",
+   "USA"
+  ],
+  [
+   "DF",
+   "Santiago Mouriño",
+   "2002-02-13",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Pau Navarro",
+   "2005-04-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Renato Veiga",
+   "2003-07-29",
+   "Portugal"
+  ],
+  [
+   "DF",
+   "Sergi Cardona",
+   "1999-07-08",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Alberto Moleiro",
+   "2003-09-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Carlos Macià",
+   "2008-09-01",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Alassane Diatta",
+   "2005-05-14",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Pape Gueye",
+   "1999-01-24",
+   "France"
+  ],
+  [
+   "MF",
+   "Mauro Roca",
+   "2008-02-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Nathan Saliba",
+   "2004-02-07",
+   "Canada"
+  ],
+  [
+   "MF",
+   "Santi Comesaña",
+   "1996-10-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Sergio Barrera",
+   "2007-01-17",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Cheikh Tidiane Thiam",
+   "2005-11-07",
+   "Senegal"
+  ],
+  [
+   "FW",
+   "Ayoze Pérez",
+   "1993-07-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Tajon Buchanan",
+   "1999-02-08",
+   "Canada"
+  ],
+  [
+   "FW",
+   "Gerard Moreno",
+   "1992-04-07",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ilias Akhomach",
+   "2004-04-16",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Joselillo",
+   "2007-02-25",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Georges Mikautadze",
+   "2000-10-31",
+   "France"
+  ],
+  [
+   "FW",
+   "Nizar",
+   "2004-11-30",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Tani Oluwaseyi",
+   "2000-05-15",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Nicolas Pépé",
+   "1995-05-29",
+   "France"
+  ]
+ ],
+ "celta-de-vigo": [
+  [
+   "GK",
+   "Altay Bayındır",
+   "1998-04-14",
+   "Turkey"
+  ],
+  [
+   "GK",
+   "Iván Villar",
+   "1997-07-09",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Marcos González",
+   "2006-01-10",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Ionuț Radu",
+   "1997-05-28",
+   "Romania"
+  ],
+  [
+   "DF",
+   "Álvaro Núñez",
+   "2000-07-07",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Sebastián Cáceres",
+   "1999-08-18",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Abdoulaye Faye",
+   "2004-09-22",
+   "Senegal"
+  ],
+  [
+   "DF",
+   "Javi Galán",
+   "1994-11-19",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Javi Rodríguez",
+   "2003-06-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Javi Rueda",
+   "2002-05-08",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Kike Ribes",
+   "2004-01-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marcos Alonso",
+   "1990-12-28",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Sergio Carreira",
+   "2000-10-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Carl Starfelt",
+   "1995-06-01",
+   "Sweden"
+  ],
+  [
+   "DF",
+   "Yoel Lago",
+   "2004-03-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Aleix Febas",
+   "1996-02-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Andrés Antañón",
+   "2007-01-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Hugo Álvarez",
+   "2003-07-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Hugo Burcio",
+   "2006-10-31",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ilaix Moriba",
+   "2003-01-19",
+   "Guinea"
+  ],
+  [
+   "MF",
+   "Miguel Román",
+   "2002-12-26",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Óscar Marcos",
+   "2006-02-19",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Williot Swedberg",
+   "2004-02-01",
+   "Sweden"
+  ],
+  [
+   "FW",
+   "Ángel Arcos",
+   "2006-04-18",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Borja Iglesias",
+   "1993-01-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Couhaib Driouech",
+   "2002-04-17",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Jones El-Abdellaoui",
+   "2006-01-12",
+   "Norway"
+  ],
+  [
+   "FW",
+   "Ferrán Jutglà",
+   "1999-02-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Germain Miller",
+   "2006-05-24",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Hugo González",
+   "2003-02-07",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Iago Aspas",
+   "1987-08-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Pablo Durán",
+   "2001-05-25",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Vladimir Silva",
+   "2009-03-19",
+   "Portugal"
+  ]
+ ],
+ "valencia-cf": [
+  [
+   "GK",
+   "Cristian Rivero",
+   "1998-03-21",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Stole Dimitrievski",
+   "1993-12-25",
+   "North Macedonia"
+  ],
+  [
+   "GK",
+   "Kayne van Oevelen",
+   "2003-08-07",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Aaron Mayol",
+   "2008-03-04",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Arnau Martínez",
+   "2003-04-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "César Tárrega",
+   "2002-02-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Copete",
+   "1999-10-10",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Justin de Haas",
+   "2000-02-01",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "Mouctar Diakhaby",
+   "1996-12-19",
+   "France"
+  ],
+  [
+   "DF",
+   "Dimitri Foulquier",
+   "1993-03-23",
+   "France"
+  ],
+  [
+   "DF",
+   "Gayà",
+   "1995-05-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iker Córdoba",
+   "2005-11-11",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jesús Vázquez",
+   "2003-01-02",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Joel Fontanet",
+   "2006-02-27",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marcos Navarro",
+   "2004-05-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Pablo Maffeo",
+   "1997-07-12",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Panach",
+   "2006-01-18",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Rubén Muñoz",
+   "2007-03-21",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Aliou Dieng",
+   "1997-10-16",
+   "Mali"
+  ],
+  [
+   "MF",
+   "Harvey Elliott",
+   "2003-04-04",
+   "England"
+  ],
+  [
+   "MF",
+   "Jaume Durá",
+   "2008-05-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Javier Guerra",
+   "2003-05-13",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Luis Rioja",
+   "1993-10-16",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pepelu",
+   "1998-08-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Guido Rodríguez",
+   "1994-04-12",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Ryūnosuke Satō",
+   "2006-10-16",
+   "Japan"
+  ],
+  [
+   "MF",
+   "Filip Ugrinić",
+   "1999-01-05",
+   "Switzerland"
+  ],
+  [
+   "FW",
+   "Aimar Blázquez",
+   "2006-03-19",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Dani Raba",
+   "1995-10-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Arnaut Danjuma",
+   "1997-01-31",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "David Otorbi",
+   "2007-10-16",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Diego López",
+   "2002-05-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Hugo Duro",
+   "1999-11-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Rodrigo Gamón",
+   "2008-07-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Umar Sadiq",
+   "1997-02-02",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Sergi Canós",
+   "1997-02-02",
+   "Spain"
+  ]
+ ],
+ "getafe-cf": [
+  [
+   "GK",
+   "David Soria",
+   "1993-04-04",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Diego Ferrer",
+   "2007-04-17",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Jiří Letáček",
+   "1999-01-09",
+   "Czech Republic"
+  ],
+  [
+   "DF",
+   "Abdelkabir Abqar",
+   "1999-03-10",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Andrés García",
+   "2003-02-07",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Bafode Gassama",
+   "2008-01-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Sebastián Boselli",
+   "2003-02-04",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Dani Carvajal",
+   "1992-01-11",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Davinchi",
+   "2007-10-16",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Dakonam Djené",
+   "1991-12-31",
+   "Togo"
+  ],
+  [
+   "DF",
+   "Jorge Montes",
+   "2004-03-06",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Kiko Femenía",
+   "1991-02-02",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Johan Mojica",
+   "1992-08-21",
+   "Colombia"
+  ],
+  [
+   "DF",
+   "Zaid Romero",
+   "1999-12-15",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Saba Sazonov",
+   "2002-02-01",
+   "Georgia"
+  ],
+  [
+   "DF",
+   "Jean-Yves Valou",
+   "2005-12-22",
+   "Ivory Coast"
+  ],
+  [
+   "MF",
+   "Adrián Riquelme",
+   "2006-02-27",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Alberto Risco",
+   "2005-08-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Francho",
+   "2001-10-17",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Nemanja Gudelj",
+   "1991-11-16",
+   "Serbia"
+  ],
+  [
+   "MF",
+   "Jesús Martínez",
+   "2004-02-08",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Vladyslav Kysil",
+   "2005-06-14",
+   "Ukraine"
+  ],
+  [
+   "MF",
+   "Orel Mangala",
+   "1998-03-18",
+   "Belgium"
+  ],
+  [
+   "MF",
+   "Marcos Pachón",
+   "2008-04-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Mario Martín",
+   "2004-03-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Óscar López",
+   "2006-08-13",
+   "Bolivia"
+  ],
+  [
+   "MF",
+   "Ramón Terrats",
+   "2000-10-18",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Moha Achraf",
+   "2006-07-28",
+   "Morocco"
+  ],
+  [
+   "FW",
+   "Borja Mayoral",
+   "1997-04-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ebrahima Drammeh",
+   "2007-01-06",
+   "Gambia"
+  ],
+  [
+   "FW",
+   "Ibra Danfakha",
+   "2008-12-11",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Iván Azón",
+   "2002-12-24",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Joselu Pérez",
+   "2004-03-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Juanmi",
+   "1993-05-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Martín Satriano",
+   "2001-02-20",
+   "Uruguay"
+  ],
+  [
+   "FW",
+   "Sebas",
+   "2008-06-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Christantus Uche",
+   "2003-05-19",
+   "Nigeria"
+  ],
+  [
+   "FW",
+   "Enes Ünal",
+   "1997-05-10",
+   "Turkey"
+  ]
+ ],
+ "_excluidos": [
+  {
+   "clube": "getafe-cf",
+   "nome": "Mady",
+   "motivo": "dob incompleta na fonte (apenas ano2007; página da pessoa sem data completa) — informação não disponível"
+  },
+  {
+   "clube": "deportivo-alaves",
+   "nome": "Ibón Martínez",
+   "motivo": "dob vazia na fonte e ausente na página da pessoa — informação não disponível"
+  },
+  {
+   "clube": "rcd-espanyol-de-barcelona",
+   "nome": "Jan Peries",
+   "motivo": "dob incompleta na fonte (apenas ano2007) e ausente na página da pessoa — informação não disponível"
+  },
+  {
+   "clube": "elche-cf",
+   "nome": "Mínguez",
+   "motivo": "dob vazia na fonte e ausente na página da pessoa — informação não disponível"
+  }
+ ],
+ "ca-osasuna": [
+  [
+   "GK",
+   "Aitor Fernández",
+   "1991-05-03",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Mikel Bermejo",
+   "2009-02-16",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Rafa Fernández",
+   "2004-05-02",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Sergio Herrera",
+   "1993-06-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Abel Bretones",
+   "2000-08-21",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Flavien Boyomo",
+   "2001-10-07",
+   "France"
+  ],
+  [
+   "DF",
+   "Catena",
+   "1994-10-28",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Diego Rico",
+   "1993-02-23",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Herrando",
+   "2001-02-28",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iñigo Arguibide",
+   "2005-04-19",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Sergio Nuin",
+   "2010-03-31",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Valentin Rosier",
+   "1996-08-19",
+   "France"
+  ],
+  [
+   "DF",
+   "Unai Santos",
+   "2005-11-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Rockson Yeboah",
+   "2004-08-02",
+   "Ghana"
+  ],
+  [
+   "MF",
+   "Aimar Oroz",
+   "2001-11-27",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Asier Osambela",
+   "2004-10-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Iker Muñoz",
+   "2002-09-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jonathan Dubasin",
+   "2000-02-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Lucas Torró",
+   "1994-07-19",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Mauro Echegoyen",
+   "2005-03-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Moncayola",
+   "1998-05-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Asier Bonel",
+   "2008-01-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ante Budimir",
+   "1991-07-22",
+   "Bosnia-Herzegovina"
+  ],
+  [
+   "FW",
+   "Romain Del Castillo",
+   "1996-03-29",
+   "France"
+  ],
+  [
+   "FW",
+   "Kike Barja",
+   "1997-04-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Moi Gómez",
+   "1994-06-23",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Raúl",
+   "2000-11-03",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Raúl Moro",
+   "2002-12-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Rubén García",
+   "1993-07-14",
+   "Spain"
+  ]
+ ],
+ "rayo-vallecano": [
+  [
+   "GK",
+   "Adrián Molina",
+   "2005-07-22",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Emil Audero",
+   "1997-01-18",
+   "Indonesia"
+  ],
+  [
+   "GK",
+   "Augusto Batalla",
+   "1996-04-30",
+   "Argentina"
+  ],
+  [
+   "GK",
+   "Dani Cárdenas",
+   "1997-03-28",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Adrià Pedrosa",
+   "1998-05-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marco de las Sías",
+   "2005-12-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Iván Balliu",
+   "1992-01-01",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Marash Kumbulla",
+   "2000-02-08",
+   "Italy"
+  ],
+  [
+   "DF",
+   "Florian Lejeune",
+   "1991-05-20",
+   "France"
+  ],
+  [
+   "DF",
+   "Luiz Felipe",
+   "1997-03-22",
+   "Brazil"
+  ],
+  [
+   "DF",
+   "Mujaid Sadick",
+   "2000-03-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Pelayo Fernández",
+   "2003-04-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Andrei Ratiu",
+   "1998-06-20",
+   "Romania"
+  ],
+  [
+   "DF",
+   "Sergio Lozano",
+   "2006-03-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jozhua Vertrouwd",
+   "2004-08-21",
+   "Netherlands"
+  ],
+  [
+   "MF",
+   "Álvaro García",
+   "1992-10-27",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Rayane Belaid",
+   "2005-02-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pathé Ciss",
+   "1994-03-16",
+   "Senegal"
+  ],
+  [
+   "MF",
+   "Gnangoro Bouare",
+   "2004-06-13",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Marco Román",
+   "2006-05-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Randy Nteka",
+   "1997-12-06",
+   "France"
+  ],
+  [
+   "MF",
+   "Óscar Valentín",
+   "1994-08-20",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pedro Díaz",
+   "1998-06-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Samu Becerra",
+   "2006-06-01",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Unai López",
+   "1995-10-30",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Alexandre Alemão",
+   "1998-04-01",
+   "Brazil"
+  ],
+  [
+   "FW",
+   "Fran Pérez",
+   "2002-09-09",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Isi Palazón",
+   "1994-12-27",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Iván Alonso",
+   "2006-03-15",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Jorge De Frutos",
+   "1997-02-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Raúl de Tomás",
+   "1994-10-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Sergio Camello",
+   "2001-02-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Georgiy Tsitaishvili",
+   "2000-11-18",
+   "Georgia"
+  ]
+ ],
+ "deportivo-alaves": [
+  [
+   "GK",
+   "Adrián Rodríguez",
+   "2000-12-12",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Rubén Montero",
+   "2005-08-28",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Sivera",
+   "1996-08-11",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Grégoire Swiderski",
+   "2005-10-05",
+   "Canada"
+  ],
+  [
+   "DF",
+   "Ángel Pérez",
+   "2002-08-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Carlos Ballestero",
+   "2004-04-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Facundo Garcés",
+   "1999-09-05",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Hugo Novoa",
+   "2003-01-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Jonny",
+   "1994-03-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ville Koski",
+   "2002-01-27",
+   "Finland"
+  ],
+  [
+   "DF",
+   "Paco Sanz",
+   "2004-11-15",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Facundo Tenaglia",
+   "1996-02-21",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Nicolás Valentini",
+   "2001-04-06",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Xanet Oláiz",
+   "2005-07-18",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Yusi",
+   "2005-10-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Blanco",
+   "2000-07-23",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Carles Aleñá",
+   "1998-01-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Carlos Protesoni",
+   "1998-03-30",
+   "Uruguay"
+  ],
+  [
+   "MF",
+   "Denis Suárez",
+   "1994-01-06",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Guevara",
+   "1997-07-07",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Izei Hernández",
+   "2007-02-02",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Mikel Rodríguez",
+   "2002-04-03",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ivan Okorie",
+   "2010-02-11",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Pablo Ibáñez",
+   "1998-09-20",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ederoghogho Promise",
+   "2011-07-27",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Gonzalo Segura",
+   "2013-04-14",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Selu Diallo",
+   "2003-10-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Aitor Mañas",
+   "2003-01-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Lucas Boyé",
+   "1996-02-28",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Mariano Díaz",
+   "1993-08-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Lander Pinillos",
+   "2003-10-06",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Miguel Rodríguez",
+   "2003-04-29",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Abde Rebbach",
+   "1998-08-11",
+   "Algeria"
+  ],
+  [
+   "FW",
+   "Toni Martínez",
+   "1997-06-30",
+   "Spain"
+  ]
+ ],
+ "_agegate": [
+  {
+   "clube": "deportivo-alaves",
+   "nome": "Gonzalo Segura",
+   "dob": "2013-04-14",
+   "motivo": "13 anos — age-gate <15 do build (mantido na fonte, será descartado mecanicamente)"
+  }
+ ],
+ "rcd-espanyol-de-barcelona": [
+  [
+   "GK",
+   "Ángel Fortuño",
+   "2001-10-05",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Marko Dmitrović",
+   "1992-01-24",
+   "Serbia"
+  ],
+  [
+   "GK",
+   "Llorenç Serred",
+   "2005-09-04",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Pol Tristán",
+   "2002-03-18",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Andoni Gorosabel",
+   "1996-08-04",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Leandro Cabrera",
+   "1991-06-17",
+   "Uruguay"
+  ],
+  [
+   "DF",
+   "Vanja Drkušič",
+   "1999-10-30",
+   "Slovenia"
+  ],
+  [
+   "DF",
+   "El Hilali",
+   "2003-09-12",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Quilindschy Hartman",
+   "2001-11-14",
+   "Netherlands"
+  ],
+  [
+   "DF",
+   "José López",
+   "2006-03-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Clemens Riedel",
+   "2003-07-19",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Adama Timera",
+   "2005-04-09",
+   "France"
+  ],
+  [
+   "DF",
+   "Unai Núñez",
+   "1997-01-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Edu Expósito",
+   "1996-08-01",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Javier Hernández",
+   "2004-01-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Moscardo",
+   "2005-09-28",
+   "Brazil"
+  ],
+  [
+   "MF",
+   "Pol Lozano",
+   "1999-10-06",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Rafel Bauzà",
+   "2005-01-30",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Roger Hinojo",
+   "2005-02-21",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Urko González",
+   "2001-03-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Álex Calatrava",
+   "2000-06-22",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Bryan Zaragoza",
+   "2001-09-09",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Tyrhys Dolan",
+   "2001-12-28",
+   "England"
+  ],
+  [
+   "FW",
+   "Javier Puado",
+   "1998-05-25",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Jofre Carreras",
+   "2001-06-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Kike García",
+   "1989-11-25",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Makar Kotovshchikov",
+   "2008-06-10",
+   "Russia"
+  ],
+  [
+   "FW",
+   "Marcos Fernández",
+   "2003-05-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Muñeco",
+   "2007-05-26",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Pere Milla",
+   "1992-09-23",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Roberto Fernández",
+   "2002-07-03",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Víctor Mullerat",
+   "2007-10-29",
+   "Spain"
+  ]
+ ],
+ "malaga-cf": [
+  [
+   "GK",
+   "Alfonso Herrero",
+   "1994-04-21",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Andrés Céspedes",
+   "2004-07-22",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Carlos López",
+   "2004-11-13",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Adam Aznou",
+   "2006-06-02",
+   "Morocco"
+  ],
+  [
+   "DF",
+   "Álex Pastor",
+   "1999-10-01",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ángel Recio",
+   "2003-01-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Diego Murillo",
+   "2001-03-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Einar Galilea",
+   "1994-05-22",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Fernando Calero",
+   "1995-09-14",
+   "Spain"
+  ],
+  [
+   "DF",
+   "José Salinas",
+   "2000-09-30",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Juan Berrocal",
+   "1999-02-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Óscar González",
+   "2004-02-22",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Puga",
+   "2000-11-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Rafita",
+   "2004-11-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Aarón Ochoa",
+   "2007-04-18",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Jens Cajuste",
+   "1999-08-10",
+   "Sweden"
+  ],
+  [
+   "MF",
+   "Dani Lorenzo",
+   "2003-04-05",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Dotor",
+   "2001-03-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Izan Merino",
+   "2006-04-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Otu",
+   "2005-06-27",
+   "Nigeria"
+  ],
+  [
+   "MF",
+   "Pablo Martínez",
+   "1998-02-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Rafa Rodríguez",
+   "2003-07-10",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Ramón",
+   "2001-04-19",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Haitam Abaida",
+   "2002-06-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Adrián Niño",
+   "2004-06-19",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Chupete",
+   "2004-08-24",
+   "Spain"
+  ],
+  [
+   "FW",
+   "David Larrubia",
+   "2002-04-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Jauregi",
+   "1996-07-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Joaquín Muñoz",
+   "1999-03-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Juan Cruz",
+   "2000-04-25",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Juani",
+   "2007-01-17",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Julen Lobete",
+   "2000-09-18",
+   "Spain"
+  ]
+ ],
+ "levante-ud": [
+  [
+   "GK",
+   "Álex Primo",
+   "2004-07-10",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Igor Galdin",
+   "2010-06-14",
+   "Ukraine"
+  ],
+  [
+   "GK",
+   "Pablo Cuñat",
+   "2002-04-28",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Mathew Ryan",
+   "1992-04-08",
+   "Australia"
+  ],
+  [
+   "DF",
+   "Alberto Calatrava",
+   "2005-02-03",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Alejandro Moya",
+   "2005-08-04",
+   "Spain"
+  ],
+  [
+   "DF",
+   "De la Fuente",
+   "1999-02-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Huseini",
+   "2006-09-13",
+   "Ghana"
+  ],
+  [
+   "DF",
+   "Jorge Cabello",
+   "2004-04-25",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Aïssa Mandi",
+   "1991-10-22",
+   "Algeria"
+  ],
+  [
+   "DF",
+   "Manu Sánchez",
+   "2000-08-24",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Nacho Pérez",
+   "2008-08-29",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Ifeanyi Ndukwe",
+   "2008-03-03",
+   "Austria"
+  ],
+  [
+   "DF",
+   "Axel Tape",
+   "2007-08-10",
+   "France"
+  ],
+  [
+   "DF",
+   "Jeremy Toljan",
+   "1994-08-08",
+   "Germany"
+  ],
+  [
+   "DF",
+   "Víctor García",
+   "1997-09-16",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Enzo Bardeli",
+   "2001-04-11",
+   "France"
+  ],
+  [
+   "MF",
+   "Hugo Sotelo",
+   "2003-12-19",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Manel Usedo",
+   "2007-05-18",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Marc Santos",
+   "2010-11-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Aldiyar Nurgali",
+   "2008-03-11",
+   "Kazakhstan"
+  ],
+  [
+   "MF",
+   "Olasagasti",
+   "2000-08-16",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Oriol Rey",
+   "1998-02-25",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Reque",
+   "2004-02-12",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Karl Etta Eyong",
+   "2003-10-14",
+   "Cameroon"
+  ],
+  [
+   "FW",
+   "Thiago Fernández",
+   "2004-04-03",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Iván Romero",
+   "2001-04-10",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Luis Pérez García",
+   "2008-05-26",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Yanis Musuayi",
+   "2007-06-26",
+   "Belgium"
+  ],
+  [
+   "FW",
+   "Paco Cortés",
+   "2007-08-11",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Petar Ratkov",
+   "2003-08-18",
+   "Serbia"
+  ],
+  [
+   "FW",
+   "Roger Brugué",
+   "1996-11-04",
+   "Spain"
+  ]
+ ],
+ "elche-cf": [
+  [
+   "GK",
+   "Alejandro Iturbe",
+   "2003-09-02",
+   "Spain"
+  ],
+  [
+   "GK",
+   "Matías Dituro",
+   "1987-05-08",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Bambo Diaby",
+   "1997-12-17",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Bigas",
+   "1990-05-15",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Buba Sangaré",
+   "2007-08-06",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Chust",
+   "2000-03-05",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Kevin Lomónaco",
+   "2002-01-08",
+   "Argentina"
+  ],
+  [
+   "DF",
+   "Matia Barzic",
+   "2004-05-31",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Albert Niculăesei",
+   "2008-03-26",
+   "Spain"
+  ],
+  [
+   "DF",
+   "Roy Revivo",
+   "2003-05-22",
+   "Israel"
+  ],
+  [
+   "DF",
+   "Rubén Sánchez",
+   "2001-02-04",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Antonio Martínez",
+   "2006-04-09",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Facundo Buonanotte",
+   "2004-12-23",
+   "Argentina"
+  ],
+  [
+   "MF",
+   "Lucas Cepeda",
+   "2002-10-31",
+   "Chile"
+  ],
+  [
+   "MF",
+   "Grady Diangana",
+   "1998-04-19",
+   "DR Congo"
+  ],
+  [
+   "MF",
+   "Gonzalo Villar",
+   "1998-03-23",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Javi Morcillo",
+   "2006-03-15",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Thomas Lemar",
+   "1995-11-12",
+   "Guadeloupe"
+  ],
+  [
+   "MF",
+   "Marc Aguado",
+   "2000-02-22",
+   "Spain"
+  ],
+  [
+   "MF",
+   "Martim Neto",
+   "2003-01-14",
+   "Portugal"
+  ],
+  [
+   "MF",
+   "Federico Redondo",
+   "2003-01-18",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Adam",
+   "2005-10-13",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Álex Sánchez",
+   "2006-03-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Ali Houary",
+   "2005-08-05",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Álvaro Padilla",
+   "2006-01-01",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Fer Niño",
+   "2000-10-24",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Germán Valera",
+   "2002-03-16",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Josan",
+   "1989-12-03",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Juan Piera",
+   "2004-10-20",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Abiel Osorio",
+   "2002-06-13",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Ezequiel Ponce",
+   "1997-03-29",
+   "Argentina"
+  ],
+  [
+   "FW",
+   "Tete Morente",
+   "1996-12-04",
+   "Spain"
+  ],
+  [
+   "FW",
+   "Yago Santiago",
+   "2003-04-15",
+   "Spain"
+  ]
+ ]
+}

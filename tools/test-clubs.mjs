@@ -170,7 +170,9 @@ const allPlayers = Object.values(state.players);
 const withEur = allPlayers.filter((p) => p.valueEur != null);
 // limiar recalibrado em2026-12-15: os216 da Primeira Liga passaram a vir do modelo
 // próprio wf26 (sem valueEur FIFA22 — nada inventado), reduzindo a base de referência.
-ok(withEur.length > 2600, `jogadores com referência FIFA 22 (${withEur.length})`);
+// recalibrado em2026-12-15 (2): a LaLiga migrou279 jogáveis p/ modelo wf26 e as remoções
+// de vínculos antigos tiraram ~250 fifa22 do mundo — base caiu de >2600 p/2495.
+ok(withEur.length > 2400, `jogadores com referência FIFA 22 (${withEur.length})`);
 ok(withEur.every((p) => Number.isInteger(p.valueEur) && p.valueEur > 0 && p.valueEur < 3_000_000_000), 'valueEur inteiro positivo em euros (sem mistura de moeda)');
 const modelos = allPlayers.filter((p) => String(p.src || '').startsWith('modelo'));
 ok(modelos.every((p) => p.valueEur == null), 'jogadores de modelo próprio NÃO têm valor FIFA 22 (nada inventado)');
@@ -376,6 +378,52 @@ ok(!!itaPlayers.find((p) => p.name === 'Manuel Locatelli' && p.club === 'cl_juve
 ok(!!itaPlayers.find((p) => p.dob === '1990-11-07' && p.club === 'cl_acf-fiorentina' && p.nat === 'ESP'), 'De Gea@Fiorentina: nascimento/país da fonte');
 ok(!!itaPlayers.find((p) => p.name === 'John Yeboah' && p.club === 'cl_venezia-fc' && p.nat === 'ECU'), 'Yeboah add@Venezia: nat ECU da fonte');
 ok(!playable.some((c) => /como|frosinone/i.test(c.name)), 'Como1907 e Frosinone (fora do jogo) não criados');
+
+console.log('\n== 17. Auditoria LaLiga: elencos = fonte worldfootball 2026/27 ==');
+const wfesp = JSON.parse(readFileSync(new URL('./data/wf_laliga.json', import.meta.url), 'utf8'));
+const espf = JSON.parse(readFileSync(new URL('./data/esp_fixes.json', import.meta.url), 'utf8'));
+const espClubs = playable.filter((c) => c.league === 'esp');
+ok(espClubs.length === 18, `18 clubes jogáveis na LaLiga (${espClubs.length})`);
+const espPlayers = WORLD_DATA.players.filter((p) => espClubs.some((c) => c.id === p.club));
+ok(espPlayers.length === 324 && espClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
+  `elencos LaLiga = 18 por clube,324 no total (${espPlayers.length})`);
+ok(espPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da LaLiga com clube verificado pela fonte wf26');
+ok(espPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na LaLiga');
+// membership tolerante (mesma regra da §16): nomes longos × curtos e dob divergente no mesmo clube
+const ESP_KEY_BY_ID = {
+  'cl_fc-barcelona': 'fc-barcelona', 'cl_real-madrid-cf': 'real-madrid', 'cl_club-atletico-de-madrid': 'atletico-madrid',
+  'cl_athletic-club': 'athletic-club', 'cl_real-sociedad-de-futbol': 'real-sociedad', 'cl_real-betis-balompie': 'real-betis',
+  'cl_sevilla-fc': 'sevilla-fc', 'cl_villarreal-cf': 'villarreal-cf', 'cl_rc-celta-de-vigo': 'celta-de-vigo',
+  'cl_valencia-cf': 'valencia-cf', 'cl_getafe-cf': 'getafe-cf', 'cl_ca-osasuna': 'ca-osasuna',
+  'cl_rayo-vallecano-de-madrid': 'rayo-vallecano', 'cl_deportivo-alaves': 'deportivo-alaves',
+  'cl_rcd-espanyol-de-barcelona': 'rcd-espanyol-de-barcelona', 'cl_malaga-cf': 'malaga-cf',
+  'cl_levante-ud': 'levante-ud', 'cl_elche-cf': 'elche-cf',
+};
+const espSrc = {};
+for (const [k, rows] of Object.entries(wfesp)) {
+  if (k.startsWith('_')) continue;
+  espSrc[k] = rows;
+}
+const espOutside = espPlayers.filter((p) => {
+  const rows = espSrc[ESP_KEY_BY_ID[p.club]] || [];
+  return !rows.some((r) => itaNmMatch(normNm(p.name), normNm(r[1])) && (p.dob === r[2] || normNm(p.name) === normNm(r[1])));
+});
+ok(espOutside.length === 0, `todo jogador da LaLiga confere com a fonte do próprio clube (${espOutside.length} fora: ${espOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
+// integridade dos fixes da LaLiga
+const espPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
+ok((espf.removals || []).length === 244 && espf.removals.every((id) => !espPlayerById.has(id)), '244 remoções LaLiga (vínculo antigo) ausentes do mundo');
+ok((espf.moves || []).length === 48 && espf.moves.every((m) => espPlayerById.get(m.id)?.club === m.club), '48 moves LaLiga no clube correto da fonte');
+ok((espf.keep || []).length === 54 && espf.keep.every((k) => espPlayerById.get(k.id)?.clubSrc === 'wf26'), '54 keeps re-verificados com clubSrc wf26');
+ok((espf.adds || []).length === 504, `504 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(espf.adds || []).length})`);
+// spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
+ok(!!espPlayers.find((p) => p.id === 'p213565' && p.club === 'cl_elche-cf' && p.nat === 'GLP'), 'Thomas Lemar movido→Elche: nat GLP (Guadeloupe) da fonte');
+ok(!!espPlayers.find((p) => p.id === 'p197948' && p.club === 'cl_rayo-vallecano-de-madrid' && p.oa === 77), 'Lejeune movido→Rayo com OVR77 preservado');
+ok(!!espPlayers.find((p) => p.id === 'p230869' && p.club === 'cl_athletic-club' && p.oa === 85), 'Unai Simón keep@Athletic com OVR85 preservado');
+ok(!!espPlayers.find((p) => p.name === 'Raphinha' && p.club === 'cl_fc-barcelona' && p.clubSrc === 'wf26'), 'Raphinha add@Barcelona pela fonte wf26');
+ok(!!espPlayers.find((p) => p.name === 'Borja Mayoral' && p.club === 'cl_getafe-cf' && p.dob === '1997-04-05'), 'Borja Mayoral add@Getafe: nascimento da fonte');
+ok(!playable.some((c) => c.league === 'esp' && /deportivo la coruña|racing club de santander/i.test(c.name)), 'Deportivo La Coruña e Racing Santander (fora do jogo) não criados');
+ok(!WORLD_DATA.players.some((p) => ['Mady', 'Jan Peries', 'Ibón Martínez', 'Mínguez'].includes(p.name)), 'jogadores sem dob completa na fonte ausentes (informação não disponível)');
+ok(!WORLD_DATA.players.some((p) => p.name === 'Gonzalo Segura'), 'Gonzalo Segura (2013) fora: age-gate <15');
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

@@ -1,0 +1,4852 @@
+{
+ "_meta": {
+  "league": "esp",
+  "src": "worldfootball.net (tools/data/wf_laliga.json)",
+  "consulta": "2026-12-15",
+  "fonte_dados": "tools/data/wf_laliga.json",
+  "gerado_por": "tools/audit/gen_league_fixes.mjs",
+  "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
+  "counts": {
+   "removals": 244,
+   "moves": 48,
+   "keep": 54,
+   "adds": 504
+  }
+ },
+ "removals": [
+  "p225395",
+  "p183512",
+  "p216189",
+  "p216194",
+  "p247328",
+  "p189575",
+  "p258602",
+  "p256516",
+  "p171579",
+  "p225201",
+  "p190149",
+  "p146947",
+  "p190223",
+  "p224003",
+  "p228456",
+  "p225341",
+  "p189472",
+  "p189576",
+  "p190143",
+  "p238305",
+  "p190432",
+  "p236221",
+  "p255268",
+  "p206651",
+  "p228520",
+  "p192678",
+  "p231640",
+  "p216460",
+  "p204639",
+  "p207863",
+  "p251573",
+  "p186345",
+  "p263943",
+  "p193747",
+  "p245371",
+  "p257279",
+  "p176580",
+  "p194765",
+  "p208418",
+  "p242444",
+  "p209960",
+  "p194222",
+  "p215565",
+  "p226637",
+  "p241827",
+  "p245021",
+  "p198368",
+  "p211706",
+  "p223978",
+  "p219728",
+  "p173608",
+  "p199602",
+  "p198023",
+  "p224967",
+  "p219709",
+  "p204234",
+  "p177644",
+  "p212225",
+  "p206222",
+  "p243945",
+  "p218981",
+  "p215057",
+  "p225204",
+  "p191180",
+  "p189172",
+  "p183899",
+  "p199354",
+  "p215061",
+  "p208620",
+  "p229667",
+  "p192448",
+  "p152729",
+  "p189332",
+  "p231866",
+  "p251854",
+  "p244260",
+  "p233419",
+  "p188545",
+  "p153079",
+  "p189511",
+  "p231677",
+  "p220440",
+  "p219836",
+  "p217940",
+  "p236331",
+  "p209547",
+  "p215322",
+  "p203843",
+  "p232665",
+  "p246592",
+  "p260195",
+  "p199715",
+  "p192667",
+  "p223578",
+  "p239592",
+  "p239433",
+  "p234569",
+  "p226592",
+  "p215399",
+  "p214639",
+  "p213063",
+  "p204876",
+  "p229359",
+  "p230786",
+  "p199823",
+  "p227508",
+  "p237239",
+  "p216475",
+  "p207732",
+  "p146758",
+  "p220831",
+  "p225028",
+  "p221016",
+  "p241119",
+  "p208507",
+  "p195313",
+  "p189701",
+  "p255158",
+  "p231247",
+  "p245597",
+  "p193909",
+  "p236695",
+  "p210214",
+  "p205869",
+  "p248710",
+  "p199387",
+  "p212261",
+  "p207876",
+  "p245550",
+  "p252930",
+  "p211101",
+  "p201377",
+  "p192041",
+  "p230021",
+  "p231591",
+  "p194229",
+  "p220673",
+  "p235997",
+  "p199561",
+  "p235944",
+  "p212623",
+  "p205201",
+  "p223061",
+  "p212214",
+  "p228716",
+  "p183141",
+  "p201505",
+  "p199577",
+  "p202493",
+  "p237184",
+  "p202648",
+  "p236679",
+  "p219953",
+  "p242348",
+  "p221445",
+  "p252837",
+  "p231745",
+  "p214462",
+  "p241070",
+  "p211270",
+  "p209289",
+  "p173030",
+  "p246278",
+  "p218746",
+  "p232498",
+  "p167397",
+  "p225562",
+  "p235781",
+  "p166074",
+  "p195668",
+  "p193469",
+  "p193601",
+  "p217036",
+  "p225659",
+  "p190286",
+  "p216594",
+  "p200315",
+  "p237995",
+  "p198951",
+  "p171897",
+  "p195093",
+  "p224158",
+  "p215699",
+  "p200724",
+  "p200145",
+  "p182521",
+  "p232432",
+  "p204963",
+  "p183277",
+  "p220834",
+  "x49e48aa9",
+  "p226221",
+  "p177604",
+  "p190584",
+  "p225193",
+  "p168542",
+  "p205070",
+  "p221014",
+  "p208330",
+  "p220132",
+  "p185427",
+  "p231361",
+  "p205193",
+  "p212678",
+  "p184134",
+  "p168651",
+  "p224309",
+  "p239335",
+  "p205632",
+  "p202651",
+  "p235410",
+  "p231628",
+  "p193283",
+  "p220253",
+  "p170368",
+  "p199987",
+  "p220604",
+  "p201305",
+  "p240359",
+  "p246352",
+  "p211688",
+  "p172522",
+  "p263825",
+  "p244253",
+  "p255140",
+  "p206225",
+  "p221743",
+  "p239207",
+  "p241686",
+  "p252084",
+  "p201939",
+  "p178750",
+  "p241464",
+  "p157481",
+  "p205566",
+  "p211241",
+  "p189560",
+  "p209989",
+  "p189271",
+  "p206590",
+  "p200454",
+  "p206545",
+  "p192789",
+  "p178213"
+ ],
+ "moves": [
+  {
+   "id": "p240900",
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "dob": "1997-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p213565",
+   "club": "cl_elche-cf",
+   "dob": "1995-11-12",
+   "nation": "Guadeloupe",
+   "nat": "GLP"
+  },
+  {
+   "id": "p197948",
+   "club": "cl_rayo-vallecano-de-madrid",
+   "dob": "1991-05-20",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p224415",
+   "club": "cl_valencia-cf",
+   "dob": "1993-10-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p214026",
+   "club": "cl_getafe-cf",
+   "dob": "1992-08-21",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "id": "p222041",
+   "club": "cl_deportivo-alaves",
+   "dob": "1996-02-28",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p225926",
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "dob": "1992-09-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p233113",
+   "club": "cl_deportivo-alaves",
+   "dob": "1998-01-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p193314",
+   "club": "cl_ca-osasuna",
+   "dob": "1991-05-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p243559",
+   "club": "cl_rayo-vallecano-de-madrid",
+   "dob": "1997-02-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p207935",
+   "club": "cl_elche-cf",
+   "dob": "1987-05-08",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p205192",
+   "club": "cl_deportivo-alaves",
+   "dob": "1994-01-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p246113",
+   "club": "cl_rayo-vallecano-de-madrid",
+   "dob": "1998-05-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p234060",
+   "club": "cl_real-sociedad-de-futbol",
+   "dob": "1998-01-07",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "id": "p210315",
+   "club": "cl_rayo-vallecano-de-madrid",
+   "dob": "1994-10-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p240289",
+   "club": "cl_malaga-cf",
+   "dob": "1995-09-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p211348",
+   "club": "cl_valencia-cf",
+   "dob": "1993-12-25",
+   "nation": "North Macedonia",
+   "nat": "MKD"
+  },
+  {
+   "id": "p243976",
+   "club": "cl_ca-osasuna",
+   "dob": "1994-10-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p224179",
+   "club": "cl_rc-celta-de-vigo",
+   "dob": "1993-01-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p233486",
+   "club": "cl_club-atletico-de-madrid",
+   "dob": "1996-11-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p241049",
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "dob": "1996-08-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p240458",
+   "club": "cl_deportivo-alaves",
+   "dob": "1997-07-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p227290",
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "dob": "1992-01-24",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "id": "p193198",
+   "club": "cl_getafe-cf",
+   "dob": "1991-11-16",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "id": "p234153",
+   "club": "cl_real-sociedad-de-futbol",
+   "dob": "1997-01-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p236276",
+   "club": "cl_valencia-cf",
+   "dob": "1997-01-31",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "id": "p241671",
+   "club": "cl_fc-barcelona",
+   "dob": "1995-01-09",
+   "nation": "Croatia",
+   "nat": "CRO"
+  },
+  {
+   "id": "p213661",
+   "club": "cl_fc-barcelona",
+   "dob": "1996-04-10",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "id": "p230666",
+   "club": "cl_fc-barcelona",
+   "dob": "1997-04-03",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p237678",
+   "club": "cl_real-madrid-cf",
+   "dob": "1999-05-25",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p239231",
+   "club": "cl_real-madrid-cf",
+   "dob": "1998-07-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p218667",
+   "club": "cl_real-madrid-cf",
+   "dob": "1994-08-10",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "id": "p232488",
+   "club": "cl_club-atletico-de-madrid",
+   "dob": "1998-04-27",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "id": "p230142",
+   "club": "cl_real-sociedad-de-futbol",
+   "dob": "1997-04-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p241184",
+   "club": "cl_real-betis-balompie",
+   "dob": "1996-08-22",
+   "nation": "Dominican Republic",
+   "nat": "DOM"
+  },
+  {
+   "id": "p212602",
+   "club": "cl_real-betis-balompie",
+   "dob": "1993-08-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "id": "p255475",
+   "club": "cl_real-betis-balompie",
+   "dob": "2000-02-24",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "id": "p262237",
+   "club": "cl_sevilla-fc",
+   "dob": "2002-04-12",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "id": "p246683",
+   "club": "cl_sevilla-fc",
+   "dob": "2002-02-09",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "id": "p245630",
+   "club": "cl_sevilla-fc",
+   "dob": "1999-01-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p238581",
+   "club": "cl_sevilla-fc",
+   "dob": "1998-08-05",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "id": "p185122",
+   "club": "cl_villarreal-cf",
+   "dob": "1990-05-06",
+   "nation": "Hungary",
+   "nat": "HUN"
+  },
+  {
+   "id": "p260398",
+   "club": "cl_villarreal-cf",
+   "dob": "2004-02-07",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "id": "p243647",
+   "club": "cl_rc-celta-de-vigo",
+   "dob": "1998-04-14",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "id": "p234078",
+   "club": "cl_getafe-cf",
+   "dob": "1998-03-18",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "id": "p223197",
+   "club": "cl_getafe-cf",
+   "dob": "1997-05-10",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "id": "p231612",
+   "club": "cl_ca-osasuna",
+   "dob": "1996-03-29",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "id": "p201143",
+   "club": "cl_levante-ud",
+   "dob": "1991-10-22",
+   "nation": "Algeria",
+   "nat": "ALG"
+  }
+ ],
+ "keep": [
+  {
+   "id": "p230869",
+   "club": "cl_athletic-club"
+  },
+  {
+   "id": "p212218",
+   "club": "cl_athletic-club"
+  },
+  {
+   "id": "p227950",
+   "club": "cl_athletic-club"
+  },
+  {
+   "id": "p216201",
+   "club": "cl_athletic-club"
+  },
+  {
+   "id": "p258937",
+   "club": "cl_ca-osasuna"
+  },
+  {
+   "id": "p211022",
+   "club": "cl_ca-osasuna"
+  },
+  {
+   "id": "p188335",
+   "club": "cl_ca-osasuna"
+  },
+  {
+   "id": "p247495",
+   "club": "cl_ca-osasuna"
+  },
+  {
+   "id": "p200389",
+   "club": "cl_club-atletico-de-madrid"
+  },
+  {
+   "id": "p214979",
+   "club": "cl_club-atletico-de-madrid"
+  },
+  {
+   "id": "p226161",
+   "club": "cl_club-atletico-de-madrid"
+  },
+  {
+   "id": "p246191",
+   "club": "cl_club-atletico-de-madrid"
+  },
+  {
+   "id": "p222464",
+   "club": "cl_deportivo-alaves"
+  },
+  {
+   "id": "p259532",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p241486",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p278046",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p210514",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p228702",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p277643",
+   "club": "cl_fc-barcelona"
+  },
+  {
+   "id": "p223952",
+   "club": "cl_getafe-cf"
+  },
+  {
+   "id": "p199005",
+   "club": "cl_levante-ud"
+  },
+  {
+   "id": "p258494",
+   "club": "cl_malaga-cf"
+  },
+  {
+   "id": "p192629",
+   "club": "cl_rc-celta-de-vigo"
+  },
+  {
+   "id": "p192816",
+   "club": "cl_rcd-espanyol-de-barcelona"
+  },
+  {
+   "id": "p244622",
+   "club": "cl_rcd-espanyol-de-barcelona"
+  },
+  {
+   "id": "p203581",
+   "club": "cl_rayo-vallecano-de-madrid"
+  },
+  {
+   "id": "p222390",
+   "club": "cl_rayo-vallecano-de-madrid"
+  },
+  {
+   "id": "p216447",
+   "club": "cl_rayo-vallecano-de-madrid"
+  },
+  {
+   "id": "p251756",
+   "club": "cl_rayo-vallecano-de-madrid"
+  },
+  {
+   "id": "p198141",
+   "club": "cl_real-betis-balompie"
+  },
+  {
+   "id": "p203747",
+   "club": "cl_real-betis-balompie"
+  },
+  {
+   "id": "p226226",
+   "club": "cl_real-betis-balompie"
+  },
+  {
+   "id": "p192119",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p243952",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p205452",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p240130",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p228618",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p231281",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p239053",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p252371",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p238794",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p243812",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p231747",
+   "club": "cl_real-madrid-cf"
+  },
+  {
+   "id": "p227127",
+   "club": "cl_real-sociedad-de-futbol"
+  },
+  {
+   "id": "p233738",
+   "club": "cl_real-sociedad-de-futbol"
+  },
+  {
+   "id": "p224411",
+   "club": "cl_real-sociedad-de-futbol"
+  },
+  {
+   "id": "xf42ef988",
+   "club": "cl_real-sociedad-de-futbol"
+  },
+  {
+   "id": "p246672",
+   "club": "cl_real-sociedad-de-futbol"
+  },
+  {
+   "id": "p264172",
+   "club": "cl_sevilla-fc"
+  },
+  {
+   "id": "p203177",
+   "club": "cl_valencia-cf"
+  },
+  {
+   "id": "p237221",
+   "club": "cl_villarreal-cf"
+  },
+  {
+   "id": "p226110",
+   "club": "cl_villarreal-cf"
+  },
+  {
+   "id": "p208093",
+   "club": "cl_villarreal-cf"
+  },
+  {
+   "id": "p241707",
+   "club": "cl_villarreal-cf"
+  }
+ ],
+ "adds": [
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "GK",
+   "name": "Eder Aller",
+   "dob": "2007-04-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "GK",
+   "name": "Iker Rodríguez",
+   "dob": "2008-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "GK",
+   "name": "Wojciech Szczęsny",
+   "dob": "1990-04-18",
+   "nation": "Poland",
+   "nat": "POL"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Alejandro Balde",
+   "dob": "2003-10-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Álex Campos",
+   "dob": "2008-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Eric García",
+   "dob": "2001-01-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Gerard Martín",
+   "dob": "2002-02-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Guillem",
+   "dob": "2007-05-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Jordi Pesquer",
+   "dob": "2009-01-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Pau Cubarsí",
+   "dob": "2007-01-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "DF",
+   "name": "Xavi Espart",
+   "dob": "2007-05-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Brian Fariñas",
+   "dob": "2006-02-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Dani Olmo",
+   "dob": "1998-05-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Fermín López",
+   "dob": "2003-05-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Gavi",
+   "dob": "2004-08-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Orian Goren",
+   "dob": "2009-03-15",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Marc Bernal",
+   "dob": "2007-05-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Pedri",
+   "dob": "2002-11-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Rodri",
+   "dob": "1996-06-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "MF",
+   "name": "Ebrima Tunkara",
+   "dob": "2010-03-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Hamza Abdelkarim",
+   "dob": "2008-01-01",
+   "nation": "Egypt",
+   "nat": "EGY"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Karim Adeyemi",
+   "dob": "2002-01-18",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Roony Bardghji",
+   "dob": "2005-11-15",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Jesse Bisiwu",
+   "dob": "2008-01-22",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Anthony Gordon",
+   "dob": "2001-02-24",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Òscar Gistau",
+   "dob": "2008-03-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_fc-barcelona",
+   "sec": "FW",
+   "name": "Raphinha",
+   "dob": "1996-12-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "GK",
+   "name": "Javi Navarro",
+   "dob": "2007-01-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "GK",
+   "name": "Sergio Mestre",
+   "dob": "2005-02-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "GK",
+   "name": "Ilya Voloshyn",
+   "dob": "2007-01-15",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "DF",
+   "name": "Álvaro Carreras",
+   "dob": "2003-03-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "DF",
+   "name": "Denzel Dumfries",
+   "dob": "1996-04-18",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "DF",
+   "name": "Dean Huijsen",
+   "dob": "2005-04-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "DF",
+   "name": "Mario Rivas",
+   "dob": "2007-03-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "DF",
+   "name": "Raúl Asencio",
+   "dob": "2003-02-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Brahim Díaz",
+   "dob": "1999-08-03",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Eduardo Camavinga",
+   "dob": "2002-11-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Arda Güler",
+   "dob": "2005-02-25",
+   "nation": "Turkey",
+   "nat": "TUR"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Jorge Cestero",
+   "dob": "2006-03-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Sergio Martínez",
+   "dob": "2007-05-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Aurélien Tchouaméni",
+   "dob": "2000-01-27",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "MF",
+   "name": "Thiago Pitarch",
+   "dob": "2007-08-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "FW",
+   "name": "Alexis Ciria",
+   "dob": "2008-01-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "FW",
+   "name": "Carlos Espí",
+   "dob": "2005-07-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "FW",
+   "name": "Yan Diomande",
+   "dob": "2006-11-14",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_real-madrid-cf",
+   "sec": "FW",
+   "name": "Endrick",
+   "dob": "2006-07-21",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "GK",
+   "name": "Mario de Luis",
+   "dob": "2002-05-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "GK",
+   "name": "Salvi Esquivel",
+   "dob": "2005-09-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Álex Grimaldo",
+   "dob": "1995-09-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Daniel Martínez",
+   "dob": "2004-05-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Dávid Hancko",
+   "dob": "1997-12-13",
+   "nation": "Slovakia",
+   "nat": "SVK"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Javier Gil",
+   "dob": "2006-05-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Jorge Domínguez",
+   "dob": "2009-12-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Marc Pubill",
+   "dob": "2003-06-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "DF",
+   "name": "Romeo Hueso",
+   "dob": "2007-04-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Johnny Cardoso",
+   "dob": "2001-09-20",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Morten Hjulmand",
+   "dob": "1999-06-25",
+   "nation": "Denmark",
+   "nat": "DEN"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Jorge Castillo",
+   "dob": "2006-05-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Koke",
+   "dob": "1992-01-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Kang-in Lee",
+   "dob": "2001-02-19",
+   "nation": "South Korea",
+   "nat": "KOR"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Pablo Barrios",
+   "dob": "2003-06-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Rodrigo Mendoza",
+   "dob": "2005-03-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Taufik",
+   "dob": "2008-01-20",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "MF",
+   "name": "Obed Vargas",
+   "dob": "2005-08-05",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Álex Baena",
+   "dob": "2001-07-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Arnau Ortiz",
+   "dob": "2001-10-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Jonathan David",
+   "dob": "2000-01-14",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Ademola Lookman",
+   "dob": "1997-10-20",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Marc Domènech",
+   "dob": "2006-12-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Miguel Cubo",
+   "dob": "2008-02-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Giuliano Simeone",
+   "dob": "2002-12-18",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_club-atletico-de-madrid",
+   "sec": "FW",
+   "name": "Alexander Sørloth",
+   "dob": "1995-12-05",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "GK",
+   "name": "Álex Padilla",
+   "dob": "2003-09-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "GK",
+   "name": "Mikel Santos",
+   "dob": "2004-11-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Aitor Paredes",
+   "dob": "2000-04-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Areso",
+   "dob": "1999-07-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Beñat Larrea",
+   "dob": "2006-02-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Daniel Vivian",
+   "dob": "1999-07-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Hugo Rincón",
+   "dob": "2003-01-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Iker Monreal",
+   "dob": "2005-07-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Johaneko Louis-Jean",
+   "dob": "2004-06-28",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "DF",
+   "name": "Yuri",
+   "dob": "1990-02-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Alejandro Rego",
+   "dob": "2003-06-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Beñat Gerenabarrena",
+   "dob": "2003-03-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Beñat Prados",
+   "dob": "2001-02-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Mikel Jauregizar",
+   "dob": "2003-11-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Oihan Sancet",
+   "dob": "2000-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Peio Canales",
+   "dob": "2005-01-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Ruiz de Galarreta",
+   "dob": "1993-08-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "MF",
+   "name": "Selton Sánchez",
+   "dob": "2007-02-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Álex Berenguer",
+   "dob": "1995-07-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Álvaro Djaló",
+   "dob": "1999-08-16",
+   "nation": "Guinea-Bissau",
+   "nat": "GNB"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Aritz Conde",
+   "dob": "2005-10-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Christian Imga",
+   "dob": "2009-02-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Guruzeta",
+   "dob": "1996-09-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Nico Serrano",
+   "dob": "2003-03-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Nico Williams",
+   "dob": "2002-07-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Robert Navarro",
+   "dob": "2002-04-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Sannadi",
+   "dob": "2001-02-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_athletic-club",
+   "sec": "FW",
+   "name": "Txus Vizcay",
+   "dob": "2005-08-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "GK",
+   "name": "Aitor Fraga",
+   "dob": "2003-03-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "GK",
+   "name": "Unai Marrero",
+   "dob": "2001-10-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Aihen Muñoz",
+   "dob": "1997-08-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Álvaro Odriozola",
+   "dob": "1995-12-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Jon Aramburu",
+   "dob": "2002-07-23",
+   "nation": "Venezuela",
+   "nat": "VEN"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Héctor Fort",
+   "dob": "2006-08-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Iñaki Rupérez",
+   "dob": "2003-01-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Jon Martín",
+   "dob": "2006-04-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Jon Pacheco",
+   "dob": "2001-01-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Kazunari Kita",
+   "dob": "2005-09-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Luken Beitia",
+   "dob": "2004-06-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Mamadou Sarr",
+   "dob": "2005-08-29",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "DF",
+   "name": "Sergio Gómez",
+   "dob": "2000-09-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Astiazarán",
+   "dob": "2006-04-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Beñat Turrientes",
+   "dob": "2002-01-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Ibai Aguirre",
+   "dob": "2007-01-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Jon Gorrotxategi",
+   "dob": "2002-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Alex Lebarbier",
+   "dob": "2004-08-23",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Pablo Marín",
+   "dob": "2003-07-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Luka Sučić",
+   "dob": "2002-09-08",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Tomy Carbonell",
+   "dob": "2005-02-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "MF",
+   "name": "Arsen Zakharyan",
+   "dob": "2003-05-26",
+   "nation": "Russia",
+   "nat": "RUS"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Alex Marchal",
+   "dob": "2007-09-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Dani Díaz",
+   "dob": "2006-06-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Gorka Carrera",
+   "dob": "2005-05-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Takefusa Kubo",
+   "dob": "2001-06-04",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Ochieng",
+   "dob": "2003-01-17",
+   "nation": "Kenya",
+   "nat": "KEN"
+  },
+  {
+   "club": "cl_real-sociedad-de-futbol",
+   "sec": "FW",
+   "name": "Orri Óskarsson",
+   "dob": "2004-08-29",
+   "nation": "Iceland",
+   "nat": "ISL"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Alejandro Postigo",
+   "dob": "2006-08-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Álvaro De Pablo",
+   "dob": "2002-08-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Álvaro Valles",
+   "dob": "1997-07-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Diego Conde",
+   "dob": "1998-10-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Manu González",
+   "dob": "2007-04-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "GK",
+   "name": "Yan Zhuravskyi",
+   "dob": "2009-07-28",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Ángel Ortiz",
+   "dob": "2004-07-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Carlos De Roa",
+   "dob": "2007-07-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Fran García",
+   "dob": "1999-08-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Valentín Gómez",
+   "dob": "2003-06-26",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Natan",
+   "dob": "2001-02-06",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "DF",
+   "name": "Pablo Busto",
+   "dob": "2005-09-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Álvaro Fidalgo",
+   "dob": "1997-04-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Facundo Bernal",
+   "dob": "2003-08-21",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Dani Ceballos",
+   "dob": "1996-08-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Nelson Deossa",
+   "dob": "2000-02-06",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Iker Losada",
+   "dob": "2001-08-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Isco",
+   "dob": "1992-04-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Iván Corralejo",
+   "dob": "2007-05-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Marc Roca",
+   "dob": "1996-11-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Pablo Fornals",
+   "dob": "1996-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "MF",
+   "name": "Ricardo Fúnez",
+   "dob": "2007-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Aitor Ruibal",
+   "dob": "1996-03-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Borja",
+   "dob": "2004-04-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Abde Ezzalzouli",
+   "dob": "2001-12-17",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Cucho Hernández",
+   "dob": "1999-04-20",
+   "nation": "Colombia",
+   "nat": "COL"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Morante",
+   "dob": "2007-06-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Troy Parrott",
+   "dob": "2002-02-04",
+   "nation": "Ireland",
+   "nat": "IRL"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Rodrigo Marina",
+   "dob": "2006-07-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_real-betis-balompie",
+   "sec": "FW",
+   "name": "Rodrigo Riquelme",
+   "dob": "2000-04-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "GK",
+   "name": "Fran",
+   "dob": "2005-06-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "GK",
+   "name": "Loren Luchino",
+   "dob": "2006-03-20",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "GK",
+   "name": "Rafa Romero",
+   "dob": "2003-08-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "GK",
+   "name": "Odisseas Vlachodimos",
+   "dob": "1994-04-26",
+   "nation": "Greece",
+   "nat": "GRE"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Castrín",
+   "dob": "2003-05-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Fábio Cardoso",
+   "dob": "1994-04-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Iglesias",
+   "dob": "1998-07-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Iker Ortín",
+   "dob": "2004-01-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Julio Díaz",
+   "dob": "2005-01-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Kike Salas",
+   "dob": "2002-04-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Tamiou Kpebane",
+   "dob": "2006-05-03",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Marcão",
+   "dob": "1996-06-05",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "DF",
+   "name": "Gabriel Suazo",
+   "dob": "1997-08-09",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Eduardo Altozano",
+   "dob": "2006-10-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Jesuly",
+   "dob": "2006-07-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Jesús Morales",
+   "dob": "2007-06-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Jon Guridi",
+   "dob": "1995-02-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Giorgi Kochorashvili",
+   "dob": "1999-06-29",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Manuel Bueno",
+   "dob": "2004-07-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Patrik Mercado",
+   "dob": "2003-07-31",
+   "nation": "Ecuador",
+   "nat": "ECU"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "MF",
+   "name": "Nicolás Guillén",
+   "dob": "2008-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Adrián Pérez",
+   "dob": "2007-09-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Alfon González",
+   "dob": "1999-05-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Chidera Ejuke",
+   "dob": "1998-01-02",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Félix Correia",
+   "dob": "2001-01-22",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Isaac Romero",
+   "dob": "2000-05-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Manuel Castillo",
+   "dob": "2008-06-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Marc Scuri",
+   "dob": "2005-08-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Miguel Ángel Sierra",
+   "dob": "2004-07-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Peque",
+   "dob": "2002-10-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Ibrahima Sow",
+   "dob": "2007-01-26",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Lucas Stassin",
+   "dob": "2004-11-29",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_sevilla-fc",
+   "sec": "FW",
+   "name": "Robbie Ure",
+   "dob": "2004-02-26",
+   "nation": "Scotland",
+   "nat": "SCO"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "GK",
+   "name": "Alex Quevedo",
+   "dob": "2004-04-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "GK",
+   "name": "Júnior Reis",
+   "dob": "2001-01-14",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "GK",
+   "name": "Rubén Gómez",
+   "dob": "2002-01-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Carlos Romero",
+   "dob": "2001-10-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "César Bonafé",
+   "dob": "2006-07-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Logan Costa",
+   "dob": "2001-04-01",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Alex Freeman",
+   "dob": "2004-08-09",
+   "nation": "USA",
+   "nat": "USA"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Santiago Mouriño",
+   "dob": "2002-02-13",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Pau Navarro",
+   "dob": "2005-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Renato Veiga",
+   "dob": "2003-07-29",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "DF",
+   "name": "Sergi Cardona",
+   "dob": "1999-07-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Alberto Moleiro",
+   "dob": "2003-09-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Carlos Macià",
+   "dob": "2008-09-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Alassane Diatta",
+   "dob": "2005-05-14",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Mauro Roca",
+   "dob": "2008-02-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Santi Comesaña",
+   "dob": "1996-10-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Sergio Barrera",
+   "dob": "2007-01-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "MF",
+   "name": "Cheikh Tidiane Thiam",
+   "dob": "2005-11-07",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Ayoze Pérez",
+   "dob": "1993-07-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Tajon Buchanan",
+   "dob": "1999-02-08",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Ilias Akhomach",
+   "dob": "2004-04-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Joselillo",
+   "dob": "2007-02-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Georges Mikautadze",
+   "dob": "2000-10-31",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Nizar",
+   "dob": "2004-11-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_villarreal-cf",
+   "sec": "FW",
+   "name": "Tani Oluwaseyi",
+   "dob": "2000-05-15",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "GK",
+   "name": "Iván Villar",
+   "dob": "1997-07-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "GK",
+   "name": "Marcos González",
+   "dob": "2006-01-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "GK",
+   "name": "Ionuț Radu",
+   "dob": "1997-05-28",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Álvaro Núñez",
+   "dob": "2000-07-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Sebastián Cáceres",
+   "dob": "1999-08-18",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Abdoulaye Faye",
+   "dob": "2004-09-22",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Javi Galán",
+   "dob": "1994-11-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Javi Rodríguez",
+   "dob": "2003-06-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Javi Rueda",
+   "dob": "2002-05-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Kike Ribes",
+   "dob": "2004-01-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Marcos Alonso",
+   "dob": "1990-12-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Sergio Carreira",
+   "dob": "2000-10-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Carl Starfelt",
+   "dob": "1995-06-01",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "DF",
+   "name": "Yoel Lago",
+   "dob": "2004-03-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Aleix Febas",
+   "dob": "1996-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Andrés Antañón",
+   "dob": "2007-01-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Hugo Álvarez",
+   "dob": "2003-07-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Hugo Burcio",
+   "dob": "2006-10-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Ilaix Moriba",
+   "dob": "2003-01-19",
+   "nation": "Guinea",
+   "nat": "GUI"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Miguel Román",
+   "dob": "2002-12-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Óscar Marcos",
+   "dob": "2006-02-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "MF",
+   "name": "Williot Swedberg",
+   "dob": "2004-02-01",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Ángel Arcos",
+   "dob": "2006-04-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Couhaib Driouech",
+   "dob": "2002-04-17",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Jones El-Abdellaoui",
+   "dob": "2006-01-12",
+   "nation": "Norway",
+   "nat": "NOR"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Ferrán Jutglà",
+   "dob": "1999-02-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Germain Miller",
+   "dob": "2006-05-24",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Hugo González",
+   "dob": "2003-02-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Pablo Durán",
+   "dob": "2001-05-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rc-celta-de-vigo",
+   "sec": "FW",
+   "name": "Vladimir Silva",
+   "dob": "2009-03-19",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "GK",
+   "name": "Cristian Rivero",
+   "dob": "1998-03-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "GK",
+   "name": "Kayne van Oevelen",
+   "dob": "2003-08-07",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Aaron Mayol",
+   "dob": "2008-03-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Arnau Martínez",
+   "dob": "2003-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "César Tárrega",
+   "dob": "2002-02-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Copete",
+   "dob": "1999-10-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Justin de Haas",
+   "dob": "2000-02-01",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Mouctar Diakhaby",
+   "dob": "1996-12-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Gayà",
+   "dob": "1995-05-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Iker Córdoba",
+   "dob": "2005-11-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Jesús Vázquez",
+   "dob": "2003-01-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Joel Fontanet",
+   "dob": "2006-02-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Marcos Navarro",
+   "dob": "2004-05-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Pablo Maffeo",
+   "dob": "1997-07-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Panach",
+   "dob": "2006-01-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "DF",
+   "name": "Rubén Muñoz",
+   "dob": "2007-03-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Aliou Dieng",
+   "dob": "1997-10-16",
+   "nation": "Mali",
+   "nat": "MLI"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Harvey Elliott",
+   "dob": "2003-04-04",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Jaume Durá",
+   "dob": "2008-05-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Javier Guerra",
+   "dob": "2003-05-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Pepelu",
+   "dob": "1998-08-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Guido Rodríguez",
+   "dob": "1994-04-12",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Ryūnosuke Satō",
+   "dob": "2006-10-16",
+   "nation": "Japan",
+   "nat": "JPN"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "MF",
+   "name": "Filip Ugrinić",
+   "dob": "1999-01-05",
+   "nation": "Switzerland",
+   "nat": "SUI"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Aimar Blázquez",
+   "dob": "2006-03-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Dani Raba",
+   "dob": "1995-10-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "David Otorbi",
+   "dob": "2007-10-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Diego López",
+   "dob": "2002-05-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Hugo Duro",
+   "dob": "1999-11-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Rodrigo Gamón",
+   "dob": "2008-07-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Umar Sadiq",
+   "dob": "1997-02-02",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_valencia-cf",
+   "sec": "FW",
+   "name": "Sergi Canós",
+   "dob": "1997-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "GK",
+   "name": "Diego Ferrer",
+   "dob": "2007-04-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "GK",
+   "name": "Jiří Letáček",
+   "dob": "1999-01-09",
+   "nation": "Czech Republic",
+   "nat": "CZE"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Abdelkabir Abqar",
+   "dob": "1999-03-10",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Andrés García",
+   "dob": "2003-02-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Bafode Gassama",
+   "dob": "2008-01-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Sebastián Boselli",
+   "dob": "2003-02-04",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Dani Carvajal",
+   "dob": "1992-01-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Davinchi",
+   "dob": "2007-10-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Dakonam Djené",
+   "dob": "1991-12-31",
+   "nation": "Togo",
+   "nat": "TOG"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Jorge Montes",
+   "dob": "2004-03-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Kiko Femenía",
+   "dob": "1991-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Zaid Romero",
+   "dob": "1999-12-15",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Saba Sazonov",
+   "dob": "2002-02-01",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "DF",
+   "name": "Jean-Yves Valou",
+   "dob": "2005-12-22",
+   "nation": "Ivory Coast",
+   "nat": "CIV"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Adrián Riquelme",
+   "dob": "2006-02-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Alberto Risco",
+   "dob": "2005-08-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Francho",
+   "dob": "2001-10-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Jesús Martínez",
+   "dob": "2004-02-08",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Vladyslav Kysil",
+   "dob": "2005-06-14",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Marcos Pachón",
+   "dob": "2008-04-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Mario Martín",
+   "dob": "2004-03-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Óscar López",
+   "dob": "2006-08-13",
+   "nation": "Bolivia",
+   "nat": "BOL"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "MF",
+   "name": "Ramón Terrats",
+   "dob": "2000-10-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Moha Achraf",
+   "dob": "2006-07-28",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Borja Mayoral",
+   "dob": "1997-04-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Ebrahima Drammeh",
+   "dob": "2007-01-06",
+   "nation": "Gambia",
+   "nat": "GAM"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Ibra Danfakha",
+   "dob": "2008-12-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Iván Azón",
+   "dob": "2002-12-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Joselu Pérez",
+   "dob": "2004-03-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Juanmi",
+   "dob": "1993-05-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Martín Satriano",
+   "dob": "2001-02-20",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Sebas",
+   "dob": "2008-06-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_getafe-cf",
+   "sec": "FW",
+   "name": "Christantus Uche",
+   "dob": "2003-05-19",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "GK",
+   "name": "Mikel Bermejo",
+   "dob": "2009-02-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "GK",
+   "name": "Rafa Fernández",
+   "dob": "2004-05-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "GK",
+   "name": "Sergio Herrera",
+   "dob": "1993-06-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Abel Bretones",
+   "dob": "2000-08-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Flavien Boyomo",
+   "dob": "2001-10-07",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Diego Rico",
+   "dob": "1993-02-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Herrando",
+   "dob": "2001-02-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Iñigo Arguibide",
+   "dob": "2005-04-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Sergio Nuin",
+   "dob": "2010-03-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Valentin Rosier",
+   "dob": "1996-08-19",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Unai Santos",
+   "dob": "2005-11-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "DF",
+   "name": "Rockson Yeboah",
+   "dob": "2004-08-02",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "MF",
+   "name": "Asier Osambela",
+   "dob": "2004-10-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "MF",
+   "name": "Iker Muñoz",
+   "dob": "2002-09-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "MF",
+   "name": "Jonathan Dubasin",
+   "dob": "2000-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "MF",
+   "name": "Lucas Torró",
+   "dob": "1994-07-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "MF",
+   "name": "Mauro Echegoyen",
+   "dob": "2005-03-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "FW",
+   "name": "Asier Bonel",
+   "dob": "2008-01-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "FW",
+   "name": "Kike Barja",
+   "dob": "1997-04-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "FW",
+   "name": "Moi Gómez",
+   "dob": "1994-06-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "FW",
+   "name": "Raúl",
+   "dob": "2000-11-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_ca-osasuna",
+   "sec": "FW",
+   "name": "Raúl Moro",
+   "dob": "2002-12-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "GK",
+   "name": "Adrián Molina",
+   "dob": "2005-07-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "GK",
+   "name": "Emil Audero",
+   "dob": "1997-01-18",
+   "nation": "Indonesia",
+   "nat": "INA"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "GK",
+   "name": "Augusto Batalla",
+   "dob": "1996-04-30",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "GK",
+   "name": "Dani Cárdenas",
+   "dob": "1997-03-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Marco de las Sías",
+   "dob": "2005-12-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Marash Kumbulla",
+   "dob": "2000-02-08",
+   "nation": "Italy",
+   "nat": "ITA"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Luiz Felipe",
+   "dob": "1997-03-22",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Mujaid Sadick",
+   "dob": "2000-03-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Pelayo Fernández",
+   "dob": "2003-04-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Andrei Ratiu",
+   "dob": "1998-06-20",
+   "nation": "Romania",
+   "nat": "ROU"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Sergio Lozano",
+   "dob": "2006-03-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "DF",
+   "name": "Jozhua Vertrouwd",
+   "dob": "2004-08-21",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Rayane Belaid",
+   "dob": "2005-02-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Pathé Ciss",
+   "dob": "1994-03-16",
+   "nation": "Senegal",
+   "nat": "SEN"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Gnangoro Bouare",
+   "dob": "2004-06-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Marco Román",
+   "dob": "2006-05-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Óscar Valentín",
+   "dob": "1994-08-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Pedro Díaz",
+   "dob": "1998-06-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "MF",
+   "name": "Samu Becerra",
+   "dob": "2006-06-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Alexandre Alemão",
+   "dob": "1998-04-01",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Fran Pérez",
+   "dob": "2002-09-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Isi Palazón",
+   "dob": "1994-12-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Iván Alonso",
+   "dob": "2006-03-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Sergio Camello",
+   "dob": "2001-02-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rayo-vallecano-de-madrid",
+   "sec": "FW",
+   "name": "Georgiy Tsitaishvili",
+   "dob": "2000-11-18",
+   "nation": "Georgia",
+   "nat": "GEO"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "GK",
+   "name": "Adrián Rodríguez",
+   "dob": "2000-12-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "GK",
+   "name": "Rubén Montero",
+   "dob": "2005-08-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "GK",
+   "name": "Grégoire Swiderski",
+   "dob": "2005-10-05",
+   "nation": "Canada",
+   "nat": "CAN"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Ángel Pérez",
+   "dob": "2002-08-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Carlos Ballestero",
+   "dob": "2004-04-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Facundo Garcés",
+   "dob": "1999-09-05",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Hugo Novoa",
+   "dob": "2003-01-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Jonny",
+   "dob": "1994-03-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Ville Koski",
+   "dob": "2002-01-27",
+   "nation": "Finland",
+   "nat": "FIN"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Paco Sanz",
+   "dob": "2004-11-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Facundo Tenaglia",
+   "dob": "1996-02-21",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Nicolás Valentini",
+   "dob": "2001-04-06",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Xanet Oláiz",
+   "dob": "2005-07-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "DF",
+   "name": "Yusi",
+   "dob": "2005-10-07",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Blanco",
+   "dob": "2000-07-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Carlos Protesoni",
+   "dob": "1998-03-30",
+   "nation": "Uruguay",
+   "nat": "URU"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Izei Hernández",
+   "dob": "2007-02-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Mikel Rodríguez",
+   "dob": "2002-04-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Ivan Okorie",
+   "dob": "2010-02-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Pablo Ibáñez",
+   "dob": "1998-09-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Ederoghogho Promise",
+   "dob": "2011-07-27",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Gonzalo Segura",
+   "dob": "2013-04-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "MF",
+   "name": "Selu Diallo",
+   "dob": "2003-10-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Aitor Mañas",
+   "dob": "2003-01-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Mariano Díaz",
+   "dob": "1993-08-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Lander Pinillos",
+   "dob": "2003-10-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Miguel Rodríguez",
+   "dob": "2003-04-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Abde Rebbach",
+   "dob": "1998-08-11",
+   "nation": "Algeria",
+   "nat": "ALG"
+  },
+  {
+   "club": "cl_deportivo-alaves",
+   "sec": "FW",
+   "name": "Toni Martínez",
+   "dob": "1997-06-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "GK",
+   "name": "Ángel Fortuño",
+   "dob": "2001-10-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "GK",
+   "name": "Llorenç Serred",
+   "dob": "2005-09-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "GK",
+   "name": "Pol Tristán",
+   "dob": "2002-03-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "Vanja Drkušič",
+   "dob": "1999-10-30",
+   "nation": "Slovenia",
+   "nat": "SVN"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "El Hilali",
+   "dob": "2003-09-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "Quilindschy Hartman",
+   "dob": "2001-11-14",
+   "nation": "Netherlands",
+   "nat": "NED"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "José López",
+   "dob": "2006-03-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "Clemens Riedel",
+   "dob": "2003-07-19",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "DF",
+   "name": "Adama Timera",
+   "dob": "2005-04-09",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Edu Expósito",
+   "dob": "1996-08-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Javier Hernández",
+   "dob": "2004-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Moscardo",
+   "dob": "2005-09-28",
+   "nation": "Brazil",
+   "nat": "BRA"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Pol Lozano",
+   "dob": "1999-10-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Rafel Bauzà",
+   "dob": "2005-01-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Roger Hinojo",
+   "dob": "2005-02-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "MF",
+   "name": "Urko González",
+   "dob": "2001-03-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Álex Calatrava",
+   "dob": "2000-06-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Bryan Zaragoza",
+   "dob": "2001-09-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Tyrhys Dolan",
+   "dob": "2001-12-28",
+   "nation": "England",
+   "nat": "ENG"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Jofre Carreras",
+   "dob": "2001-06-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Kike García",
+   "dob": "1989-11-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Makar Kotovshchikov",
+   "dob": "2008-06-10",
+   "nation": "Russia",
+   "nat": "RUS"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Marcos Fernández",
+   "dob": "2003-05-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Muñeco",
+   "dob": "2007-05-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Roberto Fernández",
+   "dob": "2002-07-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_rcd-espanyol-de-barcelona",
+   "sec": "FW",
+   "name": "Víctor Mullerat",
+   "dob": "2007-10-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "GK",
+   "name": "Alfonso Herrero",
+   "dob": "1994-04-21",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "GK",
+   "name": "Andrés Céspedes",
+   "dob": "2004-07-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "GK",
+   "name": "Carlos López",
+   "dob": "2004-11-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Adam Aznou",
+   "dob": "2006-06-02",
+   "nation": "Morocco",
+   "nat": "MAR"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Álex Pastor",
+   "dob": "1999-10-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Ángel Recio",
+   "dob": "2003-01-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Diego Murillo",
+   "dob": "2001-03-14",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Einar Galilea",
+   "dob": "1994-05-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "José Salinas",
+   "dob": "2000-09-30",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Juan Berrocal",
+   "dob": "1999-02-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Óscar González",
+   "dob": "2004-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Puga",
+   "dob": "2000-11-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "DF",
+   "name": "Rafita",
+   "dob": "2004-11-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Aarón Ochoa",
+   "dob": "2007-04-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Jens Cajuste",
+   "dob": "1999-08-10",
+   "nation": "Sweden",
+   "nat": "SWE"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Dani Lorenzo",
+   "dob": "2003-04-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Dotor",
+   "dob": "2001-03-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Izan Merino",
+   "dob": "2006-04-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Otu",
+   "dob": "2005-06-27",
+   "nation": "Nigeria",
+   "nat": "NGA"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Pablo Martínez",
+   "dob": "1998-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Rafa Rodríguez",
+   "dob": "2003-07-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "MF",
+   "name": "Ramón",
+   "dob": "2001-04-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Haitam Abaida",
+   "dob": "2002-06-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Adrián Niño",
+   "dob": "2004-06-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Chupete",
+   "dob": "2004-08-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Jauregi",
+   "dob": "1996-07-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Joaquín Muñoz",
+   "dob": "1999-03-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Juan Cruz",
+   "dob": "2000-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Juani",
+   "dob": "2007-01-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_malaga-cf",
+   "sec": "FW",
+   "name": "Julen Lobete",
+   "dob": "2000-09-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "GK",
+   "name": "Álex Primo",
+   "dob": "2004-07-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "GK",
+   "name": "Igor Galdin",
+   "dob": "2010-06-14",
+   "nation": "Ukraine",
+   "nat": "UKR"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "GK",
+   "name": "Pablo Cuñat",
+   "dob": "2002-04-28",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Alberto Calatrava",
+   "dob": "2005-02-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Alejandro Moya",
+   "dob": "2005-08-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "De la Fuente",
+   "dob": "1999-02-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Huseini",
+   "dob": "2006-09-13",
+   "nation": "Ghana",
+   "nat": "GHA"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Jorge Cabello",
+   "dob": "2004-04-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Manu Sánchez",
+   "dob": "2000-08-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Nacho Pérez",
+   "dob": "2008-08-29",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Ifeanyi Ndukwe",
+   "dob": "2008-03-03",
+   "nation": "Austria",
+   "nat": "AUT"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Axel Tape",
+   "dob": "2007-08-10",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Jeremy Toljan",
+   "dob": "1994-08-08",
+   "nation": "Germany",
+   "nat": "GER"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "DF",
+   "name": "Víctor García",
+   "dob": "1997-09-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Enzo Bardeli",
+   "dob": "2001-04-11",
+   "nation": "France",
+   "nat": "FRA"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Hugo Sotelo",
+   "dob": "2003-12-19",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Manel Usedo",
+   "dob": "2007-05-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Marc Santos",
+   "dob": "2010-11-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Aldiyar Nurgali",
+   "dob": "2008-03-11",
+   "nation": "Kazakhstan",
+   "nat": "KAZ"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Olasagasti",
+   "dob": "2000-08-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Oriol Rey",
+   "dob": "1998-02-25",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "MF",
+   "name": "Reque",
+   "dob": "2004-02-12",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Karl Etta Eyong",
+   "dob": "2003-10-14",
+   "nation": "Cameroon",
+   "nat": "CMR"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Thiago Fernández",
+   "dob": "2004-04-03",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Iván Romero",
+   "dob": "2001-04-10",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Luis Pérez García",
+   "dob": "2008-05-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Yanis Musuayi",
+   "dob": "2007-06-26",
+   "nation": "Belgium",
+   "nat": "BEL"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Paco Cortés",
+   "dob": "2007-08-11",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Petar Ratkov",
+   "dob": "2003-08-18",
+   "nation": "Serbia",
+   "nat": "SRB"
+  },
+  {
+   "club": "cl_levante-ud",
+   "sec": "FW",
+   "name": "Roger Brugué",
+   "dob": "1996-11-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "GK",
+   "name": "Alejandro Iturbe",
+   "dob": "2003-09-02",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Bambo Diaby",
+   "dob": "1997-12-17",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Bigas",
+   "dob": "1990-05-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Buba Sangaré",
+   "dob": "2007-08-06",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Chust",
+   "dob": "2000-03-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Kevin Lomónaco",
+   "dob": "2002-01-08",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Matia Barzic",
+   "dob": "2004-05-31",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Albert Niculăesei",
+   "dob": "2008-03-26",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Roy Revivo",
+   "dob": "2003-05-22",
+   "nation": "Israel",
+   "nat": "ISR"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "DF",
+   "name": "Rubén Sánchez",
+   "dob": "2001-02-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Antonio Martínez",
+   "dob": "2006-04-09",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Facundo Buonanotte",
+   "dob": "2004-12-23",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Lucas Cepeda",
+   "dob": "2002-10-31",
+   "nation": "Chile",
+   "nat": "CHI"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Grady Diangana",
+   "dob": "1998-04-19",
+   "nation": "DR Congo",
+   "nat": "COD"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Gonzalo Villar",
+   "dob": "1998-03-23",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Javi Morcillo",
+   "dob": "2006-03-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Marc Aguado",
+   "dob": "2000-02-22",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Martim Neto",
+   "dob": "2003-01-14",
+   "nation": "Portugal",
+   "nat": "POR"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "MF",
+   "name": "Federico Redondo",
+   "dob": "2003-01-18",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Adam",
+   "dob": "2005-10-13",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Álex Sánchez",
+   "dob": "2006-03-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Ali Houary",
+   "dob": "2005-08-05",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Álvaro Padilla",
+   "dob": "2006-01-01",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Fer Niño",
+   "dob": "2000-10-24",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Germán Valera",
+   "dob": "2002-03-16",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Josan",
+   "dob": "1989-12-03",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Juan Piera",
+   "dob": "2004-10-20",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Abiel Osorio",
+   "dob": "2002-06-13",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Ezequiel Ponce",
+   "dob": "1997-03-29",
+   "nation": "Argentina",
+   "nat": "ARG"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Tete Morente",
+   "dob": "1996-12-04",
+   "nation": "Spain",
+   "nat": "ESP"
+  },
+  {
+   "club": "cl_elche-cf",
+   "sec": "FW",
+   "name": "Yago Santiago",
+   "dob": "2003-04-15",
+   "nation": "Spain",
+   "nat": "ESP"
+  }
+ ]
+}
