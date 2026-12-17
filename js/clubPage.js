@@ -16,9 +16,10 @@ import { crestSVG } from './clubManager.js';
 import { standingsFor } from './competitions.js';
 import { squadOf } from './players.js';
 import {
-  clubStrength, clubFactsView, formatFactMoney, oaSrcLabel, sofifaPhotoChain,
+  clubStrength, clubFactsView, formatFactMoney, oaSrcLabel,
   clubRecentMatches, clubNextMatch, clubLeague, bestXI,
 } from './clubProfile.js';
+import { portraitSrc } from './portraits.js';
 import { FACTS_META } from './data/club_facts.js';
 
 const NA = '<span class="muted">Informação não disponível</span>';
@@ -304,11 +305,9 @@ function squadTab(state, c, st) {
     const list = squad.filter((p) => positions.includes(p.position));
     if (!list.length) return '';
     const rows = list.map((p) => {
-      const chain = sofifaPhotoChain(p);
-      const fallback = `assets/players/${p.id}.png`;
-      const photo = chain
-        ? `<img class="squad-photo" src="${attr(chain[0])}" data-photo-chain="${attr(chain.join('|'))}" data-photo-fallback="${attr(fallback)}" alt="" />`
-        : `<img class="squad-photo" src="${attr(fallback)}" alt="" />`;
+      // Sem hotlink do CDN do SoFIFA (403 p/ referer externo) nem PNG local
+      // inexistente: portraitSrc resolve banco local ou retrato procedural.
+      const photo = `<img class="squad-photo" src="${attr(portraitSrc(p, c))}" alt="" />`;
       return `
       <tr class="${starters.has(p.id) ? 'me' : ''}">
         <td>${starters.has(p.id) ? '★' : ''} ${photo}</td>
@@ -598,21 +597,6 @@ registerActions({
     if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
   },
 });
-
-// fallback de fotos em cadeia (SoFIFO → SoFIFA 26 → retrato local)
-document.addEventListener('error', (ev) => {
-  const img = ev.target;
-  if (!img || img.tagName !== 'IMG' || !img.dataset?.photoChain) return;
-  const chain = img.dataset.photoChain.split('|');
-  const next = Number(img.dataset.photoIdx || 0) + 1;
-  if (next < chain.length) {
-    img.dataset.photoIdx = String(next);
-    img.src = chain[next];
-  } else {
-    img.removeAttribute('data-photo-chain');
-    img.src = img.dataset.photoFallback || '';
-  }
-}, true);
 
 // constante usada na aba Estádio (evita import circular de club_facts aqui)
 import { CLUB_FACTS as _CF } from './data/club_facts.js';

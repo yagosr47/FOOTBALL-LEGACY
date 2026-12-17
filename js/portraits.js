@@ -168,15 +168,27 @@ export function svgToDataURI(svg) {
 
 /**
  * Fonte da imagem do jogador: foto editada > banco de arquivos > retrato procedural.
+ *
+ * O banco local (assets/players/player_NNNN.svg) só cobre os jogadores
+ * fictícios de ID p_0001..p_1548 (ver assets/players/manifest.json).
+ * Jogadores reais (com sofifa/dob) NÃO têm foto local no repositório:
+ * apontar para assets/players/<id>.png gerava 404 em todas as telas, e o
+ * hotlink do CDN do SoFIFA retorna 403 para referers externos. Por isso,
+ * sem foto local comprovada, o retrato procedural é a fonte — ele sempre
+ * renderiza. Se fotos reais forem adicionadas ao repositório no futuro,
+ * reative o caminho local aqui somente para arquivos que existirem.
  */
+const BANK_PORTRAIT_MAX = 1548;
+
 export function portraitSrc(player, club) {
   if (player.portrait?.src) return player.portrait.src;
-  // Jogador real (fontes documentadas): foto em assets/players/<id>.png.
-  // Se a foto ainda não existe, o <img> cai no fallback (silhueta provisória) via onerror.
-  const isReal = !!(player.sofifa || player.dob);
-  if (isReal && player.portraitOverride !== true) return `assets/players/${player.id}.png`;
-  const path = portraitPath(player.id);
-  if (path && player.portraitOverride !== true) return path;
+  if (player.portraitOverride !== true) {
+    const bank = /^p_(\d{4})$/.exec(String(player.id));
+    if (bank) {
+      const n = parseInt(bank[1], 10);
+      if (n >= 1 && n <= BANK_PORTRAIT_MAX) return portraitPath(player.id);
+    }
+  }
   return svgToDataURI(portraitSVG(player, club));
 }
 
