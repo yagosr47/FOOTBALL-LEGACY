@@ -637,10 +637,18 @@ function openPlayerModal(playerId) {
   const isMine = p.clubId === state.career.clubId;
   const isYouth = !!p.inAcademy;
   const attrs = [
-    ['Velocidade', 'vel'], ['Finalização', 'fin'], ['Passe', 'pas'], ['Drible', 'dri'],
-    ['Defesa', 'def'], ['Físico', 'phy'], ['Resistência', 'sta'],
-    ['Cabeceio', 'hd'], ['Posicionamento', 'pos'], ['Poder de chute', 'pow'],
-    ['Visão', 'vis'], ['Reflexos', 'ref'],
+    // técnicos
+    ['Finalização', 'fin'], ['Passe', 'pas'], ['Drible', 'dri'], ['Cruzamento', 'cro'],
+    ['Poder de chute', 'pow'], ['Cabeceio', 'hd'], ['Marcação', 'mar'], ['Tiro livre', 'tlv'],
+    ['Defesa', 'def'],
+    // físicos
+    ['Velocidade', 'vel'], ['Aceleração', 'acc'], ['Agilidade', 'agt'], ['Salto', 'jmp'],
+    ['Físico', 'phy'], ['Resistência', 'sta'],
+    // mentais
+    ['Posicionamento', 'pos'], ['Visão', 'vis'], ['Frialdade', 'cmp'], ['Concentração', 'con'],
+    // goleiro
+    ['Reflexos', 'ref'], ['Manuseio', 'gkh'], ['Mergulho', 'gkv'],
+    // complementares
     ['Disciplina', 'discipline'], ['Agressividade', 'aggression'],
   ];
 

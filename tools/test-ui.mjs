@@ -85,6 +85,7 @@ ok(!modalRoot.classList.contains('hidden'), 'modal do jogador abre');
 ok(document.getElementById('modalBox').innerHTML.includes(somePlayer.name), 'modal mostra o jogador');
 const modalHTML = document.getElementById('modalBox').innerHTML;
 ok(modalHTML.includes('Reflexos') && modalHTML.includes('Cabeceio') && modalHTML.includes('Visão'), 'modal lista os 12 atributos');
+ok(modalHTML.includes('Cruzamento') && modalHTML.includes('Frialdade') && modalHTML.includes('Manuseio') && modalHTML.includes('Mergulho'), 'modal lista a expansão (téc/fís/ment/gk)');
 const discM = modalHTML.match(/Disciplina<\/span>.*?attr-row__val">([^<]+)</);
 ok(discM && discM[1] !== '—', `Disciplina mostra valor (${discM ? discM[1] : 'n/a'})`);
 closeModal();

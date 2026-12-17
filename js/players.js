@@ -4,9 +4,9 @@ import { computeOverall, ATTR_KEYS, POSITIONS } from './database.js';
 
 /** Bônus dos atributos novos na geração de garotos da base, por posição. */
 const YOUTH_BONUS = {
-  GK: { ref: 8, hd: -6, pow: -4 }, CB: { hd: 6, pos: 2 }, LB: { pos: 3, hd: -2 }, RB: { pos: 3, hd: -2 },
-  DM: { pos: 4, vis: 3 }, CM: { vis: 4, pos: 2 }, AM: { vis: 6, pos: 4, hd: -4 },
-  LW: { pow: 4, pos: 3, hd: -4 }, RW: { pow: 4, pos: 3, hd: -4 }, ST: { hd: 5, pow: 5, pos: 4 },
+  GK: { ref: 8, gkh: 6, gkv: 6, hd: -6, pow: -4 }, CB: { hd: 6, mar: 5, jmp: 4, pos: 2 }, LB: { cro: 5, mar: 3, acc: 3, pos: 3, hd: -2 }, RB: { cro: 5, mar: 3, acc: 3, pos: 3, hd: -2 },
+  DM: { mar: 5, con: 3, pos: 4, vis: 3 }, CM: { vis: 4, cmp: 3, con: 3, pos: 2 }, AM: { vis: 6, cmp: 4, pos: 4, hd: -4 },
+  LW: { cro: 5, agt: 4, acc: 3, pow: 4, pos: 3, hd: -4 }, RW: { cro: 5, agt: 4, acc: 3, pow: 4, pos: 3, hd: -4 }, ST: { hd: 5, pow: 5, cmp: 4, jmp: 4, pos: 4 },
 };
 
 /** Valor de mercado (em €) — considera overall, potencial, idade, forma, contrato. */

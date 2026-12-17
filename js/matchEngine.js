@@ -305,6 +305,7 @@ function handleShot(state, match, side, attackTeam, defTeam, quality, r) {
   const shooterFin = shooter.attrs.fin;
   const shooterPow = shooter.attrs.pow ?? shooterFin;   // poder de chute
   const shooterPos = shooter.attrs.pos ?? 60;           // posicionamento
+  const shooterCmp = shooter.attrs.cmp ?? 65;           // frialdade
   const onTargetP = clamp(0.44 + quality * 0.32 + (shooterFin - 60) * 0.004 + (shooterPow - 65) * 0.0015, 0.2, 0.85);
   const isOn = r() < onTargetP;
   const xg = clamp(0.14 + quality * 0.25 + (shooterFin - 55) * 0.003 + (shooterPos - 60) * 0.002, 0.05, 0.7);
@@ -316,9 +317,12 @@ function handleShot(state, match, side, attackTeam, defTeam, quality, r) {
   }
   stats.onTarget++;
   const gk = defTeam.gk;
-  const gkRef = findGK(state, match, side === 'home' ? 'away' : 'home')?.attrs?.ref ?? gk; // reflexos
+  const gkP = findGK(state, match, side === 'home' ? 'away' : 'home');
+  const gkRef = gkP?.attrs?.ref ?? gk;   // reflexos
+  const gkDive = gkP?.attrs?.gkv ?? gk;  // mergulho (estica)
   const goalP = clamp(
-    0.34 + quality * 0.42 + (shooterFin - 65) * 0.005 + (shooterPos - 65) * 0.003 + (shooterPow - 65) * 0.002 - (gkRef - 65) * 0.004,
+    0.34 + quality * 0.42 + (shooterFin - 65) * 0.005 + (shooterPos - 65) * 0.003 + (shooterPow - 65) * 0.002
+      + (shooterCmp - 65) * 0.0015 - (gkRef - 65) * 0.004 - (gkDive - 65) * 0.002,
     0.1, 0.8
   );
   if (r() < goalP) {
@@ -391,6 +395,7 @@ function takePenalty(state, match, side, attackTeam, defTeam, r) {
   const gkRef = gk?.attrs?.ref ?? gk?.overall;
   const p = clamp(
     0.74 + (shooter.attrs.fin - 65) * 0.004 + ((shooter.attrs.pow ?? 65) - 65) * 0.002
+      + ((shooter.attrs.cmp ?? 65) - 65) * 0.0015
       - (gkRef != null ? (gkRef - 65) * 0.003 : 0),
     0.5, 0.92,
   );
