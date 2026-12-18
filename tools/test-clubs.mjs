@@ -379,8 +379,8 @@ ok((itaf.moves || []).length === 63 && itaf.moves.every((m) => itaPlayerById.get
 ok((itaf.keep || []).length === 58 && itaf.keep.every((k) => itaPlayerById.get(k.id)?.clubSrc === 'wf26'), '58 keeps re-verificados com clubSrc wf26');
 ok((itaf.adds || []).length === 499, `499 atuais ausentes criados a partir da fonte (${(itaf.adds || []).length})`);
 // spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
-ok(!!itaPlayers.find((p) => p.id === 'p192883' && p.club === 'cl_fc-internazionale-milano' && p.oa === 83), 'Mkhitaryan movido Roma→Inter com OVR83 preservado');
-ok(!!itaPlayers.find((p) => p.name === 'Manuel Locatelli' && p.club === 'cl_juventus-fc' && p.oa === 82), 'Locatelli keep@Juventus com OVR82 preservado');
+ok(!!itaPlayers.find((p) => p.id === 'p192883' && p.club === 'cl_fc-internazionale-milano' && p.oa === 80), 'Mkhitaryan movido Roma→Inter (fonte) com OVR80 do documento Serie A');
+ok(!!itaPlayers.find((p) => p.name === 'Manuel Locatelli' && p.club === 'cl_juventus-fc' && p.oa === 84), 'Locatelli keep@Juventus com OVR84 do documento Serie A');
 ok(!!itaPlayers.find((p) => p.dob === '1990-11-07' && p.club === 'cl_acf-fiorentina' && p.nat === 'ESP'), 'De Gea@Fiorentina: nascimento/país da fonte');
 ok(!!itaPlayers.find((p) => p.name === 'John Yeboah' && p.club === 'cl_venezia-fc' && p.nat === 'ECU'), 'Yeboah add@Venezia: nat ECU da fonte');
 ok(!playable.some((c) => /como|frosinone/i.test(c.name)), 'Como1907 e Frosinone (fora do jogo) não criados');
@@ -672,6 +672,48 @@ ok(!mlsPlayers.some((p) => /Thomas Müller/i.test(p.name)), 'Müller cortado pel
 ok(!WORLD_DATA.clubs.some((c) => /Charlotte FC|St\. Louis City|San Diego FC/i.test(c.name)), '3 clubes da fonte fora do jogo não criados (só reportados)');
 ok(!WORLD_DATA.players.some((p) => p.age < 15), 'nenhum jogador <15 no mundo (age-gate ≥15, menor idade16)');
 ok(mlsPlayers.filter((p) => p.name === 'Braian Ojeda').length === 1, 'sem duplicata: dob divergente no mesmo clube vira keep, não add');
+
+// ——— Documento Serie A: atributos (324 × 22 + geral/disciplina/agressividade) ———
+{
+  const saClubs = WORLD_DATA.clubs.filter((c) => c.league === 'ita' && c.playable && !c.container);
+  const saIds = new Set(saClubs.map((c) => c.id));
+  const saPlayers = WORLD_DATA.players.filter((p) => saIds.has(p.club));
+  ok(saClubs.length === 18 && saPlayers.length === 324, `Serie A: 18 clubes jogáveis / 324 jogadores (${saClubs.length}/${saPlayers.length})`);
+  ok(saPlayers.every((p) => p.oaSrc === 'attrs-seriea'), 'todo jogador da Serie A com oaSrc attrs-seriea (documento)');
+  ok(saPlayers.every((p) => p.attrs && Object.keys(p.attrs).length === 22), 'Serie A: 22 atributos por jogador após documento');
+  // cross-check completo: cada linha do CSV confere attrs + geral + disc + agr no mundo
+  const COL = { fin: 'finalizacao', pas: 'passe', dri: 'drible', cro: 'cruzamento', pow: 'poder_de_chute', hd: 'cabeceio', mar: 'marcacao', tlv: 'tiro_livre', def: 'defesa', vel: 'velocidade', acc: 'aceleracao', agt: 'agilidade', jmp: 'salto', phy: 'fisico', sta: 'resistencia', pos: 'posicionamento', vis: 'visao', cmp: 'frialdade', con: 'concentracao', ref: 'reflexos', gkh: 'manuseio', gkv: 'mergulho' };
+  const norm = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+  const tok = (s) => new Set(norm(s).split(' '));
+  const csvTxt = readFileSync(new URL('./data/serie_a_324_jogadores.csv', import.meta.url), 'utf8').replace(/^\uFEFF/, '');
+  const lines = csvTxt.split('\n').filter((l) => l.trim());
+  const hdr = lines[0].split(',');
+  const ci = (n) => hdr.indexOf(n);
+  let okRows = 0;
+  const badRows = [];
+  for (const line of lines.slice(1)) {
+    const c = line.split(',');
+    const club = saClubs.find((cl) => { const n = norm(cl.name), d = norm(c[ci('clube')]); return n === d || n.includes(d) || d.includes(n); });
+    if (!club) { badRows.push(`clube?${c[ci('clube')]}`); continue; }
+    const dTok = tok(c[ci('jogador')]);
+    const cands = saPlayers.filter((p) => p.club === club.id && [...dTok].every((t) => tok(p.name).has(t)));
+    if (cands.length !== 1) { badRows.push(`${c[ci('jogador')]}(${cands.length})`); continue; }
+    const p = cands[0];
+    let good = Number(p.oa) === Number(c[ci('geral')]) && Number(p.disc) === Number(c[ci('disciplina')]) && Number(p.agr) === Number(c[ci('agressividade')]);
+    for (const [g, d] of Object.entries(COL)) good = good && Number(p.attrs[g]) === Number(c[ci(d)]);
+    if (good) okRows++; else badRows.push(`vals:${c[ci('jogador')]}`);
+  }
+  ok(okRows === 324, `324/324 linhas do documento Serie A conferidas no mundo (attrs + geral + disc + agr) (${okRows}${badRows.length ? ` — falhas: ${badRows.slice(0, 3).join(', ')}` : ''})`);
+  // spots do documento
+  const maignan = saPlayers.find((p) => p.name === 'Mike Maignan');
+  ok(!!maignan && maignan.pos === 'GK' && maignan.oa === 87 && maignan.attrs.ref === 89 && maignan.attrs.gkh === 86 && maignan.attrs.gkv === 88 && maignan.disc === 80, 'Maignan: GOL com attrs do documento (ref89/gkh86/gkv88, geral87, disc80)');
+  const modric = saPlayers.find((p) => p.name === 'Luka Modrić');
+  ok(!!modric && modric.oa === 85 && modric.attrs.pas === 89 && modric.attrs.vis === 89 && modric.disc === 88, 'Modrić: attrs e geral do documento (pas89/vis89, geral85, disc88)');
+  const marcus = saPlayers.find((p) => p.name === 'Marcus Lilian Thuram-Ulien');
+  ok(!!marcus && marcus.oa === 85 && marcus.pos === 'LW', 'Marcus Thuram casado por tokens (doc "Marcus Thuram"): oa85 e posição NÃO aplicada (pedido: só atributos)');
+  const pulisic = saPlayers.find((p) => p.name === 'Christian Mate Pulisic');
+  ok(!!pulisic && pulisic.oa === 83 && pulisic.pos === 'LW', 'Pulisic: attrs do documento (geral83) e posição de jogo mantida (doc diz PD — não aplicada)');
+}
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

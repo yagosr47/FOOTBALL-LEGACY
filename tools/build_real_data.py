@@ -763,25 +763,32 @@ def read_csv(path, delim=',', enc='utf-8-sig'):
     with open(path, encoding=enc, newline='') as f:
         return list(csv.DictReader(f, delimiter=delim))
 
-def apply_laliga_attrs(data):
-    """Sobrepõe atributos E posições da LaLiga pelo documento do usuário
-    (tools/data/laliga_atributos.csv — 324 jogadores × 22 atributos + geral
-    + disciplina + agressividade + posicao). Idempotente e determinística.
+def apply_doc_attrs(data, league, csv_name, src_tag, wf_key_map=None):
+    """Sobrepõe atributos do documento do usuário sobre os jogadores de uma liga
+    (CSV em tools/data/: 324 linhas × 22 atributos + geral + disciplina +
+    agressividade + posicao). Idempotente e determinística.
 
-    Posições (regra segura, ver análise jogo × wf × doc):
+    Jogador é casado por nome exato ou por subconjunto de tokens (nomes abreviados
+    no doc, ex.: 'Marcus Thuram' × 'Marcus Lilian Thuram-Ulien'; hífens contam
+    como separador). Só aceita correspondência única.
+
+    Posições SÓ são aplicadas quando há `wf_key_map` (fonte worldfootball com a
+    linha GK/DF/MF/FW), pela regra segura da análise jogo × wf × doc:
       1. mesma posição → nada;
       2. mesma LINHA (ex.: ST→LW, CB→RB, CM→DM) → aplica o documento
          (mantém a estrutura dos elencos e alinha o OVR ao 'geral' do doc);
-      3. LINHA diferente → só aplica se o worldfootball (fonte, linha GK/DF/MF/FW)
-         concordar com a linha do documento; senão mantém a posição do jogo
-         (ex.: doc errou os3 goleiros; wf confirmou o jogo em17/18 casos)."""
-    path = os.path.join(D, 'laliga_atributos.csv')
+      3. LINHA diferente → só aplica se o worldfootball concordar com a linha do
+         documento; senão mantém a posição do jogo (ex.: doc errou os3 goleiros;
+         wf confirmou o jogo em17/18 casos).
+    Sem fonte (Serie A): divergências de posição são apenas contadas (`pos_diff`),
+    nunca aplicadas — o pedido foi de atributos."""
+    path = os.path.join(D, csv_name)
     if not os.path.exists(path):
-        return {'attrs': 0, 'pos_applied': 0, 'pos_kept': 0}
+        return {'attrs': 0, 'pos_applied': 0, 'pos_kept': 0, 'pos_diff': 0}
 
     def _norm(s):
         s = unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode().lower()
-        return ' '.join(s.split())
+        return ' '.join(s.replace('-', ' ').split())
 
     # chave do atributo no jogo ← coluna do documento
     COL = {'fin': 'finalizacao', 'pas': 'passe', 'dri': 'drible', 'cro': 'cruzamento',
@@ -790,15 +797,17 @@ def apply_laliga_attrs(data):
            'jmp': 'salto', 'phy': 'fisico', 'sta': 'resistencia', 'pos': 'posicionamento',
            'vis': 'visao', 'cmp': 'frialdade', 'con': 'concentracao', 'ref': 'reflexos',
            'gkh': 'manuseio', 'gkv': 'mergulho'}
-    esp_ids = {}
+    ids = {}
     for c in data['clubs']:
-        if c.get('league') == 'esp' and c.get('playable') and not c.get('container'):
-            esp_ids[_norm(c['name'])] = c['id']
+        if c.get('league') == league and c.get('playable') and not c.get('container'):
+            ids[_norm(c['name'])] = c['id']
 
     def club_id(cc):
         n = _norm(cc)
-        for nm, cid in esp_ids.items():
-            if n == nm or n in nm or nm in n:
+        if n in ids:
+            return ids[n]
+        for nm, cid in ids.items():
+            if n in nm or nm in n:
                 return cid
         return None
 
@@ -812,62 +821,63 @@ def apply_laliga_attrs(data):
                'MC': 'CM', 'MEI': 'AM', 'PD': 'RW', 'PE': 'LW', 'ATA': 'ST'}
     LINE = {'GK': 'GK', 'CB': 'DF', 'LB': 'DF', 'RB': 'DF', 'DM': 'MF', 'CM': 'MF',
             'AM': 'MF', 'LW': 'FW', 'RW': 'FW', 'ST': 'FW'}
-    WF_KEY = {  # id do clube → chave em tools/data/wf_laliga.json (fonte worldfootball)
-        'cl_fc-barcelona': 'fc-barcelona', 'cl_real-madrid-cf': 'real-madrid',
-        'cl_club-atletico-de-madrid': 'atletico-madrid', 'cl_athletic-club': 'athletic-club',
-        'cl_real-sociedad-de-futbol': 'real-sociedad', 'cl_real-betis-balompie': 'real-betis',
-        'cl_sevilla-fc': 'sevilla-fc', 'cl_villarreal-cf': 'villarreal-cf',
-        'cl_rc-celta-de-vigo': 'celta-de-vigo', 'cl_valencia-cf': 'valencia-cf',
-        'cl_getafe-cf': 'getafe-cf', 'cl_ca-osasuna': 'ca-osasuna',
-        'cl_rayo-vallecano-de-madrid': 'rayo-vallecano', 'cl_deportivo-alaves': 'deportivo-alaves',
-        'cl_rcd-espanyol-de-barcelona': 'rcd-espanyol-de-barcelona', 'cl_malaga-cf': 'malaga-cf',
-        'cl_levante-ud': 'levante-ud', 'cl_elche-cf': 'elche-cf',
-    }
     wf_line = {}
-    wf_path = os.path.join(D, 'wf_laliga.json')
-    if os.path.exists(wf_path):
-        with open(wf_path, encoding='utf-8') as f:
-            for ck, wrows in json.load(f).items():
-                if ck.startswith('_'):
-                    continue
-                for wr in wrows:
-                    wf_line[(ck, _norm(wr[1]))] = wr[0]  # linha: GK/DF/MF/FW
+    if wf_key_map:
+        wf_path = os.path.join(D, 'wf_laliga.json')
+        if os.path.exists(wf_path):
+            with open(wf_path, encoding='utf-8') as f:
+                for ck, wrows in json.load(f).items():
+                    if ck.startswith('_'):
+                        continue
+                    for wr in wrows:
+                        wf_line[(ck, _norm(wr[1]))] = wr[0]  # linha: GK/DF/MF/FW
 
     applied = 0
     pos_applied = 0
     pos_kept = 0
+    pos_diff = 0
+    used = set()
     with open(path, encoding='utf-8-sig', newline='') as f:
         for r in csv.DictReader(f):
             cid = club_id(r['clube'])
             if not cid:
                 continue
-            cands = [p for p in by_club.get(cid, []) if _norm(p['name']) == _norm(r['jogador'])]
+            nname = _norm(r['jogador'])
+            pool = [p for p in by_club.get(cid, []) if id(p) not in used]
+            cands = [p for p in pool if _norm(p['name']) == nname]
+            if not cands:  # nome abreviado no doc → subconjunto de tokens (único)
+                toks = set(nname.split())
+                cands = [p for p in pool if toks <= set(_norm(p['name']).split())]
             if len(cands) != 1:
                 continue
             p = cands[0]
+            used.add(id(p))
             p['attrs'] = {k: int(r[c]) for k, c in COL.items()}
             oa = int(r['geral'])
             p['oa'] = oa
             p['pot'] = max(oa, p.get('pot') or oa)
             p['agr'] = int(r['agressividade'])
             p['disc'] = int(r['disciplina'])
-            p['oaSrc'] = 'attrs-laliga'
-            p['attrsSrc'] = 'attrs-laliga'
+            p['oaSrc'] = 'attrs-' + src_tag
+            p['attrsSrc'] = 'attrs-' + src_tag
             applied += 1
-            # posição (regra 1–3 do docstring)
+            # posição: aplica só com fonte de linha (regra 1–3 do docstring);
+            # sem fonte, apenas conta a divergência (pedido = atributos)
             doc_pos = DOC_POS.get(r['posicao'])
             if doc_pos and doc_pos != p.get('pos'):
-                if LINE.get(p.get('pos')) == LINE.get(doc_pos):
-                    p['pos'] = doc_pos
-                    pos_applied += 1
-                else:
-                    wl = wf_line.get((WF_KEY.get(cid, ''), _norm(r['jogador'])))
-                    if wl == LINE.get(doc_pos):
+                pos_diff += 1
+                if wf_key_map:
+                    if LINE.get(p.get('pos')) == LINE.get(doc_pos):
                         p['pos'] = doc_pos
                         pos_applied += 1
                     else:
-                        pos_kept += 1
-    return {'attrs': applied, 'pos_applied': pos_applied, 'pos_kept': pos_kept}
+                        wl = wf_line.get((wf_key_map.get(cid, ''), nname))
+                        if wl == LINE.get(doc_pos):
+                            p['pos'] = doc_pos
+                            pos_applied += 1
+                        else:
+                            pos_kept += 1
+    return {'attrs': applied, 'pos_applied': pos_applied, 'pos_kept': pos_kept, 'pos_diff': pos_diff}
 
 
 def main():
@@ -1865,6 +1875,7 @@ def main():
                 'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
                 'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário laliga_atributos_324_jogadores (v2/v3, dez/2026); posições seguras aplicadas pela regra linha-mantida/worldfootball-confirma',
+                'Atributos Serie A (22 por jogador + geral/disciplina/agressividade) — documento do usuário serie_a_324_jogadores.csv (dez/2026); posições NÃO aplicadas (pedido: só atributos;107 divergências contadas em seriea_pos_divergentes)',
             ],
             'stats': stats,
         },
@@ -1875,10 +1886,24 @@ def main():
     }
 
     # documento da LaLiga (sobrepõe attrs/geral/disciplina/agressividade + posições seguras)
-    _laliga = apply_laliga_attrs(data)
+    _laliga = apply_doc_attrs(data, 'esp', 'laliga_atributos.csv', 'laliga',
+                              wf_key_map={
+                                  'cl_fc-barcelona': 'fc-barcelona', 'cl_real-madrid-cf': 'real-madrid',
+                                  'cl_club-atletico-de-madrid': 'atletico-madrid', 'cl_athletic-club': 'athletic-club',
+                                  'cl_real-sociedad-de-futbol': 'real-sociedad', 'cl_real-betis-balompie': 'real-betis',
+                                  'cl_sevilla-fc': 'sevilla-fc', 'cl_villarreal-cf': 'villarreal-cf',
+                                  'cl_rc-celta-de-vigo': 'celta-de-vigo', 'cl_valencia-cf': 'valencia-cf',
+                                  'cl_getafe-cf': 'getafe-cf', 'cl_ca-osasuna': 'ca-osasuna',
+                                  'cl_rayo-vallecano-de-madrid': 'rayo-vallecano', 'cl_deportivo-alaves': 'deportivo-alaves',
+                                  'cl_rcd-espanyol-de-barcelona': 'rcd-espanyol-de-barcelona', 'cl_malaga-cf': 'malaga-cf',
+                                  'cl_levante-ud': 'levante-ud', 'cl_elche-cf': 'elche-cf'})
     stats['laliga_attrs_doc'] = _laliga['attrs']
     stats['laliga_pos_doc'] = _laliga['pos_applied']
     stats['laliga_pos_mantidas'] = _laliga['pos_kept']
+    # documento Serie A — só atributos (posições: pedido não inclui; contadas em seriea_pos_divergentes)
+    _seriea = apply_doc_attrs(data, 'ita', 'serie_a_324_jogadores.csv', 'seriea')
+    stats['seriea_attrs_doc'] = _seriea['attrs']
+    stats['seriea_pos_divergentes'] = _seriea['pos_diff']
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)
     out_js = os.path.join(ROOT, 'js', 'data', 'world.js')
