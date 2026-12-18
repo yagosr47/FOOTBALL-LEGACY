@@ -7,6 +7,7 @@ import { listSlots, loadGame, deleteSlot, saveGame, importSlot, getPrefs, setPre
 import { syncOwnedToSquad } from './market.js';
 import { crestSVG, kitPatternSVG } from './clubManager.js';
 import { refreshAll, registerUIActions, bindGlobalEvents, renderTopbar } from './ui.js';
+import { initIntro, stopIntro } from './intro.js';
 
 const PALETTE_CHOICES = [
   ['#1e3a8a', '#f8fafc'], ['#7f1d1d', '#fbbf24'], ['#14532d', '#f8fafc'],
@@ -33,6 +34,7 @@ export async function renderMenu() {
   const menu = document.getElementById('menu');
   const actions = document.getElementById('menuActions');
   menu.classList.remove('hidden');
+  initIntro(); // vídeo de estádio em loop + narração (botão de som)
   const slots = await listSlots();
 
   actions.innerHTML = `
@@ -98,6 +100,7 @@ export async function renderMenu() {
 }
 
 export function hideMenu() {
+  stopIntro();
   document.getElementById('menu')?.classList.add('hidden');
 }
 
