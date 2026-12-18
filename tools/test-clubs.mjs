@@ -423,8 +423,8 @@ ok((espf.keep || []).length === 54 && espf.keep.every((k) => espPlayerById.get(k
 ok((espf.adds || []).length === 504, `504 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(espf.adds || []).length})`);
 // spot-checks da fonte (ids preservados em moves/keeps; adds = modelo documentado)
 ok(!!espPlayers.find((p) => p.id === 'p213565' && p.club === 'cl_elche-cf' && p.nat === 'GLP'), 'Thomas Lemar movido→Elche: nat GLP (Guadeloupe) da fonte');
-ok(!!espPlayers.find((p) => p.id === 'p197948' && p.club === 'cl_rayo-vallecano-de-madrid' && p.oa === 77), 'Lejeune movido→Rayo com OVR77 preservado');
-ok(!!espPlayers.find((p) => p.id === 'p230869' && p.club === 'cl_athletic-club' && p.oa === 85), 'Unai Simón keep@Athletic com OVR85 preservado');
+ok(!!espPlayers.find((p) => p.id === 'p197948' && p.club === 'cl_rayo-vallecano-de-madrid' && p.oa === 78), 'Lejeune movido→Rayo com OVR78 do documento de atributos');
+ok(!!espPlayers.find((p) => p.id === 'p230869' && p.club === 'cl_athletic-club' && p.oa === 83), 'Unai Simón keep@Athletic com OVR83 do documento de atributos');
 ok(!!espPlayers.find((p) => p.name === 'Raphinha' && p.club === 'cl_fc-barcelona' && p.clubSrc === 'wf26'), 'Raphinha add@Barcelona pela fonte wf26');
 ok(!!espPlayers.find((p) => p.name === 'Borja Mayoral' && p.club === 'cl_getafe-cf' && p.dob === '1997-04-05'), 'Borja Mayoral add@Getafe: nascimento da fonte');
 ok(!playable.some((c) => c.league === 'esp' && /deportivo la coruña|racing club de santander/i.test(c.name)), 'Deportivo La Coruña e Racing Santander (fora do jogo) não criados');

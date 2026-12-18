@@ -119,8 +119,8 @@ export function formatMoneyFull(v, currency = '€') {
 }
 
 export function formatDate(day) {
-  // dia 0 = 1 de julho da temporada de criação (pré-temporada)
-  const base = new Date(Date.UTC(2000, 6, 1));
+  // dia 0 = 1 de julho de 2026 (pré-temporada da temporada 2026/27)
+  const base = new Date(Date.UTC(2026, 6, 1));
   const d = new Date(base.getTime() + day * 86400000);
   return `${String(d.getUTCDate()).padStart(2, '0')}/${String(d.getUTCMonth() + 1).padStart(2, '0')}/${d.getUTCFullYear()}`;
 }

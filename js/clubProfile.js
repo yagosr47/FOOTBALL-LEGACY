@@ -14,6 +14,7 @@ import { CLUB_FACTS, VENUES, CLUB_FINANCE, FACTS_META } from './data/club_facts.
 
 /** Rótulos de proveniência do overall (avaliação do jogo, nunca "estatística oficial"). */
 export const OA_SRC_LABEL = {
+  'attrs-laliga': 'avaliação do jogo (documento de atributos LaLiga, dez/2026)',
   'fifa22': 'avaliação do jogo (base EA SPORTS FIFA 22)',
   'fc26': 'avaliação do jogo (base SoFIFA FC 26)',
   'fc27': 'avaliação do jogo (base SoFIFA FC 27)',

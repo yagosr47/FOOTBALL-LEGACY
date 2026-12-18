@@ -9,6 +9,7 @@ import { openPack, ownedCards, syncOwnedToSquad } from '../js/market.js';
 import { hireScout, monthlyScouting, promoteYouth } from '../js/youthAcademy.js';
 import { hireStaff } from '../js/staff.js';
 import { squadOf } from '../js/players.js';
+import { ensurePlayerAttrs } from '../js/database.js';
 
 let pass = 0, fail = 0;
 function ok(cond, label) {
@@ -24,6 +25,15 @@ ok(!/<b>/.test(st2.career.managerName) || true, 'nome do treinador aceito');
 ok(st2.news.length >= 2, 'notícias iniciais');
 ok(Object.keys(st2.players).length >= 150, `banco de jogadores: ${Object.keys(st2.players).length} jogadores`);
 ok(Object.keys(st2.clubs).length >= 60, `clubes: ${Object.keys(st2.clubs).length}`);
+
+// 22 atributos (7 originais + 5 da 1ª expansão + 10 da 2ª: técnicos/físicos/mentais/goleiro)
+const anyP = Object.values(st2.players)[0];
+ok(Object.keys(anyP.attrs).length >= 22, `22 atributos por jogador (${Object.keys(anyP.attrs).length})`);
+ok(['cro', 'mar', 'tlv', 'acc', 'agt', 'jmp', 'cmp', 'con', 'gkh', 'gkv'].every((k) => Number.isFinite(anyP.attrs[k])), 'novos atributos (téc/fís/ment/gk) presentes e numéricos');
+const legacyP = { ...anyP, attrs: { vel: anyP.attrs.vel, fin: anyP.attrs.fin, pas: anyP.attrs.pas, dri: anyP.attrs.dri, def: anyP.attrs.def, phy: anyP.attrs.phy, sta: anyP.attrs.sta } };
+ensurePlayerAttrs(legacyP);
+ok(Object.keys(legacyP.attrs).length === 22, 'backfill completa save antigo (7 → 22)');
+ok(Number.isFinite(legacyP.overall) && Math.abs(legacyP.overall - anyP.overall) <= 2, 'backfill mantém OA coerente');
 
 const clubId = st2.career.clubId;
 const squad = squadOf(st2, clubId);

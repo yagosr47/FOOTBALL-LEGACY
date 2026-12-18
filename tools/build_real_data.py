@@ -763,6 +763,64 @@ def read_csv(path, delim=',', enc='utf-8-sig'):
     with open(path, encoding=enc, newline='') as f:
         return list(csv.DictReader(f, delimiter=delim))
 
+def apply_laliga_attrs(data):
+    """Sobrepõe os atributos da LaLiga pelo documento do usuário
+    (tools/data/laliga_atributos.csv — 324 jogadores × 22 atributos + geral
+    + disciplina + agressividade). Idempotente e determinística."""
+    path = os.path.join(D, 'laliga_atributos.csv')
+    if not os.path.exists(path):
+        return 0
+
+    def _norm(s):
+        s = unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode().lower()
+        return ' '.join(s.split())
+
+    # chave do atributo no jogo ← coluna do documento
+    COL = {'fin': 'finalizacao', 'pas': 'passe', 'dri': 'drible', 'cro': 'cruzamento',
+           'pow': 'poder_de_chute', 'hd': 'cabeceio', 'mar': 'marcacao', 'tlv': 'tiro_livre',
+           'def': 'defesa', 'vel': 'velocidade', 'acc': 'aceleracao', 'agt': 'agilidade',
+           'jmp': 'salto', 'phy': 'fisico', 'sta': 'resistencia', 'pos': 'posicionamento',
+           'vis': 'visao', 'cmp': 'frialdade', 'con': 'concentracao', 'ref': 'reflexos',
+           'gkh': 'manuseio', 'gkv': 'mergulho'}
+    esp_ids = {}
+    for c in data['clubs']:
+        if c.get('league') == 'esp' and c.get('playable') and not c.get('container'):
+            esp_ids[_norm(c['name'])] = c['id']
+
+    def club_id(cc):
+        n = _norm(cc)
+        for nm, cid in esp_ids.items():
+            if n == nm or n in nm or nm in n:
+                return cid
+        return None
+
+    by_club = defaultdict(list)
+    for p in data['players']:
+        if p.get('club'):
+            by_club[p['club']].append(p)
+
+    applied = 0
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        for r in csv.DictReader(f):
+            cid = club_id(r['clube'])
+            if not cid:
+                continue
+            cands = [p for p in by_club.get(cid, []) if _norm(p['name']) == _norm(r['jogador'])]
+            if len(cands) != 1:
+                continue
+            p = cands[0]
+            p['attrs'] = {k: int(r[c]) for k, c in COL.items()}
+            oa = int(r['geral'])
+            p['oa'] = oa
+            p['pot'] = max(oa, p.get('pot') or oa)
+            p['agr'] = int(r['agressividade'])
+            p['disc'] = int(r['disciplina'])
+            p['oaSrc'] = 'attrs-laliga'
+            p['attrsSrc'] = 'attrs-laliga'
+            applied += 1
+    return applied
+
+
 def main():
     report = []
     leagues_raw = json.load(open(os.path.join(D, 'leagues_raw.json'), encoding='utf-8'))
@@ -1362,21 +1420,22 @@ def main():
     # 4) limpa atributos/faltas: cria attrs para quem não tem (modelo posicional)
     def model_attrs(oa, positions, seed_str):
         h = int(hashlib.md5(seed_str.encode()).hexdigest(), 16)
-        rnd = [((h >> (i * 5)) & 31) - 15 for i in range(8)]
+        rnd = [((h >> (i * 5)) & 31) - 15 for i in range(22)]
         prof = {
-            'GK': {'vel':-18,'fin':-38,'pas':-6,'dri':-20,'def':30,'phy':2,'sta':-4},
-            'CB': {'vel':-4,'fin':-24,'pas':-8,'dri':-12,'def':24,'phy':14,'sta':0},
-            'LB': {'vel':8,'fin':-14,'pas':2,'dri':2,'def':8,'phy':-2,'sta':8},
-            'RB': {'vel':8,'fin':-14,'pas':2,'dri':2,'def':8,'phy':-2,'sta':8},
-            'DM': {'vel':-2,'fin':-16,'pas':6,'dri':-2,'def':14,'phy':8,'sta':4},
-            'CM': {'vel':0,'fin':-8,'pas':12,'dri':4,'def':2,'phy':0,'sta':8},
-            'AM': {'vel':4,'fin':6,'pas':12,'dri':12,'def':-12,'phy':-6,'sta':2},
-            'LW': {'vel':12,'fin':6,'pas':2,'dri':14,'def':-14,'phy':-6,'sta':6},
-            'RW': {'vel':12,'fin':6,'pas':2,'dri':14,'def':-14,'phy':-6,'sta':6},
-            'ST': {'vel':8,'fin':18,'pas':-4,'dri':8,'def':-16,'phy':4,'sta':2},
+            'GK': {'vel':-18,'fin':-38,'pas':-6,'dri':-20,'def':30,'phy':2,'sta':-4,'ref':26,'hd':-14,'pow':-8,'vis':-6,'pos':0,'cro':-10,'mar':2,'tlv':-6,'acc':0,'agt':1,'jmp':2,'cmp':2,'con':4,'gkh':14,'gkv':12},
+            'CB': {'vel':-4,'fin':-24,'pas':-8,'dri':-12,'def':24,'phy':14,'sta':0,'hd':10,'pos':2,'pow':2,'vis':-6,'ref':1,'cro':-4,'mar':8,'tlv':2,'acc':0,'agt':-3,'jmp':6,'cmp':1,'con':3,'gkh':-20,'gkv':-18},
+            'LB': {'vel':8,'fin':-14,'pas':2,'dri':2,'def':8,'phy':-2,'sta':8,'hd':-2,'pos':3,'pow':2,'vis':2,'ref':0,'cro':6,'mar':4,'tlv':3,'acc':4,'agt':2,'jmp':-1,'cmp':0,'con':2,'gkh':-20,'gkv':-18},
+            'RB': {'vel':8,'fin':-14,'pas':2,'dri':2,'def':8,'phy':-2,'sta':8,'hd':-2,'pos':3,'pow':2,'vis':2,'ref':0,'cro':6,'mar':4,'tlv':3,'acc':4,'agt':2,'jmp':-1,'cmp':0,'con':2,'gkh':-20,'gkv':-18},
+            'DM': {'vel':-2,'fin':-16,'pas':6,'dri':-2,'def':14,'phy':8,'sta':4,'hd':0,'pos':4,'pow':0,'vis':4,'ref':0,'cro':1,'mar':6,'tlv':2,'acc':0,'agt':0,'jmp':0,'cmp':2,'con':4,'gkh':-20,'gkv':-18},
+            'CM': {'vel':0,'fin':-8,'pas':12,'dri':4,'def':2,'phy':0,'sta':8,'hd':-2,'pos':4,'pow':1,'vis':6,'ref':0,'cro':3,'mar':1,'tlv':4,'acc':1,'agt':2,'jmp':-1,'cmp':3,'con':4,'gkh':-20,'gkv':-18},
+            'AM': {'vel':4,'fin':6,'pas':12,'dri':12,'def':-12,'phy':-6,'sta':2,'hd':-6,'pos':7,'pow':4,'vis':8,'ref':0,'cro':3,'mar':-4,'tlv':4,'acc':3,'agt':4,'jmp':-3,'cmp':5,'con':2,'gkh':-20,'gkv':-18},
+            'LW': {'vel':12,'fin':6,'pas':2,'dri':14,'def':-14,'phy':-6,'sta':6,'hd':-6,'pos':6,'pow':5,'vis':4,'ref':0,'cro':7,'mar':-5,'tlv':3,'acc':5,'agt':5,'jmp':-3,'cmp':2,'con':1,'gkh':-20,'gkv':-18},
+            'RW': {'vel':12,'fin':6,'pas':2,'dri':14,'def':-14,'phy':-6,'sta':6,'hd':-6,'pos':6,'pow':5,'vis':4,'ref':0,'cro':7,'mar':-5,'tlv':3,'acc':5,'agt':5,'jmp':-3,'cmp':2,'con':1,'gkh':-20,'gkv':-18},
+            'ST': {'vel':8,'fin':18,'pas':-4,'dri':8,'def':-16,'phy':4,'sta':2,'hd':9,'pos':8,'pow':8,'vis':-3,'ref':0,'cro':-2,'mar':-6,'tlv':3,'acc':3,'agt':2,'jmp':6,'cmp':5,'con':2,'gkh':-20,'gkv':-18},
         }.get(positions[0] if positions else 'CM', {})
         attrs = {}
-        for i, k in enumerate(['vel','fin','pas','dri','def','phy','sta']):
+        for i, k in enumerate(['vel','fin','pas','dri','def','phy','sta','hd','pos','pow','vis','ref',
+                               'cro','mar','tlv','acc','agt','jmp','cmp','con','gkh','gkv']):
             attrs[k] = max(20, min(96, oa + prof.get(k, 0) + rnd[i]))
         return attrs
 
@@ -1756,6 +1815,7 @@ def main():
                 'Lista de estádios dos clubes jogáveis — nome + capacidade (curadoria do projeto, consulta15/12/2026)',
                 'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
+                'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade) — documento do usuário laliga_atributos_324_jogadores_v2.csv (dez/2026)',
             ],
             'stats': stats,
         },
@@ -1764,6 +1824,9 @@ def main():
         'clubs': out_clubs,
         'players': out_players,
     }
+
+    # documento de atributos da LaLiga (sobrepõe attrs/geral/disciplina/agressividade)
+    stats['laliga_attrs_doc'] = apply_laliga_attrs(data)
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)
     out_js = os.path.join(ROOT, 'js', 'data', 'world.js')

@@ -1,5 +1,6 @@
 // js/storage.js — persistência (IndexedDB com fallback em localStorage), slots múltiplos, migração
 import { stateChecksum, verifyChecksum } from './security.js';
+import { ensurePlayerAttrs } from './database.js';
 
 export const SAVE_VERSION = 3;
 const DB_NAME = 'football-legacy';
@@ -92,6 +93,11 @@ export function migrate(raw) {
     v = 3;
   }
   save.version = SAVE_VERSION;
+  // atributos novos (cabeceio/posicionamento/poder/visão/reflexos): saves antigos
+  // têm só os 7 originais — backfill derivado, sem alterar o resto do estado
+  if (save.players) {
+    for (const p of Object.values(save.players)) { try { ensurePlayerAttrs(p); } catch { /* player corrompido: ignora */ } }
+  }
   return save;
 }
 

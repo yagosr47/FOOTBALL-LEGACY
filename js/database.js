@@ -84,19 +84,84 @@ export const POSITIONS = ['GK', 'CB', 'LB', 'RB', 'DM', 'CM', 'AM', 'LW', 'RW', 
 // ---------------------------------------------------------------------------
 // Atributos e overall
 // ---------------------------------------------------------------------------
-export const ATTR_KEYS = ['vel', 'fin', 'pas', 'dri', 'def', 'phy', 'sta'];
+export const ATTR_KEYS = [
+  // técnicos
+  'fin', 'pas', 'dri', 'cro', 'pow', 'hd', 'mar', 'tlv', 'def',
+  // físicos
+  'vel', 'acc', 'agt', 'jmp', 'phy', 'sta',
+  // mentais
+  'pos', 'vis', 'cmp', 'con',
+  // goleiro
+  'ref', 'gkh', 'gkv',
+];
+
+/** Rótulos PT-BR dos atributos principais do jogador. */
+export const ATTR_LABELS = {
+  // técnicos
+  fin: 'Finalização', pas: 'Passe', dri: 'Drible', cro: 'Cruzamento',
+  pow: 'Poder de chute', hd: 'Cabeceio', mar: 'Marcação', tlv: 'Tiro livre', def: 'Defesa',
+  // físicos
+  vel: 'Velocidade', acc: 'Aceleração', agt: 'Agilidade', jmp: 'Salto', phy: 'Físico', sta: 'Resistência',
+  // mentais
+  pos: 'Posicionamento', vis: 'Visão', cmp: 'Frialdade', con: 'Concentração',
+  // goleiro
+  ref: 'Reflexos', gkh: 'Manuseio', gkv: 'Mergulho',
+};
+
+/**
+ * Preenche atributos ausentes (saves/mundo antigos com os 7 originais)
+ * derivando-os dos existentes, com jitter determinístico por id.
+ */
+export function ensurePlayerAttrs(p) {
+  if (!p || !p.attrs) return p;
+  const a = p.attrs;
+  const n = (v) => clamp(Math.round(Number(v) || 0), 1, 99);
+  const g = (k, d) => (Number.isFinite(Number(a[k])) ? Number(a[k]) : d);
+  const vel = g('vel', 50), fin = g('fin', 50), pas = g('pas', 50);
+  const dri = g('dri', 50), def = g('def', 50), phy = g('phy', 50), sta = g('sta', 50);
+  const j = (k) => (hashStr(String(p.id || 'x') + k) % 13) - 6; // −6..+6
+  if (!Number.isFinite(Number(a.hd))) a.hd = n(0.50 * phy + 0.35 * fin + 0.15 * def + j('hd'));
+  if (!Number.isFinite(Number(a.pos))) a.pos = n(0.40 * fin + 0.35 * sta + 0.25 * def + j('pos'));
+  if (!Number.isFinite(Number(a.pow))) a.pow = n(0.55 * phy + 0.45 * fin + j('pow'));
+  if (!Number.isFinite(Number(a.vis))) a.vis = n(0.60 * pas + 0.40 * dri + j('vis'));
+  if (!Number.isFinite(Number(a.ref))) {
+    a.ref = p.position === 'GK'
+      ? n(0.70 * def + 0.30 * sta + j('ref'))
+      : n(0.45 * sta + 0.35 * def + 0.20 * vel + j('ref'));
+  }
+  // — expansão: técnicos / físicos / mentais / goleiro —
+  const hd = g('hd', 50), pos = g('pos', 50), vis = g('vis', 50), ref = g('ref', 50);
+  if (!Number.isFinite(Number(a.cro))) a.cro = n(0.50 * pas + 0.30 * dri + 0.20 * vel + j('cro'));
+  if (!Number.isFinite(Number(a.mar))) a.mar = n(0.60 * def + 0.25 * pos + 0.15 * phy + j('mar'));
+  if (!Number.isFinite(Number(a.tlv))) a.tlv = n(0.50 * fin + 0.30 * pas + 0.20 * dri + j('tlv'));
+  if (!Number.isFinite(Number(a.acc))) a.acc = n(0.60 * vel + 0.25 * dri + 0.15 * sta + j('acc'));
+  if (!Number.isFinite(Number(a.agt))) a.agt = n(0.50 * dri + 0.30 * vel + 0.20 * sta + j('agt'));
+  if (!Number.isFinite(Number(a.jmp))) a.jmp = n(0.60 * phy + 0.25 * hd + 0.15 * vel + j('jmp'));
+  if (!Number.isFinite(Number(a.cmp))) a.cmp = n(0.40 * vis + 0.30 * pos + 0.30 * sta + j('cmp'));
+  if (!Number.isFinite(Number(a.con))) a.con = n(0.40 * sta + 0.30 * def + 0.30 * pos + j('con'));
+  if (!Number.isFinite(Number(a.gkh))) a.gkh = n(0.50 * def + 0.30 * phy + 0.20 * sta + j('gkh'));
+  if (!Number.isFinite(Number(a.gkv))) {
+    a.gkv = p.position === 'GK'
+      ? n(0.50 * ref + 0.30 * vel + 0.20 * phy + j('gkv'))
+      : n(0.40 * vel + 0.30 * phy + 0.30 * sta + j('gkv'));
+  }
+  return p;
+}
 
 export const POSITION_WEIGHTS = {
-  GK: { vel: 0.04, fin: 0.01, pas: 0.14, dri: 0.04, def: 0.47, phy: 0.20, sta: 0.10 },
-  CB: { vel: 0.12, fin: 0.02, pas: 0.10, dri: 0.05, def: 0.36, phy: 0.25, sta: 0.10 },
-  LB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11 },
-  RB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11 },
-  DM: { vel: 0.09, fin: 0.05, pas: 0.19, dri: 0.11, def: 0.27, phy: 0.18, sta: 0.11 },
-  CM: { vel: 0.11, fin: 0.11, pas: 0.23, dri: 0.16, def: 0.14, phy: 0.13, sta: 0.12 },
-  AM: { vel: 0.14, fin: 0.19, pas: 0.22, dri: 0.22, def: 0.05, phy: 0.09, sta: 0.09 },
-  LW: { vel: 0.23, fin: 0.17, pas: 0.13, dri: 0.24, def: 0.05, phy: 0.10, sta: 0.08 },
-  RW: { vel: 0.23, fin: 0.17, pas: 0.13, dri: 0.24, def: 0.05, phy: 0.10, sta: 0.08 },
-  ST: { vel: 0.16, fin: 0.34, pas: 0.10, dri: 0.17, def: 0.03, phy: 0.15, sta: 0.05 },
+  //            vel   fin   pas   dri   def   phy   sta | hd    pos   pow   vis   ref | cro   mar   tlv | acc   agt   jmp | cmp   con | gkh   gkv
+  // GK: com a semântica nova (reflexos/manuseio/mergulho = atributos de goleiro),
+  //     `defesa` de goleiro no documento é baixa — o peso migrou de def p/ ref/gkh/gkv.
+  GK: { vel: 0.02, fin: 0.01, pas: 0.06, dri: 0.01, def: 0.03, phy: 0.06, sta: 0.06, hd: 0.01, pos: 0.10, pow: 0.02, vis: 0.03, ref: 0.27, cro: 0.00, mar: 0.01, tlv: 0.00, acc: 0.02, agt: 0.02, jmp: 0.04, cmp: 0.05, con: 0.05, gkh: 0.23, gkv: 0.21 },
+  CB: { vel: 0.12, fin: 0.02, pas: 0.10, dri: 0.05, def: 0.36, phy: 0.25, sta: 0.10, hd: 0.10, pos: 0.07, pow: 0.03, vis: 0.02, ref: 0.01, cro: 0.01, mar: 0.13, tlv: 0.01, acc: 0.03, agt: 0.01, jmp: 0.08, cmp: 0.03, con: 0.05, gkh: 0.00, gkv: 0.00 },
+  LB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11, hd: 0.04, pos: 0.06, pow: 0.05, vis: 0.05, ref: 0.01, cro: 0.08, mar: 0.07, tlv: 0.03, acc: 0.06, agt: 0.04, jmp: 0.02, cmp: 0.02, con: 0.03, gkh: 0.00, gkv: 0.00 },
+  RB: { vel: 0.20, fin: 0.05, pas: 0.14, dri: 0.13, def: 0.24, phy: 0.13, sta: 0.11, hd: 0.04, pos: 0.06, pow: 0.05, vis: 0.05, ref: 0.01, cro: 0.08, mar: 0.07, tlv: 0.03, acc: 0.06, agt: 0.04, jmp: 0.02, cmp: 0.02, con: 0.03, gkh: 0.00, gkv: 0.00 },
+  DM: { vel: 0.09, fin: 0.05, pas: 0.19, dri: 0.11, def: 0.27, phy: 0.18, sta: 0.11, hd: 0.05, pos: 0.07, pow: 0.04, vis: 0.08, ref: 0.01, cro: 0.02, mar: 0.09, tlv: 0.03, acc: 0.03, agt: 0.03, jmp: 0.03, cmp: 0.03, con: 0.06, gkh: 0.00, gkv: 0.00 },
+  CM: { vel: 0.11, fin: 0.11, pas: 0.23, dri: 0.16, def: 0.14, phy: 0.13, sta: 0.12, hd: 0.04, pos: 0.08, pow: 0.05, vis: 0.11, ref: 0.01, cro: 0.05, mar: 0.03, tlv: 0.05, acc: 0.04, agt: 0.04, jmp: 0.02, cmp: 0.04, con: 0.05, gkh: 0.00, gkv: 0.00 },
+  AM: { vel: 0.14, fin: 0.19, pas: 0.22, dri: 0.22, def: 0.05, phy: 0.09, sta: 0.09, hd: 0.03, pos: 0.10, pow: 0.07, vis: 0.13, ref: 0.01, cro: 0.05, mar: 0.00, tlv: 0.05, acc: 0.04, agt: 0.05, jmp: 0.01, cmp: 0.07, con: 0.04, gkh: 0.00, gkv: 0.00 },
+  LW: { vel: 0.23, fin: 0.17, pas: 0.13, dri: 0.24, def: 0.05, phy: 0.10, sta: 0.08, hd: 0.04, pos: 0.09, pow: 0.08, vis: 0.08, ref: 0.01, cro: 0.09, mar: 0.00, tlv: 0.04, acc: 0.07, agt: 0.06, jmp: 0.02, cmp: 0.04, con: 0.03, gkh: 0.00, gkv: 0.00 },
+  RW: { vel: 0.23, fin: 0.17, pas: 0.13, dri: 0.24, def: 0.05, phy: 0.10, sta: 0.08, hd: 0.04, pos: 0.09, pow: 0.08, vis: 0.08, ref: 0.01, cro: 0.09, mar: 0.00, tlv: 0.04, acc: 0.07, agt: 0.06, jmp: 0.02, cmp: 0.04, con: 0.03, gkh: 0.00, gkv: 0.00 },
+  ST: { vel: 0.16, fin: 0.34, pas: 0.10, dri: 0.17, def: 0.03, phy: 0.15, sta: 0.05, hd: 0.12, pos: 0.11, pow: 0.10, vis: 0.05, ref: 0.01, cro: 0.02, mar: 0.00, tlv: 0.03, acc: 0.05, agt: 0.04, jmp: 0.07, cmp: 0.06, con: 0.04, gkh: 0.00, gkv: 0.00 },
 };
 
 export function computeOverall(player) {
@@ -113,16 +178,16 @@ export function computeOverall(player) {
 /** Força de um grupo posicional (para montar elenco equilibrado). */
 function profileFor(position) {
   const base = {
-    GK: { def: 8, phy: 3, pas: 2, sta: 1, vel: -4, fin: -14, dri: -6 },
-    CB: { def: 8, phy: 6, vel: 1, pas: -1, fin: -10, dri: -4, sta: 1 },
-    LB: { def: 4, vel: 6, sta: 3, fin: -6, dri: 2, pas: 2 },
-    RB: { def: 4, vel: 6, sta: 3, fin: -6, dri: 2, pas: 2 },
-    DM: { def: 5, phy: 4, pas: 2, fin: -5, vel: 1 },
-    CM: { pas: 6, sta: 4, def: 1, fin: -1 },
-    AM: { pas: 5, dri: 6, fin: 3, def: -4 },
-    LW: { vel: 6, dri: 6, fin: 3, def: -5 },
-    RW: { vel: 6, dri: 6, fin: 3, def: -5 },
-    ST: { fin: 9, vel: 3, dri: 3, def: -6, pas: -2 },
+    GK: { def: 8, phy: 3, pas: 2, sta: 1, vel: -4, fin: -14, dri: -6, ref: 26, hd: -14, pow: -8, vis: -6, pos: 0, cro: -10, mar: 2, tlv: -6, acc: 0, agt: 1, jmp: 2, cmp: 2, con: 4, gkh: 14, gkv: 12 },
+    CB: { def: 8, phy: 6, vel: 1, pas: -1, fin: -10, dri: -4, sta: 1, hd: 10, pos: 2, pow: 2, vis: -6, ref: 1, cro: -4, mar: 8, tlv: 2, acc: 0, agt: -3, jmp: 6, cmp: 1, con: 3, gkh: -20, gkv: -18 },
+    LB: { def: 4, vel: 6, sta: 3, fin: -6, dri: 2, pas: 2, hd: -2, pos: 3, pow: 2, vis: 2, ref: 0, cro: 6, mar: 4, tlv: 3, acc: 4, agt: 2, jmp: -1, cmp: 0, con: 2, gkh: -20, gkv: -18 },
+    RB: { def: 4, vel: 6, sta: 3, fin: -6, dri: 2, pas: 2, hd: -2, pos: 3, pow: 2, vis: 2, ref: 0, cro: 6, mar: 4, tlv: 3, acc: 4, agt: 2, jmp: -1, cmp: 0, con: 2, gkh: -20, gkv: -18 },
+    DM: { def: 5, phy: 4, pas: 2, fin: -5, vel: 1, hd: 0, pos: 4, pow: 0, vis: 4, ref: 0, cro: 1, mar: 6, tlv: 2, acc: 0, agt: 0, jmp: 0, cmp: 2, con: 4, gkh: -20, gkv: -18 },
+    CM: { pas: 6, sta: 4, def: 1, fin: -1, hd: -2, pos: 4, pow: 1, vis: 6, ref: 0, cro: 3, mar: 1, tlv: 4, acc: 1, agt: 2, jmp: -1, cmp: 3, con: 4, gkh: -20, gkv: -18 },
+    AM: { pas: 5, dri: 6, fin: 3, def: -4, hd: -6, pos: 7, pow: 4, vis: 8, ref: 0, cro: 3, mar: -4, tlv: 4, acc: 3, agt: 4, jmp: -3, cmp: 5, con: 2, gkh: -20, gkv: -18 },
+    LW: { vel: 6, dri: 6, fin: 3, def: -5, hd: -6, pos: 6, pow: 5, vis: 4, ref: 0, cro: 7, mar: -5, tlv: 3, acc: 5, agt: 5, jmp: -3, cmp: 2, con: 1, gkh: -20, gkv: -18 },
+    RW: { vel: 6, dri: 6, fin: 3, def: -5, hd: -6, pos: 6, pow: 5, vis: 4, ref: 0, cro: 7, mar: -5, tlv: 3, acc: 5, agt: 5, jmp: -3, cmp: 2, con: 1, gkh: -20, gkv: -18 },
+    ST: { fin: 9, vel: 3, dri: 3, def: -6, pas: -2, hd: 9, pos: 8, pow: 8, vis: -3, ref: 0, cro: -2, mar: -6, tlv: 3, acc: 3, agt: 2, jmp: 6, cmp: 5, con: 2, gkh: -20, gkv: -18 },
   };
   return base[position] || {};
 }
@@ -419,7 +484,7 @@ export function generateWorld(seed = WORLD_SEED) {
       secondary,
       clubId: club ? club.id : null,
       attrs: { ...(r.attrs || {}) },
-      discipline: 40 + (hashStr(r.id + 'd') % 58),
+      discipline: r.disc != null ? r.disc : 40 + (hashStr(r.id + 'd') % 58),
       aggression: r.agr != null ? r.agr : 55,
       potential: r.pot != null ? r.pot : Math.min(95, oa + 5),
       foot: r.foot === 'left' || r.foot === 'Esquerdo' ? 'Esquerdo' : 'Direito',
@@ -457,6 +522,7 @@ export function generateWorld(seed = WORLD_SEED) {
     p.overall = oa; // overall da fonte real (não recalculado)
     p.value = 0;    // calculado em players.js
     p.wage = 0;
+    ensurePlayerAttrs(p); // backfill dos 5 atributos novos (mundo gerado com os 7 originais)
     players.push(p);
   }
 

@@ -637,9 +637,19 @@ function openPlayerModal(playerId) {
   const isMine = p.clubId === state.career.clubId;
   const isYouth = !!p.inAcademy;
   const attrs = [
-    ['Velocidade', 'vel'], ['Finalização', 'fin'], ['Passe', 'pas'], ['Drible', 'dri'],
-    ['Defesa', 'def'], ['Físico', 'phy'], ['Resistência', 'sta'], ['Disciplina', 'discipline'],
-    ['Agressividade', 'aggression'],
+    // técnicos
+    ['Finalização', 'fin'], ['Passe', 'pas'], ['Drible', 'dri'], ['Cruzamento', 'cro'],
+    ['Poder de chute', 'pow'], ['Cabeceio', 'hd'], ['Marcação', 'mar'], ['Tiro livre', 'tlv'],
+    ['Defesa', 'def'],
+    // físicos
+    ['Velocidade', 'vel'], ['Aceleração', 'acc'], ['Agilidade', 'agt'], ['Salto', 'jmp'],
+    ['Físico', 'phy'], ['Resistência', 'sta'],
+    // mentais
+    ['Posicionamento', 'pos'], ['Visão', 'vis'], ['Frialdade', 'cmp'], ['Concentração', 'con'],
+    // goleiro
+    ['Reflexos', 'ref'], ['Manuseio', 'gkh'], ['Mergulho', 'gkv'],
+    // complementares
+    ['Disciplina', 'discipline'], ['Agressividade', 'aggression'],
   ];
 
   openModal(`
@@ -669,7 +679,7 @@ function openPlayerModal(playerId) {
 
         <div class="attr-grid" style="margin-bottom:12px">
           ${attrs.map(([label, key]) => {
-            const v = p.attrs[key] ?? '—';
+            const v = p.attrs[key] ?? p[key] ?? '—';
             return `<div class="attr-row"><span>${label}</span><div class="bar ${v >= 80 ? 'bar--green' : v < 50 ? 'bar--red' : ''}"><div class="bar__fill" style="width:${Number(v) || 0}%"></div></div><span class="attr-row__val">${v}</span></div>`;
           }).join('')}
         </div>

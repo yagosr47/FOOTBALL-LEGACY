@@ -2,6 +2,13 @@
 import { clamp, randInt, mulberry32, hashStr, chance } from './utils.js';
 import { computeOverall, ATTR_KEYS, POSITIONS } from './database.js';
 
+/** Bônus dos atributos novos na geração de garotos da base, por posição. */
+const YOUTH_BONUS = {
+  GK: { ref: 8, gkh: 6, gkv: 6, hd: -6, pow: -4 }, CB: { hd: 6, mar: 5, jmp: 4, pos: 2 }, LB: { cro: 5, mar: 3, acc: 3, pos: 3, hd: -2 }, RB: { cro: 5, mar: 3, acc: 3, pos: 3, hd: -2 },
+  DM: { mar: 5, con: 3, pos: 4, vis: 3 }, CM: { vis: 4, cmp: 3, con: 3, pos: 2 }, AM: { vis: 6, cmp: 4, pos: 4, hd: -4 },
+  LW: { cro: 5, agt: 4, acc: 3, pow: 4, pos: 3, hd: -4 }, RW: { cro: 5, agt: 4, acc: 3, pow: 4, pos: 3, hd: -4 }, ST: { hd: 5, pow: 5, cmp: 4, jmp: 4, pos: 4 },
+};
+
 /** Valor de mercado (em €) — considera overall, potencial, idade, forma, contrato. */
 export function marketValue(p) {
   const o = p.overall;
@@ -240,8 +247,14 @@ export function createRegen(rng, { country, clubId, overallBase, age = 16, id })
     youth: true, trainingFocus: 'auto',
     portrait: null, portraitOverride: false,
   };
+  const bonus = YOUTH_BONUS[position] || {};
   for (const k of ATTR_KEYS) {
-    p.attrs[k] = clamp(overall + randInt(rng, -8, 8) + (position === 'ST' && k === 'fin' ? 6 : 0), 25, 90);
+    p.attrs[k] = clamp(
+      overall + randInt(rng, -8, 8)
+        + (position === 'ST' && k === 'fin' ? 6 : 0)
+        + (bonus[k] || 0),
+      25, 90,
+    );
   }
   p.overall = computeOverall(p);
   refreshDerived(p);

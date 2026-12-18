@@ -70,14 +70,14 @@ export function flagEmoji(code) {
 function keyStats(player) {
   const a = player.attrs;
   switch (player.position) {
-    case 'GK': return [['DEF', a.def], ['FIS', a.phy], ['PAS', a.pas], ['RES', a.sta]];
-    case 'CB': return [['DEF', a.def], ['FIS', a.phy], ['VEL', a.vel], ['PAS', a.pas]];
-    case 'LB': case 'RB': return [['VEL', a.vel], ['DEF', a.def], ['PAS', a.pas], ['DRI', a.dri]];
-    case 'DM': return [['DEF', a.def], ['PAS', a.pas], ['FIS', a.phy], ['RES', a.sta]];
-    case 'CM': return [['PAS', a.pas], ['DRI', a.dri], ['DEF', a.def], ['RES', a.sta]];
-    case 'AM': return [['PAS', a.pas], ['DRI', a.dri], ['FIN', a.fin], ['VEL', a.vel]];
-    case 'LW': case 'RW': return [['VEL', a.vel], ['DRI', a.dri], ['FIN', a.fin], ['PAS', a.pas]];
-    default: return [['FIN', a.fin], ['VEL', a.vel], ['DRI', a.dri], ['FIS', a.phy]];
+    case 'GK': return [['REF', a.ref], ['GKH', a.gkh], ['GKV', a.gkv], ['DEF', a.def]];
+    case 'CB': return [['MAR', a.mar], ['HD', a.hd], ['DEF', a.def], ['JMP', a.jmp]];
+    case 'LB': case 'RB': return [['CRO', a.cro], ['ACC', a.acc], ['DEF', a.def], ['MAR', a.mar]];
+    case 'DM': return [['DEF', a.def], ['MAR', a.mar], ['PAS', a.pas], ['CON', a.con]];
+    case 'CM': return [['PAS', a.pas], ['VIS', a.vis], ['CMP', a.cmp], ['STA', a.sta]];
+    case 'AM': return [['VIS', a.vis], ['PAS', a.pas], ['DRI', a.dri], ['CMP', a.cmp]];
+    case 'LW': case 'RW': return [['ACC', a.acc], ['DRI', a.dri], ['CRO', a.cro], ['FIN', a.fin]];
+    default: return [['FIN', a.fin], ['HD', a.hd], ['POW', a.pow], ['CMP', a.cmp]];
   }
 }
 
