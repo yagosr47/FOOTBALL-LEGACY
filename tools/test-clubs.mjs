@@ -438,7 +438,7 @@ const fraClubs = playable.filter((c) => c.league === 'fra');
 ok(fraClubs.length === 17, `17 clubes jogáveis na Ligue 1 (${fraClubs.length})`);
 const fraPlayers = WORLD_DATA.players.filter((p) => fraClubs.some((c) => c.id === p.club));
 ok(fraPlayers.length === 306 && fraClubs.every((c) => WORLD_DATA.players.filter((p) => p.club === c.id).length === 18),
-  `elencos Ligue 1 = 18 por clube, 306 no total (${fraPlayers.length})`);
+  `elencos Ligue 1 = 18 por clube, 306 no total (${fraPlayers.length}; duplicata Bombito removida, Ndayishimiye restaurado pelo cap)`);
 ok(fraPlayers.every((p) => p.clubSrc === 'wf26'), 'todo jogador da Ligue 1 com clube verificado pela fonte wf26');
 ok(fraPlayers.every((p) => p.id && p.nat !== 'OUT'), 'ids não-nulos e nacionalidade resolvida na Ligue 1');
 // membership tolerante (mesma regra da §17)
@@ -463,19 +463,19 @@ const fraOutside = fraPlayers.filter((p) => {
 ok(fraOutside.length === 0, `todo jogador da Ligue 1 confere com a fonte do próprio clube (${fraOutside.length} fora: ${fraOutside.slice(0, 3).map((p) => p.name).join(', ')})`);
 // integridade dos fixes da Ligue 1
 const fraPlayerById = new Map(WORLD_DATA.players.map((p) => [p.id, p]));
-ok((fraf.removals || []).length === 253 && fraf.removals.every((id) => !fraPlayerById.has(id)), '253 remoções Ligue 1 (vínculo antigo) ausentes do mundo');
+ok((fraf.removals || []).length === 254 && fraf.removals.every((id) => !fraPlayerById.has(id)), '254 remoções Ligue 1 (vínculo antigo + duplicata Bombito) ausentes do mundo');
 ok((fraf.moves || []).length === 57 && fraf.moves.every((m) => fraPlayerById.get(m.id)?.club === m.club), '57 moves Ligue 1 no clube correto da fonte');
-ok((fraf.keep || []).length === 27 && fraf.keep.every((k) => fraPlayerById.get(k.id)?.clubSrc === 'wf26'), '27 keeps re-verificados com clubSrc wf26');
+ok((fraf.keep || []).length === 26 && fraf.keep.every((k) => fraPlayerById.get(k.id)?.clubSrc === 'wf26'), '26 keeps re-verificados com clubSrc wf26 (duplicata Bombito saiu do keep)');
 ok((fraf.adds || []).length === 438, `438 atuais ausentes na origem (cap18/age-gate aplicados na build: ${(fraf.adds || []).length})`);
 ok(!(fraf._agegate || []).length && !(fraf._excluidos || []).length, 'nenhum excluído por age-gate/dob incompleta na Ligue 1');
 // spot-checks da fonte
 ok(!!fraPlayers.find((p) => p.name === 'Mamadou Diallo' && p.club === 'cl_angers-sco' && p.dob === '2010-04-05' && p.age >= 16 && p.clubSrc === 'wf26'), 'Mamadou Diallo add@Angers: nascimento da fonte (2010, ≥15)');
 ok(!!fraPlayers.find((p) => p.name === 'Yanis Kharbouch' && p.club === 'cl_es-troyes-ac' && p.dob === '2010-03-20'), 'Yanis Kharbouch add@Troyes: nascimento da fonte');
-ok(!!fraPlayers.find((p) => p.name === 'Anthony Lopes' && p.club === 'cl_angers-sco' && p.oa === 82), 'Anthony Lopes movido→Angers com OVR82 preservado');
+ok(!!fraPlayers.find((p) => p.name === 'Anthony Lopes' && p.club === 'cl_angers-sco' && p.oa === 77 && p.pos === 'GK'), 'Anthony Lopes movido→Angers com OVR77/GK do documento');
 ok(!!fraPlayers.find((p) => p.name === 'Axel Tuanzebe' && p.club === 'cl_aj-auxerre' && p.clubSrc === 'wf26'), 'Axel Tuanzebe inbound→Auxerre (elenco atual)');
 ok(!!fraPlayers.find((p) => p.name === 'Igor Paixão' && p.club === 'cl_olympique-de-marseille' && p.clubSrc === 'wf26'), 'Igor Paixão add@Marseille: add real (match CJK corrigido não o confunde mais)');
 ok(!!WORLD_DATA.players.find((p) => p.id === 'p242916' && p.club === 'cl_cagliari-calcio' && p.nat === 'JPN'), 'Sugawara (CJK) permanece em Cagliari/JPN: nameMatch não casa mais por norm vazio');
-ok(!!fraPlayers.find((p) => p.name === 'Kevin Trapp' && p.club === 'cl_paris-fc' && p.oa === 82), 'Kevin Trapp movido→Paris FC com OVR82 preservado');
+ok(!!fraPlayers.find((p) => p.name === 'Kevin Trapp' && p.club === 'cl_paris-fc' && p.oa === 78 && p.pos === 'GK'), 'Kevin Trapp movido→Paris FC com OVR78/GK do documento');
 ok(!playable.some((c) => c.league === 'fra' && /le mans/i.test(c.name)) && !WORLD_DATA.players.some((p) => /le mans/i.test(p.name)), 'Le Mans FC (fora do jogo) não criado, só reportado');
 
 console.log('\n== 19. Auditoria Bundesliga: elencos = fonte worldfootball 2026/27 ==');
@@ -783,6 +783,60 @@ ok(mlsPlayers.filter((p) => p.name === 'Braian Ojeda').length === 1, 'sem duplic
     for (const k of Object.keys(mins)) mins[k] = Math.min(mins[k], cnt[k]);
   }
   ok(mins.GK >= 2 && mins.DF >= 3 && mins.MF >= 2 && mins.FW >= 4, `Bundesliga: estrutura por clube preservada (mín GK${mins.GK}/DF${mins.DF}/MF${mins.MF}/FW${mins.FW})`);
+}
+
+// ——— Documento Ligue 1: atributos + posições (305 × 22 + geral/disciplina/agressividade) ———
+{
+  const fraClubs2 = WORLD_DATA.clubs.filter((c) => c.league === 'fra' && c.playable && !c.container);
+  const fraIds2 = new Set(fraClubs2.map((c) => c.id));
+  const fraPlayers2 = WORLD_DATA.players.filter((p) => fraIds2.has(p.club));
+  ok(fraClubs2.length === 17 && fraPlayers2.length === 306, `Ligue 1 doc: 17 clubes / 306 jogadores (${fraClubs2.length}/${fraPlayers2.length})`);
+  ok(fraPlayers2.filter((p) => p.oaSrc === 'attrs-ligue1').length === 305, '305 da Ligue 1 com oaSrc attrs-ligue1 (documento); Ndayishimiye = resto do elenco wf, fora do doc');
+  ok(fraPlayers2.every((p) => p.attrs && Object.keys(p.attrs).length === 22), 'Ligue 1: 22 atributos por jogador após documento');
+  ok(fraPlayers2.filter((p) => p.name === 'Moïse Bombito').length === 1, 'duplicata Moïse Bombito removida: resta1 (com dob, fonte wf26)');
+  ok(!!fraPlayers2.find((p) => p.name === 'Youssouf Ndayishimiye' && p.club === 'cl_ogc-nice' && p.oaSrc === 'modelo-wf26'), 'Ndayishimiye restaurado no Nice pelo cap18 (fora do doc, modelo wf26)');
+  // cross-check completo: cada linha do CSV confere attrs + geral + disc + agr no mundo
+  const COL = { fin: 'finalizacao', pas: 'passe', dri: 'drible', cro: 'cruzamento', pow: 'poder_de_chute', hd: 'cabeceio', mar: 'marcacao', tlv: 'tiro_livre', def: 'defesa', vel: 'velocidade', acc: 'aceleracao', agt: 'agilidade', jmp: 'salto', phy: 'fisico', sta: 'resistencia', pos: 'posicionamento', vis: 'visao', cmp: 'frialdade', con: 'concentracao', ref: 'reflexos', gkh: 'manuseio', gkv: 'mergulho' };
+  const norm = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+  const tok = (s) => new Set(norm(s).split(' '));
+  const csvTxt = readFileSync(new URL('./data/ligue_1_atributos_305_jogadores.csv', import.meta.url), 'utf8').replace(/^\uFEFF/, '');
+  const lines = csvTxt.split('\n').filter((l) => l.trim());
+  const hdr = lines[0].split(',');
+  const ci = (n) => hdr.indexOf(n);
+  let okRows = 0;
+  const badRows = [];
+  for (const line of lines.slice(1)) {
+    const c = line.split(',');
+    const club = fraClubs2.find((cl) => { const n = norm(cl.name), d = norm(c[ci('clube')]); return n === d || n.includes(d) || d.includes(n); });
+    if (!club) { badRows.push(`clube?${c[ci('clube')]}`); continue; }
+    const dTok = tok(c[ci('jogador')]);
+    const cands = fraPlayers2.filter((p) => p.club === club.id && [...dTok].every((t) => tok(p.name).has(t)));
+    if (cands.length !== 1) { badRows.push(`${c[ci('jogador')]}(${cands.length})`); continue; }
+    const p = cands[0];
+    let good = Number(p.oa) === Number(c[ci('geral')]) && Number(p.disc) === Number(c[ci('disciplina')]) && Number(p.agr) === Number(c[ci('agressividade')]);
+    for (const [g, d] of Object.entries(COL)) good = good && Number(p.attrs[g]) === Number(c[ci(d)]);
+    if (good) okRows++; else badRows.push(`vals:${c[ci('jogador')]}`);
+  }
+  ok(okRows === 305, `305/305 linhas do documento Ligue 1 conferidas no mundo (attrs + geral + disc + agr) (${okRows}${badRows.length ? ` — falhas: ${badRows.slice(0, 3).join(', ')}` : ''})`);
+  // spots do documento
+  const dembele = fraPlayers2.find((p) => p.name === 'Ousmane Dembélé');
+  ok(!!dembele && dembele.oa === 89 && dembele.attrs.fin === 84 && dembele.pos === 'RW', 'Dembélé: attrs do documento (geral89, fin84), posição PD mantida');
+  const bombito = fraPlayers2.find((p) => p.name === 'Moïse Bombito');
+  ok(!!bombito && bombito.oa === 77 && bombito.pos === 'CB' && bombito.dob === '2000-03-30', 'Bombito: attrs do documento (geral77), ZAG do jogo, dob da fonte wf26');
+  // cross-line: wf confirma doc → aplica; wf sustenta jogo → mantém
+  const clauss = fraPlayers2.find((p) => p.name === 'Jonathan Clauss');
+  ok(!!clauss && clauss.pos === 'RB' && clauss.oa === 79, 'Clauss cross-line CM→RB aplicado (worldfootball confirma a linha do doc)');
+  const witsel = fraPlayers2.find((p) => p.name === 'Axel Witsel');
+  ok(!!witsel && witsel.pos === 'DM' && witsel.oa === 77, 'Witsel cross-line mantido no jogo (doc diz ZAG, worldfootball sustenta a linha MF)');
+  // estrutura dos elencos preservada (mínimos das fontes; doc traz GK1 em algum clube — regra mantém)
+  const GPOS = { GK: 'GK', CB: 'DF', LB: 'DF', RB: 'DF', DM: 'MF', CM: 'MF', AM: 'MF', LW: 'FW', RW: 'FW', ST: 'FW' };
+  const mins = { GK: 99, DF: 99, MF: 99, FW: 99 };
+  for (const cl of fraClubs2) {
+    const cnt = { GK: 0, DF: 0, MF: 0, FW: 0 };
+    for (const p of fraPlayers2.filter((x) => x.club === cl.id)) cnt[GPOS[p.pos]]++;
+    for (const k of Object.keys(mins)) mins[k] = Math.min(mins[k], cnt[k]);
+  }
+  ok(mins.GK >= 2 && mins.DF >= 3 && mins.MF >= 2 && mins.FW >= 4, `Ligue 1: estrutura por clube preservada (mín GK${mins.GK}/DF${mins.DF}/MF${mins.MF}/FW${mins.FW})`);
 }
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);

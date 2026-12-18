@@ -17,6 +17,7 @@ export const OA_SRC_LABEL = {
   'attrs-laliga': 'avaliação do jogo (documento de atributos LaLiga, dez/2026)',
   'attrs-seriea': 'avaliação do jogo (documento de atributos Serie A, dez/2026)',
   'attrs-bundesliga': 'avaliação do jogo (documento de atributos Bundesliga, dez/2026)',
+  'attrs-ligue1': 'avaliação do jogo (documento de atributos Ligue 1, dez/2026)',
   'fifa22': 'avaliação do jogo (base EA SPORTS FIFA 22)',
   'fc26': 'avaliação do jogo (base SoFIFA FC 26)',
   'fc27': 'avaliação do jogo (base SoFIFA FC 27)',

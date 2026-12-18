@@ -1877,6 +1877,7 @@ def main():
                 'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário laliga_atributos_324_jogadores (v2/v3, dez/2026); posições seguras aplicadas pela regra linha-mantida/worldfootball-confirma',
                 'Atributos Serie A (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário serie_a_324_jogadores.csv (dez/2026); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_seriea.json, worldfootball.net co111)',
                 'Atributos Bundesliga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário bundesliga_atributos_306_jogadores.csv (dez/2026; typo do doc "Lochoshoshvili" corrigido p/ Lochoshvili); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_ger.json)',
+                'Atributos Ligue 1 (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário ligue_1_atributos_305_jogadores.csv (dez/2026; duplicata Moïse Bombito sem dob removida do jogo via fra_fixes); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_fra.json)',
             ],
             'stats': stats,
         },
@@ -1937,6 +1938,26 @@ def main():
     stats['bundesliga_pos_doc'] = _ger['pos_applied']
     stats['bundesliga_pos_mantidas'] = _ger['pos_kept']
     stats['bundesliga_pos_divergentes'] = _ger['pos_diff']
+    # documento Ligue 1 (atributos + posições seguras — árbitro wf_fra.json)
+    _fra = apply_doc_attrs(data, 'fra', 'ligue_1_atributos_305_jogadores.csv', 'ligue1',
+                           wf_key_map={
+                               'cl_aj-auxerre': 'aj-auxerre', 'cl_as-monaco-fc': 'as-monaco-fc',
+                               'cl_angers-sco': 'angers-sco', 'cl_es-troyes-ac': 'es-troyes-ac',
+                               'cl_fc-lorient': 'fc-lorient', 'cl_le-havre-ac': 'le-havre-ac',
+                               'cl_lille-osc': 'lille-osc', 'cl_ogc-nice': 'ogc-nice',
+                               'cl_olympique-lyonnais': 'olympique-lyonnais',
+                               'cl_olympique-de-marseille': 'olympique-de-marseille',
+                               'cl_paris-fc': 'paris-fc', 'cl_paris-saint-germain-fc': 'paris-saint-germain-fc',
+                               'cl_rc-strasbourg-alsace': 'rc-strasbourg-alsace',
+                               'cl_racing-club-de-lens': 'racing-club-de-lens',
+                               'cl_stade-brestois-29': 'stade-brestois-29',
+                               'cl_stade-rennais-fc-1901': 'stade-rennais-fc-1901',
+                               'cl_toulouse-fc': 'toulouse-fc'},
+                           wf_file='wf_fra.json')
+    stats['ligue1_attrs_doc'] = _fra['attrs']
+    stats['ligue1_pos_doc'] = _fra['pos_applied']
+    stats['ligue1_pos_mantidas'] = _fra['pos_kept']
+    stats['ligue1_pos_divergentes'] = _fra['pos_diff']
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)
     out_js = os.path.join(ROOT, 'js', 'data', 'world.js')

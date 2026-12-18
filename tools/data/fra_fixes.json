@@ -7,13 +7,14 @@
   "gerado_por": "tools/audit/gen_league_fixes.mjs",
   "nota": "removals = fora dos elencos atuais (vínculo antigo falso); moves = no fonte mas em outro clube no mundo; keep = confirmado; adds = atuais ausentes (OA modelo na build). id/pos/OVR preservados.",
   "counts": {
-   "removals": 253,
+   "removals": 254,
    "moves": 57,
-   "keep": 27,
+   "keep": 26,
    "adds": 438
   }
  },
  "removals": [
+  "xf43e5279",
   "p205377",
   "p240776",
   "p217565",
@@ -686,10 +687,7 @@
    "id": "p235633",
    "club": "cl_ogc-nice"
   },
-  {
-   "id": "xf43e5279",
-   "club": "cl_ogc-nice"
-  },
+
   {
    "id": "p260407",
    "club": "cl_ogc-nice"
