@@ -763,7 +763,7 @@ def read_csv(path, delim=',', enc='utf-8-sig'):
     with open(path, encoding=enc, newline='') as f:
         return list(csv.DictReader(f, delimiter=delim))
 
-def apply_doc_attrs(data, league, csv_name, src_tag, wf_key_map=None):
+def apply_doc_attrs(data, league, csv_name, src_tag, wf_key_map=None, wf_file='wf_laliga.json'):
     """Sobrepõe atributos do documento do usuário sobre os jogadores de uma liga
     (CSV em tools/data/: 324 linhas × 22 atributos + geral + disciplina +
     agressividade + posicao). Idempotente e determinística.
@@ -823,7 +823,7 @@ def apply_doc_attrs(data, league, csv_name, src_tag, wf_key_map=None):
             'AM': 'MF', 'LW': 'FW', 'RW': 'FW', 'ST': 'FW'}
     wf_line = {}
     if wf_key_map:
-        wf_path = os.path.join(D, 'wf_laliga.json')
+        wf_path = os.path.join(D, wf_file)
         if os.path.exists(wf_path):
             with open(wf_path, encoding='utf-8') as f:
                 for ck, wrows in json.load(f).items():
@@ -1875,7 +1875,7 @@ def main():
                 'Deloitte Football Money League 2026 — receitas temporada 2024/25 (€ milhões)',
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
                 'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário laliga_atributos_324_jogadores (v2/v3, dez/2026); posições seguras aplicadas pela regra linha-mantida/worldfootball-confirma',
-                'Atributos Serie A (22 por jogador + geral/disciplina/agressividade) — documento do usuário serie_a_324_jogadores.csv (dez/2026); posições NÃO aplicadas (pedido: só atributos;107 divergências contadas em seriea_pos_divergentes)',
+                'Atributos Serie A (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário serie_a_324_jogadores.csv (dez/2026); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_seriea.json, worldfootball.net co111)',
             ],
             'stats': stats,
         },
@@ -1900,9 +1900,23 @@ def main():
     stats['laliga_attrs_doc'] = _laliga['attrs']
     stats['laliga_pos_doc'] = _laliga['pos_applied']
     stats['laliga_pos_mantidas'] = _laliga['pos_kept']
-    # documento Serie A — só atributos (posições: pedido não inclui; contadas em seriea_pos_divergentes)
-    _seriea = apply_doc_attrs(data, 'ita', 'serie_a_324_jogadores.csv', 'seriea')
+    # documento Serie A (atributos + posições seguras — mesma regra da LaLiga,
+    # árbitro = worldfootball Itália em tools/data/wf_seriea.json)
+    _seriea = apply_doc_attrs(data, 'ita', 'serie_a_324_jogadores.csv', 'seriea',
+                              wf_key_map={
+                                  'cl_ac-milan': 'ac-milan', 'cl_ac-monza': 'ac-monza',
+                                  'cl_acf-fiorentina': 'acf-fiorentina', 'cl_as-roma': 'as-roma',
+                                  'cl_atalanta-bc': 'atalanta', 'cl_bologna-fc-1909': 'bologna-fc',
+                                  'cl_cagliari-calcio': 'cagliari-calcio', 'cl_fc-internazionale-milano': 'inter',
+                                  'cl_genoa-cfc': 'genoa-cfc', 'cl_juventus-fc': 'juventus',
+                                  'cl_parma-calcio-1913': 'parma-calcio-1913', 'cl_ss-lazio': 'lazio-roma',
+                                  'cl_ssc-napoli': 'ssc-napoli', 'cl_torino-fc': 'torino-fc',
+                                  'cl_us-lecce': 'us-lecce', 'cl_us-sassuolo-calcio': 'us-sassuolo',
+                                  'cl_udinese-calcio': 'udinese-calcio', 'cl_venezia-fc': 'venezia-fc'},
+                              wf_file='wf_seriea.json')
     stats['seriea_attrs_doc'] = _seriea['attrs']
+    stats['seriea_pos_doc'] = _seriea['pos_applied']
+    stats['seriea_pos_mantidas'] = _seriea['pos_kept']
     stats['seriea_pos_divergentes'] = _seriea['pos_diff']
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)

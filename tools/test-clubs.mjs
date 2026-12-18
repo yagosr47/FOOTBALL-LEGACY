@@ -710,9 +710,23 @@ ok(mlsPlayers.filter((p) => p.name === 'Braian Ojeda').length === 1, 'sem duplic
   const modric = saPlayers.find((p) => p.name === 'Luka Modrić');
   ok(!!modric && modric.oa === 85 && modric.attrs.pas === 89 && modric.attrs.vis === 89 && modric.disc === 88, 'Modrić: attrs e geral do documento (pas89/vis89, geral85, disc88)');
   const marcus = saPlayers.find((p) => p.name === 'Marcus Lilian Thuram-Ulien');
-  ok(!!marcus && marcus.oa === 85 && marcus.pos === 'LW', 'Marcus Thuram casado por tokens (doc "Marcus Thuram"): oa85 e posição NÃO aplicada (pedido: só atributos)');
+  ok(!!marcus && marcus.oa === 85 && marcus.pos === 'ST', 'Marcus Thuram casado por tokens (doc "Marcus Thuram"): oa85 e posição aplicada LW→ST (mesma linha)');
   const pulisic = saPlayers.find((p) => p.name === 'Christian Mate Pulisic');
-  ok(!!pulisic && pulisic.oa === 83 && pulisic.pos === 'LW', 'Pulisic: attrs do documento (geral83) e posição de jogo mantida (doc diz PD — não aplicada)');
+  ok(!!pulisic && pulisic.oa === 83 && pulisic.pos === 'RW', 'Pulisic: attrs do documento (geral83) e posição aplicada LW→RW (mesma linha, doc diz PD)');
+  // cross-line: worldfootball confirma doc → aplica; worldfootball sustenta jogo → mantém
+  const orsolini = saPlayers.find((p) => p.name === 'Riccardo Orsolini');
+  ok(!!orsolini && orsolini.pos === 'RW', 'Orsolini cross-line AM→RW aplicado (worldfootball confirma a linha do doc)');
+  const dybala = saPlayers.find((p) => p.name === 'Paulo Bruno Exequiel Dybala');
+  ok(!!dybala && dybala.pos === 'ST', 'Dybala cross-line mantido no jogo (doc diz MEI, worldfootball sustenta a linha ST)');
+  // estrutura dos elencos preservada (mínimos das próprias fontes: doc e jogo)
+  const GPOS = { GK: 'GK', CB: 'DF', LB: 'DF', RB: 'DF', DM: 'MF', CM: 'MF', AM: 'MF', LW: 'FW', RW: 'FW', ST: 'FW' };
+  const mins = { GK: 99, DF: 99, MF: 99, FW: 99 };
+  for (const cl of saClubs) {
+    const cnt = { GK: 0, DF: 0, MF: 0, FW: 0 };
+    for (const p of saPlayers.filter((x) => x.club === cl.id)) cnt[GPOS[p.pos]]++;
+    for (const k of Object.keys(mins)) mins[k] = Math.min(mins[k], cnt[k]);
+  }
+  ok(mins.GK >= 2 && mins.DF >= 3 && mins.MF >= 2 && mins.FW >= 2, `Serie A: estrutura por clube preservada (mín GK${mins.GK}/DF${mins.DF}/MF${mins.MF}/FW${mins.FW})`);
 }
 
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
