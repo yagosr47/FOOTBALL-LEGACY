@@ -729,5 +729,61 @@ ok(mlsPlayers.filter((p) => p.name === 'Braian Ojeda').length === 1, 'sem duplic
   ok(mins.GK >= 2 && mins.DF >= 3 && mins.MF >= 2 && mins.FW >= 2, `Serie A: estrutura por clube preservada (mín GK${mins.GK}/DF${mins.DF}/MF${mins.MF}/FW${mins.FW})`);
 }
 
+// ——— Documento Bundesliga: atributos + posições (306 × 22 + geral/disciplina/agressividade) ———
+{
+  const gerClubs = WORLD_DATA.clubs.filter((c) => c.league === 'ger' && c.playable && !c.container);
+  const gerIds = new Set(gerClubs.map((c) => c.id));
+  const gerPlayers = WORLD_DATA.players.filter((p) => gerIds.has(p.club));
+  ok(gerClubs.length === 17 && gerPlayers.length === 306, `Bundesliga: 17 clubes jogáveis / 306 jogadores (${gerClubs.length}/${gerPlayers.length})`);
+  ok(gerPlayers.every((p) => p.oaSrc === 'attrs-bundesliga'), 'todo jogador da Bundesliga com oaSrc attrs-bundesliga (documento)');
+  ok(gerPlayers.every((p) => p.attrs && Object.keys(p.attrs).length === 22), 'Bundesliga: 22 atributos por jogador após documento');
+  // cross-check completo: cada linha do CSV confere attrs + geral + disc + agr no mundo
+  const COL = { fin: 'finalizacao', pas: 'passe', dri: 'drible', cro: 'cruzamento', pow: 'poder_de_chute', hd: 'cabeceio', mar: 'marcacao', tlv: 'tiro_livre', def: 'defesa', vel: 'velocidade', acc: 'aceleracao', agt: 'agilidade', jmp: 'salto', phy: 'fisico', sta: 'resistencia', pos: 'posicionamento', vis: 'visao', cmp: 'frialdade', con: 'concentracao', ref: 'reflexos', gkh: 'manuseio', gkv: 'mergulho' };
+  const norm = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+  const tok = (s) => new Set(norm(s).split(' '));
+  const csvTxt = readFileSync(new URL('./data/bundesliga_atributos_306_jogadores.csv', import.meta.url), 'utf8').replace(/^\uFEFF/, '');
+  const lines = csvTxt.split('\n').filter((l) => l.trim());
+  const hdr = lines[0].split(',');
+  const ci = (n) => hdr.indexOf(n);
+  let okRows = 0;
+  const badRows = [];
+  for (const line of lines.slice(1)) {
+    const c = line.split(',');
+    const club = gerClubs.find((cl) => { const n = norm(cl.name), d = norm(c[ci('clube')]); return n === d || n.includes(d) || d.includes(n); });
+    if (!club) { badRows.push(`clube?${c[ci('clube')]}`); continue; }
+    const dTok = tok(c[ci('jogador')]);
+    const cands = gerPlayers.filter((p) => p.club === club.id && [...dTok].every((t) => tok(p.name).has(t)));
+    if (cands.length !== 1) { badRows.push(`${c[ci('jogador')]}(${cands.length})`); continue; }
+    const p = cands[0];
+    let good = Number(p.oa) === Number(c[ci('geral')]) && Number(p.disc) === Number(c[ci('disciplina')]) && Number(p.agr) === Number(c[ci('agressividade')]);
+    for (const [g, d] of Object.entries(COL)) good = good && Number(p.attrs[g]) === Number(c[ci(d)]);
+    if (good) okRows++; else badRows.push(`vals:${c[ci('jogador')]}`);
+  }
+  ok(okRows === 306, `306/306 linhas do documento Bundesliga conferidas no mundo (attrs + geral + disc + agr) (${okRows}${badRows.length ? ` — falhas: ${badRows.slice(0, 3).join(', ')}` : ''})`);
+  // spots do documento
+  const neuer = gerPlayers.find((p) => p.name === 'Manuel Peter Neuer');
+  ok(!!neuer && neuer.pos === 'GK' && neuer.oa === 82 && neuer.attrs.ref === 83 && neuer.attrs.gkh === 81 && neuer.attrs.gkv === 82 && neuer.disc === 88, 'Neuer: GOL com attrs do documento (ref83/gkh81/gkv82, geral82, disc88)');
+  const kane = gerPlayers.find((p) => p.name === 'Harry Kane');
+  ok(!!kane && kane.oa === 89 && kane.attrs.fin === 94 && kane.pos === 'ST', 'Kane: attrs do documento (geral89, fin94), posição ST mantida');
+  const lochoshvili = gerPlayers.find((p) => p.name === 'Luka Lochoshvili');
+  ok(!!lochoshvili && lochoshvili.oa === 74 && lochoshvili.pos === 'CB', 'Lochoshvili: typo do doc ("Lochoshoshvili") corrigido, attrs aplicados (geral74)');
+  // cross-line: wf confirma doc → aplica; wf sustenta jogo → mantém
+  const kramaric = gerPlayers.find((p) => p.name === 'Andrej Kramarić');
+  ok(!!kramaric && kramaric.pos === 'AM' && kramaric.oa === 80, 'Kramarić cross-line ST→AM aplicado (worldfootball confirma a linha do doc)');
+  const sosa = gerPlayers.find((p) => p.name === 'Borna Sosa');
+  ok(!!sosa && sosa.pos === 'LB', 'Sosa cross-line CM→LB aplicado (worldfootball confirma a linha do doc)');
+  const laimer = gerPlayers.find((p) => p.name === 'Konrad Laimer');
+  ok(!!laimer && laimer.pos === 'CB' && laimer.oa === 81, 'Laimer cross-line mantido no jogo (doc diz MC, worldfootball sustenta a linha DF)');
+  // estrutura dos elencos preservada (mínimos das fontes)
+  const GPOS = { GK: 'GK', CB: 'DF', LB: 'DF', RB: 'DF', DM: 'MF', CM: 'MF', AM: 'MF', LW: 'FW', RW: 'FW', ST: 'FW' };
+  const mins = { GK: 99, DF: 99, MF: 99, FW: 99 };
+  for (const cl of gerClubs) {
+    const cnt = { GK: 0, DF: 0, MF: 0, FW: 0 };
+    for (const p of gerPlayers.filter((x) => x.club === cl.id)) cnt[GPOS[p.pos]]++;
+    for (const k of Object.keys(mins)) mins[k] = Math.min(mins[k], cnt[k]);
+  }
+  ok(mins.GK >= 2 && mins.DF >= 3 && mins.MF >= 2 && mins.FW >= 4, `Bundesliga: estrutura por clube preservada (mín GK${mins.GK}/DF${mins.DF}/MF${mins.MF}/FW${mins.FW})`);
+}
+
 console.log(`\nRESULTADO CLUBES: ${pass} passaram, ${fail} falharam`);
 process.exit(fail ? 1 : 0);

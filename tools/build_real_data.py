@@ -1876,6 +1876,7 @@ def main():
                 'Forbes — Most Valuable Soccer Teams 2026 (mai/2026, estimativa; US$ bilhões)',
                 'Atributos LaLiga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário laliga_atributos_324_jogadores (v2/v3, dez/2026); posições seguras aplicadas pela regra linha-mantida/worldfootball-confirma',
                 'Atributos Serie A (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário serie_a_324_jogadores.csv (dez/2026); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_seriea.json, worldfootball.net co111)',
+                'Atributos Bundesliga (22 por jogador + geral/disciplina/agressividade + posições) — documento do usuário bundesliga_atributos_306_jogadores.csv (dez/2026; typo do doc "Lochoshoshvili" corrigido p/ Lochoshvili); posições seguras pela regra linha-mantida/worldfootball-confirma (fonte wf_ger.json)',
             ],
             'stats': stats,
         },
@@ -1918,6 +1919,24 @@ def main():
     stats['seriea_pos_doc'] = _seriea['pos_applied']
     stats['seriea_pos_mantidas'] = _seriea['pos_kept']
     stats['seriea_pos_divergentes'] = _seriea['pos_diff']
+    # documento Bundesliga (atributos + posições seguras — árbitro wf_ger.json)
+    _ger = apply_doc_attrs(data, 'ger', 'bundesliga_atributos_306_jogadores.csv', 'bundesliga',
+                           wf_key_map={
+                               'cl_1-fc-koln': '1-fc-koeln', 'cl_1-fc-union-berlin': '1-fc-union-berlin',
+                               'cl_1-fsv-mainz-05': '1-fsv-mainz-05', 'cl_bayer-04-leverkusen': 'bayer-leverkusen',
+                               'cl_borussia-dortmund': 'borussia-dortmund',
+                               'cl_borussia-monchengladbach': 'bor-moenchengladbach',
+                               'cl_eintracht-frankfurt': 'eintracht-frankfurt', 'cl_fc-augsburg': 'fc-augsburg',
+                               'cl_fc-bayern-munchen': 'bayern-munich', 'cl_fc-schalke-04': 'fc-schalke-04',
+                               'cl_hamburger-sv': 'hamburger-sv', 'cl_rb-leipzig': 'rb-leipzig',
+                               'cl_sc-freiburg': 'sc-freiburg', 'cl_sc-paderborn-07': 'sc-paderborn-07',
+                               'cl_sv-werder-bremen': 'werder-bremen', 'cl_tsg-1899-hoffenheim': 'tsg-hoffenheim',
+                               'cl_vfb-stuttgart': 'vfb-stuttgart'},
+                           wf_file='wf_ger.json')
+    stats['bundesliga_attrs_doc'] = _ger['attrs']
+    stats['bundesliga_pos_doc'] = _ger['pos_applied']
+    stats['bundesliga_pos_mantidas'] = _ger['pos_kept']
+    stats['bundesliga_pos_divergentes'] = _ger['pos_diff']
 
     os.makedirs(os.path.join(ROOT, 'js', 'data'), exist_ok=True)
     out_js = os.path.join(ROOT, 'js', 'data', 'world.js')
